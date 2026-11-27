@@ -156,7 +156,41 @@ def thunder(seed=0, dur=4.0):
     return stereo(x * (np.exp(-t * 0.9) * (1 - np.exp(-t * 30))), 0.9)
 
 
-SFX = {"whoosh": whoosh, "riser": riser, "impact": impact, "boom": impact, "hit": impact,
+def signal_pulses(seed=0, dur=4.2):
+    """The story's countdown: three pulses, pause, two, pause, one — radio-like."""
+    t = _t(dur)
+    x = np.zeros_like(t)
+    starts, at = [], 0.15
+    for group in (3, 2, 1):
+        for _ in range(group):
+            starts.append(at)
+            at += 0.32
+        at += 0.55
+    for st in starts:
+        tt = t - st
+        m = (tt >= 0) & (tt < 0.22)
+        x[m] += np.sin(2 * np.pi * 880 * tt[m]) * np.sin(np.pi * tt[m] / 0.22)
+    hiss = shaped_noise(dur, 1500, 7000, seed) * 0.12
+    return stereo((x * 0.5 + hiss * (0.5 + 0.5 * (x != 0))).astype(np.float32), 0.3)
+
+
+def interference(seed=0, dur=2.0):
+    t = _t(dur)
+    wob = np.sin(2 * np.pi * (600 + 500 * np.sin(2 * np.pi * 3.1 * t)) * t) * 0.25
+    x = 0.6 * shaped_noise(dur, 800, 9000, seed) * (0.4 + 0.6 * (np.sin(2 * np.pi * 7 * t) > 0)) + wob
+    return stereo(x * _env(len(t), 0.05, 0.4), 0.6)
+
+
+def motor_groan(seed=0, dur=3.0):
+    t = _t(dur)
+    f = 38 + 6 * np.sin(2 * np.pi * 0.4 * t)
+    x = np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * 0.3 + shaped_noise(dur, 40, 400, seed) * 0.5
+    lo = np.fft.irfft(np.fft.rfft(x) * (np.fft.rfftfreq(len(x), 1 / SR) < 300), len(x)).astype(np.float32)
+    return stereo(lo / (np.max(np.abs(lo)) + 1e-9) * 0.8 * _env(len(t), 0.6, 0.8), 0.5)
+
+
+SFX = {"signal_pulses": signal_pulses, "signal": signal_pulses, "interference": interference,
+       "motor_groan": motor_groan, "whoosh": whoosh, "riser": riser, "impact": impact, "boom": impact, "hit": impact,
        "heartbeat": heartbeat, "digital_beep": digital_beep, "beep": digital_beep,
        "glitch": glitch, "static": static, "clock_tick": clock_tick, "footsteps": footsteps,
        "door_creak": door_creak, "thunder": thunder, "transition": whoosh}
@@ -171,7 +205,7 @@ def sfx(tag: str, seed=0) -> np.ndarray | None:
 AMBIENCE = {
     "room_tone": (40, 700, -6), "server_room": (60, 3000, -3), "wind": (80, 1200, -4),
     "rain": (800, 9000, -1), "city_night": (60, 1500, -5), "space_hum": (30, 300, -6),
-    "forest_night": (300, 5000, -3), "ocean": (60, 2000, -5),
+    "forest_night": (300, 5000, -3), "ocean": (60, 2000, -5), "suspense_drone": (25, 160, -6),
 }
 
 
@@ -185,6 +219,9 @@ def ambience(tag: str, dur: float, seed=0) -> np.ndarray | None:
         x *= 0.55 + 0.45 * np.sin(2 * np.pi * (0.07 if tag == "wind" else 0.11) * t + 1.3) ** 2
     if tag == "server_room":
         x = 0.7 * x + 0.3 * np.sin(2 * np.pi * 120 * t)
+    if tag == "suspense_drone":    # low beating fifths that slowly breathe
+        x = (0.5 * x + 0.35 * np.sin(2 * np.pi * 41.2 * t) + 0.25 * np.sin(2 * np.pi * 61.7 * t + 1)
+             + 0.15 * np.sin(2 * np.pi * 82.0 * t)) * (0.7 + 0.3 * np.sin(2 * np.pi * 0.05 * t))
     return stereo(x.astype(np.float32) * 0.6, 0.9)
 
 
@@ -223,4 +260,6 @@ def music_pad(mood: str, dur: float, seed=0, chord_sec: float = 6.0) -> np.ndarr
         out *= 0.8 + 0.2 * (np.sin(2 * np.pi * (1.6 if mood == "tense" else 2.0) * t_all) > 0)
     air = shaped_noise(dur, 2000, 8000, seed or mood) * 0.03
     x = out / (np.max(np.abs(out)) + 1e-9) * 0.7 + air
+    if mood in ("mysterious", "tense", "dark", "emotional"):   # cinematic sub-bass bed
+        x = x + 0.32 * np.sin(2 * np.pi * 55 * t_all) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.04 * t_all))
     return stereo(x.astype(np.float32), 0.7)

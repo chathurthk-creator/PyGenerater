@@ -190,3 +190,14 @@ def test_publish_approval_requires_real_images(studio_tmp):
     p.scenes[0].image.source = "imported"
     actions.approve_publish(p)
     assert p.publish.approved
+
+
+def test_overlays_keep_frame_shape_and_light_aware_dust():
+    import numpy as np
+    from src.studio.overlays import apply
+    dark = np.zeros((180, 320, 3), np.uint8)
+    out = apply(dark, ["dust", "bokeh", "fog", "flicker", "light_sweep", "interference"], 5, 60, 30)
+    assert out.shape == dark.shape and out.dtype == np.uint8
+    assert apply(dark, ["dust"], 5, 60, 30).max() == 0        # no light → no visible dust
+    bright = np.full((180, 320, 3), 120, np.uint8)
+    assert apply(bright, [], 0, 1, 30) is bright              # no layers → untouched

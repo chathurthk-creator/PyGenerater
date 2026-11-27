@@ -251,8 +251,10 @@ def build_prompt(p: Project, sc: Scene) -> tuple[str, str]:
     s = p.style
     rec = [r for r in s.recurring if r.get("name") and r["name"].lower() in (sc.visual + sc.narration).lower()]
     rec_txt = " ".join(f"{r['name']}: {r['description']}." for r in rec)
-    prompt = (f"{sc.visual.rstrip('.')}. {rec_txt} Style: {s.look}; {s.lighting}; palette {s.palette}; "
-              f"{s.camera}. Widescreen 16:9 cinematic still, highly detailed, no text.")
+    prompt = (f"Cinematic film still from a high-budget feature film, {s.look}. {sc.visual.rstrip('.')}. "
+              f"{rec_txt} Lighting: {s.lighting}. Color palette: {s.palette}. Shot on {s.camera}. "
+              f"Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear "
+              f"focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.")
     return " ".join(prompt.split()), s.negative
 
 

@@ -83,6 +83,27 @@ def _wrap(text: str, width: int = 42) -> list[str]:
     return lines
 
 
+def _title_events(p: Project, cs) -> list[str]:
+    """Cold-open title (after the hook) + a subtle corner brand mark."""
+    r = p.render
+    if r.intro_seconds > 0 or not p.script:
+        return []
+    segs = segments(p)
+    first = next(s for s in segs if s.kind == "scene")
+    at = r.title_at if r.title_at is not None else first.end - 1.0
+    end = at + r.title_seconds
+    W, H = r.width, r.height
+    title = p.script.title.replace("{", "(").replace("}", ")")
+    ev = [f"Dialogue: 1,{_ts_ass(at)},{_ts_ass(end)},Kicker,,0,0,0,,"
+          f"{{\\an5\\pos({W // 2},{round(H * 0.415)})\\fad(900,700)}}CS VAULT PRESENTS",
+          f"Dialogue: 1,{_ts_ass(at + 0.4)},{_ts_ass(end)},Title,,0,0,0,,"
+          f"{{\\an5\\pos({W // 2},{round(H * 0.49)})\\fad(1100,700)\\blur0.6}}{title}"]
+    if r.brand_mark:
+        last = segs[-1].start if segs[-1].kind == "outro" else segs[-1].end
+        ev.append(f"Dialogue: 0,{_ts_ass(end + 1)},{_ts_ass(last)},Brand,,0,0,0,,{{\\fad(1500,800)}}CS VAULT")
+    return ev
+
+
 def write(p: Project) -> dict:
     cs = cues(p)
     srt = []
@@ -97,10 +118,17 @@ def write(p: Project) -> dict:
         "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
         "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
         "Alignment, MarginL, MarginR, MarginV, Encoding\n"
-        f"Style: Default,Arial,{size},&H00F2F2F2,&H000000FF,&H00101010,&H78000000,0,0,0,0,100,100,0.5,0,1,"
-        f"{max(2, size // 18)},1,2,{W // 8},{W // 8},{round(H * 0.075)},1\n\n"
+        f"Style: Default,Inter Medium,{size},&H00EDEDED,&H000000FF,&H00141414,&H64000000,0,0,0,0,100,100,0.6,0,1,"
+        f"{max(1, size // 22)},1,2,{W // 8},{W // 8},{round(H * 0.07)},1\n"
+        f"Style: Kicker,Inter Display SemiBold,{round(H * 0.022)},&H00D9E4EE,&H000000FF,&H00000000,&H64000000,"
+        f"0,0,0,0,100,100,12,0,1,0,1.5,5,0,0,{round(H * 0.07)},1\n"
+        f"Style: Title,Inter Display Light,{round(H * 0.075)},&H00F0ECE6,&H000000FF,&H00000000,&H50000000,"
+        f"0,0,0,0,100,100,6,0,1,0,2,5,0,0,0,1\n"
+        f"Style: Brand,Inter Display SemiBold,{round(H * 0.018)},&H90FFFFFF,&H000000FF,&H00000000,&H00000000,"
+        f"0,0,0,0,100,100,8,0,1,0,0,9,0,{round(W * 0.03)},{round(H * 0.045)},1\n\n"
         "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
-    ev = [f"Dialogue: 0,{_ts_ass(a)},{_ts_ass(b)},Default,,0,0,0,,{{\\fad(120,120)}}" +
+    ev = _title_events(p, cs)
+    ev += [f"Dialogue: 0,{_ts_ass(a)},{_ts_ass(b)},Default,,0,0,0,,{{\\fad(120,120)}}" +
           "\\N".join(x.replace("{", "(").replace("}", ")") for x in _wrap(t)) for a, b, t in cs]
     p.path("render", "subtitles.ass").write_text(header + "\n".join(ev) + "\n", encoding="utf-8")
     return {"cues": len(cs), "srt": f"projects/{p.slug}/render/subtitles.srt"}

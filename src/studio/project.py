@@ -124,7 +124,7 @@ class StyleGuide(BaseModel):
 
 # ── scenes ───────────────────────────────────────────────────────────────────
 Motion = Literal["zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up", "pan_down", "drift"]
-Transition = Literal["dissolve", "fade_black", "cut", "whip"]
+Transition = Literal["dissolve", "fade_black", "cut", "whip", "light"]   # light = flash through white
 
 
 class SceneImage(BaseModel):
@@ -152,6 +152,8 @@ class Scene(BaseModel):
     motion: Motion = "zoom_in"
     motion_strength: float = 0.08
     transition: Transition = "dissolve"
+    pace: Literal["slow", "normal", "reveal"] = "normal"   # slow = creeping suspense, reveal = stronger move
+    overlays: list[str] = Field(default_factory=list)      # dust | bokeh | fog | flicker | light_sweep | interference
     ambience: Optional[str] = None
     sfx: list[SceneSfx] = Field(default_factory=list)
     image: SceneImage = Field(default_factory=SceneImage)
@@ -168,8 +170,12 @@ class RenderSettings(BaseModel):
     letterbox: bool = False
     preset: str = "medium"              # final x264 preset; "fast" renders quicker on slow laptops
     burn_subtitles: bool = True
-    intro_seconds: float = 3.5
+    intro_seconds: float = 3.5           # 0 = cold open (no logo before the hook)
     outro_seconds: float = 4.0
+    title_at: Optional[float] = None     # cold-open title overlay time (s); None = end of the first scene
+    title_seconds: float = 4.5
+    brand_mark: bool = True              # small "CS VAULT" mark in the corner after the title
+    fade_in: float = 1.0                 # fade up from black at the very start
 
 
 class Publish(BaseModel):

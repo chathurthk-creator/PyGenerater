@@ -17,6 +17,7 @@ segment boundaries of the shared timeline, so picture and sound stay in sync.
 from __future__ import annotations
 
 import math
+import os
 import subprocess
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -28,7 +29,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 from src.studio.project import Project, fingerprint
 from src.studio.timeline import Segment, segments, total_length
 
-XFADE = {"dissolve": "fade", "fade_black": "fadeblack", "cut": "fade", "whip": "smoothleft"}
+XFADE = {"dissolve": "fade", "fade_black": "fadeblack", "cut": "fade", "whip": "smoothleft", "light": "fadewhite"}
 
 
 def _ease(u: float) -> float:
@@ -85,16 +86,24 @@ def _encoder(out: Path, w: int, h: int, fps: int) -> subprocess.Popen:
          "-threads", "2", str(out)], stdin=subprocess.PIPE)
 
 
-def _motion_clip(img_path: Path, out: Path, dur: float, motion: str, z: float, p: Project, look: _Look) -> None:
+PACE = {"slow": 0.6, "normal": 1.0, "reveal": 1.6}
+
+
+def _motion_clip(img_path: Path, out: Path, dur: float, motion: str, z: float, p: Project, look: _Look,
+                 pace: str = "normal", layers: list | None = None, seed: int = 0) -> None:
+    from src.studio.overlays import apply as overlay
     W, H, fps = p.render.width, p.render.height, p.render.fps
     if motion.startswith("pan"):
         z = max(z, 0.12)
+    z *= PACE.get(pace, 1.0)
     BW, BH = round(W * (1 + z)), round(H * (1 + z))
     big = _grade(_cover(Image.open(img_path).convert("RGB"), BW, BH))
     n = max(1, round(dur * fps))
     enc = _encoder(out, W, H, fps)
     for i in range(n):
-        u = _ease(i / max(1, n - 1))
+        x = i / max(1, n - 1)
+        # reveal = decisive move that settles; others = gentle ease in/out
+        u = 1 - (1 - x) ** 3 if pace == "reveal" else _ease(x)
         if motion == "zoom_in":
             s = (1 + z) - z * u
             ox, oy = (BW - W * s) / 2, (BH - H * s) / 2
@@ -111,7 +120,8 @@ def _motion_clip(img_path: Path, out: Path, dur: float, motion: str, z: float, p
             s = (1 + z * 0.7) - z * 0.45 * u
             ox, oy = (BW - W * s) * (0.3 + 0.4 * u), (BH - H * s) * 0.5
         fr = big.transform((W, H), Image.AFFINE, (s, 0, ox, 0, s, oy), resample=Image.BILINEAR)
-        enc.stdin.write(look.apply(np.asarray(fr), i).tobytes())
+        frame = overlay(np.asarray(fr), layers or [], i, n, fps, seed)
+        enc.stdin.write(look.apply(frame, i).tobytes())
     enc.stdin.close()
     if enc.wait() != 0:
         raise RuntimeError(f"ffmpeg failed encoding {out.name}")
@@ -129,7 +139,7 @@ def _title_clip(out: Path, dur: float, p: Project, look: _Look, kind: str) -> No
     def text_layer(txt, size, y, color, spacing=0, bold=True):
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(lay)
-        font = get_font(size, bold=bold)
+        font = _studio_font(size, "semibold" if bold else "light")
         if spacing:
             txt = (" " * spacing).join(txt)
         d.text((W // 2, y), txt, font=font, fill=color, anchor="mm")
@@ -189,7 +199,8 @@ def _plan(p: Project) -> list[dict]:
         item = {"seg": seg, "trans": trans, "d_out": d_out, "dur": seg.length + d_out}
         if sc:
             item.update(image=p.dir / sc.image.path, motion=sc.motion, z=sc.motion_strength,
-                        key=[sc.image.sha, sc.motion, sc.motion_strength])
+                        pace=sc.pace, layers=list(sc.overlays), seed=sc.index,
+                        key=[sc.image.sha, sc.motion, sc.motion_strength, sc.pace, sc.overlays])
         else:
             item.update(key=[p.script.title if p.script else "", seg.kind])
         r = p.render
@@ -200,8 +211,24 @@ def _plan(p: Project) -> list[dict]:
     return plan
 
 
+def _fonts_dir():
+    from src.audio.settings import BASE_DIR
+    d = BASE_DIR / "assets" / "fonts" / "studio"
+    return d if d.exists() else None
+
+
+def _studio_font(size: int, weight: str = "medium"):
+    from PIL import ImageFont
+    from src.utils import get_font
+    d = _fonts_dir()
+    name = {"light": "InterDisplay-Light.otf", "semibold": "InterDisplay-SemiBold.otf"}.get(weight, "Inter-Medium.otf")
+    try:
+        return ImageFont.truetype(str(d / name), size) if d else get_font(size, bold=weight != "light")
+    except Exception:
+        return get_font(size, bold=weight != "light")
+
+
 def render_video(p: Project, log=print, workers: int | None = None) -> dict:
-    import os
     r = p.render
     plan = _plan(p)
     clips_dir = p.dir / "render" / "clips"
@@ -217,7 +244,8 @@ def render_video(p: Project, log=print, workers: int | None = None) -> dict:
     def work(it):
         tmp = it["clip"].with_suffix(".part.mp4")
         if it["seg"].kind == "scene":
-            _motion_clip(it["image"], tmp, it["dur"], it["motion"], it["z"], p, look)
+            _motion_clip(it["image"], tmp, it["dur"], it["motion"], it["z"], p, look,
+                         it.get("pace", "normal"), it.get("layers"), it.get("seed", 0))
         else:
             _title_clip(tmp, it["dur"], p, look, it["seg"].kind)
         tmp.replace(it["clip"])
@@ -245,8 +273,17 @@ def render_video(p: Project, log=print, workers: int | None = None) -> dict:
     tail = f"fade=t=out:st={max(0, total - 1.2):.3f}:d=1.2,format=yuv420p"
     if r.grain > 0:   # light temporal film grain on luma only, added once
         tail = f"noise=c0s={max(1, round(r.grain * 100))}:c0f=t," + tail
+    if r.fade_in > 0:
+        tail = f"fade=t=in:st=0:d={r.fade_in:.2f}," + tail
     if r.burn_subtitles and (p.dir / "render" / "subtitles.ass").exists():
-        tail = "ass=subtitles.ass," + tail
+        fonts = _fonts_dir()
+        fd = ""
+        if fonts:
+            try:
+                fd = ":fontsdir=" + os.path.relpath(fonts, p.dir / "render").replace("\\", "/")
+            except ValueError:            # different drive on Windows
+                fd = ""
+        tail = f"ass=subtitles.ass{fd}," + tail
     fc.append(f"{prev}{tail}[vout]")
     audio = p.dir / "audio" / "mix.wav"
     cmd = (["ffmpeg", "-v", "error", "-y"] + inputs + ["-i", str(audio.resolve()),

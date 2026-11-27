@@ -98,6 +98,10 @@ def main(argv=None) -> int:
     rg.add_argument("slug")
     rg.add_argument("stage")
     rg.add_argument("--scene", action="append", help="limit to these scene ids (narration)")
+    sm = sub.add_parser("sample", help="render only the opening scenes as a separate preview project")
+    sm.add_argument("slug")
+    sm.add_argument("--scenes", type=int, default=3)
+    sm.add_argument("--images", help="folder with images for these scenes (s01.png …)")
     sub.add_parser("list")
     args = ap.parse_args(argv)
     log = print
@@ -186,6 +190,27 @@ def main(argv=None) -> int:
         pipeline.invalidate(p, args.stage)
         pipeline.run(p, ctx=ctx)
         _show_status(p)
+    elif args.cmd == "sample":
+        import shutil
+        from src.studio.images import import_folder
+        q = p.model_copy(deep=True)
+        q.slug = f"{p.slug}-sample"
+        if q.dir.exists():
+            shutil.rmtree(q.dir)
+        q.scenes = q.scenes[: args.scenes]
+        q.render.outro_seconds = 0.0
+        q.stages = {k: v for k, v in q.stages.items() if k in ("concept", "script", "scenes", "prompts")}
+        for d in ("images", "audio", "render", "publish"):
+            (q.dir / d).mkdir(parents=True, exist_ok=True)
+        for sc in q.scenes:            # carry over any real images already imported
+            for f in (p.dir / "images").glob(f"{sc.id}.*"):
+                shutil.copyfile(f, q.dir / "images" / f.name)
+        q.save()
+        if args.images:
+            for x in import_folder(q, args.images)["imported"]:
+                print("  ✓", x)
+        pipeline.run(q, until="render", ctx=pipeline.Context(log=log))
+        _show_status(q)
     elif args.cmd == "status":
         _show_status(p)
     elif args.cmd == "approve-publish":
