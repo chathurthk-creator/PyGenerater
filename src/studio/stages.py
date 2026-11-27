@@ -68,7 +68,7 @@ def _scenes(p: Project, ctx):
 
 # ── 4. prompts ───────────────────────────────────────────────────────────────
 @stage("prompts", description="build image prompts + the image checklist",
-       inputs=lambda p: [p.style.model_dump(), [(s.id, s.visual, s.narration) for s in p.scenes]])
+       inputs=lambda p: [p.style.model_dump(), [(s.id, s.visual, s.narration, s.image_from) for s in p.scenes]])
 def _prompts(p: Project, ctx):
     from src.studio.story import build_prompt
     lines = [f"# Image checklist — {p.script.title if p.script else p.slug}", "",
@@ -79,6 +79,9 @@ def _prompts(p: Project, ctx):
              f"**Avoid:** {p.style.negative}", ""]
     for s in p.scenes:
         s.image.prompt, s.image.negative = build_prompt(p, s)
+        if s.image_from:
+            lines += [f"## {s.id} — reuses {s.image_from}.png (no new image needed)", ""]
+            continue
         lines += [f"## {s.id}.png", "", f"> {s.narration}", "", "```", s.image.prompt, "```", ""]
     p.path("images", "PROMPTS.md").write_text("\n".join(lines), encoding="utf-8")
     return {"prompts": len(p.scenes), "checklist": f"projects/{p.slug}/images/PROMPTS.md"}
@@ -100,7 +103,8 @@ def _narration_inputs(p: Project):
         prof_d = (prof.engine, prof.voice, prof.speed, prof.volume_db)
     except KeyError:
         prof_d = None
-    return [p.narrator_voice, prof_d, p.render.transition, [(s.id, s.narration) for s in p.scenes]]
+    return [p.narrator_voice, prof_d, p.render.transition, [(s.id, s.narration) for s in p.scenes],
+            p.render.intro_voice, p.render.outro_voice]
 
 
 @stage("narration", description="narrate every scene (one line per sentence, cached)", inputs=_narration_inputs)

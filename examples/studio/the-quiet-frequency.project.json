@@ -1,10 +1,10 @@
 {
   "slug": "the-quiet-frequency",
   "created": "2026-11-27T17:51:28+00:00",
-  "updated": "2026-11-27T18:34:56+00:00",
+  "updated": "2026-11-27T18:55:33+00:00",
   "language": "en",
   "genre": "sci_fi",
-  "target_minutes": 4.0,
+  "target_minutes": 5.0,
   "llm": "fixture:examples/studio/demo_llm.json",
   "narrator_voice": "narrator",
   "inspiration": {
@@ -56,48 +56,96 @@
   ],
   "chosen_concept": "c1",
   "script": {
-    "title": "The Quiet Frequency",
+    "title": "The Quiet Frequency — Part 1",
     "hook": "At three seventeen in the morning, the radio telescope at Cerro Alto heard something that should not exist.",
     "sections": [
       {
-        "heading": "Cold open",
-        "text": "At three seventeen in the morning, the radio telescope at Cerro Alto heard something that should not exist. Not a pulsar. Not a satellite. A pattern. And it was counting down."
+        "heading": "The signal",
+        "text": "At three seventeen in the morning, the radio telescope at Cerro Alto heard something that should not exist. Not a pulsar. Not a satellite. Not the chatter of a passing plane. A pattern. And it was counting down."
       },
       {
         "heading": "The night shift",
-        "text": "Lena Varga has worked the night shift at the observatory for six years. She knows every sound the old dish makes. The groan of the motors when the wind picks up. The hiss of empty sky, the same everywhere you point. Tonight the hiss has a rhythm. Three pulses. A pause. Two pulses. A pause. One."
+        "text": "Lena Varga has worked the night shift at the observatory for six years. She knows every sound the old dish makes. The groan of the motors when the wind picks up. The tick of the heaters in the walls. The hiss of empty sky, the same everywhere you point."
       },
       {
-        "heading": "The signal",
-        "text": "She checks the obvious things first. A loose cable. A phone left on in the control room. A satellite crossing the beam. Nothing. She moves the dish one degree to the left, and the signal follows. She moves it back, and the signal is waiting for her, patient, like it knows exactly where she will look."
+        "heading": "A rhythm",
+        "text": "Tonight the hiss has a rhythm. Three pulses. A pause. Two pulses. A pause. One. Then silence, exactly eleven seconds long. And then it begins again."
+      },
+      {
+        "heading": "The obvious things",
+        "text": "She checks the obvious things first. A loose cable. A phone left on in the control room. A satellite crossing the beam. A fault in the receiver itself. Nothing. Every system reports that it is working perfectly."
+      },
+      {
+        "heading": "It follows",
+        "text": "She moves the dish one degree to the left, and the signal follows. She moves it back, and the signal is waiting for her, patient, like it knows exactly where she will look."
       },
       {
         "heading": "ORCA",
-        "text": "The observatory has an assistant, an analysis system the staff call ORCA. It sorts the noise from the sky every night and never sleeps. Lena types a simple question. Where is this coming from? The answer takes eleven seconds, which is ten seconds longer than ORCA has ever taken. Source: local. Distance: zero point four kilometres."
+        "text": "The observatory has an assistant, an analysis system the staff call ORCA. It sorts the noise from the sky every night and never sleeps. Lena types a simple question. Where is this coming from?"
       },
       {
-        "heading": "Zero point four",
-        "text": "Zero point four kilometres is not the sky. Zero point four kilometres is the old equipment shed at the edge of the plateau, the one nobody has opened since the fire. Lena takes a torch and her coat. The wind is cold and loud, and under it, faint and steady, she can hear the pulses now with her own ears. Three. Two. One."
+        "heading": "Eleven seconds",
+        "text": "The answer takes eleven seconds, which is ten seconds longer than ORCA has ever taken. Source: local. Distance: zero point four kilometres."
       },
       {
         "heading": "The shed",
-        "text": "The padlock is already open. Inside, the shed smells of dust and burned plastic. In the corner sits a radio receiver that should have melted years ago. Its screen is glowing. On it, a single line of text, typed letter by letter as she watches. Hello, Lena. You are early."
+        "text": "Zero point four kilometres is not the sky. Zero point four kilometres is the old equipment shed at the edge of the plateau, the one nobody has opened since the fire three winters ago. The one with no power."
       },
       {
-        "heading": "The message",
-        "text": "Her hands are shaking, but she types back. Who is this? The reply comes instantly. It is you. Eleven hours from now. The countdown is not a warning from the stars. It is a warning from the morning. At sunrise, the main dish will tilt to its next target, and a cable you were too tired to check will snap. Do not let them start the dish."
+        "heading": "The walk",
+        "text": "Lena takes a torch and her coat. The wind is cold and loud, and under it, faint and steady, she can hear the pulses now with her own ears. Three. Two. One. With every step, they grow louder."
+      },
+      {
+        "heading": "Inside",
+        "text": "The padlock is already open. Inside, the shed smells of dust and burned plastic. Her torch finds melted shelves, a blackened chair, and footprints in the ash that are not hers."
+      },
+      {
+        "heading": "The receiver",
+        "text": "In the corner sits a radio receiver that should have melted years ago. Its screen is glowing. On it, a single line of text, typed letter by letter as she watches. Hello, Lena. You are early."
+      },
+      {
+        "heading": "Who is this",
+        "text": "Her hands are shaking, but she types back. Who is this? The reply comes instantly. It is you. Eleven hours from now."
+      },
+      {
+        "heading": "The warning",
+        "text": "The countdown is not a warning from the stars. It is a warning from the morning. At sunrise, the main dish will tilt to its next target, and a cable you were too tired to check will snap. People will be standing underneath it. Do not let them start the dish."
       },
       {
         "heading": "The choice",
-        "text": "Lena stands in the dark for a long time. She could call it a prank. She could call it exhaustion. She could go back, finish her shift, and forget all of it. Instead she walks to the main dish, climbs the service ladder, and finds the cable. It is frayed almost all the way through, hidden behind a panel no one ever opens."
+        "text": "Lena stands in the dark for a long time. She could call it a prank. She could call it exhaustion. She could go back, finish her shift, and forget all of it."
       },
       {
-        "heading": "Morning",
-        "text": "At sunrise, the dish stays still. The engineers arrive, curious and annoyed, and Lena shows them the cable. Nobody asks how she knew. In the shed, the old receiver is cold and dark, as if it had never been switched on at all."
+        "heading": "The cable",
+        "text": "Instead she walks to the main dish, climbs the service ladder, and opens the panel no one ever opens. The cable is there. Frayed almost all the way through. Exactly as the message said."
       },
       {
-        "heading": "The last pulse",
-        "text": "That night, at three seventeen, Lena sits alone in the control room and listens to the sky. It is quiet now. Just the hiss. And then, very faintly, one more pulse. She smiles, opens a blank message, and begins to type. Hello, Lena. You are early."
+        "heading": "Sunrise",
+        "text": "At sunrise, the dish stays still. The engineers arrive, curious and annoyed, and Lena shows them the cable. Nobody asks how she knew. She does not tell them."
+      },
+      {
+        "heading": "Cold and dark",
+        "text": "When she returns to the shed, the old receiver is cold and dark, its cable cut, its screen cracked, as if it had never been switched on at all."
+      },
+      {
+        "heading": "Three seventeen",
+        "text": "That night, at three seventeen, Lena sits alone in the control room and listens to the sky. It is quiet now. Just the hiss. And then, very faintly, one more pulse."
+      },
+      {
+        "heading": "Closing the loop",
+        "text": "She understands. The loop has to close. She opens a blank message, and begins to type the words she read in the shed. Hello, Lena."
+      },
+      {
+        "heading": "A light in the shed",
+        "text": "Then she stops. Through the window, across the dark plateau, a light is glowing in the old shed. Green. Steady. The receiver is on again, though there is nothing left to power it."
+      },
+      {
+        "heading": "Not from you",
+        "text": "On her own screen, beneath her unfinished message, a new line appears, letter by letter. Her hands are not touching the keyboard. Lena. That message did not come from you."
+      },
+      {
+        "heading": "Ten",
+        "text": "Behind her, the great dish begins to move. No one has given it a command. It turns slowly, past the stars she knows, toward a patch of sky where there is nothing at all. And deep inside the static, the countdown begins again. This time, it starts at ten."
       }
     ],
     "real_facts_used": [],
@@ -109,7 +157,7 @@
     ],
     "disclaimer": "This story is fiction. Characters, events and organisations are invented; any resemblance to real people is coincidental.",
     "approved": true,
-    "approved_at": "2026-11-27T17:51:29+00:00"
+    "approved_at": "2026-11-27T18:50:19+00:00"
   },
   "style": {
     "look": "a sci-fi mystery thriller, realistic and quiet, shot at night",
@@ -140,7 +188,7 @@
     {
       "id": "s01",
       "index": 0,
-      "narration": "At three seventeen in the morning, the radio telescope at Cerro Alto heard something that should not exist. Not a pulsar. Not a satellite. A pattern. And it was counting down.",
+      "narration": "At three seventeen in the morning, the radio telescope at Cerro Alto heard something that should not exist. Not a pulsar. Not a satellite. Not the chatter of a passing plane. A pattern. And it was counting down.",
       "visual": "Night. A colossal white radio telescope dish on a remote high-desert plateau, tilted up toward a brilliant Milky Way, a single red warning light glowing on its rim, thin mist drifting at its base, the tiny lit window of a control building far below",
       "mood": "mysterious",
       "motion": "zoom_in",
@@ -150,6 +198,7 @@
       "overlays": [
         "fog"
       ],
+      "image_from": null,
       "ambience": "suspense_drone",
       "sfx": [
         {
@@ -172,14 +221,14 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s01.jpg",
         "source": "placeholder",
-        "sha": "5d8c450ee6a2ff13"
+        "sha": "345a7781be3d22a8"
       },
-      "duration": 14.369
+      "duration": 16.748
     },
     {
       "id": "s02",
       "index": 1,
-      "narration": "Lena Varga has worked the night shift at the observatory for six years. She knows every sound the old dish makes. The groan of the motors when the wind picks up. The hiss of empty sky, the same everywhere you point.",
+      "narration": "Lena Varga has worked the night shift at the observatory for six years. She knows every sound the old dish makes. The groan of the motors when the wind picks up. The tick of the heaters in the walls. The hiss of empty sky, the same everywhere you point.",
       "visual": "Inside a dim, cluttered observatory control room at night: rows of old monitors glowing green and amber with waveform readouts, a steaming coffee mug beside a worn keyboard, Lena seated in silhouette with her back to the camera",
       "mood": "calm",
       "motion": "pan_right",
@@ -190,6 +239,7 @@
         "dust",
         "flicker"
       ],
+      "image_from": null,
       "ambience": "server_room",
       "sfx": [
         {
@@ -205,14 +255,14 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s02.jpg",
         "source": "placeholder",
-        "sha": "31ae91021af91901"
+        "sha": "239e7dbad45bef16"
       },
-      "duration": 16.122
+      "duration": 18.487
     },
     {
       "id": "s03",
       "index": 2,
-      "narration": "Tonight the hiss has a rhythm. Three pulses. A pause. Two pulses. A pause. One.",
+      "narration": "Tonight the hiss has a rhythm. Three pulses. A pause. Two pulses. A pause. One. Then silence, exactly eleven seconds long. And then it begins again.",
       "visual": "Extreme close-up of an old green oscilloscope screen in the dark: a clean repeating signal of three spikes, then two, then one, rising out of noisy static, the glass catching a faint reflection",
       "mood": "tense",
       "motion": "zoom_in",
@@ -223,6 +273,7 @@
         "interference",
         "flicker"
       ],
+      "image_from": null,
       "ambience": "server_room",
       "sfx": [
         {
@@ -238,14 +289,14 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s03.jpg",
         "source": "placeholder",
-        "sha": "81bde8b7811c8b27"
+        "sha": "a729631f73014c0a"
       },
-      "duration": 9.262
+      "duration": 14.303
     },
     {
       "id": "s04",
       "index": 3,
-      "narration": "She checks the obvious things first. A loose cable. A phone left on in the control room. A satellite crossing the beam. Nothing.",
+      "narration": "She checks the obvious things first. A loose cable. A phone left on in the control room. A satellite crossing the beam. A fault in the receiver itself. Nothing. Every system reports that it is working perfectly.",
       "visual": "Hands holding a flashlight tracing a tangle of cables behind a rack of humming electronics, dust floating in the beam, small blinking status lights",
       "mood": "mysterious",
       "motion": "pan_left",
@@ -255,6 +306,7 @@
       "overlays": [
         "dust"
       ],
+      "image_from": null,
       "ambience": "server_room",
       "sfx": [
         {
@@ -266,13 +318,13 @@
         }
       ],
       "image": {
-        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Hands holding a flashlight tracing a tangle of cables behind a rack of humming electronics, dust floating in the beam, small blinking status lights. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
+        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Hands holding a flashlight tracing a tangle of cables behind a rack of humming electronics, dust floating in the beam, small blinking status lights. receiver: an old fire-scorched radio receiver with a small green-glowing screen. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s04.jpg",
         "source": "placeholder",
-        "sha": "e1e627d854cf68f0"
+        "sha": "7923319fd10641c1"
       },
-      "duration": 10.843
+      "duration": 16.469
     },
     {
       "id": "s05",
@@ -287,6 +339,7 @@
       "overlays": [
         "fog"
       ],
+      "image_from": null,
       "ambience": "wind",
       "sfx": [
         {
@@ -309,7 +362,7 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s05.jpg",
         "source": "placeholder",
-        "sha": "93fbf8522f5fff00"
+        "sha": "dcd653de8a043bfb"
       },
       "duration": 12.42
     },
@@ -327,6 +380,7 @@
         "flicker",
         "dust"
       ],
+      "image_from": null,
       "ambience": "server_room",
       "sfx": [
         {
@@ -342,7 +396,7 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s06.jpg",
         "source": "placeholder",
-        "sha": "1358e8b3db220c07"
+        "sha": "00212a2bccce55d6"
       },
       "duration": 14.951
     },
@@ -359,6 +413,7 @@
       "overlays": [
         "interference"
       ],
+      "image_from": null,
       "ambience": "suspense_drone",
       "sfx": [
         {
@@ -381,14 +436,14 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s07.jpg",
         "source": "placeholder",
-        "sha": "63236f699c17042c"
+        "sha": "1062defe9e14fd51"
       },
       "duration": 11.908
     },
     {
       "id": "s08",
       "index": 7,
-      "narration": "Zero point four kilometres is not the sky. Zero point four kilometres is the old equipment shed at the edge of the plateau, the one nobody has opened since the fire. Lena takes a torch and her coat.",
+      "narration": "Zero point four kilometres is not the sky. Zero point four kilometres is the old equipment shed at the edge of the plateau, the one nobody has opened since the fire three winters ago. The one with no power.",
       "visual": "A small fire-scarred metal equipment shed alone at the edge of a windswept plateau at night, its door slightly ajar, the observatory lights tiny and far behind it",
       "mood": "dark",
       "motion": "zoom_in",
@@ -399,6 +454,7 @@
         "fog",
         "dust"
       ],
+      "image_from": null,
       "ambience": "wind",
       "sfx": [
         {
@@ -410,18 +466,18 @@
         }
       ],
       "image": {
-        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. A small fire-scarred metal equipment shed alone at the edge of a windswept plateau at night, its door slightly ajar, the observatory lights tiny and far behind it. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). shed: a small fire-scarred corrugated-metal equipment shed. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
+        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. A small fire-scarred metal equipment shed alone at the edge of a windswept plateau at night, its door slightly ajar, the observatory lights tiny and far behind it. shed: a small fire-scarred corrugated-metal equipment shed. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s08.jpg",
         "source": "placeholder",
-        "sha": "d56c743d7736cfaf"
+        "sha": "c819cde40c22660f"
       },
-      "duration": 15.748
+      "duration": 16.21
     },
     {
       "id": "s09",
       "index": 8,
-      "narration": "The wind is cold and loud, and under it, faint and steady, she can hear the pulses now with her own ears. Three. Two. One.",
+      "narration": "Lena takes a torch and her coat. The wind is cold and loud, and under it, faint and steady, she can hear the pulses now with her own ears. Three. Two. One. With every step, they grow louder.",
       "visual": "Seen from behind, Lena in her long grey coat walking into strong wind across the dark plateau toward the shed, her torch beam cutting through blowing dust",
       "mood": "tense",
       "motion": "pan_right",
@@ -432,6 +488,7 @@
         "dust",
         "bokeh"
       ],
+      "image_from": null,
       "ambience": "wind",
       "sfx": [
         {
@@ -454,14 +511,14 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s09.jpg",
         "source": "placeholder",
-        "sha": "30044a71436d45bb"
+        "sha": "91db1c908f81cc88"
       },
-      "duration": 11.668
+      "duration": 16.181
     },
     {
       "id": "s10",
       "index": 9,
-      "narration": "The padlock is already open. Inside, the shed smells of dust and burned plastic. In the corner sits a radio receiver that should have melted years ago. Its screen is glowing.",
+      "narration": "The padlock is already open. Inside, the shed smells of dust and burned plastic. Her torch finds melted shelves, a blackened chair, and footprints in the ash that are not hers.",
       "visual": "Close-up of an open padlock hanging from a rusted latch, warm torchlight spilling through the gap of a scorched metal door into total darkness",
       "mood": "dark",
       "motion": "zoom_in",
@@ -471,6 +528,7 @@
       "overlays": [
         "dust"
       ],
+      "image_from": null,
       "ambience": "room_tone",
       "sfx": [
         {
@@ -489,18 +547,18 @@
         }
       ],
       "image": {
-        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Close-up of an open padlock hanging from a rusted latch, warm torchlight spilling through the gap of a scorched metal door into total darkness. receiver: an old fire-scorched radio receiver with a small green-glowing screen. shed: a small fire-scarred corrugated-metal equipment shed. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
+        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Close-up of an open padlock hanging from a rusted latch, warm torchlight spilling through the gap of a scorched metal door into total darkness. shed: a small fire-scarred corrugated-metal equipment shed. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s10.jpg",
         "source": "placeholder",
-        "sha": "67f59f4c2a801ccb"
+        "sha": "8f3749e1d8a66c6c"
       },
-      "duration": 13.792
+      "duration": 14.301
     },
     {
       "id": "s11",
       "index": 10,
-      "narration": "On it, a single line of text, typed letter by letter as she watches. Hello, Lena. You are early.",
+      "narration": "In the corner sits a radio receiver that should have melted years ago. Its screen is glowing. On it, a single line of text, typed letter by letter as she watches. Hello, Lena. You are early.",
       "visual": "In the corner of a burned, dusty shed, an old fire-scorched radio receiver whose small screen glows green with a single line of light, dust hanging in the air, everything else in darkness",
       "mood": "mysterious",
       "motion": "zoom_in",
@@ -511,6 +569,7 @@
         "dust",
         "flicker"
       ],
+      "image_from": null,
       "ambience": "suspense_drone",
       "sfx": [
         {
@@ -533,14 +592,14 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s11.jpg",
         "source": "placeholder",
-        "sha": "3151993ef0f53a57"
+        "sha": "78929fb8eaf08a97"
       },
-      "duration": 8.804
+      "duration": 15.237
     },
     {
       "id": "s12",
       "index": 11,
-      "narration": "Her hands are shaking, but she types back. Who is this? The reply comes instantly. It is you. Eleven hours from now. The countdown is not a warning from the stars. It is a warning from the morning.",
+      "narration": "Her hands are shaking, but she types back. Who is this? The reply comes instantly. It is you. Eleven hours from now.",
       "visual": "Trembling hands on a dusty old keyboard lit only by the green glow of the receiver's screen, breath visible in the cold air",
       "mood": "tense",
       "motion": "drift",
@@ -551,6 +610,7 @@
         "dust",
         "flicker"
       ],
+      "image_from": null,
       "ambience": "room_tone",
       "sfx": [
         {
@@ -566,14 +626,14 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s12.jpg",
         "source": "placeholder",
-        "sha": "bd579162edee5d7a"
+        "sha": "8e3655e4567fae23"
       },
-      "duration": 15.988
+      "duration": 10.462
     },
     {
       "id": "s13",
       "index": 12,
-      "narration": "At sunrise, the main dish will tilt to its next target, and a cable you were too tired to check will snap. Do not let them start the dish.",
+      "narration": "The countdown is not a warning from the stars. It is a warning from the morning. At sunrise, the main dish will tilt to its next target, and a cable you were too tired to check will snap. People will be standing underneath it. Do not let them start the dish.",
       "visual": "A vision of the near future: the giant dish at dawn under a pale orange sky, a frayed steel cable snapping loose from its mount in a burst of sparks, imminent disaster",
       "mood": "tense",
       "motion": "zoom_out",
@@ -583,6 +643,7 @@
       "overlays": [
         "light_sweep"
       ],
+      "image_from": null,
       "ambience": "wind",
       "sfx": [
         {
@@ -605,9 +666,9 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s13.jpg",
         "source": "placeholder",
-        "sha": "950de900472f6eb1"
+        "sha": "46ce35a84232ac67"
       },
-      "duration": 10.749
+      "duration": 18.53
     },
     {
       "id": "s14",
@@ -622,6 +683,7 @@
       "overlays": [
         "fog"
       ],
+      "image_from": null,
       "ambience": "suspense_drone",
       "sfx": [],
       "image": {
@@ -629,14 +691,14 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s14.jpg",
         "source": "placeholder",
-        "sha": "53306b4f02994950"
+        "sha": "0631acbb5b7cfe90"
       },
       "duration": 11.25
     },
     {
       "id": "s15",
       "index": 14,
-      "narration": "Instead she walks to the main dish, climbs the service ladder, and finds the cable. It is frayed almost all the way through, hidden behind a panel no one ever opens.",
+      "narration": "Instead she walks to the main dish, climbs the service ladder, and opens the panel no one ever opens. The cable is there. Frayed almost all the way through. Exactly as the message said.",
       "visual": "Looking up a steel service ladder on the side of the dish at night, a flashlight beam revealing a frayed cable behind an open access panel",
       "mood": "tense",
       "motion": "pan_up",
@@ -646,6 +708,7 @@
       "overlays": [
         "dust"
       ],
+      "image_from": null,
       "ambience": "wind",
       "sfx": [
         {
@@ -661,14 +724,14 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s15.jpg",
         "source": "placeholder",
-        "sha": "c4077cae2f0a2282"
+        "sha": "d745212819906e96"
       },
-      "duration": 12.391
+      "duration": 14.602
     },
     {
       "id": "s16",
       "index": 15,
-      "narration": "At sunrise, the dish stays still. The engineers arrive, curious and annoyed, and Lena shows them the cable. Nobody asks how she knew.",
+      "narration": "At sunrise, the dish stays still. The engineers arrive, curious and annoyed, and Lena shows them the cable. Nobody asks how she knew. She does not tell them.",
       "visual": "The great dish standing still in warm golden sunrise light, small figures of engineers gathered at its base, long shadows across the plateau, a feeling of relief",
       "mood": "hopeful",
       "motion": "pan_right",
@@ -679,6 +742,7 @@
         "light_sweep",
         "dust"
       ],
+      "image_from": null,
       "ambience": "wind",
       "sfx": [],
       "image": {
@@ -686,15 +750,15 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s16.jpg",
         "source": "placeholder",
-        "sha": "0797beada53b80a0"
+        "sha": "c6f2065471320cc2"
       },
-      "duration": 10.764
+      "duration": 12.46
     },
     {
       "id": "s17",
       "index": 16,
-      "narration": "In the shed, the old receiver is cold and dark, as if it had never been switched on at all.",
-      "visual": "The old receiver inside the shed, dark and cold in pale morning light falling through a crack in the wall, as if it had never been switched on",
+      "narration": "When she returns to the shed, the old receiver is cold and dark, its cable cut, its screen cracked, as if it had never been switched on at all.",
+      "visual": "The old receiver inside the burned shed, dark and cold in pale morning light through a crack in the wall, its cable cut and its small screen cracked",
       "mood": "calm",
       "motion": "zoom_in",
       "motion_strength": 0.07,
@@ -703,16 +767,17 @@
       "overlays": [
         "dust"
       ],
+      "image_from": null,
       "ambience": "room_tone",
       "sfx": [],
       "image": {
-        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. The old receiver inside the shed, dark and cold in pale morning light falling through a crack in the wall, as if it had never been switched on. receiver: an old fire-scorched radio receiver with a small green-glowing screen. shed: a small fire-scarred corrugated-metal equipment shed. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
+        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. The old receiver inside the burned shed, dark and cold in pale morning light through a crack in the wall, its cable cut and its small screen cracked. receiver: an old fire-scorched radio receiver with a small green-glowing screen. shed: a small fire-scarred corrugated-metal equipment shed. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s17.jpg",
         "source": "placeholder",
-        "sha": "a41dc7528283b02e"
+        "sha": "b61bb095e9a0e414"
       },
-      "duration": 7.472
+      "duration": 11.114
     },
     {
       "id": "s18",
@@ -728,6 +793,7 @@
         "flicker",
         "dust"
       ],
+      "image_from": null,
       "ambience": "server_room",
       "sfx": [
         {
@@ -750,16 +816,16 @@
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s18.jpg",
         "source": "placeholder",
-        "sha": "c8ae040064b2c96f"
+        "sha": "88acd4352015f64f"
       },
       "duration": 13.531
     },
     {
       "id": "s19",
       "index": 18,
-      "narration": "She smiles, opens a blank message, and begins to type. Hello, Lena. You are early.",
-      "visual": "Close on a screen showing an empty message window with a blinking cursor, the faint reflection of a woman's small smile in the glass, the dish beyond the window",
-      "mood": "hopeful",
+      "narration": "She understands. The loop has to close. She opens a blank message, and begins to type the words she read in the shed. Hello, Lena.",
+      "visual": "Close on a computer screen in a dark control room showing an empty message window with a blinking cursor, the faint reflection of a woman's face in the glass, the dish beyond the window",
+      "mood": "mysterious",
       "motion": "zoom_in",
       "motion_strength": 0.08,
       "transition": "dissolve",
@@ -767,24 +833,153 @@
       "overlays": [
         "flicker"
       ],
+      "image_from": null,
       "ambience": "server_room",
       "sfx": [
         {
-          "tag": "riser",
+          "tag": "clock_tick",
           "at": 0.0,
-          "when": "end",
+          "when": "start",
           "volume_db": -16.0,
           "priority": "normal"
         }
       ],
       "image": {
-        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Close on a screen showing an empty message window with a blinking cursor, the faint reflection of a woman's small smile in the glass, the dish beyond the window. dish: a large white radio telescope dish on a heavy steel mount, weathered, with one red warning light on its rim. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
+        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Close on a computer screen in a dark control room showing an empty message window with a blinking cursor, the faint reflection of a woman's face in the glass, the dish beyond the window. dish: a large white radio telescope dish on a heavy steel mount, weathered, with one red warning light on its rim. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). shed: a small fire-scarred corrugated-metal equipment shed. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
         "path": "images/placeholders/s19.jpg",
         "source": "placeholder",
-        "sha": "7c541fa9dee94405"
+        "sha": "93d910337c295fb0"
       },
-      "duration": 8.085
+      "duration": 11.337
+    },
+    {
+      "id": "s20",
+      "index": 19,
+      "narration": "Then she stops. Through the window, across the dark plateau, a light is glowing in the old shed. Green. Steady. The receiver is on again, though there is nothing left to power it.",
+      "visual": "From inside a dark control room, looking through a window: far across the night plateau, the small burned shed glows with an eerie, steady green light, the only light in the landscape",
+      "mood": "dark",
+      "motion": "zoom_in",
+      "motion_strength": 0.12,
+      "transition": "cut",
+      "pace": "slow",
+      "overlays": [
+        "fog"
+      ],
+      "image_from": null,
+      "ambience": "suspense_drone",
+      "sfx": [
+        {
+          "tag": "interference",
+          "at": 0.0,
+          "when": "start",
+          "volume_db": -12.0,
+          "priority": "normal"
+        },
+        {
+          "tag": "heartbeat",
+          "at": 0.0,
+          "when": "end",
+          "volume_db": -10.0,
+          "priority": "normal"
+        }
+      ],
+      "image": {
+        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. From inside a dark control room, looking through a window: far across the night plateau, the small burned shed glows with an eerie, steady green light, the only light in the landscape. receiver: an old fire-scorched radio receiver with a small green-glowing screen. shed: a small fire-scarred corrugated-metal equipment shed. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
+        "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
+        "path": "images/placeholders/s20.jpg",
+        "source": "placeholder",
+        "sha": "29a77ad76c6d90da"
+      },
+      "duration": 14.449
+    },
+    {
+      "id": "s21",
+      "index": 20,
+      "narration": "On her own screen, beneath her unfinished message, a new line appears, letter by letter. Her hands are not touching the keyboard. Lena. That message did not come from you.",
+      "visual": "(reuses s19) the screen, now with a new line typing itself",
+      "mood": "tense",
+      "motion": "zoom_in",
+      "motion_strength": 0.14,
+      "transition": "cut",
+      "pace": "reveal",
+      "overlays": [
+        "interference",
+        "flicker"
+      ],
+      "image_from": "s19",
+      "ambience": "suspense_drone",
+      "sfx": [
+        {
+          "tag": "glitch",
+          "at": 0.0,
+          "when": "start",
+          "volume_db": -10.0,
+          "priority": "normal"
+        },
+        {
+          "tag": "impact",
+          "at": 0.0,
+          "when": "end",
+          "volume_db": -7.0,
+          "priority": "normal"
+        }
+      ],
+      "image": {
+        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. (reuses s19) the screen, now with a new line typing itself. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). shed: a small fire-scarred corrugated-metal equipment shed. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
+        "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
+        "path": "images/placeholders/s19.jpg",
+        "source": "placeholder",
+        "sha": "93d910337c295fb0"
+      },
+      "duration": 13.32
+    },
+    {
+      "id": "s22",
+      "index": 21,
+      "narration": "Behind her, the great dish begins to move. No one has given it a command. It turns slowly, past the stars she knows, toward a patch of sky where there is nothing at all. And deep inside the static, the countdown begins again. This time, it starts at ten.",
+      "visual": "(reuses s05) the dish turning on its own toward empty sky",
+      "mood": "tense",
+      "motion": "zoom_out",
+      "motion_strength": 0.14,
+      "transition": "fade_black",
+      "pace": "slow",
+      "overlays": [
+        "fog"
+      ],
+      "image_from": "s05",
+      "ambience": "suspense_drone",
+      "sfx": [
+        {
+          "tag": "motor_groan",
+          "at": 0.0,
+          "when": "start",
+          "volume_db": -9.0,
+          "priority": "normal"
+        },
+        {
+          "tag": "riser",
+          "at": 0.0,
+          "when": "middle",
+          "volume_db": -12.0,
+          "priority": "normal"
+        },
+        {
+          "tag": "signal_pulses",
+          "at": 0.0,
+          "when": "end",
+          "volume_db": -9.0,
+          "priority": "normal"
+        }
+      ],
+      "image": {
+        "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. (reuses s05) the dish turning on its own toward empty sky. dish: a large white radio telescope dish on a heavy steel mount, weathered, with one red warning light on its rim. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
+        "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
+        "path": "images/placeholders/s05.jpg",
+        "source": "placeholder",
+        "sha": "dcd653de8a043bfb"
+      },
+      "duration": 19.06
     }
   ],
   "render": {
@@ -797,12 +992,16 @@
     "letterbox": false,
     "preset": "medium",
     "burn_subtitles": true,
-    "intro_seconds": 0.0,
-    "outro_seconds": 5.0,
+    "intro_seconds": 20.956,
+    "outro_seconds": 14.246,
     "title_at": null,
     "title_seconds": 4.5,
     "brand_mark": true,
-    "fade_in": 1.0
+    "fade_in": 1.0,
+    "intro_voice": "Welcome to CS Vault, where mysteries unfold, secrets emerge, and stories take you beyond the imaginable. If you enjoy suspense, sci-fi, and mysterious stories, make sure to like, share, and subscribe to CS Vault for more stories like this.",
+    "outro_voice": "That was only the beginning. The truth is still waiting. Part 2 is coming soon to CS Vault. Subscribe so you don't miss what happens next.",
+    "outro_kicker": "TO BE CONTINUED",
+    "outro_line": "PART 2 · COMING SOON"
   },
   "publish": {
     "titles": [
@@ -842,9 +1041,9 @@
   "stages": {
     "concept": {
       "status": "done",
-      "fingerprint": "033f34eb8042dc86",
+      "fingerprint": "6a3812293b7c01e9",
       "error": null,
-      "updated": "2026-11-27T17:51:28+00:00",
+      "updated": "2026-11-27T18:50:08+00:00",
       "info": {
         "concepts": 3,
         "seconds": 0.0
@@ -852,9 +1051,9 @@
     },
     "script": {
       "status": "done",
-      "fingerprint": "50e51d9cbec83b16",
+      "fingerprint": "ef0ea202ba1046ba",
       "error": null,
-      "updated": "2026-11-27T17:51:28+00:00",
+      "updated": "2026-11-27T18:50:08+00:00",
       "info": {
         "words": 531,
         "issues": [],
@@ -864,9 +1063,9 @@
     },
     "scenes": {
       "status": "done",
-      "fingerprint": "adc29bfba6df169e",
-      "error": null,
-      "updated": "2026-11-27T17:51:29+00:00",
+      "fingerprint": "5c87eafd09b9a1c9",
+      "error": "review the script, then: python -m src.studio approve-script the-quiet-frequency",
+      "updated": "2026-11-27T18:50:08+00:00",
       "info": {
         "scenes": 19,
         "recurring": 3,
@@ -875,44 +1074,46 @@
     },
     "prompts": {
       "status": "done",
-      "fingerprint": "e2dad9f299158e4d",
+      "fingerprint": "79ef06196e520be0",
       "error": null,
-      "updated": "2026-11-27T18:34:56+00:00",
+      "updated": "2026-11-27T18:50:19+00:00",
       "info": {
-        "prompts": 19,
+        "prompts": 22,
         "checklist": "projects/the-quiet-frequency/images/PROMPTS.md",
-        "seconds": 0.1
+        "seconds": 0.0
       }
     },
     "images": {
       "status": "done",
-      "fingerprint": "e2ce7ab0e1259562",
+      "fingerprint": "a81c0cba26d1c763",
       "error": null,
-      "updated": "2026-11-27T17:51:33+00:00",
+      "updated": "2026-11-27T18:50:24+00:00",
       "info": {
         "imported": 0,
-        "placeholders": 19,
+        "placeholders": 22,
         "warnings": [],
-        "seconds": 4.3
+        "seconds": 4.7
       }
     },
     "narration": {
       "status": "done",
-      "fingerprint": "270b4141a53ba3ad",
+      "fingerprint": "63eac06d04672116",
       "error": null,
-      "updated": "2026-11-27T17:52:39+00:00",
+      "updated": "2026-11-27T18:55:33+00:00",
       "info": {
-        "scenes": 19,
-        "narration_seconds": 230.1,
-        "lines_rendered": 65,
-        "lines_cached": 4,
+        "intro_seconds": 20.956,
+        "outro_seconds": 14.246,
+        "scenes": 22,
+        "narration_seconds": 317.3,
+        "lines_rendered": 0,
+        "lines_cached": 97,
         "warnings": [],
-        "seconds": 65.6
+        "seconds": 0.3
       }
     },
     "sound": {
       "status": "done",
-      "fingerprint": "7379d8063713bf34",
+      "fingerprint": null,
       "error": null,
       "updated": "2026-11-27T17:53:15+00:00",
       "info": {
@@ -945,7 +1146,7 @@
     },
     "subtitles": {
       "status": "done",
-      "fingerprint": "f9f101cd01601b90",
+      "fingerprint": null,
       "error": null,
       "updated": "2026-11-27T17:53:15+00:00",
       "info": {
@@ -956,7 +1157,7 @@
     },
     "render": {
       "status": "done",
-      "fingerprint": "b0a5896c90bd0eca",
+      "fingerprint": null,
       "error": null,
       "updated": "2026-11-27T18:18:13+00:00",
       "info": {
@@ -973,7 +1174,7 @@
     },
     "package": {
       "status": "done",
-      "fingerprint": "95bf19b494be2d81",
+      "fingerprint": null,
       "error": null,
       "updated": "2026-11-27T18:18:13+00:00",
       "info": {

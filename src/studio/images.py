@@ -50,8 +50,10 @@ def image_inputs(p: Project) -> list:
     out = []
     for s in p.scenes:
         f = scene_file(p, s.id)
+        g = scene_file(p, s.image_from) if s.image_from else None
         out.append((s.id, f.name if f else None, f.stat().st_size if f else 0,
-                    int(f.stat().st_mtime) if f else 0, s.visual, s.mood))
+                    int(f.stat().st_mtime) if f else 0, s.visual, s.mood, s.image_from,
+                    int(g.stat().st_mtime) if g else 0))
     return out
 
 
@@ -89,7 +91,7 @@ def resolve_images(p: Project, log=print) -> dict:
     from PIL import Image
     imported, placeholders, warnings = 0, 0, []
     for s in p.scenes:
-        f = scene_file(p, s.id)
+        f = scene_file(p, s.id) or (scene_file(p, s.image_from) if s.image_from else None)
         if f:
             try:
                 with Image.open(f) as im:
@@ -104,6 +106,12 @@ def resolve_images(p: Project, log=print) -> dict:
         if f:
             s.image.path, s.image.source, s.image.sha = f"images/{f.name}", "imported", sha(f)
             imported += 1
+        elif s.image_from:      # reused shot whose source image is still missing: share its placeholder
+            ph = p.dir / "images" / "placeholders" / f"{s.image_from}.jpg"
+            src = next((x for x in p.scenes if x.id == s.image_from), s)
+            make_placeholder(ph, s.image_from, src.visual, src.mood, p.render.width, p.render.height)
+            s.image.path, s.image.source, s.image.sha = f"images/placeholders/{ph.name}", "placeholder", sha(ph)
+            placeholders += 1
         else:
             ph = p.dir / "images" / "placeholders" / f"{s.id}.jpg"
             make_placeholder(ph, s.id, s.visual, s.mood, p.render.width, p.render.height)

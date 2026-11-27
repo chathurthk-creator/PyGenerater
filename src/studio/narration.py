@@ -41,7 +41,21 @@ def narrate(p: Project, log=print, only_scenes=None) -> dict:
         cached += m["stats"]["cached"]
         warnings += [f"{s.id}: {w}" for w in m["warnings"]]
         log(f"  {s.id}  {m['length']:5.1f}s  ({m['stats']['rendered']} new, {m['stats']['cached']} cached)")
-    return {"scenes": len(p.scenes), "narration_seconds": round(total, 1), "lines_rendered": rendered,
+    # voiced channel intro / ending message: their length comes from the voice
+    extra = {}
+    for kind, text, lead, tail in (("intro", p.render.intro_voice, 1.9, 1.4), ("outro", p.render.outro_voice, 2.6, 2.4)):
+        if not text:
+            continue
+        lines = [Line(id=f"{kind}.L{i}", kind="narration", speaker=p.narrator_voice, text=t, gap_after=0.32)
+                 for i, t in enumerate(split_sentences(text), 1)]
+        asc = AScene(id=kind, lead_in=lead, tail=tail, lines=lines)
+        m = render_scene_voice(Episode(id="voice", scenes=[asc]), asc, out_root=p.dir / "audio",
+                               progress=lambda *_: None)
+        setattr(p.render, f"{kind}_seconds", m["length"])
+        extra[f"{kind}_seconds"] = m["length"]
+        rendered += m["stats"]["rendered"]
+        log(f"  {kind:<4} {m['length']:5.1f}s")
+    return {**extra, "scenes": len(p.scenes), "narration_seconds": round(total, 1), "lines_rendered": rendered,
             "lines_cached": cached, "warnings": warnings}
 
 

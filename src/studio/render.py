@@ -128,49 +128,66 @@ def _motion_clip(img_path: Path, out: Path, dur: float, motion: str, z: float, p
 
 
 def _title_clip(out: Path, dur: float, p: Project, look: _Look, kind: str) -> None:
-    from src.utils import get_font
+    """Intro = cinematic CS VAULT logo reveal (lands at 1.6 s with the sound hit), tagline,
+    then the episode title. Outro = "To be continued" card. Timings are in seconds."""
+    from src.studio.overlays import apply as overlay
     W, H, fps = p.render.width, p.render.height, p.render.fps
     title = p.script.title if p.script else p.slug
-    base = np.zeros((H, W, 3), np.float32)
     t = np.linspace(0, 1, H)[:, None, None]
-    base[:] = np.array([6, 9, 16]) * (1 - t) + np.array([14, 20, 34]) * t
-    layers = []
+    base = (np.array([5, 8, 14]) * (1 - t) + np.array([12, 18, 30]) * t) * np.ones((1, W, 1))
+    base = base.astype(np.float32)
 
-    def text_layer(txt, size, y, color, spacing=0, bold=True):
+    def text_layer(txt, size, y, color, spacing=0, weight="semibold"):
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(lay)
-        font = _studio_font(size, "semibold" if bold else "light")
         if spacing:
             txt = (" " * spacing).join(txt)
-        d.text((W // 2, y), txt, font=font, fill=color, anchor="mm")
+        d.text((W // 2, y), txt, font=_studio_font(size, weight), fill=color, anchor="mm")
         return lay
 
+    D = dur
     if kind == "intro":
-        layers = [(text_layer("CS VAULT", round(H * 0.11), H // 2 - 40, (236, 228, 214, 255), 1), 0.15, 0.45),
-                  (text_layer("AN ORIGINAL FICTIONAL STORY", round(H * 0.026), H // 2 + 60, (170, 190, 210, 255), 0, False), 0.42, 0.62),
-                  (text_layer(title, round(H * 0.045), H // 2 + 130, (230, 200, 140, 255), 0, True), 0.55, 0.75)]
+        logo = text_layer("CS VAULT", round(H * 0.12), round(H * 0.46), (238, 232, 222, 255), 1)
+        layers = [  # (layer, fade-in start, fade-in end, fade-out start, fade-out end)
+            (logo.filter(ImageFilter.GaussianBlur(18)), 1.2, 1.6, 1.7, 3.2),          # bloom flash
+            (logo, 1.1, 1.8, D - 6.2, D - 5.4),
+            (text_layer("MYSTERIES  ·  SECRETS  ·  STORIES BEYOND THE IMAGINABLE", round(H * 0.022),
+                        round(H * 0.57), (170, 188, 206, 255), 0, "medium"), 2.6, 3.8, D - 6.2, D - 5.4),
+            (text_layer("AN ORIGINAL FICTIONAL STORY", round(H * 0.022), round(H * 0.43),
+                        (170, 188, 206, 255), 0, "medium"), D - 5.0, D - 4.2, D + 1, D + 2),
+            (text_layer(title, round(H * 0.07), round(H * 0.52), (240, 236, 228, 255), 0, "light"),
+             D - 4.6, D - 3.4, D + 1, D + 2),
+        ]
+        fx = ["bokeh"]
     else:
-        layers = [(text_layer(title, round(H * 0.06), H // 2 - 90, (236, 228, 214, 255)), 0.05, 0.25),
-                  (text_layer("A CS VAULT ORIGINAL", round(H * 0.028), H // 2 - 10, (230, 200, 140, 255), 0, False), 0.15, 0.35),
-                  (text_layer("This story is fiction. Characters and events are invented.", round(H * 0.022),
-                              H // 2 + 60, (160, 175, 195, 255), 0, False), 0.25, 0.45),
-                  (text_layer("Thanks for watching", round(H * 0.026), H // 2 + 140, (210, 215, 225, 255), 0, False), 0.4, 0.6)]
+        layers = [
+            (text_layer(p.render.outro_kicker, round(H * 0.085), round(H * 0.44), (238, 232, 222, 255), 0, "light")
+             .filter(ImageFilter.GaussianBlur(14)), 0.3, 0.6, 0.7, 2.0),
+            (text_layer(p.render.outro_kicker, round(H * 0.085), round(H * 0.44), (238, 232, 222, 255), 0, "light"),
+             0.4, 1.4, D - 1.0, D),
+            (text_layer(p.render.outro_line, round(H * 0.026), round(H * 0.53), (230, 200, 140, 255), 0, "semibold"),
+             1.8, 2.8, D - 1.0, D),
+            (text_layer("SUBSCRIBE TO CS VAULT", round(H * 0.02), round(H * 0.62), (200, 208, 220, 255), 2, "medium"),
+             D * 0.55, D * 0.55 + 1.0, D - 1.0, D),
+            (text_layer("This story is fiction. Characters and events are invented.", round(H * 0.017),
+                        round(H * 0.67), (130, 145, 165, 255), 0, "medium"), D * 0.6, D * 0.6 + 1.0, D - 1.0, D),
+        ]
+        fx = ["bokeh"]
     n = max(1, round(dur * fps))
     enc = _encoder(out, W, H, fps)
+    xs = np.arange(W, dtype=np.float32)
     for i in range(n):
-        u = i / max(1, n - 1)
+        ts = i / fps
         frame = base.copy()
-        # a slow light sweep across the frame
-        cx = W * (-0.2 + 1.4 * u)
-        xs = np.arange(W, dtype=np.float32)
-        sweep = np.exp(-((xs - cx) / (W * 0.18)) ** 2)[None, :, None] * np.array([18, 24, 36])
-        frame += sweep
-        img = Image.fromarray(np.clip(frame, 0, 255).astype(np.uint8)).convert("RGBA")
-        for lay, a, b in layers:
-            alpha = min(1.0, max(0.0, (u - a) / max(1e-3, b - a)))
-            if kind == "outro":
-                alpha *= min(1.0, max(0.0, (1 - u) / 0.15))
-            if alpha > 0:
+        # a soft light that sweeps in toward the logo, then drifts
+        cx = W * (0.5 + 0.9 * (1 - min(1.0, ts / 1.6)) ** 2) if kind == "intro" else W * (0.2 + 0.6 * ts / D)
+        frame += np.exp(-((xs - cx) / (W * 0.22)) ** 2)[None, :, None] * np.array([16, 22, 34])
+        frame = overlay(np.clip(frame, 0, 255).astype(np.uint8), fx, i, n, fps, 3)
+        img = Image.fromarray(frame).convert("RGBA")
+        for lay, a0, a1, b0, b1 in layers:
+            alpha = min(1.0, max(0.0, (ts - a0) / max(1e-3, a1 - a0))) * \
+                (1.0 - min(1.0, max(0.0, (ts - b0) / max(1e-3, b1 - b0))))
+            if alpha > 0.01:
                 l2 = lay.copy()
                 l2.putalpha(lay.getchannel("A").point(lambda v, k=alpha: int(v * k)))
                 img = Image.alpha_composite(img, l2)
@@ -202,7 +219,8 @@ def _plan(p: Project) -> list[dict]:
                         pace=sc.pace, layers=list(sc.overlays), seed=sc.index,
                         key=[sc.image.sha, sc.motion, sc.motion_strength, sc.pace, sc.overlays])
         else:
-            item.update(key=[p.script.title if p.script else "", seg.kind])
+            item.update(key=[p.script.title if p.script else "", seg.kind, p.render.outro_kicker,
+                             p.render.outro_line, "cards-v3"])
         r = p.render
         item["fp"] = fingerprint([item["key"], round(item["dur"], 3), r.width, r.height, r.fps,
                                   r.vignette, r.letterbox, seg.kind])

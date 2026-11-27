@@ -42,9 +42,15 @@ def _chunks(text: str) -> list[str]:
 def cues(p: Project) -> list[tuple[float, float, str]]:
     segs = {s.id: s for s in segments(p)}
     out = []
-    for sc in p.scenes:
+    voiced = [(sc.id, sc.narration) for sc in p.scenes]
+    if p.render.intro_voice and "intro" in segs:
+        voiced.insert(0, ("intro", p.render.intro_voice))
+    if p.render.outro_voice and "outro" in segs:
+        voiced.append(("outro", p.render.outro_voice))
+    for sid, narration in voiced:
+        sc = type("S", (), {"id": sid})
         m = scene_manifest(p, sc.id)
-        texts = split_sentences(sc.narration)
+        texts = split_sentences(narration)
         for span, text in zip(m["lines"], texts):
             a, b = segs[sc.id].start + span["start"], segs[sc.id].start + span["end"]
             parts = _chunks(text)
@@ -86,9 +92,15 @@ def _wrap(text: str, width: int = 42) -> list[str]:
 def _title_events(p: Project, cs) -> list[str]:
     """Cold-open title (after the hook) + a subtle corner brand mark."""
     r = p.render
-    if r.intro_seconds > 0 or not p.script:
+    if not p.script:
         return []
     segs = segments(p)
+    if r.intro_seconds > 0:              # the intro card shows the title; just add the corner mark
+        if not r.brand_mark:
+            return []
+        first = next(s for s in segs if s.kind == "scene")
+        last = segs[-1].start if segs[-1].kind == "outro" else segs[-1].end
+        return [f"Dialogue: 0,{_ts_ass(first.start + 2)},{_ts_ass(last)},Brand,,0,0,0,,{{\\fad(1500,800)}}CS VAULT"]
     first = next(s for s in segs if s.kind == "scene")
     at = r.title_at if r.title_at is not None else first.end - 1.0
     end = at + r.title_seconds

@@ -77,16 +77,30 @@ def build_soundtrack(p: Project, log=print) -> dict:
     segs = {s.id: s for s in segments(p)}
     credits, synth_used, missing = [], [], []
 
-    # narration
+    # narration (+ voiced intro / ending message)
     for sc in p.scenes:
         mix.add("voice", Clip(_voice_stem(p, sc.id), segs[sc.id].start, label=sc.id))
+    for kind in ("intro", "outro"):
+        if kind in segs and (p.dir / "audio" / "voice" / kind / "voice_stem.wav").exists():
+            mix.add("voice", Clip(_voice_stem(p, kind), segs[kind].start, label=kind))
 
-    # intro sting (built-in): riser into an impact as the title lands
+    # intro: the logo lands with a riser → impact at LOGO_HIT, then a warm bed under the welcome
+    LOGO_HIT = 1.6
     if "intro" in segs:
         I = segs["intro"].length
-        mix.add("sfx", Clip(synth.riser(seed=1, dur=max(1.0, I * 0.55)), 0.0, -8, fade_in=0.3))
-        mix.add("sfx", Clip(synth.impact(seed=2), I * 0.55, -6))
-        mix.add("ambience", Clip(synth.ambience("space_hum", I + 1.0), 0.0, -18, 0.5, 1.0))
+        mix.add("sfx", Clip(synth.riser(seed=1, dur=LOGO_HIT), 0.0, -9, fade_in=0.2))
+        mix.add("sfx", Clip(synth.impact(seed=2), LOGO_HIT, -6))
+        mix.add("ambience", Clip(synth.ambience("space_hum", I + 1.0), 0.0, -20, 0.5, 1.5))
+        e = lib.pick("music", "intro") or lib.pick("music", "adventure")
+        if e:
+            bed, gain = _fit(decode(e.path), I + 1.5), -17.0
+            credits.append(e.credit)
+        else:
+            bed, gain = synth.music_pad("adventure", I + 1.5, seed=7), -22.0
+            synth_used.append("music:intro")
+        mix.add("music", Clip(bed, LOGO_HIT * 0.5, gain, fade_in=1.5, fade_out=3.0, label="music:intro"))
+    if "outro" in segs:                  # "To be continued" lands on a low impact
+        mix.add("sfx", Clip(synth.impact(seed=9), segs["outro"].start + 0.4, -7))
 
     # music
     msegs = music_segments(p)

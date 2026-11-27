@@ -154,6 +154,7 @@ class Scene(BaseModel):
     transition: Transition = "dissolve"
     pace: Literal["slow", "normal", "reveal"] = "normal"   # slow = creeping suspense, reveal = stronger move
     overlays: list[str] = Field(default_factory=list)      # dust | bokeh | fog | flicker | light_sweep | interference
+    image_from: Optional[str] = None     # reuse another scene's image (e.g. a callback shot)
     ambience: Optional[str] = None
     sfx: list[SceneSfx] = Field(default_factory=list)
     image: SceneImage = Field(default_factory=SceneImage)
@@ -176,6 +177,10 @@ class RenderSettings(BaseModel):
     title_seconds: float = 4.5
     brand_mark: bool = True              # small "CS VAULT" mark in the corner after the title
     fade_in: float = 1.0                 # fade up from black at the very start
+    intro_voice: Optional[str] = None    # narrated channel intro (sets intro length from the voice)
+    outro_voice: Optional[str] = None    # narrated ending message (sets outro length from the voice)
+    outro_kicker: str = "TO BE CONTINUED"
+    outro_line: str = "PART 2 · COMING SOON"
 
 
 class Publish(BaseModel):
