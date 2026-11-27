@@ -1,0 +1,66 @@
+{
+  "id": "ep00_hero_intro",
+  "title": "The Beginning of an Adventure",
+  "intro": "assets/branding/cs_vault_intro.mp4",
+  "outro": "assets/branding/cs_vault_outro.mp4",
+  "scenes": [
+    {
+      "id": "s1_workspace",
+      "video": "clips/s1_workspace.mp4",
+      "duration": 4.6,
+      "lines": [
+        {"kind": "narration", "speaker": "narrator", "text": "Late at night, in a quiet room full of glowing screens...", "emotion": "calm", "start": 0.4}
+      ],
+      "music": [{"mood": "mysterious", "start": 0, "fade_in": 2.0, "volume_db": -20, "continue_next": true}],
+      "sfx": [{"tag": "keyboard_typing", "at": 0.2, "volume_db": -14}],
+      "ambience": [{"tag": "computer_room_hum", "start": 0, "volume_db": -28}]
+    },
+    {
+      "id": "s2_discovery",
+      "video": "clips/s2_discovery.mp4",
+      "duration": 4.0,
+      "lines": [
+        {"kind": "dialogue", "speaker": "hero", "text": "Huh? What is that?", "emotion": "surprised", "start": 1.6}
+      ],
+      "sfx": [
+        {"tag": "digital_activation", "at": 0.3, "priority": "important", "duration": 1.0},
+        {"tag": "magic_energy", "at": 2.6, "volume_db": -10}
+      ],
+      "ambience": [{"tag": "computer_room_hum", "start": 0, "volume_db": -28}]
+    },
+    {
+      "id": "s3_transformation",
+      "video": "clips/s3_transformation.mp4",
+      "duration": 4.0,
+      "lines": [],
+      "sfx": [
+        {"tag": "light_flicker", "at": 0.5, "volume_db": -12},
+        {"tag": "wind_gust", "at": 1.2, "volume_db": -10}
+      ],
+      "music": [{"mood": "adventure", "start": 0.5, "fade_in": 2.5, "volume_db": -18, "continue_next": true}]
+    },
+    {
+      "id": "s4_hero_moment",
+      "video": "clips/s4_hero_moment.mp4",
+      "duration": 6.0,
+      "lines": [
+        {"kind": "dialogue", "speaker": "hero", "text": "Every great story begins with one question... What if?", "emotion": "excited", "start": 0.6}
+      ],
+      "sfx": [{"tag": "headphones_click", "at": 4.8, "volume_db": -10}]
+    },
+    {
+      "id": "s5_new_world",
+      "video": "clips/s5_new_world.mp4",
+      "duration": 4.0,
+      "lines": [
+        {"kind": "narration", "speaker": "narrator", "text": "And so, the adventure began.", "emotion": "calm", "start": 1.8}
+      ],
+      "sfx": [
+        {"tag": "whoosh_big", "at": 0.0, "priority": "important", "duration": 0.8},
+        {"tag": "impact_cinematic", "at": 0.7, "priority": "important", "duration": 1.0}
+      ],
+      "music": [{"mood": "adventure", "start": 0, "volume_db": -14, "fade_out": 2.0}],
+      "ambience": [{"tag": "wind_open_world", "start": 0.5, "volume_db": -26}]
+    }
+  ]
+}

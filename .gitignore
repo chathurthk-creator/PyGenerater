@@ -51,3 +51,8 @@ scripts/github_setup.py
 
 # Downloaded CI artifacts
 cloud_output/
+
+# CS Vault audio system (downloaded models, render cache, hardware report)
+data/models/
+data/audio_cache/
+data/hardware_report.json

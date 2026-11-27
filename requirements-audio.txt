@@ -1,0 +1,8 @@
+# CS Vault audio system — separate from requirements.txt so the existing
+# pipeline is unaffected. All free / open-source, CPU-only.
+#   pip install -r requirements-audio.txt
+#   python -m src.audio setup        # one-time model download (~90 MB)
+kokoro-onnx>=0.4.9,<0.7      # Kokoro-82M TTS (Apache-2.0) via ONNX Runtime
+numpy>=1.26
+pydantic>=2.7
+pytest>=8.0                  # offline tests: pytest tests/test_audio_foundation.py

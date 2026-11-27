@@ -1,0 +1,20 @@
+{
+  "narrator": {
+    "name": "narrator",
+    "engine": "kokoro",
+    "voice": "am_michael",
+    "speed": 0.95,
+    "volume_db": 0.0,
+    "lang": null,
+    "notes": "Warm storyteller; default narration voice."
+  },
+  "hero": {
+    "name": "hero",
+    "engine": "kokoro",
+    "voice": "am_fenrir",
+    "speed": 1.0,
+    "volume_db": 0.0,
+    "lang": null,
+    "notes": "CS Vault host / main character. Change once you pick a voice."
+  }
+}
