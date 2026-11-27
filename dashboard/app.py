@@ -71,6 +71,7 @@ st.set_page_config(
 
 NAV = {
     "Dashboard": "🏠",
+    "Studio": "🎞️",
     "Automation": "🤖",
     "Create Video": "🎬",
     "Characters": "🧸",
@@ -1659,6 +1660,11 @@ def sidebar() -> str:
         return choice.split("  ", 1)[1]
 
 
+def _page_studio() -> None:
+    from dashboard.studio_page import page_studio
+    page_studio()
+
+
 def main() -> None:
     _inject_css()
     _bootstrap()
@@ -1670,6 +1676,7 @@ def main() -> None:
     page = sidebar()
     {
         "Dashboard": page_dashboard,
+        "Studio": _page_studio,
         "Automation": page_automation,
         "Create Video": page_create_video,
         "Characters": page_characters,

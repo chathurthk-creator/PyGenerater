@@ -1,0 +1,49 @@
+"""
+Narration via the audio system (src/audio): one voice line per sentence.
+
+Rendering per sentence gives EXACT sentence timings (used for subtitles and
+scene lengths) without any speech-recognition model, and lets one sentence be
+regenerated on its own. Lines are cached by content in data/audio_cache/.
+
+Each scene's length = its narration + a lead-in (so the visual transition
+finishes before the voice starts) + a short tail.
+"""
+
+from __future__ import annotations
+
+import json
+
+from src.audio.lines import render_scene_voice
+from src.audio.timeline import Episode, Line, Scene as AScene
+from src.studio.project import Project
+from src.studio.story import split_sentences
+
+TAIL = 0.7
+
+
+def _audio_scene(p: Project, s, first: bool) -> AScene:
+    lead = 0.6 if first else p.render.transition + 0.15
+    lines = [Line(id=f"{s.id}.L{i}", kind="narration", speaker=p.narrator_voice, text=t, gap_after=0.32)
+             for i, t in enumerate(split_sentences(s.narration), 1)]
+    return AScene(id=s.id, lead_in=lead, tail=TAIL, lines=lines)
+
+
+def narrate(p: Project, log=print, only_scenes=None) -> dict:
+    ep = Episode(id="voice", scenes=[_audio_scene(p, s, i == 0) for i, s in enumerate(p.scenes)])
+    total, rendered, cached, warnings = 0.0, 0, 0, []
+    for s, asc in zip(p.scenes, ep.scenes):
+        force = {ln.id for ln in asc.lines} if only_scenes and s.id in only_scenes else None
+        m = render_scene_voice(ep, asc, out_root=p.dir / "audio", only_lines=force,
+                               progress=lambda *_: None)
+        s.duration = m["length"]
+        total += m["length"]
+        rendered += m["stats"]["rendered"]
+        cached += m["stats"]["cached"]
+        warnings += [f"{s.id}: {w}" for w in m["warnings"]]
+        log(f"  {s.id}  {m['length']:5.1f}s  ({m['stats']['rendered']} new, {m['stats']['cached']} cached)")
+    return {"scenes": len(p.scenes), "narration_seconds": round(total, 1), "lines_rendered": rendered,
+            "lines_cached": cached, "warnings": warnings}
+
+
+def scene_manifest(p: Project, scene_id: str) -> dict:
+    return json.loads((p.dir / "audio" / "voice" / scene_id / "voice_manifest.json").read_text(encoding="utf-8"))

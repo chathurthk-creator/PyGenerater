@@ -189,6 +189,46 @@ class GeminiLLM:
             raise
 
 
+# ── Ollama implementation (local, free) ──────────────────────────────────────
+class OllamaLLM:
+    """Local model served by Ollama (https://ollama.com), e.g. `llama3.1:8b` or
+    `qwen2.5:7b`. Free and offline; slower and weaker than Gemini on a CPU-only
+    laptop, so it is the fallback for story writing. Uses Ollama's JSON mode.
+    `http_post` is injectable for tests."""
+
+    cost = "local-free"
+
+    def __init__(self, model: str | None = None, url: str | None = None, http_post=None):
+        import os
+        self.model = model or os.getenv("OLLAMA_MODEL", "llama3.1:8b")
+        self.url = (url or os.getenv("OLLAMA_URL", "http://127.0.0.1:11434")).rstrip("/")
+        self._http_post = http_post
+
+    def available(self) -> bool:
+        try:
+            import requests
+            return requests.get(f"{self.url}/api/tags", timeout=3).ok
+        except Exception:
+            return False
+
+    def complete_json(
+        self, prompt: str, *, temperature: float = 0.9, max_output_tokens: int | None = None
+    ) -> LLMResponse:
+        body = {"model": self.model, "prompt": prompt, "format": "json", "stream": False,
+                "options": {"temperature": temperature,
+                            "num_predict": max_output_tokens or config.GEMINI_MAX_OUTPUT_TOKENS}}
+        if self._http_post is not None:
+            data = self._http_post(f"{self.url}/api/generate", body)
+        else:
+            import requests
+            r = requests.post(f"{self.url}/api/generate", json=body, timeout=1800)
+            r.raise_for_status()
+            data = r.json()
+        raw = str(data.get("response", "")).strip()
+        return LLMResponse(data=parse_json_lenient(raw), input_tokens=int(data.get("prompt_eval_count", 0) or 0),
+                           output_tokens=int(data.get("eval_count", 0) or 0), cost_usd=0.0, raw=raw)
+
+
 # ── Fake implementation (offline tests / dry runs) ───────────────────────────
 class FakeLLM:
     """Returns canned JSON. `responses` maps a substring that appears in the

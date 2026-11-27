@@ -77,7 +77,8 @@ class VoiceBook:
 
     @classmethod
     def load(cls, path: Path | None = None) -> "VoiceBook":
-        path = path or (settings.BASE_DIR / "data" / "audio" / "voices.json")
+        import os
+        path = path or Path(os.getenv("CSV_VOICEBOOK") or (settings.BASE_DIR / "data" / "audio" / "voices.json"))
         book = cls(path=path)
         if path.exists():
             raw = json.loads(path.read_text(encoding="utf-8"))

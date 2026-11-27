@@ -1,0 +1,465 @@
+{
+  "[STUDIO:CONCEPT]": {
+    "concepts": [
+      {
+        "title": "The Quiet Frequency",
+        "logline": "A night-shift engineer at a remote radio observatory traces a mysterious countdown signal to a burned-out shed, where a message waits from her future self.",
+        "hook": "At three seventeen in the morning, the radio telescope at Cerro Alto heard something that should not exist.",
+        "twist": "The signal is a warning she will send herself, closing a loop that saves the observatory.",
+        "fictional_elements": [
+          "Cerro Alto observatory",
+          "Lena Varga",
+          "ORCA analysis system",
+          "the time-looped signal"
+        ]
+      },
+      {
+        "title": "Static Garden",
+        "logline": "A botanist discovers her greenhouse plants are growing in the shape of a radio map.",
+        "hook": "The tomatoes were the first to point north.",
+        "twist": "The map leads to her own childhood home.",
+        "fictional_elements": [
+          "the greenhouse",
+          "the map"
+        ]
+      },
+      {
+        "title": "Echo Protocol",
+        "logline": "A security analyst finds a hacker inside her company network who knows her passwords before she sets them.",
+        "hook": "The intruder logged in with a password she had not invented yet.",
+        "twist": "The intruder is a backup of her own work account.",
+        "fictional_elements": [
+          "the company",
+          "the intruder"
+        ]
+      }
+    ]
+  },
+  "[STUDIO:SCRIPT]": {
+    "title": "The Quiet Frequency",
+    "hook": "At three seventeen in the morning, the radio telescope at Cerro Alto heard something that should not exist.",
+    "sections": [
+      {
+        "heading": "Cold open",
+        "text": "At three seventeen in the morning, the radio telescope at Cerro Alto heard something that should not exist. Not a pulsar. Not a satellite. A pattern. And it was counting down."
+      },
+      {
+        "heading": "The night shift",
+        "text": "Lena Varga has worked the night shift at the observatory for six years. She knows every sound the old dish makes. The groan of the motors when the wind picks up. The hiss of empty sky, the same everywhere you point. Tonight the hiss has a rhythm. Three pulses. A pause. Two pulses. A pause. One."
+      },
+      {
+        "heading": "The signal",
+        "text": "She checks the obvious things first. A loose cable. A phone left on in the control room. A satellite crossing the beam. Nothing. She moves the dish one degree to the left, and the signal follows. She moves it back, and the signal is waiting for her, patient, like it knows exactly where she will look."
+      },
+      {
+        "heading": "ORCA",
+        "text": "The observatory has an assistant, an analysis system the staff call ORCA. It sorts the noise from the sky every night and never sleeps. Lena types a simple question. Where is this coming from? The answer takes eleven seconds, which is ten seconds longer than ORCA has ever taken. Source: local. Distance: zero point four kilometres."
+      },
+      {
+        "heading": "Zero point four",
+        "text": "Zero point four kilometres is not the sky. Zero point four kilometres is the old equipment shed at the edge of the plateau, the one nobody has opened since the fire. Lena takes a torch and her coat. The wind is cold and loud, and under it, faint and steady, she can hear the pulses now with her own ears. Three. Two. One."
+      },
+      {
+        "heading": "The shed",
+        "text": "The padlock is already open. Inside, the shed smells of dust and burned plastic. In the corner sits a radio receiver that should have melted years ago. Its screen is glowing. On it, a single line of text, typed letter by letter as she watches. Hello, Lena. You are early."
+      },
+      {
+        "heading": "The message",
+        "text": "Her hands are shaking, but she types back. Who is this? The reply comes instantly. It is you. Eleven hours from now. The countdown is not a warning from the stars. It is a warning from the morning. At sunrise, the main dish will tilt to its next target, and a cable you were too tired to check will snap. Do not let them start the dish."
+      },
+      {
+        "heading": "The choice",
+        "text": "Lena stands in the dark for a long time. She could call it a prank. She could call it exhaustion. She could go back, finish her shift, and forget all of it. Instead she walks to the main dish, climbs the service ladder, and finds the cable. It is frayed almost all the way through, hidden behind a panel no one ever opens."
+      },
+      {
+        "heading": "Morning",
+        "text": "At sunrise, the dish stays still. The engineers arrive, curious and annoyed, and Lena shows them the cable. Nobody asks how she knew. In the shed, the old receiver is cold and dark, as if it had never been switched on at all."
+      },
+      {
+        "heading": "The last pulse",
+        "text": "That night, at three seventeen, Lena sits alone in the control room and listens to the sky. It is quiet now. Just the hiss. And then, very faintly, one more pulse. She smiles, opens a blank message, and begins to type. Hello, Lena. You are early."
+      }
+    ],
+    "real_facts_used": [],
+    "fictional_elements": [
+      "Cerro Alto observatory",
+      "Lena Varga",
+      "ORCA",
+      "the signal from the future"
+    ],
+    "real_people_mentioned": []
+  },
+  "[STUDIO:SCENES]": {
+    "style": {
+      "look": "cinematic sci-fi mystery film still, realistic, quiet and atmospheric",
+      "palette": "deep navy blues and cold teal with small accents of amber and green screen light",
+      "lighting": "low-key night lighting, practical light sources, soft haze, starlight",
+      "camera": "35mm anamorphic lens, shallow depth of field, subtle film grain"
+    },
+    "recurring": [
+      {
+        "name": "dish",
+        "description": "a large white radio telescope dish on a steel mount, weathered, a red warning light on its rim"
+      },
+      {
+        "name": "Lena",
+        "description": "a woman in her thirties with short dark hair and a long grey wool coat, usually seen from behind or in silhouette"
+      },
+      {
+        "name": "receiver",
+        "description": "an old fire-scorched radio receiver with a small green-glowing screen"
+      }
+    ],
+    "scenes": [
+      {
+        "sentences": [
+          1,
+          5
+        ],
+        "visual": "A giant radio telescope dish on a remote desert plateau at night, under a dense band of stars, a single red warning light on its rim",
+        "mood": "mysterious",
+        "motion": "zoom_in",
+        "transition": "fade_black",
+        "ambience": "wind",
+        "sfx": [
+          {
+            "tag": "riser",
+            "when": "end"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          6,
+          9
+        ],
+        "visual": "A dim observatory control room, rows of old monitors glowing green and amber, a lone mug of coffee steaming beside a keyboard",
+        "mood": "calm",
+        "motion": "pan_right",
+        "transition": "dissolve",
+        "ambience": "server_room",
+        "sfx": [
+          {
+            "tag": "clock_tick",
+            "when": "start"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          10,
+          15
+        ],
+        "visual": "Close-up of an oscilloscope screen showing a clean repeating pulse pattern rising out of noisy static, reflections of a woman's silhouette in the glass",
+        "mood": "tense",
+        "motion": "zoom_in",
+        "transition": "dissolve",
+        "ambience": "server_room",
+        "sfx": [
+          {
+            "tag": "digital_beep",
+            "when": "start"
+          },
+          {
+            "tag": "digital_beep",
+            "when": "middle"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          16,
+          20
+        ],
+        "visual": "Hands tracing a tangle of cables behind a server rack lit by a flashlight beam, dust floating in the light",
+        "mood": "mysterious",
+        "motion": "pan_left",
+        "transition": "dissolve",
+        "ambience": "server_room",
+        "sfx": [
+          {
+            "tag": "static",
+            "when": "middle"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          21,
+          22
+        ],
+        "visual": "The huge dish slowly turning against the stars, seen from below, motion-blurred star trails behind it",
+        "mood": "tense",
+        "motion": "pan_up",
+        "transition": "dissolve",
+        "ambience": "wind",
+        "sfx": [
+          {
+            "tag": "whoosh",
+            "when": "start"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          23,
+          26
+        ],
+        "visual": "A terminal screen in a dark room displaying a blinking cursor and the word ORCA in simple white letters, cold blue light",
+        "mood": "mysterious",
+        "motion": "zoom_in",
+        "transition": "dissolve",
+        "ambience": "server_room",
+        "sfx": []
+      },
+      {
+        "sentences": [
+          27,
+          29
+        ],
+        "visual": "Macro shot of a progress indicator frozen on a screen, the reflection of a worried face blurred in the glass",
+        "mood": "tense",
+        "motion": "drift",
+        "transition": "cut",
+        "ambience": "server_room",
+        "sfx": [
+          {
+            "tag": "glitch",
+            "when": "end"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          30,
+          32
+        ],
+        "visual": "A small abandoned metal shed at the edge of a windswept plateau, scorch marks around its door, the observatory lights far behind it",
+        "mood": "dark",
+        "motion": "zoom_in",
+        "transition": "dissolve",
+        "ambience": "wind",
+        "sfx": [
+          {
+            "tag": "impact",
+            "when": "start"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          33,
+          36
+        ],
+        "visual": "A woman in a long coat walking into strong wind across a dark plateau, a torch beam cutting through blowing dust, seen from behind",
+        "mood": "tense",
+        "motion": "pan_right",
+        "transition": "dissolve",
+        "ambience": "wind",
+        "sfx": [
+          {
+            "tag": "footsteps",
+            "when": "start"
+          },
+          {
+            "tag": "heartbeat",
+            "when": "end"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          37,
+          40
+        ],
+        "visual": "An open padlock hanging on a rusted door latch, warm torchlight spilling through the gap into darkness",
+        "mood": "dark",
+        "motion": "zoom_in",
+        "transition": "dissolve",
+        "ambience": "room_tone",
+        "sfx": [
+          {
+            "tag": "door_creak",
+            "when": "start"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          41,
+          43
+        ],
+        "visual": "An old scorched radio receiver in a dusty corner, its screen glowing with a single line of green text, everything else in darkness",
+        "mood": "mysterious",
+        "motion": "zoom_in",
+        "transition": "cut",
+        "ambience": "room_tone",
+        "sfx": [
+          {
+            "tag": "digital_beep",
+            "when": "middle"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          44,
+          50
+        ],
+        "visual": "Trembling hands on a dusty keyboard lit only by the green glow of an old screen",
+        "mood": "tense",
+        "motion": "drift",
+        "transition": "dissolve",
+        "ambience": "room_tone",
+        "sfx": [
+          {
+            "tag": "static",
+            "when": "start"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          51,
+          52
+        ],
+        "visual": "The main dish at dawn, a thin frayed cable whipping loose against a pale orange sky, a sense of imminent failure",
+        "mood": "tense",
+        "motion": "zoom_out",
+        "transition": "dissolve",
+        "ambience": "wind",
+        "sfx": [
+          {
+            "tag": "riser",
+            "when": "start"
+          },
+          {
+            "tag": "impact",
+            "when": "end"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          53,
+          56
+        ],
+        "visual": "A lone figure standing still in the dark between the shed and the distant dish, small under an enormous starry sky",
+        "mood": "emotional",
+        "motion": "zoom_out",
+        "transition": "dissolve",
+        "ambience": "wind",
+        "sfx": []
+      },
+      {
+        "sentences": [
+          57,
+          58
+        ],
+        "visual": "A service ladder climbing the side of the dish, a flashlight revealing a frayed cable behind an open metal panel",
+        "mood": "tense",
+        "motion": "pan_up",
+        "transition": "dissolve",
+        "ambience": "wind",
+        "sfx": [
+          {
+            "tag": "footsteps",
+            "when": "start"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          59,
+          61
+        ],
+        "visual": "The dish standing still in warm golden sunrise light, small figures of engineers gathered at its base",
+        "mood": "hopeful",
+        "motion": "pan_right",
+        "transition": "dissolve",
+        "ambience": "wind",
+        "sfx": []
+      },
+      {
+        "sentences": [
+          62,
+          62
+        ],
+        "visual": "The old receiver in the shed, dark and cold in pale morning light coming through a crack in the wall",
+        "mood": "calm",
+        "motion": "zoom_in",
+        "transition": "fade_black",
+        "ambience": "room_tone",
+        "sfx": []
+      },
+      {
+        "sentences": [
+          63,
+          66
+        ],
+        "visual": "The control room at night again, a single woman silhouetted against monitors showing quiet static, stars visible through a window",
+        "mood": "mysterious",
+        "motion": "drift",
+        "transition": "dissolve",
+        "ambience": "server_room",
+        "sfx": [
+          {
+            "tag": "clock_tick",
+            "when": "start"
+          },
+          {
+            "tag": "digital_beep",
+            "when": "end"
+          }
+        ]
+      },
+      {
+        "sentences": [
+          67,
+          69
+        ],
+        "visual": "A blank message window on a screen with a cursor blinking, the faint reflection of a smile, the dish visible through the window behind",
+        "mood": "hopeful",
+        "motion": "zoom_in",
+        "transition": "fade_black",
+        "ambience": "server_room",
+        "sfx": [
+          {
+            "tag": "riser",
+            "when": "end"
+          }
+        ]
+      }
+    ]
+  },
+  "[STUDIO:PACKAGE]": {
+    "titles": [
+      "The Quiet Frequency | A Sci-Fi Mystery",
+      "The Signal That Knew Her Name",
+      "At 3:17 AM, the Telescope Heard a Countdown",
+      "Hello, Lena. You Are Early.",
+      "The Message From Eleven Hours Later"
+    ],
+    "description": "At 3:17 in the morning, a remote radio telescope picks up a pattern hidden in the static, and it is counting down. Night-shift engineer Lena Varga follows the signal to a burned-out shed at the edge of the plateau.\n\nWhat she finds there changes the morning, and maybe the night after it.",
+    "tags": [
+      "sci-fi story",
+      "mystery",
+      "short story",
+      "narrated story",
+      "time loop",
+      "radio telescope",
+      "suspense",
+      "CS Vault",
+      "original fiction",
+      "audio story",
+      "cinematic story"
+    ],
+    "thumbnail_text": "IT WAS COUNTING DOWN",
+    "thumbnail_scene": "s01",
+    "shorts_ideas": [
+      "The 3:17 AM countdown: the first 40 seconds as a cliffhanger",
+      "Hello, Lena. You are early: the shed reveal",
+      "The last pulse: the loop ending, told in 45 seconds"
+    ]
+  }
+}

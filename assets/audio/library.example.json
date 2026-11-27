@@ -1,0 +1,11 @@
+{
+  "_readme": "Copy to library.json and list your files. Only commercial-safe licences are used (CC0, YouTube Audio Library, CC-BY, Pixabay, own). Anything NC is refused. Moods: mysterious, tense, calm, emotional, adventure, dark, hopeful.",
+  "music": [
+    {"file": "music/example_track.mp3", "title": "Example Track", "moods": ["mysterious", "tense"],
+     "license": "YouTube Audio Library", "source": "https://studio.youtube.com/channel/UC/music", "attribution": ""}
+  ],
+  "sfx": [
+    {"file": "sfx/example_door.wav", "tags": ["door_creak"], "license": "CC0",
+     "source": "https://freesound.org/s/000000/", "attribution": ""}
+  ]
+}

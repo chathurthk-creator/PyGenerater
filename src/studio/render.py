@@ -1,0 +1,266 @@
+"""
+Cinematic renderer (16:9). CPU-only: Pillow + NumPy for motion, FFmpeg for
+encoding, transitions, subtitles and muxing.
+
+1. Each segment (intro, every scene, outro) becomes a short clip:
+   still image → slow eased camera move (zoom / pan / drift, sub-pixel smooth)
+   → light grade → vignette → film grain → x264.  Clips are cached by a
+   fingerprint, so changing one scene re-renders only that clip.
+2. One FFmpeg pass joins the clips with transitions (xfade), burns the styled
+   subtitles, fades the ending, and muxes the normalised mix.
+
+Timing: every clip is rendered `d_out` seconds longer than its segment, where
+d_out is its outgoing transition. xfade offsets then land exactly on the
+segment boundaries of the shared timeline, so picture and sound stay in sync.
+"""
+
+from __future__ import annotations
+
+import math
+import subprocess
+import time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
+
+from src.studio.project import Project, fingerprint
+from src.studio.timeline import Segment, segments, total_length
+
+XFADE = {"dissolve": "fade", "fade_black": "fadeblack", "cut": "fade", "whip": "smoothleft"}
+
+
+def _ease(u: float) -> float:
+    return 0.5 - 0.5 * math.cos(math.pi * min(1.0, max(0.0, u)))
+
+
+# ── image prep ───────────────────────────────────────────────────────────────
+def _cover(img: Image.Image, w: int, h: int) -> Image.Image:
+    s = max(w / img.width, h / img.height)
+    img = img.resize((max(w, round(img.width * s)), max(h, round(img.height * s))), Image.LANCZOS)
+    l, t = (img.width - w) // 2, (img.height - h) // 2
+    return img.crop((l, t, l + w, t + h))
+
+
+def _grade(img: Image.Image) -> Image.Image:
+    img = ImageEnhance.Contrast(img).enhance(1.06)
+    img = ImageEnhance.Color(img).enhance(0.94)
+    arr = np.asarray(img).astype(np.float32)
+    lum = arr.mean(2, keepdims=True) / 255.0
+    # gentle split-tone: cool shadows, warm highlights
+    arr += (1 - lum) * np.array([-4, 2, 8]) + lum * np.array([6, 2, -5])
+    return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
+
+
+class _Look:
+    """Per-render constants: vignette mask + grain frames (computed once)."""
+
+    def __init__(self, w: int, h: int, vignette: float, grain: float, letterbox: bool):
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+        r = np.sqrt(((xx - w / 2) / (w / 2)) ** 2 + ((yy - h / 2) / (h / 2)) ** 2) / math.sqrt(2)
+        self.vig = (256 * (1 - vignette * np.clip(r, 0, 1) ** 2.2)).astype(np.uint16)[..., None]
+        rng = np.random.default_rng(7)
+        amp = 255 * grain
+        self.grain = [(rng.standard_normal((h // 2, w // 2)) * amp).astype(np.int16).repeat(2, 0).repeat(2, 1)[..., None]
+                      for _ in range(6)] if grain > 0 else []
+        self.bars = int(h * 0.06) if letterbox else 0
+
+    def apply(self, frame: np.ndarray, i: int) -> np.ndarray:
+        out = (frame.astype(np.uint16) * self.vig >> 8).astype(np.uint8)
+        if self.grain:
+            f = out.astype(np.int16) + self.grain[i % len(self.grain)][: out.shape[0], : out.shape[1]]
+            out = np.clip(f, 0, 255).astype(np.uint8)
+        if self.bars:
+            out[: self.bars] = 0
+            out[-self.bars:] = 0
+        return out
+
+
+# ── per-segment clip writers ─────────────────────────────────────────────────
+def _encoder(out: Path, w: int, h: int, fps: int) -> subprocess.Popen:
+    return subprocess.Popen(
+        ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}", "-r", str(fps),
+         "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p",
+         "-threads", "2", str(out)], stdin=subprocess.PIPE)
+
+
+def _motion_clip(img_path: Path, out: Path, dur: float, motion: str, z: float, p: Project, look: _Look) -> None:
+    W, H, fps = p.render.width, p.render.height, p.render.fps
+    if motion.startswith("pan"):
+        z = max(z, 0.12)
+    BW, BH = round(W * (1 + z)), round(H * (1 + z))
+    big = _grade(_cover(Image.open(img_path).convert("RGB"), BW, BH))
+    n = max(1, round(dur * fps))
+    enc = _encoder(out, W, H, fps)
+    for i in range(n):
+        u = _ease(i / max(1, n - 1))
+        if motion == "zoom_in":
+            s = (1 + z) - z * u
+            ox, oy = (BW - W * s) / 2, (BH - H * s) / 2
+        elif motion == "zoom_out":
+            s = 1 + z * u
+            ox, oy = (BW - W * s) / 2, (BH - H * s) / 2
+        elif motion in ("pan_left", "pan_right", "pan_up", "pan_down"):
+            s = 1 + z * 0.3
+            sx, sy = BW - W * s, BH - H * s
+            k = u if motion in ("pan_right", "pan_down") else 1 - u
+            ox = sx * k if motion in ("pan_left", "pan_right") else sx / 2
+            oy = sy * k if motion in ("pan_up", "pan_down") else sy / 2
+        else:  # drift: slow push-in with a sideways glide
+            s = (1 + z * 0.7) - z * 0.45 * u
+            ox, oy = (BW - W * s) * (0.3 + 0.4 * u), (BH - H * s) * 0.5
+        fr = big.transform((W, H), Image.AFFINE, (s, 0, ox, 0, s, oy), resample=Image.BILINEAR)
+        enc.stdin.write(look.apply(np.asarray(fr), i).tobytes())
+    enc.stdin.close()
+    if enc.wait() != 0:
+        raise RuntimeError(f"ffmpeg failed encoding {out.name}")
+
+
+def _title_clip(out: Path, dur: float, p: Project, look: _Look, kind: str) -> None:
+    from src.utils import get_font
+    W, H, fps = p.render.width, p.render.height, p.render.fps
+    title = p.script.title if p.script else p.slug
+    base = np.zeros((H, W, 3), np.float32)
+    t = np.linspace(0, 1, H)[:, None, None]
+    base[:] = np.array([6, 9, 16]) * (1 - t) + np.array([14, 20, 34]) * t
+    layers = []
+
+    def text_layer(txt, size, y, color, spacing=0, bold=True):
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(lay)
+        font = get_font(size, bold=bold)
+        if spacing:
+            txt = (" " * spacing).join(txt)
+        d.text((W // 2, y), txt, font=font, fill=color, anchor="mm")
+        return lay
+
+    if kind == "intro":
+        layers = [(text_layer("CS VAULT", round(H * 0.11), H // 2 - 40, (236, 228, 214, 255), 1), 0.15, 0.45),
+                  (text_layer("AN ORIGINAL FICTIONAL STORY", round(H * 0.026), H // 2 + 60, (170, 190, 210, 255), 0, False), 0.42, 0.62),
+                  (text_layer(title, round(H * 0.045), H // 2 + 130, (230, 200, 140, 255), 0, True), 0.55, 0.75)]
+    else:
+        layers = [(text_layer(title, round(H * 0.06), H // 2 - 90, (236, 228, 214, 255)), 0.05, 0.25),
+                  (text_layer("A CS VAULT ORIGINAL", round(H * 0.028), H // 2 - 10, (230, 200, 140, 255), 0, False), 0.15, 0.35),
+                  (text_layer("This story is fiction. Characters and events are invented.", round(H * 0.022),
+                              H // 2 + 60, (160, 175, 195, 255), 0, False), 0.25, 0.45),
+                  (text_layer("Thanks for watching", round(H * 0.026), H // 2 + 140, (210, 215, 225, 255), 0, False), 0.4, 0.6)]
+    n = max(1, round(dur * fps))
+    enc = _encoder(out, W, H, fps)
+    for i in range(n):
+        u = i / max(1, n - 1)
+        frame = base.copy()
+        # a slow light sweep across the frame
+        cx = W * (-0.2 + 1.4 * u)
+        xs = np.arange(W, dtype=np.float32)
+        sweep = np.exp(-((xs - cx) / (W * 0.18)) ** 2)[None, :, None] * np.array([18, 24, 36])
+        frame += sweep
+        img = Image.fromarray(np.clip(frame, 0, 255).astype(np.uint8)).convert("RGBA")
+        for lay, a, b in layers:
+            alpha = min(1.0, max(0.0, (u - a) / max(1e-3, b - a)))
+            if kind == "outro":
+                alpha *= min(1.0, max(0.0, (1 - u) / 0.15))
+            if alpha > 0:
+                l2 = lay.copy()
+                l2.putalpha(lay.getchannel("A").point(lambda v, k=alpha: int(v * k)))
+                img = Image.alpha_composite(img, l2)
+        enc.stdin.write(look.apply(np.asarray(img.convert("RGB")), i).tobytes())
+    enc.stdin.close()
+    if enc.wait() != 0:
+        raise RuntimeError(f"ffmpeg failed encoding {out.name}")
+
+
+# ── orchestration ────────────────────────────────────────────────────────────
+def _plan(p: Project) -> list[dict]:
+    segs = segments(p)
+    scenes = {s.id: s for s in p.scenes}
+    fps = p.render.fps
+    plan = []
+    for k, seg in enumerate(segs):
+        nxt = segs[k + 1] if k + 1 < len(segs) else None
+        if nxt is None:
+            trans, d_out = None, 0.0
+        elif seg.kind == "intro" or nxt.kind == "outro":
+            trans, d_out = "fade_black", p.render.transition
+        else:
+            trans = scenes[nxt.id].transition
+            d_out = 2 / fps if trans == "cut" else p.render.transition
+        sc = scenes.get(seg.id)
+        item = {"seg": seg, "trans": trans, "d_out": d_out, "dur": seg.length + d_out}
+        if sc:
+            item.update(image=p.dir / sc.image.path, motion=sc.motion, z=sc.motion_strength,
+                        key=[sc.image.sha, sc.motion, sc.motion_strength])
+        else:
+            item.update(key=[p.script.title if p.script else "", seg.kind])
+        r = p.render
+        item["fp"] = fingerprint([item["key"], round(item["dur"], 3), r.width, r.height, r.fps,
+                                  r.vignette, r.letterbox, seg.kind])
+        item["clip"] = p.dir / "render" / "clips" / f"{seg.id}_{item['fp']}.mp4"
+        plan.append(item)
+    return plan
+
+
+def render_video(p: Project, log=print, workers: int | None = None) -> dict:
+    import os
+    r = p.render
+    plan = _plan(p)
+    clips_dir = p.dir / "render" / "clips"
+    clips_dir.mkdir(parents=True, exist_ok=True)
+    keep = {it["clip"].name for it in plan}
+    for f in clips_dir.glob("*.mp4"):
+        if f.name not in keep:
+            f.unlink()
+    todo = [it for it in plan if not it["clip"].exists()]
+    look = _Look(r.width, r.height, r.vignette, 0.0, r.letterbox)
+    t0 = time.time()
+
+    def work(it):
+        tmp = it["clip"].with_suffix(".part.mp4")
+        if it["seg"].kind == "scene":
+            _motion_clip(it["image"], tmp, it["dur"], it["motion"], it["z"], p, look)
+        else:
+            _title_clip(tmp, it["dur"], p, look, it["seg"].kind)
+        tmp.replace(it["clip"])
+        return it["seg"].id
+
+    workers = workers or max(1, min(4, (os.cpu_count() or 2) - 1))
+    log(f"  clips: {len(todo)} to render, {len(plan) - len(todo)} cached ({workers} workers)")
+    with ThreadPoolExecutor(workers) as ex:
+        for sid in ex.map(work, todo):
+            log(f"    ✓ {sid}")
+    t_clips = time.time() - t0
+
+    # join: xfade chain + subtitles + final fade + audio
+    final = p.dir / "render" / "final.mp4"
+    total = total_length(p)
+    inputs, fc, prev, acc = [], [], "[0:v]", 0.0
+    for k, it in enumerate(plan):
+        inputs += ["-i", str(it["clip"].relative_to(p.dir / "render"))]
+    for k in range(len(plan) - 1):
+        acc += plan[k]["seg"].length
+        d = plan[k]["d_out"]
+        lab = f"[x{k}]"
+        fc.append(f"{prev}[{k + 1}:v]xfade=transition={XFADE[plan[k]['trans']]}:duration={d:.3f}:offset={acc:.3f}{lab}")
+        prev = lab
+    tail = f"fade=t=out:st={max(0, total - 1.2):.3f}:d=1.2,format=yuv420p"
+    if r.grain > 0:   # light temporal film grain on luma only, added once
+        tail = f"noise=c0s={max(1, round(r.grain * 100))}:c0f=t," + tail
+    if r.burn_subtitles and (p.dir / "render" / "subtitles.ass").exists():
+        tail = "ass=subtitles.ass," + tail
+    fc.append(f"{prev}{tail}[vout]")
+    audio = p.dir / "audio" / "mix.wav"
+    cmd = (["ffmpeg", "-v", "error", "-y"] + inputs + ["-i", str(audio.resolve()),
+           "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", f"{len(plan)}:a",
+           "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", r.preset, "-crf", "19", "-maxrate", "12M",
+           "-bufsize", "24M", "-r", str(r.fps),
+           "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "final.part.mp4"])
+    t1 = time.time()
+    res = subprocess.run(cmd, cwd=p.dir / "render", capture_output=True, text=True)
+    if res.returncode != 0:
+        raise RuntimeError("ffmpeg join failed: " + res.stderr[-1500:])
+    (p.dir / "render" / "final.part.mp4").replace(final)
+    placeholders = sum(1 for s in p.scenes if s.image.source == "placeholder")
+    return {"file": f"projects/{p.slug}/render/final.mp4", "seconds_long": round(total, 1),
+            "clips_rendered": len(todo), "clips_cached": len(plan) - len(todo),
+            "clip_time": round(t_clips, 1), "join_time": round(time.time() - t1, 1),
+            "placeholders": placeholders, "preview_only": placeholders > 0}

@@ -56,3 +56,7 @@ cloud_output/
 data/models/
 data/audio_cache/
 data/hardware_report.json
+
+# CS Vault Studio projects (per-video working folders) and dashboard run logs
+projects/
+data/studio_runs/

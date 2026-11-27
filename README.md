@@ -194,3 +194,29 @@ generation that violates these is rejected and re-rolled.
 ---
 
 *Built with Gemini (free tier), edge-tts, MoviePy, Streamlit, and SQLAlchemy.*
+
+---
+
+## 🎞️ CS Vault Studio — cinematic storytelling (Phase 1)
+
+Idea → script (you approve) → scenes → images (you import) → narration →
+music/SFX → subtitles → 16:9 1080p render → YouTube package → you review.
+Free and CPU-only by default; nothing is uploaded automatically.
+
+```bash
+pip install -r requirements-audio.txt && python -m src.audio setup      # one time (Kokoro voice, ~90 MB)
+python -m src.studio new "a radio telescope hears a countdown" --genre sci_fi --minutes 4
+python -m src.studio choose <slug> 1            # writes the script → projects/<slug>/SCRIPT.md
+python -m src.studio approve-script <slug>
+python -m src.studio produce <slug>             # writes images/PROMPTS.md, renders a preview
+#   make each image with any tool, save as projects/<slug>/images/s01.png … (or import-images)
+python -m src.studio produce <slug>             # re-renders only what changed
+python -m src.studio approve-publish <slug>     # final review (no upload)
+```
+
+* Story model: `--llm auto|gemini|ollama` (Gemini free tier needs a free key; Ollama is local).
+  Offline demo: `--llm fixture:examples/studio/demo_llm.json`.
+* Music/SFX: add licensed files + `assets/audio/library.json` (see `library.example.json`);
+  otherwise built-in synthesized sound is used.
+* Redo one thing: `python -m src.studio regen <slug> narration --scene s05`, or the Studio page in the dashboard.
+* Output: `projects/<slug>/render/final.mp4`, `render/subtitles.srt`, `publish/` (thumbnail, description, metadata).
