@@ -220,4 +220,18 @@ if __name__ == "__main__":
     print(f"{p.slug}: {len(p.scenes)} scenes · {sum(len(s.cues) for s in p.scenes)} cues · "
           f"{n_img}/14 real images (the rest render as labelled placeholders)")
     if "--render" in sys.argv:
-        pipeline.run(p, until="package", ctx=pipeline.Context(log=print))
+        import subprocess
+        pipeline.run(p, until="render", ctx=pipeline.Context(log=print))
+        p = Project.load(SLUG)
+        if p.stages.get("render") and p.stages["render"].status == "done":
+            pub = p.dir / "publish"
+            shutil.copyfile(p.dir / "render" / "subtitles.srt", pub / "The_Quiet_Frequency_Part3_English.srt")
+            ph = [s.id for s in p.scenes if s.image.source == "placeholder"]
+            name = ("The_Quiet_Frequency_Part3_1080p.mp4" if not ph
+                    else "TEMP_PREVIEW_Part3_placeholders_NOT_FINAL.mp4")
+            for old in (p.dir / "render").glob("*Part3*.mp4"):
+                old.unlink()
+            shutil.copyfile(p.dir / "render" / "final.mp4", p.dir / "render" / name)
+            print(f"video: projects/{SLUG}/render/{name}" + (f"  (placeholders: {', '.join(ph)})" if ph else ""))
+            subprocess.run([sys.executable, str(Path(__file__).with_name("the-quiet-frequency-part-3.thumbnails.py"))])
+            subprocess.run([sys.executable, str(Path(__file__).with_name("the-quiet-frequency-part-3.qc.py"))])
