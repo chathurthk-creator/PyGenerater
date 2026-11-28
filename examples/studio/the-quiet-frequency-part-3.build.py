@@ -171,6 +171,7 @@ def build() -> Project:
     p.style = StyleGuide(**p2.style.model_dump())
     p.style.recurring = [{"name": "Lena", "description": plan.LENA}, {"name": "dish", "description": plan.DISH},
                          {"name": "ORCA", "description": plan.ORCA}]
+    old_dur = {s.id: s.duration for s in p.scenes}          # keep narration timings across rebuilds
     scenes, sections = [], []
     for i, (sid, title, narr, vis, img, *_rest) in enumerate(plan.S):
         mood, mo, z, pace, tr, ov, amb, ten, spd = LOOK[sid]
@@ -178,6 +179,7 @@ def build() -> Project:
                    pace=pace, transition=tr, overlays=ov, ambience=amb, tension=ten, voice_speed=spd,
                    quote_speakers=QUOTES.get(sid, []),
                    image=SceneImage(prompt="" if img.startswith("REUSE") else img))
+        sc.duration = old_dur.get(sid)
         scenes.append(sc)
         sections.append(Section(heading=title, text=sc.narration))
     by = {s.id: s for s in scenes}
@@ -223,9 +225,16 @@ if __name__ == "__main__":
           f"{n_img}/14 real images (the rest render as labelled placeholders)")
     if "--render" in sys.argv:
         import subprocess
-        pipeline.run(p, until="render", ctx=pipeline.Context(log=print))
+        import time
+        t0 = time.time()
+        # narration is cached line by line, so forcing it only re-places the stems and restores every scene's timing
+        pipeline.run(p, until="render", ctx=pipeline.Context(log=print, force={"narration"}))
         p = Project.load(SLUG)
-        if p.stages.get("render") and p.stages["render"].status == "done":
+        final = p.dir / "render" / "final.mp4"
+        fresh = final.exists() and final.stat().st_mtime > t0     # never ship an older render under the final name
+        if not fresh:
+            print("✗ no new render was produced: nothing copied")
+        if fresh and p.stages.get("render") and p.stages["render"].status == "done":
             pub = p.dir / "publish"
             shutil.copyfile(p.dir / "render" / "subtitles.srt", pub / "The_Quiet_Frequency_Part3_English.srt")
             ph = [s.id for s in p.scenes if s.image.source == "placeholder"]
