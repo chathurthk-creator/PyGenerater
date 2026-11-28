@@ -34,7 +34,7 @@ def line_key(line: Line, book: VoiceBook, engine_override: str | None = None) ->
     engine = get_engine(engine_override or prof.engine)
     spec = {
         "engine": engine.name, "version": engine.version, "voice": prof.voice,
-        "speed": round(prof.speed * style.speed, 4), "lang": prof.lang,
+        "speed": round(prof.speed * style.speed * line.speed, 4), "lang": prof.lang,
         "text": styled_text(line.text, line.emotion),
     }
     key = hashlib.sha256(json.dumps(spec, sort_keys=True).encode()).hexdigest()[:20]

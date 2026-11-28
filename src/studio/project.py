@@ -143,6 +143,17 @@ class SceneSfx(BaseModel):
     priority: Literal["normal", "important"] = "normal"
 
 
+class AudioCue(BaseModel):
+    """A sound moment anchored to a narration sentence (1-based) of the scene."""
+    line: int = 1
+    at: Literal["start", "end"] = "start"
+    offset: float = 0.0                  # seconds relative to that point (negative = earlier)
+    kind: Literal["sfx", "silence"] = "sfx"   # silence = music + ambience drop out for `dur` before the point
+    tag: Optional[str] = None
+    volume_db: float = -10.0
+    dur: float = 1.2
+
+
 class Scene(BaseModel):
     id: str                              # "s01"
     index: int
@@ -155,6 +166,10 @@ class Scene(BaseModel):
     pace: Literal["slow", "normal", "reveal"] = "normal"   # slow = creeping suspense, reveal = stronger move
     overlays: list[str] = Field(default_factory=list)      # dust | bokeh | fog | flicker | light_sweep | interference
     image_from: Optional[str] = None     # reuse another scene's image (e.g. a callback shot)
+    tension: Optional[int] = None        # 0..10 drives the adaptive score (None = from mood)
+    cues: list[AudioCue] = Field(default_factory=list)
+    voice_speed: float = 1.0             # narration pacing for this scene
+    pauses: dict[str, float] = Field(default_factory=dict)   # extra pause after sentence n ("3": 1.2)
     ambience: Optional[str] = None
     sfx: list[SceneSfx] = Field(default_factory=list)
     image: SceneImage = Field(default_factory=SceneImage)
@@ -177,6 +192,12 @@ class RenderSettings(BaseModel):
     title_seconds: float = 4.5
     brand_mark: bool = True              # small "CS VAULT" mark in the corner after the title
     fade_in: float = 1.0                 # fade up from black at the very start
+    cold_open_voice: Optional[str] = None   # narrated teaser BEFORE the channel intro
+    cold_open_image: Optional[str] = None   # scene id whose image the cold open uses
+    cold_seconds: float = 0.0               # set from the voice by the narration stage
+    score: Literal["pad", "adaptive"] = "pad"   # adaptive = tension-driven suspense score
+    voice_fx: bool = False                  # clarity EQ + gentle compression on the narration
+    transition_sfx: bool = False            # automatic sounds on scene transitions + ambience crossfades
     intro_voice: Optional[str] = None    # narrated channel intro (sets intro length from the voice)
     outro_voice: Optional[str] = None    # narrated ending message (sets outro length from the voice)
     logo_image: Optional[str] = None     # full-frame channel artwork for intro/ending (path from repo root)

@@ -263,3 +263,145 @@ def music_pad(mood: str, dur: float, seed=0, chord_sec: float = 6.0) -> np.ndarr
     if mood in ("mysterious", "tense", "dark", "emotional"):   # cinematic sub-bass bed
         x = x + 0.32 * np.sin(2 * np.pi * 55 * t_all) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.04 * t_all))
     return stereo(x.astype(np.float32), 0.7)
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+#  Part 2 additions: countdown motif, transition sounds, story SFX, adaptive score
+# ══════════════════════════════════════════════════════════════════════════════
+def _tail(x: np.ndarray, decay: float = 1.2, mix: float = 0.35) -> np.ndarray:
+    """Cheap reverb-like tail: a few decaying, slightly detuned echoes."""
+    out = x.copy()
+    for k, (d, g) in enumerate(((0.043, 0.5), (0.071, 0.4), (0.113, 0.3), (0.167, 0.22), (0.241, 0.15))):
+        n = int(d * SR * decay)
+        if n < len(x):
+            out[n:] += x[:-n] * g * mix * 2
+    return out
+
+
+def count_tone(n: int, seed=0) -> np.ndarray:
+    """Countdown motif: n = 10 … 1. Lower numbers = higher pitch, more layers, more weight."""
+    k = max(0, min(9, 10 - int(n)))            # 0 (ten) … 9 (one)
+    dur = 1.6 + 0.12 * k
+    t = _t(dur)
+    f = 440 * 2 ** (k / 12)                     # rises a semitone per count
+    env = np.exp(-t * (5.5 - 0.3 * k))
+    tone = np.sin(2 * np.pi * f * t) * env + 0.35 * np.sin(2 * np.pi * f * 2.01 * t) * env * (k / 9)
+    sub = np.sin(2 * np.pi * 55 * t) * np.exp(-t * 3.0) * (0.3 + 0.07 * k)
+    click = shaped_noise(dur, 2000, 9000, seed + n) * np.exp(-t * 60) * 0.4
+    x = _tail(tone * 0.55 + sub + click, mix=0.4)
+    return stereo((x / (np.max(np.abs(x)) + 1e-9) * (0.55 + 0.04 * k)).astype(np.float32), 0.4)
+
+
+def sub_drop(seed=0, dur=2.2):
+    t = _t(dur)
+    x = np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t * 1.6) + 28) / SR) * np.exp(-t * 1.4)
+    return stereo((x * 0.9).astype(np.float32))
+
+
+def thump(seed=0, dur=0.8):
+    t = _t(dur)
+    x = np.sin(2 * np.pi * (60 + 40 * np.exp(-t * 30)) * t) * np.exp(-t * 7) + shaped_noise(dur, 80, 600, seed) * np.exp(-t * 20) * 0.3
+    return stereo((x * 0.8).astype(np.float32))
+
+
+def swell(seed=0, dur=1.6):
+    """Reverse-cymbal-like swell that ends on the cut."""
+    x = shaped_noise(dur, 1500, 11000, seed) * np.linspace(0, 1, int(dur * SR)) ** 3
+    return stereo((x * 0.6).astype(np.float32), 0.7)
+
+
+def soft_whoosh(seed=0, dur=1.2):
+    return whoosh(seed, dur) * 0.6
+
+
+def breaker_clunk(seed=0, dur=1.2):
+    t = _t(dur)
+    x = (np.sin(2 * np.pi * 95 * t) * np.exp(-t * 18) + shaped_noise(dur, 300, 5000, seed) * np.exp(-t * 35) * 0.8)
+    return stereo(_tail(x, mix=0.25).astype(np.float32) * 0.9, 0.3)
+
+
+def sparks(seed=0, dur=1.4):
+    r = _rng(seed)
+    t = _t(dur)
+    x = np.zeros_like(t)
+    for st in r.uniform(0, dur * 0.7, 40):
+        tt = t - st
+        m = (tt >= 0) & (tt < 0.04)
+        x[m] += r.uniform(0.3, 1) * np.sin(2 * np.pi * r.uniform(3000, 7000) * tt[m]) * np.exp(-tt[m] * 120)
+    return stereo((x + shaped_noise(dur, 2000, 10000, seed) * np.exp(-t * 4) * 0.25).astype(np.float32) * 0.7, 0.8)
+
+
+def power_down(seed=0, dur=2.5):
+    t = _t(dur)
+    f = 180 * np.exp(-t * 1.5) + 20
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 1.2) * 0.6
+    return stereo((x + np.sin(2 * np.pi * np.cumsum(f * 3) / SR) * np.exp(-t * 2) * 0.2).astype(np.float32))
+
+
+def phone_buzz(seed=0, dur=1.1):
+    t = _t(dur)
+    gate = ((t % 0.5) < 0.32).astype(np.float32)
+    x = np.sign(np.sin(2 * np.pi * 160 * t)) * 0.25 * gate + np.sin(2 * np.pi * 880 * t) * 0.15 * (t < 0.25)
+    return stereo((x * _env(len(t), 0.01, 0.1)).astype(np.float32))
+
+
+def rumble(seed=0, dur=4.0):
+    x = shaped_noise(dur, 20, 120, seed, -6)
+    return stereo((x * np.sin(np.pi * np.linspace(0, 1, len(x))) ** 1.5 * 0.9).astype(np.float32), 0.5)
+
+
+def heartbeat_fast(seed=0, dur=6.0):
+    return heartbeat(seed, dur, bpm=110)
+
+
+SFX.update({"count_" + str(i): (lambda seed=0, i=i: count_tone(i, seed)) for i in range(1, 11)})
+SFX.update({"sub_drop": sub_drop, "thump": thump, "swell": swell, "soft_whoosh": soft_whoosh,
+            "breaker_clunk": breaker_clunk, "sparks": sparks, "power_down": power_down,
+            "phone_buzz": phone_buzz, "rumble": rumble, "heartbeat_fast": heartbeat_fast})
+
+
+def adaptive_score(tension: np.ndarray, seed: int = 0) -> np.ndarray:
+    """A generative suspense score whose layers follow `tension` (0..1 per sample at SR):
+    drone (always) → minor harmony that brightens → pulsing bass that speeds up →
+    ticking at high tension → low hits at the peak. Returns stereo float32."""
+    n = len(tension)
+    T = tension.astype(np.float32)
+    t = np.arange(n, dtype=np.float32) / SR
+    out = np.zeros(n, np.float32)
+    # drone: low fifth + dark air
+    out += (0.32 * np.sin(2 * np.pi * 55 * t) + 0.2 * np.sin(2 * np.pi * 82.41 * t + 1.1)) * (0.6 + 0.4 * T)
+    out += shaped_noise(n / SR, 40, 300, seed + 1, -6)[:n] * 0.18
+    # harmony: Am – F – Dm – E, 8 s per chord, brighter with tension
+    chords = [[57, 60, 64], [53, 57, 60], [50, 53, 57], [52, 56, 59]]
+    seg = int(8 * SR)
+    for c0 in range(0, n, seg):
+        a, b = c0, min(n, c0 + seg + int(2 * SR))
+        tt = t[a:b] - t[a]
+        env = _env(b - a, 2.0, 2.0, 1.4)
+        notes = chords[(c0 // seg) % len(chords)]
+        layer = np.zeros(b - a, np.float32)
+        for m in notes:
+            fq = 440 * 2 ** ((m - 69) / 12)
+            for h, amp in ((1, 1.0), (2, 0.5), (3, 0.28), (4, 0.15)):
+                layer += amp * np.sin(2 * np.pi * fq * h * tt * (1 + 0.002 * np.sin(2 * np.pi * 0.2 * tt + m))) \
+                         * (1.0 if h == 1 else T[a:b] ** 0.8)
+        out[a:b] += layer * env * (0.06 + 0.1 * T[a:b])
+    # pulsing bass: bpm 64 → 132 with tension, phase-continuous
+    bpm = 64 + 68 * T
+    phase = np.cumsum(bpm / 60.0 / SR)
+    beat = phase % 1.0
+    pulse_env = np.exp(-beat * 9.0)
+    pulse_gain = np.clip((T - 0.3) / 0.3, 0, 1)
+    out += np.sin(2 * np.pi * 55 * t) * pulse_env * pulse_gain * 0.5
+    # ticking (half-beats) at high tension
+    half = (phase * 2) % 1.0
+    tick_gain = np.clip((T - 0.55) / 0.25, 0, 1)
+    out += np.sin(2 * np.pi * 2600 * t) * np.exp(-half * 140) * tick_gain * 0.12
+    # low hits on every 4th beat near the peak
+    bar = (phase / 4) % 1.0
+    hit_gain = np.clip((T - 0.8) / 0.15, 0, 1)
+    out += np.sin(2 * np.pi * (48 + 30 * np.exp(-bar * 40)) * t) * np.exp(-bar * 14) * hit_gain * 0.55
+    # shimmer that rises with tension
+    out += shaped_noise(n / SR, 4000, 10000, seed + 3)[:n] * 0.035 * T
+    out /= (np.max(np.abs(out)) + 1e-9)
+    return stereo(out * 0.8, 0.8)

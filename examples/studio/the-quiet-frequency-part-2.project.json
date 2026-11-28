@@ -1,7 +1,7 @@
 {
   "slug": "the-quiet-frequency-part-2",
   "created": "2026-11-28T04:50:01+00:00",
-  "updated": "2026-11-28T04:52:06+00:00",
+  "updated": "2026-11-28T06:29:08+00:00",
   "language": "en",
   "genre": "sci_fi",
   "target_minutes": 5.0,
@@ -200,6 +200,10 @@
         "flicker"
       ],
       "image_from": null,
+      "tension": 3,
+      "cues": [],
+      "voice_speed": 0.95,
+      "pauses": {},
       "ambience": "suspense_drone",
       "sfx": [
         {
@@ -234,23 +238,42 @@
         "flicker"
       ],
       "image_from": null,
-      "ambience": "suspense_drone",
-      "sfx": [
+      "tension": 5,
+      "cues": [
         {
-          "tag": "glitch",
-          "at": 0.0,
-          "when": "middle",
-          "volume_db": -12.0,
-          "priority": "normal"
+          "line": 3,
+          "at": "start",
+          "offset": 0.0,
+          "kind": "silence",
+          "tag": null,
+          "volume_db": 0.0,
+          "dur": 1.1
         },
         {
-          "tag": "impact",
-          "at": 0.0,
-          "when": "end",
-          "volume_db": -8.0,
-          "priority": "normal"
+          "line": 4,
+          "at": "start",
+          "offset": 0.0,
+          "kind": "sfx",
+          "tag": "rumble",
+          "volume_db": -12.0,
+          "dur": 1.2
+        },
+        {
+          "line": 5,
+          "at": "end",
+          "offset": 0.1,
+          "kind": "sfx",
+          "tag": "count_10",
+          "volume_db": -10.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 0.95,
+      "pauses": {
+        "2": 0.6
+      },
+      "ambience": "suspense_drone",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. (reuses Part 1 s19). dish: a large white radio telescope dish on a heavy steel mount, weathered, with one red warning light on its rim. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -275,23 +298,31 @@
         "interference"
       ],
       "image_from": null,
-      "ambience": "suspense_drone",
-      "sfx": [
+      "tension": 5,
+      "cues": [
         {
-          "tag": "signal_pulses",
-          "at": 0.0,
-          "when": "start",
-          "volume_db": -10.0,
-          "priority": "normal"
+          "line": 1,
+          "at": "start",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "count_10",
+          "volume_db": -8.0,
+          "dur": 1.2
         },
         {
+          "line": 7,
+          "at": "start",
+          "offset": 0.0,
+          "kind": "sfx",
           "tag": "motor_groan",
-          "at": 0.0,
-          "when": "end",
-          "volume_db": -12.0,
-          "priority": "normal"
+          "volume_db": -11.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 1.0,
+      "pauses": {},
+      "ambience": "suspense_drone",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. A dark observatory control room where every monitor glows the same urgent red at once, Lena standing frozen in the middle of the room seen from behind, the dish visible through the window turning against the stars. dish: a large white radio telescope dish on a heavy steel mount, weathered, with one red warning light on its rim. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -315,23 +346,40 @@
         "flicker"
       ],
       "image_from": null,
-      "ambience": "server_room",
-      "sfx": [
+      "tension": 6,
+      "cues": [
         {
-          "tag": "impact",
-          "at": 0.0,
-          "when": "start",
-          "volume_db": -12.0,
-          "priority": "normal"
+          "line": 1,
+          "at": "end",
+          "offset": -0.2,
+          "kind": "sfx",
+          "tag": "breaker_clunk",
+          "volume_db": -9.0,
+          "dur": 1.2
         },
         {
+          "line": 3,
+          "at": "end",
+          "offset": 0.0,
+          "kind": "sfx",
           "tag": "digital_beep",
-          "at": 0.0,
-          "when": "end",
-          "volume_db": -10.0,
-          "priority": "normal"
+          "volume_db": -11.0,
+          "dur": 1.2
+        },
+        {
+          "line": 5,
+          "at": "start",
+          "offset": 0.0,
+          "kind": "sfx",
+          "tag": "glitch",
+          "volume_db": -11.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 1.0,
+      "pauses": {},
+      "ambience": "server_room",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Close-up of Lena's hand gripping a heavy red manual override lever on an old industrial control panel, warning lights blinking, her knuckles white. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -356,16 +404,31 @@
         "flicker"
       ],
       "image_from": null,
-      "ambience": "server_room",
-      "sfx": [
+      "tension": 6,
+      "cues": [
         {
+          "line": 1,
+          "at": "start",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "count_9",
+          "volume_db": -8.0,
+          "dur": 1.2
+        },
+        {
+          "line": 2,
+          "at": "start",
+          "offset": 0.2,
+          "kind": "sfx",
           "tag": "footsteps",
-          "at": 0.0,
-          "when": "start",
-          "volume_db": -12.0,
-          "priority": "normal"
+          "volume_db": -13.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 1.0,
+      "pauses": {},
+      "ambience": "server_room",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. A long dark basement server room, rows of tall server racks covered in thousands of tiny blinking blue and green lights, Lena small at the far end of the aisle, warm haze. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -389,23 +452,60 @@
         "interference"
       ],
       "image_from": null,
-      "ambience": "server_room",
-      "sfx": [
+      "tension": 7,
+      "cues": [
         {
-          "tag": "riser",
-          "at": 0.0,
-          "when": "middle",
-          "volume_db": -14.0,
-          "priority": "normal"
+          "line": 1,
+          "at": "start",
+          "offset": 0.3,
+          "kind": "sfx",
+          "tag": "static",
+          "volume_db": -17.0,
+          "dur": 1.2
         },
         {
+          "line": 4,
+          "at": "start",
+          "offset": -1.3,
+          "kind": "sfx",
+          "tag": "riser",
+          "volume_db": -13.0,
+          "dur": 1.2
+        },
+        {
+          "line": 4,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "silence",
+          "tag": null,
+          "volume_db": 0.0,
+          "dur": 1.3
+        },
+        {
+          "line": 4,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "sfx",
           "tag": "impact",
-          "at": 0.0,
-          "when": "end",
-          "volume_db": -8.0,
-          "priority": "normal"
+          "volume_db": -6.0,
+          "dur": 1.2
+        },
+        {
+          "line": 4,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "sfx",
+          "tag": "sub_drop",
+          "volume_db": -9.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 0.95,
+      "pauses": {
+        "3": 1.3
+      },
+      "ambience": "server_room",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Close-up of Lena's face lit from below by the cold blue glow of a terminal, lines of light reflected in her wide eyes, the dark server room behind her. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -430,16 +530,31 @@
         "flicker"
       ],
       "image_from": "s05",
-      "ambience": "server_room",
-      "sfx": [
+      "tension": 6,
+      "cues": [
         {
-          "tag": "heartbeat",
-          "at": 0.0,
-          "when": "start",
-          "volume_db": -12.0,
-          "priority": "normal"
+          "line": 1,
+          "at": "start",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "count_8",
+          "volume_db": -8.0,
+          "dur": 1.2
+        },
+        {
+          "line": 2,
+          "at": "start",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "count_7",
+          "volume_db": -8.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 1.0,
+      "pauses": {},
+      "ambience": "server_room",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. (reuses s05). shed: a small fire-scarred corrugated-metal equipment shed. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -463,6 +578,10 @@
         "dust"
       ],
       "image_from": null,
+      "tension": 4,
+      "cues": [],
+      "voice_speed": 0.94,
+      "pauses": {},
       "ambience": "server_room",
       "sfx": [
         {
@@ -496,6 +615,10 @@
         "dust"
       ],
       "image_from": null,
+      "tension": 4,
+      "cues": [],
+      "voice_speed": 0.95,
+      "pauses": {},
       "ambience": "room_tone",
       "sfx": [
         {
@@ -529,6 +652,20 @@
         "interference"
       ],
       "image_from": null,
+      "tension": 5,
+      "cues": [
+        {
+          "line": 1,
+          "at": "start",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "count_6",
+          "volume_db": -8.0,
+          "dur": 1.2
+        }
+      ],
+      "voice_speed": 1.0,
+      "pauses": {},
       "ambience": "suspense_drone",
       "sfx": [],
       "image": {
@@ -554,23 +691,22 @@
         "light_sweep"
       ],
       "image_from": null,
-      "ambience": "space_hum",
-      "sfx": [
+      "tension": 7,
+      "cues": [
         {
-          "tag": "riser",
-          "at": 0.0,
-          "when": "start",
-          "volume_db": -14.0,
-          "priority": "normal"
-        },
-        {
-          "tag": "digital_beep",
-          "at": 0.0,
-          "when": "end",
-          "volume_db": -10.0,
-          "priority": "normal"
+          "line": 1,
+          "at": "start",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "count_5",
+          "volume_db": -7.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 1.0,
+      "pauses": {},
+      "ambience": "space_hum",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. A large dark screen filling with a glowing holographic star map, thousands of points of light, and one small bright marker pulsing at the edge of a spiral galaxy, cold blue and gold light. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -594,16 +730,42 @@
         "fog"
       ],
       "image_from": null,
-      "ambience": "suspense_drone",
-      "sfx": [
+      "tension": 8,
+      "cues": [
         {
+          "line": 4,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "silence",
+          "tag": null,
+          "volume_db": 0.0,
+          "dur": 1.2
+        },
+        {
+          "line": 4,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "sfx",
           "tag": "impact",
-          "at": 0.0,
-          "when": "end",
-          "volume_db": -7.0,
-          "priority": "normal"
+          "volume_db": -6.0,
+          "dur": 1.2
+        },
+        {
+          "line": 4,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "sfx",
+          "tag": "sub_drop",
+          "volume_db": -9.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 1.0,
+      "pauses": {
+        "3": 1.2
+      },
+      "ambience": "suspense_drone",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. (reuses Part 1 s05). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -627,16 +789,31 @@
         "fog"
       ],
       "image_from": null,
-      "ambience": "suspense_drone",
-      "sfx": [
+      "tension": 4,
+      "cues": [
         {
-          "tag": "motor_groan",
-          "at": 0.0,
-          "when": "start",
+          "line": 1,
+          "at": "start",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "count_4",
+          "volume_db": -7.0,
+          "dur": 1.2
+        },
+        {
+          "line": 2,
+          "at": "start",
+          "offset": 0.0,
+          "kind": "sfx",
+          "tag": "rumble",
           "volume_db": -10.0,
-          "priority": "normal"
+          "dur": 1.2
         }
       ],
+      "voice_speed": 0.93,
+      "pauses": {},
+      "ambience": "suspense_drone",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. The giant radio telescope dish perfectly still at night, aimed at an unnaturally black empty patch in an otherwise star-filled sky, no wind, eerie calm, mist frozen at its base. dish: a large white radio telescope dish on a heavy steel mount, weathered, with one red warning light on its rim. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -660,6 +837,10 @@
         "light_sweep"
       ],
       "image_from": null,
+      "tension": 3,
+      "cues": [],
+      "voice_speed": 0.95,
+      "pauses": {},
       "ambience": "wind",
       "sfx": [],
       "image": {
@@ -685,16 +866,22 @@
         "fog"
       ],
       "image_from": null,
-      "ambience": "wind",
-      "sfx": [
+      "tension": 6,
+      "cues": [
         {
-          "tag": "interference",
-          "at": 0.0,
-          "when": "start",
-          "volume_db": -14.0,
-          "priority": "normal"
+          "line": 1,
+          "at": "start",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "count_3",
+          "volume_db": -7.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 1.03,
+      "pauses": {},
+      "ambience": "wind",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. A heavy old electrical junction cabinet at the foot of the giant dish, thick armoured cables running into the ground, frost on the metal, the dish towering above in the dark. dish: a large white radio telescope dish on a heavy steel mount, weathered, with one red warning light on its rim. Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -719,30 +906,40 @@
         "bokeh"
       ],
       "image_from": null,
-      "ambience": "wind",
-      "sfx": [
+      "tension": 9,
+      "cues": [
         {
+          "line": 1,
+          "at": "start",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "count_2",
+          "volume_db": -6.0,
+          "dur": 1.2
+        },
+        {
+          "line": 2,
+          "at": "start",
+          "offset": 0.0,
+          "kind": "sfx",
+          "tag": "heartbeat_fast",
+          "volume_db": -11.0,
+          "dur": 1.2
+        },
+        {
+          "line": 2,
+          "at": "start",
+          "offset": 0.2,
+          "kind": "sfx",
           "tag": "footsteps",
-          "at": 0.0,
-          "when": "start",
-          "volume_db": -10.0,
-          "priority": "normal"
-        },
-        {
-          "tag": "heartbeat",
-          "at": 0.0,
-          "when": "middle",
-          "volume_db": -10.0,
-          "priority": "normal"
-        },
-        {
-          "tag": "riser",
-          "at": 0.0,
-          "when": "end",
           "volume_db": -12.0,
-          "priority": "normal"
+          "dur": 1.2
         }
       ],
+      "voice_speed": 1.07,
+      "pauses": {},
+      "ambience": "wind",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Lena running hard across a dark frozen plateau toward the base of the giant dish, her long coat flying, behind her the observatory buildings with every floodlight turned toward her. dish: a large white radio telescope dish on a heavy steel mount, weathered, with one red warning light on its rim. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -766,16 +963,51 @@
         "flicker"
       ],
       "image_from": null,
-      "ambience": "wind",
-      "sfx": [
+      "tension": 10,
+      "cues": [
         {
-          "tag": "impact",
-          "at": 0.0,
-          "when": "end",
+          "line": 2,
+          "at": "end",
+          "offset": -0.2,
+          "kind": "sfx",
+          "tag": "breaker_clunk",
           "volume_db": -6.0,
-          "priority": "normal"
+          "dur": 1.2
+        },
+        {
+          "line": 2,
+          "at": "end",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "sparks",
+          "volume_db": -10.0,
+          "dur": 1.2
+        },
+        {
+          "line": 3,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "silence",
+          "tag": null,
+          "volume_db": 0.0,
+          "dur": 0.9
+        },
+        {
+          "line": 3,
+          "at": "start",
+          "offset": 0.0,
+          "kind": "sfx",
+          "tag": "power_down",
+          "volume_db": -8.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 1.02,
+      "pauses": {
+        "2": 0.9
+      },
+      "ambience": "wind",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Close-up of Lena's hands wrenching down a large breaker handle on the junction cabinet, a burst of bright sparks lighting her determined face. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -797,6 +1029,29 @@
       "pace": "slow",
       "overlays": [],
       "image_from": null,
+      "tension": 1,
+      "cues": [
+        {
+          "line": 1,
+          "at": "start",
+          "offset": -0.1,
+          "kind": "sfx",
+          "tag": "count_1",
+          "volume_db": -9.0,
+          "dur": 1.2
+        },
+        {
+          "line": 2,
+          "at": "end",
+          "offset": 7.0,
+          "kind": "silence",
+          "tag": null,
+          "volume_db": 0.0,
+          "dur": 7.0
+        }
+      ],
+      "voice_speed": 0.92,
+      "pauses": {},
       "ambience": "wind",
       "sfx": [],
       "image": {
@@ -822,16 +1077,24 @@
         "dust"
       ],
       "image_from": null,
-      "ambience": "suspense_drone",
-      "sfx": [
+      "tension": 5,
+      "cues": [
         {
-          "tag": "digital_beep",
-          "at": 0.0,
-          "when": "start",
+          "line": 1,
+          "at": "start",
+          "offset": 1.3,
+          "kind": "sfx",
+          "tag": "phone_buzz",
           "volume_db": -10.0,
-          "priority": "normal"
+          "dur": 1.2
         }
       ],
+      "voice_speed": 0.94,
+      "pauses": {
+        "4": 0.6
+      },
+      "ambience": "suspense_drone",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Close-up of a phone glowing in Lena's cold hand in total darkness, the light catching her breath in the air, the screen showing a single new notification. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -855,23 +1118,51 @@
         "interference"
       ],
       "image_from": "s19",
-      "ambience": "suspense_drone",
-      "sfx": [
+      "tension": 7,
+      "cues": [
         {
-          "tag": "glitch",
-          "at": 0.0,
-          "when": "start",
-          "volume_db": -10.0,
-          "priority": "normal"
+          "line": 1,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "silence",
+          "tag": null,
+          "volume_db": 0.0,
+          "dur": 1.6
         },
         {
+          "line": 1,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "sfx",
+          "tag": "thump",
+          "volume_db": -10.0,
+          "dur": 1.2
+        },
+        {
+          "line": 2,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "sfx",
           "tag": "impact",
-          "at": 0.0,
-          "when": "end",
-          "volume_db": -6.0,
-          "priority": "normal"
+          "volume_db": -5.0,
+          "dur": 1.2
+        },
+        {
+          "line": 2,
+          "at": "start",
+          "offset": -0.05,
+          "kind": "sfx",
+          "tag": "sub_drop",
+          "volume_db": -8.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 0.92,
+      "pauses": {
+        "1": 1.0
+      },
+      "ambience": "suspense_drone",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. (reuses s19). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -895,23 +1186,24 @@
         "fog"
       ],
       "image_from": null,
-      "ambience": "space_hum",
-      "sfx": [
+      "tension": 8,
+      "cues": [
         {
+          "line": 6,
+          "at": "end",
+          "offset": 0.4,
+          "kind": "sfx",
           "tag": "riser",
-          "at": 0.0,
-          "when": "middle",
-          "volume_db": -12.0,
-          "priority": "normal"
-        },
-        {
-          "tag": "signal_pulses",
-          "at": 0.0,
-          "when": "end",
-          "volume_db": -10.0,
-          "priority": "normal"
+          "volume_db": -11.0,
+          "dur": 1.2
         }
       ],
+      "voice_speed": 0.93,
+      "pauses": {
+        "5": 0.7
+      },
+      "ambience": "space_hum",
+      "sfx": [],
       "image": {
         "prompt": "Cinematic film still from a high-budget feature film, a sci-fi mystery thriller, realistic and quiet, shot at night. Lena seen from behind, small at the base of the dark dish, looking up at a night sky where, inside a strangely empty black patch, one single new star shines unusually bright, with a faint glow around it. dish: a large white radio telescope dish on a heavy steel mount, weathered, with one red warning light on its rim. Lena: a woman in her thirties with short dark hair and a long charcoal-grey wool coat, seen from behind, in silhouette, or only partly (hands, eyes). Lighting: low-key night lighting from practical sources (screens, torches, a warning light), soft volumetric haze, starlight. Color palette: deep navy and cold teal, with small accents of amber, green screen-glow and a single warning red. Shot on an ARRI Alexa with 35mm anamorphic lenses, shallow depth of field, subtle film grain. Photorealistic, rich fine detail, atmospheric depth, deep shadows, dramatic composition with a clear focal point. Widescreen 16:9 aspect ratio. No text, no letters, no captions, no watermark, no logo.",
         "negative": "text, watermark, logo, signature, cartoon, deformed hands, extra fingers, blurry",
@@ -938,6 +1230,12 @@
     "title_seconds": 4.5,
     "brand_mark": true,
     "fade_in": 1.0,
+    "cold_open_voice": "Last time, a voice that sounded like her own saved her life. Tonight, she finds out who it really was.",
+    "cold_open_image": "s03",
+    "cold_seconds": 0.0,
+    "score": "adaptive",
+    "voice_fx": true,
+    "transition_sfx": true,
     "intro_voice": "Welcome to CS Vault, where mysteries unfold, secrets emerge, and stories take you beyond the imaginable. If you enjoy suspense, sci-fi, and mysterious stories, make sure to like, share, and subscribe to CS Vault for more stories like this.",
     "outro_voice": "The signal has been answered. But who is listening? The Quiet Frequency continues in Part 3, only on CS Vault. Subscribe so you don't miss what comes next.",
     "logo_image": "assets/branding/cs_vault_logo.webp",

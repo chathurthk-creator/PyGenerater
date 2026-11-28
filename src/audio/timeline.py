@@ -59,6 +59,7 @@ class Line(BaseModel):
     emotion: Emotion = Emotion.neutral
     start: Optional[float] = Field(default=None, ge=0)
     gap_after: float = Field(default=0.35, ge=0)    # pause before the next auto-placed line
+    speed: float = Field(default=1.0, gt=0.3, lt=2.5)   # pacing multiplier on top of profile + emotion
     volume_db: float = 0.0
 
     @field_validator("text")

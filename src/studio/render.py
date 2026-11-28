@@ -242,12 +242,16 @@ def _plan(p: Project) -> list[dict]:
         nxt = segs[k + 1] if k + 1 < len(segs) else None
         if nxt is None:
             trans, d_out = None, 0.0
-        elif seg.kind == "intro" or nxt.kind == "outro":
+        elif seg.kind in ("intro", "cold") or nxt.kind in ("intro", "outro"):
             trans, d_out = "fade_black", p.render.transition
         else:
             trans = scenes[nxt.id].transition
             d_out = 2 / fps if trans == "cut" else p.render.transition
         sc = scenes.get(seg.id)
+        if seg.kind == "cold":                  # cold open: the chosen scene's image, a slow reveal
+            sc = scenes.get(p.render.cold_open_image) or (p.scenes[0] if p.scenes else None)
+            sc = sc.model_copy(update={"motion": "zoom_in", "motion_strength": 0.14, "pace": "slow",
+                                       "overlays": ["interference", "flicker"]}) if sc else None
         item = {"seg": seg, "trans": trans, "d_out": d_out, "dur": seg.length + d_out}
         if sc:
             item.update(image=p.dir / sc.image.path, motion=sc.motion, z=sc.motion_strength,
@@ -296,7 +300,7 @@ def render_video(p: Project, log=print, workers: int | None = None) -> dict:
 
     def work(it):
         tmp = it["clip"].with_suffix(".part.mp4")
-        if it["seg"].kind == "scene":
+        if "image" in it:
             _motion_clip(it["image"], tmp, it["dur"], it["motion"], it["z"], p, look,
                          it.get("pace", "normal"), it.get("layers"), it.get("seed", 0))
         else:

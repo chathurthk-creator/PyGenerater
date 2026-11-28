@@ -23,7 +23,8 @@ TAIL = 0.7
 
 def _audio_scene(p: Project, s, first: bool) -> AScene:
     lead = 0.6 if first else p.render.transition + 0.15
-    lines = [Line(id=f"{s.id}.L{i}", kind="narration", speaker=p.narrator_voice, text=t, gap_after=0.32)
+    lines = [Line(id=f"{s.id}.L{i}", kind="narration", speaker=p.narrator_voice, text=t,
+                  gap_after=0.32 + float(s.pauses.get(str(i), 0.0)), speed=s.voice_speed)
              for i, t in enumerate(split_sentences(s.narration), 1)]
     return AScene(id=s.id, lead_in=lead, tail=TAIL, lines=lines)
 
@@ -43,7 +44,8 @@ def narrate(p: Project, log=print, only_scenes=None) -> dict:
         log(f"  {s.id}  {m['length']:5.1f}s  ({m['stats']['rendered']} new, {m['stats']['cached']} cached)")
     # voiced channel intro / ending message: their length comes from the voice
     extra = {}
-    for kind, text, lead, tail in (("intro", p.render.intro_voice, 1.9, 1.4), ("outro", p.render.outro_voice, 2.6, 2.4)):
+    for kind, text, lead, tail in (("cold", p.render.cold_open_voice, 1.8, 1.6),
+                                   ("intro", p.render.intro_voice, 1.9, 1.4), ("outro", p.render.outro_voice, 2.6, 2.4)):
         if not text:
             continue
         lines = [Line(id=f"{kind}.L{i}", kind="narration", speaker=p.narrator_voice, text=t, gap_after=0.32)

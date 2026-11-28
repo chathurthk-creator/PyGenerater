@@ -36,6 +36,7 @@ class Mix:
     length: float
     buses: dict[str, list[Clip]] = field(default_factory=lambda: {b: [] for b in BUSES})
     duck_db: float = -10.0       # how far music/ambience drop under voice
+    mutes: list = field(default_factory=list)   # [(start, end)] music + ambience drop to silence
     attack: float = 0.12
     release: float = 0.7
 
@@ -87,6 +88,18 @@ class Mix:
         duck = 1 - (1 - 10 ** (self.duck_db / 20)) * act
         stems["music"] *= duck[:, None]
         stems["ambience"] *= (1 - (1 - 10 ** ((self.duck_db * 0.5) / 20)) * act)[:, None]
+        if self.mutes:                           # strategic silence before reveals
+            env = np.ones(len(act), np.float32)
+            for a, b in self.mutes:
+                i0, i1 = int(a * SR), int(b * SR)
+                r0, r1 = int(0.18 * SR), int(0.06 * SR)
+                env[max(0, i0):max(0, i1)] = 0.0
+                if i0 - r0 > 0:
+                    env[i0 - r0:i0] = np.minimum(env[i0 - r0:i0], np.linspace(1, 0, r0))
+                if i1 + r1 < len(env):
+                    env[i1:i1 + r1] = np.minimum(env[i1:i1 + r1], np.linspace(0, 1, r1))
+            stems["music"] *= env[:, None]
+            stems["ambience"] *= env[:, None]
         master = sum(stems.values())
         peak = float(np.max(np.abs(master))) if master.size else 0
         if peak > 0.95:

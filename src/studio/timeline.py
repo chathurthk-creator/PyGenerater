@@ -28,9 +28,12 @@ class Segment:
 
 def segments(p: Project) -> list[Segment]:
     out, t = [], 0.0
+    if p.render.cold_open_voice and p.render.cold_seconds > 0:
+        out.append(Segment("cold", "cold", 0.0, p.render.cold_seconds))
+        t = p.render.cold_seconds
     if p.render.intro_seconds > 0:
-        out.append(Segment("intro", "intro", 0.0, p.render.intro_seconds))
-        t = p.render.intro_seconds
+        out.append(Segment("intro", "intro", round(t, 3), p.render.intro_seconds))
+        t += p.render.intro_seconds
     for s in p.scenes:
         if not s.duration:
             raise ValueError(f"{s.id} has no duration yet — run the narration stage")

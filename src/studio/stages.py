@@ -103,8 +103,9 @@ def _narration_inputs(p: Project):
         prof_d = (prof.engine, prof.voice, prof.speed, prof.volume_db)
     except KeyError:
         prof_d = None
-    return [p.narrator_voice, prof_d, p.render.transition, [(s.id, s.narration) for s in p.scenes],
-            p.render.intro_voice, p.render.outro_voice]
+    return [p.narrator_voice, prof_d, p.render.transition,
+            [(s.id, s.narration, s.voice_speed, s.pauses) for s in p.scenes],
+            p.render.intro_voice, p.render.outro_voice, p.render.cold_open_voice]
 
 
 @stage("narration", description="narrate every scene (one line per sentence, cached)", inputs=_narration_inputs)
@@ -118,7 +119,9 @@ def _sound_inputs(p: Project):
     from src.audio.library import LIB_DIR
     lj = LIB_DIR / "library.json"
     lib = lj.stat().st_mtime if lj.exists() else None       # library edits re-run the mix
-    return [lib, p.render.intro_seconds, p.render.outro_seconds, p.render.transition,
+    return [lib, p.render.intro_seconds, p.render.outro_seconds, p.render.transition, p.render.cold_seconds,
+            p.render.score, p.render.voice_fx, p.render.transition_sfx,
+            [(s.id, s.tension, [c.model_dump() for c in s.cues]) for s in p.scenes],
             [(s.id, s.duration, s.mood, s.ambience, s.transition, [(f.tag, f.when, f.volume_db) for f in s.sfx])
              for s in p.scenes], p.stages.get("narration").fingerprint if p.stages.get("narration") else None]
 
@@ -131,7 +134,7 @@ def _sound(p: Project, ctx):
 
 # ── 8. subtitles ─────────────────────────────────────────────────────────────
 @stage("subtitles", description="SRT + styled ASS from exact sentence timings",
-       inputs=lambda p: [p.render.intro_seconds, p.render.width,
+       inputs=lambda p: [p.render.intro_seconds, p.render.cold_seconds, p.render.width,
                          p.stages.get("narration").fingerprint if p.stages.get("narration") else None])
 def _subtitles(p: Project, ctx):
     from src.studio.subtitles import write

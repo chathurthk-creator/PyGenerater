@@ -45,6 +45,8 @@ def cues(p: Project) -> list[tuple[float, float, str]]:
     voiced = [(sc.id, sc.narration) for sc in p.scenes]
     if p.render.intro_voice and "intro" in segs:
         voiced.insert(0, ("intro", p.render.intro_voice))
+    if p.render.cold_open_voice and "cold" in segs:
+        voiced.insert(0, ("cold", p.render.cold_open_voice))
     if p.render.outro_voice and "outro" in segs:
         voiced.append(("outro", p.render.outro_voice))
     for sid, narration in voiced:
