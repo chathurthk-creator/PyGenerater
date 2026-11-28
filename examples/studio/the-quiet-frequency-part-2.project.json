@@ -1,7 +1,7 @@
 {
   "slug": "the-quiet-frequency-part-2",
   "created": "2026-11-28T04:50:01+00:00",
-  "updated": "2026-11-28T06:29:08+00:00",
+  "updated": "2026-11-28T06:57:07+00:00",
   "language": "en",
   "genre": "sci_fi",
   "target_minutes": 5.0,
@@ -1233,7 +1233,7 @@
     "cold_open_voice": "Last time, a voice that sounded like her own saved her life. Tonight, she finds out who it really was.",
     "cold_open_image": "s03",
     "cold_seconds": 0.0,
-    "score": "adaptive",
+    "score": "horror",
     "voice_fx": true,
     "transition_sfx": true,
     "intro_voice": "Welcome to CS Vault, where mysteries unfold, secrets emerge, and stories take you beyond the imaginable. If you enjoy suspense, sci-fi, and mysterious stories, make sure to like, share, and subscribe to CS Vault for more stories like this.",
