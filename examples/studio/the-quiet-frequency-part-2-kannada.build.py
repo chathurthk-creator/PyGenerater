@@ -459,9 +459,11 @@ def build_sample(full: Project) -> Project:
     # Kannada runs ~40 % longer than English: keep the sample near 90 s by replacing the 27 s voiced channel
     # intro with the title overlay (the intro voice and the Kannada title card are reviewed separately).
     q.render.intro_voice, q.render.intro_seconds = None, 0.0
-    v2 = Project.load(f"{EN}-audio-sample-v2")              # the images the approved v2 sample used
-    for f in (v2.dir / "images").glob("s*.*"):
-        shutil.copyfile(f, q.dir / "images" / f.name)
+    v2 = Project.load(f"{EN}-audio-sample-v2")              # real Part 2 images first, else the v2 sample's
+    for sc in q.scenes:
+        real = sorted(full.dir.glob(f"images/{sc.id}.*")) or sorted(v2.dir.glob(f"images/{sc.id}.*"))
+        if real:
+            shutil.copyfile(real[0], q.dir / "images" / real[0].name)
     q.script.approved = True                                 # preview only; the full Kannada script stays unapproved
     q.script.approved_at = now_iso()
     q.save()
