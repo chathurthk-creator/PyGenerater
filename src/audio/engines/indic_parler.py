@@ -52,7 +52,9 @@ VOICES = ["Suresh", "Anu", "Chetan", "Vidya"]
 # Measured reference for each narrator (median pitch Hz, median spectral centroid Hz) with the STYLE
 # description. Each take is compared with it so the voice stays the same from sentence to sentence.
 VOICE_REF = {"Suresh": (138.0, 1430.0)}
-TARGET_DB = -24.0             # every sentence is levelled to the same speech loudness (dBFS RMS)
+TARGET_DB = -24.0
+TIMBRE_DIR = settings.BASE_DIR / "assets" / "voices"     # indic_parler_<Voice>.json: the narrator's spectral fingerprint
+MEL_N, MEL_LO, MEL_HI = 40, 80.0, 7600.0             # every sentence is levelled to the same speech loudness (dBFS RMS)
 SR_MODEL, SR_OUT = 44100, 24000
 FRAME_RATE = 86.13            # DAC 44.1 kHz: 512 samples per codec frame
 BOS, EOS = 1025, 1024
@@ -117,7 +119,60 @@ def voice_stats(a: np.ndarray, sr: int) -> dict:
             "lvl": float(20 * np.log10(np.sqrt(np.mean(v ** 2)) + 1e-9)), "voiced": len(f0s)}
 
 
-def voice_distance(st: dict, ref: tuple[float, float] | None) -> tuple[float, list[str]]:
+def _mel_edges(sr: int) -> np.ndarray:
+    mel = lambda x: 2595 * np.log10(1 + x / 700)
+    return 700 * (10 ** (np.linspace(mel(MEL_LO), mel(MEL_HI), MEL_N + 2) / 2595) - 1)
+
+
+def mel_profile(a: np.ndarray, sr: int) -> np.ndarray | None:
+    """Level-independent spectral fingerprint of the voice (dB per mel band, mean removed)."""
+    a = a.astype(np.float64)
+    win, hop = 1024, 256
+    if len(a) < win * 4:
+        return None
+    frames = np.lib.stride_tricks.sliding_window_view(a, win)[::hop]
+    rms = np.sqrt((frames ** 2).mean(1))
+    keep = rms > np.percentile(rms, 90) * 0.3
+    if keep.sum() < 5:
+        return None
+    P = (np.abs(np.fft.rfft(frames[keep] * np.hanning(win), axis=1)) ** 2).mean(0)
+    f = np.fft.rfftfreq(win, 1 / sr)
+    e = _mel_edges(sr)
+    bands = np.array([P[(f >= e[i]) & (f < e[i + 2])].mean() for i in range(MEL_N)])
+    db = 10 * np.log10(bands + 1e-12)
+    return db - db.mean()
+
+
+def load_timbre(voice: str) -> np.ndarray | None:
+    import json
+    f = TIMBRE_DIR / f"indic_parler_{voice}.json"
+    return np.array(json.loads(f.read_text())["mel_db"]) if f.exists() else None
+
+
+def match_texture(a: np.ndarray, sr: int, ref: np.ndarray, max_db: float = 4.0, amount: float = 0.7) -> np.ndarray:
+    """Gentle zero-phase EQ that pulls a take's spectral shape toward the narrator's fingerprint
+    (same 'microphone and room' on every sentence). Capped at ±max_db."""
+    prof = mel_profile(a, sr)
+    if prof is None:
+        return a
+    corr = np.clip(ref - prof, -max_db, max_db) * amount
+    corr = np.convolve(np.pad(corr, 1, mode="edge"), np.ones(3) / 3, "valid")     # smooth across bands
+    e = _mel_edges(sr)
+    centers = e[1:-1]
+    spec = np.fft.rfft(a.astype(np.float64))
+    f = np.fft.rfftfreq(len(a), 1 / sr)
+    gain_db = np.interp(f, centers, corr, left=corr[0], right=corr[-1])
+    return np.fft.irfft(spec * 10 ** (gain_db / 20), len(a)).astype(np.float32)
+
+
+def timbre_distance(a: np.ndarray, sr: int, ref: np.ndarray | None) -> float:
+    if ref is None:
+        return 0.0
+    prof = mel_profile(a, sr)
+    return 0.0 if prof is None else float(np.sqrt(np.mean((prof - ref) ** 2)))
+
+
+def voice_distance(st: dict, ref: tuple[float, float] | None, timbre_db: float = 0.0) -> tuple[float, list[str]]:
     """0 = sounds like the reference narrator; ≥ 1 = drifted (pitch or tone)."""
     if not ref or not st["f0"] or not st["cent"]:
         return 0.0, []
@@ -125,8 +180,11 @@ def voice_distance(st: dict, ref: tuple[float, float] | None) -> tuple[float, li
     bright = st["cent"] / ref[1] - 1
     short = st["voiced"] < 40                     # one or two words: pitch is less reliable
     tol_st, tol_b = (3.0, 0.30) if short else (1.6, 0.20)
-    d = max(abs(semis) / tol_st, abs(bright) / tol_b)
+    tol_t = 5.0 if short else 3.8                  # dB RMS across bands (median take ≈ 3.6 before matching)
+    d = max(abs(semis) / tol_st, abs(bright) / tol_b, timbre_db / tol_t)
     notes = []
+    if timbre_db > tol_t:
+        notes.append(f"voice texture {timbre_db:.1f} dB off the narrator")
     if abs(semis) > tol_st:
         notes.append(f"pitch {semis:+.1f} st off the narrator")
     if abs(bright) > tol_b:
@@ -146,7 +204,7 @@ class IndicParlerEngine:
     local = True
     license = "Apache-2.0"
     description = "AI4Bharat Indic Parler-TTS (ONNX): natural Kannada and 20 other Indian languages, CPU."
-    version = "indic-parler-onnx-fp32-v2-consistent"
+    version = "indic-parler-onnx-fp32-v3-consistent"
 
     def __init__(self, models_dir: Path | None = None):
         self.dir = (models_dir or settings.MODELS_DIR) / "indic-parler"
@@ -312,28 +370,35 @@ class IndicParlerEngine:
         max_frames = int(FRAME_RATE * (2.5 + n * 0.2)) + 40
         base = int(hashlib.sha256(f"{clean}|{desc}".encode()).hexdigest()[:8], 16)
         ref = None if "|" in voice else VOICE_REF.get(voice)
+        timbre = None if "|" in voice else load_timbre(voice)
         best, best_score = None, None
         t0 = time.time()
-        for attempt in range(int(os.getenv("CSV_TTS_TRIES", "5"))):
+        for attempt in range(int(os.getenv("CSV_TTS_TRIES", "6"))):
             codes = self._generate_codes(clean, desc, base + attempt * 7919, max_frames)
             a = self._decode(codes)
             issues = self.check(a, SR_MODEL, clean)
             if not self.last_info.get("finished"):
                 issues.append("did not finish")
-            st = voice_stats(_resample(a, SR_MODEL, SR_OUT), SR_OUT)   # same rate the reference was measured at
-            dist, notes = voice_distance(st, ref)
+            a24 = _resample(a, SR_MODEL, SR_OUT)                       # same rate the references were measured at
+            st = voice_stats(a24, SR_OUT)
+            dist, notes = voice_distance(st, ref, timbre_distance(a24, SR_OUT, timbre))
             score = len(issues) * 10 + dist          # broken takes lose first, then the furthest from the narrator
             if best is None or score < best_score:
                 best, best_score = (a, issues + notes, attempt, st, dist), score
             if not issues and dist <= 1.0:
                 break
         a, issues, attempt, st, dist = best
+        a = _resample(a, SR_MODEL, SR_OUT)
+        if timbre is not None:                       # same voice texture on every sentence
+            a = match_texture(a, SR_OUT, timbre)
+            st = voice_stats(a, SR_OUT)
         if st["lvl"] > -90:                         # same speech loudness for every sentence
             a = a * (10 ** ((TARGET_DB - st["lvl"]) / 20))
         peak = float(np.max(np.abs(a))) if a.size else 0.0
         if peak > 0.98:
             a = a * (0.98 / peak)
         self.last_info = {"attempts": attempt + 1, "issues": issues, "seconds": round(time.time() - t0, 1),
-                          "audio_seconds": round(len(a) / SR_MODEL, 2), "voice_distance": round(dist, 2),
-                          "f0": round(st["f0"], 1), "brightness": round(st["cent"])}
-        return Synth(audio=_resample(a, SR_MODEL, SR_OUT), sample_rate=SR_OUT)
+                          "audio_seconds": round(len(a) / SR_OUT, 2), "voice_distance": round(dist, 2),
+                          "f0": round(st["f0"], 1), "brightness": round(st["cent"]),
+                          "timbre_db_after_match": round(timbre_distance(a, SR_OUT, timbre), 2)}
+        return Synth(audio=a.astype(np.float32), sample_rate=SR_OUT)

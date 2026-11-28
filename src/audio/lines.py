@@ -100,6 +100,12 @@ def render_scene_voice(episode: Episode, scene: Scene, *, book: VoiceBook | None
         prof = book.get(ln.speaker)
         gain = db_to_gain(ln.volume_db + prof.volume_db + EMOTIONS[ln.emotion].volume_db)
         i0 = int(span["start"] * sr)
+        a = a.astype(np.float32).copy()
+        fi, fo = min(len(a) // 4, int(0.012 * sr)), min(len(a) // 4, int(0.045 * sr))
+        if fi:
+            a[:fi] *= np.linspace(0, 1, fi)              # no clicks or hard starts between sentences
+        if fo:
+            a[-fo:] *= np.linspace(1, 0, fo) ** 2
         seg = a[: max(0, len(stem) - i0)] * gain
         stem[i0: i0 + len(seg)] += seg
     peak = float(np.max(np.abs(stem))) if stem.size else 0.0
