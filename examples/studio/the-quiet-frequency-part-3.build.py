@@ -232,6 +232,10 @@ if __name__ == "__main__":
             for old in (p.dir / "render").glob("*Part3*.mp4"):
                 old.unlink()
             shutil.copyfile(p.dir / "render" / "final.mp4", p.dir / "render" / name)
+            review = p.dir / "render" / name.replace(".mp4", "_review_copy.mp4")      # < 500 MB, for sending/review
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(p.dir / "render" / name), "-c:v", "libx264",
+                            "-preset", "faster", "-crf", "24", "-maxrate", "4M", "-bufsize", "8M", "-pix_fmt", "yuv420p",
+                            "-c:a", "copy", "-movflags", "+faststart", str(review)], check=True)
             print(f"video: projects/{SLUG}/render/{name}" + (f"  (placeholders: {', '.join(ph)})" if ph else ""))
             subprocess.run([sys.executable, str(Path(__file__).with_name("the-quiet-frequency-part-3.thumbnails.py"))])
             subprocess.run([sys.executable, str(Path(__file__).with_name("the-quiet-frequency-part-3.qc.py"))])
