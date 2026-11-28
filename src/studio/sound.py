@@ -94,6 +94,12 @@ def build_soundtrack(p: Project, log=print) -> dict:
         from src.audio.intro_score import cinematic_intro
         I, I0 = segs["intro"].length, segs["intro"].start
         score, _ = cinematic_intro(dur=I)
+        if p.render.intro_voice:     # the hit lands in full, then its tail settles under the channel line
+            env = np.ones(len(score), np.float32)
+            a0, a1 = int(13.2 * SR), int(13.75 * SR)
+            env[a0:a1] = np.linspace(1, 10 ** (-10 / 20), max(1, a1 - a0))
+            env[a1:] = 10 ** (-10 / 20)
+            score = score * env[:, None]
         hop = int(0.05 * SR)
         m = score.mean(1)[: len(score) // hop * hop].reshape(-1, hop)
         loud = np.sqrt((m ** 2).mean(1))

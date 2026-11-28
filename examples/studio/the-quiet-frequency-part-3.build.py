@@ -26,6 +26,7 @@ from src.studio.project import (AudioCue, Concept, Project, RenderSettings, Scen
 from src.studio.story import voice_chunks  # noqa: E402
 
 SLUG = "the-quiet-frequency-part-3"
+INTRO_LINE = "This is CS Vault. If you enjoy stories like this, please like, share, and subscribe."
 _spec = importlib.util.spec_from_file_location("plan", Path(__file__).with_name("the-quiet-frequency-part-3.plan.py"))
 plan = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(plan)
@@ -198,7 +199,8 @@ def build() -> Project:
     r = p.render = RenderSettings(**{**p2.render.model_dump(), "cold_seconds": 0.0, "outro_seconds": 4.0})
     r.score, r.voice_fx, r.transition_sfx = "horror", True, True
     r.cold_open_voice, r.cold_open_image = curly(plan.COLD), "s02"
-    r.intro_style, r.intro_voice, r.intro_seconds = "cinematic", None, 18.0       # music-only CS Vault intro
+    r.intro_style, r.intro_seconds = "cinematic", 18.0      # CS Vault cinematic intro (+ the channel line after the hit)
+    r.intro_voice = INTRO_LINE
     r.outro_voice = plan.OUTRO
     r.outro_kicker, r.outro_line = "TO BE CONTINUED", "PART 4 · THE OTHER LISTENER"
     r.subscribe_line = "LIKE · SHARE · SUBSCRIBE TO CS VAULT"

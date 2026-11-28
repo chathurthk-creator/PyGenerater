@@ -190,7 +190,13 @@ def write(p: Project) -> dict:
         f"0,0,0,0,100,100,8,0,1,0,0,9,0,{round(W * 0.03)},{round(H * 0.045)},1\n\n"
         "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     ev = _title_events(p, cs)
+    burn = cs
+    if p.render.intro_style == "cinematic":       # the intro's tagline sits where subtitles go: keep the line in
+        segs = {s.id: s for s in segments(p)}     # the SRT (YouTube captions) but don't burn it over the logo
+        if "intro" in segs:
+            i0, i1 = segs["intro"].start, segs["intro"].end
+            burn = [c for c in cs if not (i0 <= c[0] < i1)]
     ev += [f"Dialogue: 0,{_ts_ass(a)},{_ts_ass(b)},Default,,0,0,0,,{{\\fad(120,120)}}" +
-          "\\N".join(x.replace("{", "(").replace("}", ")") for x in _wrap(t)) for a, b, t in cs]
+          "\\N".join(x.replace("{", "(").replace("}", ")") for x in _wrap(t)) for a, b, t in burn]
     p.path("render", "subtitles.ass").write_text(header + "\n".join(ev) + "\n", encoding="utf-8")
     return {"cues": len(cs), "srt": f"projects/{p.slug}/render/subtitles.srt"}

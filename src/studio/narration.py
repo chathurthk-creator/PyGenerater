@@ -19,6 +19,8 @@ from src.studio.project import Project
 from src.studio.story import split_sentences, voice_chunks
 
 TAIL = 0.7
+INTRO_VOICE_AT = 13.8     # cinematic intro: the channel line starts ~1.2 s after the logo hit (12.6 s)
+INTRO_MIN = 18.0
 
 
 def _audio_scene(p: Project, s, first: bool) -> AScene:
@@ -51,13 +53,17 @@ def narrate(p: Project, log=print, only_scenes=None) -> dict:
                                    ("intro", p.render.intro_voice, 1.9, 1.4), ("outro", p.render.outro_voice, 2.6, 2.4)):
         if not text:
             continue
+        cinematic = kind == "intro" and p.render.intro_style == "cinematic"
+        if cinematic:      # the line follows the logo hit (12.6 s) after a beat; the intro grows only if it must
+            lead, tail = INTRO_VOICE_AT, 1.3
         lines = [Line(id=f"{kind}.L{i}", kind="narration", speaker=p.narrator_voice, text=t, gap_after=0.32)
                  for i, t in enumerate(split_sentences(text), 1)]
         asc = AScene(id=kind, lead_in=lead, tail=tail, lines=lines)
         m = render_scene_voice(Episode(id="voice", scenes=[asc]), asc, out_root=p.dir / "audio",
                                progress=lambda *_: None)
-        setattr(p.render, f"{kind}_seconds", m["length"])
-        extra[f"{kind}_seconds"] = m["length"]
+        length = max(INTRO_MIN, m["length"]) if cinematic else m["length"]
+        setattr(p.render, f"{kind}_seconds", length)
+        extra[f"{kind}_seconds"] = length
         rendered += m["stats"]["rendered"]
         log(f"  {kind:<4} {m['length']:5.1f}s")
     return {**extra, "scenes": len(p.scenes), "narration_seconds": round(total, 1), "lines_rendered": rendered,
