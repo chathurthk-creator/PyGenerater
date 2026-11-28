@@ -96,7 +96,7 @@ def _title_events(p: Project, cs) -> list[str]:
         return []
     segs = segments(p)
     if r.intro_seconds > 0:              # the intro card shows the title; just add the corner mark
-        if not r.brand_mark:
+        if not r.brand_mark or r.emblem_image:      # the emblem image replaces the text mark
             return []
         first = next(s for s in segs if s.kind == "scene")
         last = segs[-1].start if segs[-1].kind == "outro" else segs[-1].end

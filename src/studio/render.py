@@ -146,7 +146,22 @@ def _title_clip(out: Path, dur: float, p: Project, look: _Look, kind: str) -> No
         return lay
 
     D = dur
-    if kind == "intro":
+    from src.audio.settings import BASE_DIR
+    logo_path = BASE_DIR / p.render.logo_image if p.render.logo_image else None
+    logo = logo_blur = None
+    if logo_path and logo_path.exists():
+        z = 1.08
+        logo = _cover(Image.open(logo_path).convert("RGB"), round(W * z), round(H * z))
+        logo_blur = logo.filter(ImageFilter.GaussianBlur(28 * W / 1920))
+    if kind == "intro" and logo is not None:
+        layers = [
+            (text_layer("AN ORIGINAL FICTIONAL STORY", round(H * 0.022), round(H * 0.43),
+                        (170, 188, 206, 255), 0, "medium"), D - 5.0, D - 4.2, D + 1, D + 2),
+            (text_layer(title, round(H * 0.07), round(H * 0.52), (240, 236, 228, 255), 0, "light"),
+             D - 4.6, D - 3.4, D + 1, D + 2),
+        ]
+        fx = ["bokeh"]
+    elif kind == "intro":
         logo = text_layer("CS VAULT", round(H * 0.12), round(H * 0.46), (238, 232, 222, 255), 1)
         layers = [  # (layer, fade-in start, fade-in end, fade-out start, fade-out end)
             (logo.filter(ImageFilter.GaussianBlur(18)), 1.2, 1.6, 1.7, 3.2),          # bloom flash
@@ -179,6 +194,26 @@ def _title_clip(out: Path, dur: float, p: Project, look: _Look, kind: str) -> No
     for i in range(n):
         ts = i / fps
         frame = base.copy()
+        if logo is not None:
+            if kind == "intro":
+                # logo rises out of black, blooms on the impact (1.6 s), slowly pushes in, then gives way to the title
+                rise = _ease(min(1.0, max(0.0, (ts - 0.5) / 1.2)))
+                out_k = 1.0 - min(1.0, max(0.0, (ts - (D - 6.2)) / 1.0))
+                k = rise * out_k
+                if k > 0.003:
+                    s = 1.08 - 0.06 * min(1.0, ts / max(1.0, D - 5.2))
+                    BW, BH = logo.size
+                    ox, oy = (BW - W * s) / 2, (BH - H * s) / 2
+                    lf = np.asarray(logo.transform((W, H), Image.AFFINE, (s, 0, ox, 0, s, oy), resample=Image.BILINEAR),
+                                    np.float32)
+                    flash = math.exp(-((ts - 1.65) / 0.3) ** 2)
+                    if flash > 0.02:
+                        bf = np.asarray(logo_blur.transform((W, H), Image.AFFINE, (s, 0, ox, 0, s, oy),
+                                                            resample=Image.BILINEAR), np.float32)
+                        lf = lf + bf * 0.9 * flash
+                    frame = frame * (1 - k) + lf * k
+            else:
+                frame = frame * 0.55 + np.asarray(logo_blur.resize((W, H)), np.float32) * 0.28
         # a soft light that sweeps in toward the logo, then drifts
         cx = W * (0.5 + 0.9 * (1 - min(1.0, ts / 1.6)) ** 2) if kind == "intro" else W * (0.2 + 0.6 * ts / D)
         frame += np.exp(-((xs - cx) / (W * 0.22)) ** 2)[None, :, None] * np.array([16, 22, 34])
@@ -220,7 +255,7 @@ def _plan(p: Project) -> list[dict]:
                         key=[sc.image.sha, sc.motion, sc.motion_strength, sc.pace, sc.overlays])
         else:
             item.update(key=[p.script.title if p.script else "", seg.kind, p.render.outro_kicker,
-                             p.render.outro_line, "cards-v3"])
+                             p.render.outro_line, "cards-v4", p.render.logo_image])
         r = p.render
         item["fp"] = fingerprint([item["key"], round(item["dur"], 3), r.width, r.height, r.fps,
                                   r.vignette, r.letterbox, seg.kind])
@@ -302,9 +337,24 @@ def render_video(p: Project, log=print, workers: int | None = None) -> dict:
             except ValueError:            # different drive on Windows
                 fd = ""
         tail = f"ass=subtitles.ass{fd}," + tail
+    emblem_in = []
+    from src.audio.settings import BASE_DIR
+    em = BASE_DIR / r.emblem_image if r.emblem_image else None
+    segs_all = segments(p)
+    scene_segs = [s for s in segs_all if s.kind == "scene"]
+    if em and em.exists() and scene_segs:
+        a = scene_segs[0].start + 2.0
+        b = scene_segs[-1].end
+        eh = round(r.height * 0.075)
+        emblem_in = ["-loop", "1", "-framerate", str(r.fps), "-t", f"{total:.3f}", "-i", str(em.resolve())]
+        k = len(plan) + 1                       # after the clips and the audio input
+        fc.append(f"[{k}:v]scale=-1:{eh},format=rgba,colorchannelmixer=aa=0.62,"
+                  f"fade=t=in:st={a:.2f}:d=1.5:alpha=1,fade=t=out:st={b - 1.2:.2f}:d=1.2:alpha=1[em]")
+        fc.append(f"{prev}[em]overlay=x=W-w-{round(r.width * 0.022)}:y={round(r.height * 0.035)}:shortest=1[vb]")
+        prev = "[vb]"
     fc.append(f"{prev}{tail}[vout]")
     audio = p.dir / "audio" / "mix.wav"
-    cmd = (["ffmpeg", "-v", "error", "-y"] + inputs + ["-i", str(audio.resolve()),
+    cmd = (["ffmpeg", "-v", "error", "-y"] + inputs + ["-i", str(audio.resolve())] + emblem_in + [
            "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", f"{len(plan)}:a",
            "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", r.preset, "-crf", "19", "-maxrate", "12M",
            "-bufsize", "24M", "-r", str(r.fps),

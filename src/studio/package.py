@@ -57,6 +57,11 @@ def make_thumbnail(p: Project, scene_id: str | None, text: str) -> str | None:
     for ln in lines:
         d.text((70, y), ln, font=font, fill=(245, 240, 230), stroke_width=6, stroke_fill=(10, 10, 14))
         y += 110
+    from src.audio.settings import BASE_DIR
+    if p.render.emblem_image and (BASE_DIR / p.render.emblem_image).exists():
+        em = Image.open(BASE_DIR / p.render.emblem_image).convert("RGBA")
+        em = em.resize((round(em.width * 120 / em.height), 120), Image.LANCZOS)
+        img.paste(em, (W - em.width - 28, 24), em)
     out = p.path("publish", "thumbnail.jpg")
     img.save(out, "JPEG", quality=92)
     return f"publish/{out.name}"

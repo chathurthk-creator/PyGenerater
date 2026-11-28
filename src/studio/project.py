@@ -179,6 +179,8 @@ class RenderSettings(BaseModel):
     fade_in: float = 1.0                 # fade up from black at the very start
     intro_voice: Optional[str] = None    # narrated channel intro (sets intro length from the voice)
     outro_voice: Optional[str] = None    # narrated ending message (sets outro length from the voice)
+    logo_image: Optional[str] = None     # full-frame channel artwork for intro/ending (path from repo root)
+    emblem_image: Optional[str] = None   # small mark shown in the corner during the story
     outro_kicker: str = "TO BE CONTINUED"
     outro_line: str = "PART 2 · COMING SOON"
 
