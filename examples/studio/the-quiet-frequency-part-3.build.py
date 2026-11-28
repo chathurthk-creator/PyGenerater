@@ -21,7 +21,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from src.studio import pipeline  # noqa: E402
-from src.studio.project import (AudioCue, Project, RenderSettings, Scene, SceneImage, Script, Section,  # noqa: E402
+from src.studio.project import (AudioCue, Concept, Project, RenderSettings, Scene, SceneImage, Script, Section,  # noqa: E402
                                 StageState, StyleGuide, fingerprint, now_iso, PROJECTS_DIR)
 from src.studio.story import voice_chunks  # noqa: E402
 
@@ -187,6 +187,10 @@ def build() -> Project:
     for sid, pre, sec in PAUSES:
         sc = by[sid]
         sc.pauses[str(line_no(sc, pre))] = sec
+    p.concepts = [Concept(id="c1", title="The Brightening", genre="psychological sci-fi horror",
+                          logline="The light in the empty sky is moving, ORCA speaks for itself, and at 2:17 p.m. "
+                                  "a transmission arrives in Lena's own voice.")]
+    p.chosen_concept = "c1"
     p.scenes = scenes
     p.script = Script(title="The Quiet Frequency — Part 3: The Brightening", hook=curly(plan.COLD), sections=sections,
                       fictional_elements=["Cerro Alto observatory", "Lena Varga", "ORCA", "the light"],
