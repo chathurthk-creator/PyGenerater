@@ -49,6 +49,10 @@ FILES = {
     "dac/config.json": (DAC_REPO, "config.json"),
 }
 VOICES = ["Suresh", "Anu", "Chetan", "Vidya"]
+# Measured reference for each narrator (median pitch Hz, median spectral centroid Hz) with the STYLE
+# description. Each take is compared with it so the voice stays the same from sentence to sentence.
+VOICE_REF = {"Suresh": (138.0, 1430.0)}
+TARGET_DB = -24.0             # every sentence is levelled to the same speech loudness (dBFS RMS)
 SR_MODEL, SR_OUT = 44100, 24000
 FRAME_RATE = 86.13            # DAC 44.1 kHz: 512 samples per codec frame
 BOS, EOS = 1025, 1024
@@ -83,6 +87,53 @@ def _resample(x: np.ndarray, sr_in: int, sr_out: int) -> np.ndarray:
     return (np.fft.irfft(spec, n_out) * (n_out / len(x))).astype(np.float32)
 
 
+def voice_stats(a: np.ndarray, sr: int) -> dict:
+    """Median pitch, median brightness (spectral centroid) and speech level of one take."""
+    a = a.astype(np.float64)
+    hop, win = int(0.01 * sr), int(0.04 * sr)
+    if len(a) < win * 3:
+        return {"f0": 0.0, "cent": 0.0, "lvl": -99.0, "voiced": 0}
+    idx = range(0, len(a) - win, hop)
+    rms = np.array([np.sqrt(np.mean(a[i:i + win] ** 2)) for i in idx])
+    gate = max(1e-4, np.percentile(rms, 90) * 0.25)
+    lo, hi = int(sr / 300), int(sr / 65)
+    f0s, cents, speech = [], [], []
+    win_fn = np.hanning(win)
+    freqs = np.fft.rfftfreq(win, 1 / sr)
+    for i, r in zip(idx, rms):
+        if r <= gate:
+            continue
+        f = a[i:i + win] - a[i:i + win].mean()
+        speech.append(a[i:i + hop])
+        ac = np.correlate(f, f, "full")[win - 1:]
+        if ac[0] > 0:
+            k = lo + int(np.argmax(ac[lo:hi]))
+            if ac[k] / ac[0] > 0.45:
+                f0s.append(sr / k)
+        sp = np.abs(np.fft.rfft(f * win_fn))
+        cents.append(float((sp * freqs).sum() / (sp.sum() + 1e-9)))
+    v = np.concatenate(speech) if speech else a
+    return {"f0": float(np.median(f0s)) if f0s else 0.0, "cent": float(np.median(cents)) if cents else 0.0,
+            "lvl": float(20 * np.log10(np.sqrt(np.mean(v ** 2)) + 1e-9)), "voiced": len(f0s)}
+
+
+def voice_distance(st: dict, ref: tuple[float, float] | None) -> tuple[float, list[str]]:
+    """0 = sounds like the reference narrator; ≥ 1 = drifted (pitch or tone)."""
+    if not ref or not st["f0"] or not st["cent"]:
+        return 0.0, []
+    semis = 12 * np.log2(st["f0"] / ref[0])
+    bright = st["cent"] / ref[1] - 1
+    short = st["voiced"] < 40                     # one or two words: pitch is less reliable
+    tol_st, tol_b = (3.0, 0.30) if short else (1.6, 0.20)
+    d = max(abs(semis) / tol_st, abs(bright) / tol_b)
+    notes = []
+    if abs(semis) > tol_st:
+        notes.append(f"pitch {semis:+.1f} st off the narrator")
+    if abs(bright) > tol_b:
+        notes.append(f"tone {bright * 100:+.0f}% off the narrator")
+    return float(d), notes
+
+
 def _letters(text: str) -> int:
     """Spoken-length proxy: count base characters (vowel signs and viramas don't add a syllable)."""
     import unicodedata
@@ -95,7 +146,7 @@ class IndicParlerEngine:
     local = True
     license = "Apache-2.0"
     description = "AI4Bharat Indic Parler-TTS (ONNX): natural Kannada and 20 other Indian languages, CPU."
-    version = "indic-parler-onnx-fp32-v1"
+    version = "indic-parler-onnx-fp32-v2-consistent"
 
     def __init__(self, models_dir: Path | None = None):
         self.dir = (models_dir or settings.MODELS_DIR) / "indic-parler"
@@ -260,23 +311,29 @@ class IndicParlerEngine:
         n = max(1, _letters(clean))
         max_frames = int(FRAME_RATE * (2.5 + n * 0.2)) + 40
         base = int(hashlib.sha256(f"{clean}|{desc}".encode()).hexdigest()[:8], 16)
-        best, best_bad = None, None
+        ref = None if "|" in voice else VOICE_REF.get(voice)
+        best, best_score = None, None
         t0 = time.time()
-        for attempt in range(int(os.getenv("CSV_TTS_TRIES", "4"))):
+        for attempt in range(int(os.getenv("CSV_TTS_TRIES", "5"))):
             codes = self._generate_codes(clean, desc, base + attempt * 7919, max_frames)
             a = self._decode(codes)
-            peak = float(np.max(np.abs(a))) if a.size else 0.0
-            if peak > 0.99:
-                a = a * (0.99 / peak)
             issues = self.check(a, SR_MODEL, clean)
             if not self.last_info.get("finished"):
                 issues.append("did not finish")
-            score = len(issues)
-            if best is None or score < best_bad:
-                best, best_bad = (a, issues, attempt), score
-            if not issues:
+            st = voice_stats(_resample(a, SR_MODEL, SR_OUT), SR_OUT)   # same rate the reference was measured at
+            dist, notes = voice_distance(st, ref)
+            score = len(issues) * 10 + dist          # broken takes lose first, then the furthest from the narrator
+            if best is None or score < best_score:
+                best, best_score = (a, issues + notes, attempt, st, dist), score
+            if not issues and dist <= 1.0:
                 break
-        a, issues, attempt = best
+        a, issues, attempt, st, dist = best
+        if st["lvl"] > -90:                         # same speech loudness for every sentence
+            a = a * (10 ** ((TARGET_DB - st["lvl"]) / 20))
+        peak = float(np.max(np.abs(a))) if a.size else 0.0
+        if peak > 0.98:
+            a = a * (0.98 / peak)
         self.last_info = {"attempts": attempt + 1, "issues": issues, "seconds": round(time.time() - t0, 1),
-                          "audio_seconds": round(len(a) / SR_MODEL, 2)}
+                          "audio_seconds": round(len(a) / SR_MODEL, 2), "voice_distance": round(dist, 2),
+                          "f0": round(st["f0"], 1), "brightness": round(st["cent"])}
         return Synth(audio=_resample(a, SR_MODEL, SR_OUT), sample_rate=SR_OUT)

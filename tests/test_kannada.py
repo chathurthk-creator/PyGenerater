@@ -51,3 +51,16 @@ def test_kannada_subtitle_wrapping():
         lines = _wrap(part)
         assert 1 <= len(lines) <= 2
     assert " ".join(" ".join(_wrap(p)) for p in _chunks(t)) == t
+
+
+def test_voice_consistency_gate():
+    from src.audio.engines.indic_parler import voice_distance, voice_stats
+    sr = 44100
+    t = np.arange(int(2.0 * sr)) / sr
+    voice = lambda f0: (0.3 * np.sign(np.sin(2 * np.pi * f0 * t)) * np.hanning(len(t))).astype(np.float32)
+    st = voice_stats(voice(138), sr)
+    assert abs(st["f0"] - 138) < 6
+    ref = (st["f0"], st["cent"])
+    assert voice_distance(voice_stats(voice(140), sr), ref)[0] <= 1.0          # same narrator
+    d, notes = voice_distance(voice_stats(voice(185), sr), ref)               # ~5 semitones higher
+    assert d > 1.0 and any("pitch" in n for n in notes)
