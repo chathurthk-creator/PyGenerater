@@ -109,7 +109,7 @@ def digital_beep(seed=0, dur=0.35):
 def glitch(seed=0, dur=0.6):
     r = _rng(seed)
     x = shaped_noise(dur, 200, 12000, seed)
-    gate = np.repeat((r.random(int(dur * 60)) > 0.45).astype(np.float32), int(SR / 60) + 1)[: len(x)]
+    gate = np.repeat((r.random(int(np.ceil(dur * 60)) + 1) > 0.45).astype(np.float32), int(SR / 60) + 1)[: len(x)]
     bit = np.round(x * 6) / 6
     return stereo((bit * gate * 0.6).astype(np.float32), 0.8)
 
@@ -405,3 +405,141 @@ def adaptive_score(tension: np.ndarray, seed: int = 0) -> np.ndarray:
     out += shaped_noise(n / SR, 4000, 10000, seed + 3)[:n] * 0.035 * T
     out /= (np.max(np.abs(out)) + 1e-9)
     return stereo(out * 0.8, 0.8)
+
+
+# ══════════════════════════════════════════════════════════════════════════════
+#  Psychological / sci-fi horror palette (unease over shocks)
+# ══════════════════════════════════════════════════════════════════════════════
+def _bell(dur=6.0, f0=110.0, seed=0, bowed=True) -> np.ndarray:
+    """Inharmonic metallic tone (bowed metal / struck plate) with a long tail."""
+    t = _t(dur)
+    r = _rng(seed)
+    out = np.zeros_like(t)
+    for ratio, amp in ((1.0, 1.0), (2.76, 0.6), (5.4, 0.35), (8.93, 0.2), (13.34, 0.1)):
+        fq = f0 * ratio * (1 + r.uniform(-0.004, 0.004))
+        out += amp * np.sin(2 * np.pi * fq * t + r.uniform(0, 6.28)) * np.exp(-t * (0.5 + ratio * 0.12))
+    env = (1 - np.exp(-t / 1.2)) if bowed else np.ones_like(t)
+    return _tail(out * env, decay=2.5, mix=0.5)
+
+
+def metal_swell(seed=0, dur=5.0) -> np.ndarray:
+    x = _bell(dur, 98 * 2 ** (_rng(seed).integers(0, 5) / 12), seed)
+    return stereo((x / (np.max(np.abs(x)) + 1e-9) * 0.5).astype(np.float32), 0.9)
+
+
+def reverse_metal(seed=0, dur=2.2) -> np.ndarray:
+    """A metallic tail played backwards — swells INTO the cut."""
+    x = _bell(dur, 130.8, seed, bowed=False)[::-1].copy()
+    x *= np.linspace(0, 1, len(x)) ** 1.5
+    return stereo((x / (np.max(np.abs(x)) + 1e-9) * 0.55).astype(np.float32), 0.8)
+
+
+def dark_thump(seed=0, dur=1.6) -> np.ndarray:
+    t = _t(dur)
+    x = np.sin(2 * np.pi * (34 + 30 * np.exp(-t * 25)) * t) * np.exp(-t * 3.5)
+    tick = glitch(seed, 0.12)[:, 0]
+    x[: len(tick)] += tick * 0.25
+    return stereo((x * 0.9).astype(np.float32))
+
+
+def deep_drop(seed=0, dur=3.5) -> np.ndarray:
+    t = _t(dur)
+    x = np.sin(2 * np.pi * np.cumsum(55 * np.exp(-t * 1.3) + 22) / SR) * np.exp(-t * 0.9)
+    m = _bell(dur, 82.4, seed, bowed=False) * 0.12
+    return stereo(((x + m[: len(x)]) * 0.85).astype(np.float32), 0.6)
+
+
+def count_tone_dark(n: int, seed=0) -> np.ndarray:
+    """Horror countdown: a low metallic strike + sub, echoing; heavier as it nears one."""
+    k = max(0, min(9, 10 - int(n)))
+    dur = 3.2 + 0.15 * k
+    t = _t(dur)
+    strike = _bell(dur, 110 * 2 ** (k / 12), seed + n, bowed=False)
+    sub = np.sin(2 * np.pi * 41 * t) * np.exp(-t * 2.2) * (0.35 + 0.06 * k)
+    beep = np.sin(2 * np.pi * 880 * 2 ** (k / 12) * t) * np.exp(-t * 14) * 0.25
+    x = _tail(strike * 0.6 + sub + beep, decay=2.0, mix=0.45)
+    return stereo((x / (np.max(np.abs(x)) + 1e-9) * (0.5 + 0.045 * k)).astype(np.float32), 0.6)
+
+
+def horror_build(seed=0, dur=4.0) -> np.ndarray:
+    """A dissonant cluster that slowly rises and thickens, ending abruptly (for the silence)."""
+    t = _t(dur)
+    u = t / dur
+    out = np.zeros_like(t)
+    for semi in (0, 1, 6, 11, 13):                       # minor seconds + tritone
+        f = 110 * 2 ** (semi / 12) * (1 + 0.06 * u ** 2)
+        out += np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.5 + 0.5 * u)
+    out += shaped_noise(dur, 300, 6000, seed) * u ** 2 * 1.5
+    out *= u ** 1.8
+    return stereo((out / (np.max(np.abs(out)) + 1e-9) * 0.7).astype(np.float32), 0.8)
+
+
+SFX.update({"metal_swell": metal_swell, "reverse_metal": reverse_metal, "dark_thump": dark_thump,
+            "deep_drop": deep_drop, "horror_build": horror_build})
+SFX.update({"dark_count_" + str(i): (lambda seed=0, i=i: count_tone_dark(i, seed)) for i in range(1, 11)})
+
+
+def horror_score(tension: np.ndarray, seed: int = 0) -> np.ndarray:
+    """Psychological sci-fi horror bed driven by `tension` (0..1 per sample at SR).
+    Always: dissonant sub drone + evolving noise textures. Rising with tension: metallic
+    blooms, radio interference, a distant signal motif, a heartbeat, a dissonant cluster."""
+    n = len(tension)
+    T = tension.astype(np.float32)
+    t = np.arange(n, dtype=np.float32) / SR
+    r = _rng(seed + 77)
+    out = np.zeros(n, np.float32)
+    dur = n / SR
+    # 1) drone: a minor second beating slowly + sub rumble
+    out += (0.30 * np.sin(2 * np.pi * 55.0 * t) + 0.24 * np.sin(2 * np.pi * 58.27 * t + 0.7)
+            + 0.18 * np.sin(2 * np.pi * 36.7 * t)) * (0.7 + 0.3 * T)
+    out += shaped_noise(dur, 22, 90, seed + 1, -6)[:n] * 0.25
+    # 2) evolving texture: noise bands crossfaded by slow random walks
+    bands = [(150, 400), (400, 900), (900, 2000), (2000, 4500)]
+    hop = SR // 10
+    for i, (lo, hi) in enumerate(bands):
+        walk = np.cumsum(r.normal(0, 0.06, n // hop + 2))
+        walk = (np.sin(walk) + 1) / 2
+        w = np.interp(np.arange(n) / hop, np.arange(len(walk)), walk).astype(np.float32)
+        out += shaped_noise(dur, lo, hi, seed + 10 + i)[:n] * w * (0.07 + 0.05 * T) * (1.0 - i * 0.15)
+    # 3) metallic blooms, some reversed; more frequent with tension
+    tpos = 2.0
+    while tpos < dur - 1:
+        k = int(tpos * SR)
+        tt = float(T[min(k, n - 1)])
+        b = (reverse_metal(int(tpos), 2.6) if r.random() < 0.35 else metal_swell(int(tpos), 6.0))[:, 0]
+        e = min(n, k + len(b))
+        out[k:e] += b[: e - k] * (0.12 + 0.25 * tt)
+        tpos += r.uniform(9, 16) * (1.15 - 0.6 * tt)
+    # 4) radio interference: warbling carrier + crackle bursts, denser with tension
+    tpos = 4.0
+    while tpos < dur - 1:
+        k = int(tpos * SR)
+        tt = float(T[min(k, n - 1)])
+        if r.random() < 0.3 + 0.6 * tt:
+            b = interference(int(tpos), r.uniform(0.6, 1.8))[:, 0]
+            e = min(n, k + len(b))
+            out[k:e] += b[: e - k] * (0.08 + 0.18 * tt)
+        tpos += r.uniform(5, 11) * (1.2 - 0.7 * tt)
+    # 5) the signal motif, far away (3-2-1 pulses with echo), recurring
+    tpos = 6.0
+    while tpos < dur - 5:
+        k = int(tpos * SR)
+        tt = float(T[min(k, n - 1)])
+        b = _tail(signal_pulses(int(tpos))[:, 0], decay=2.2, mix=0.6)
+        e = min(n, k + len(b))
+        out[k:e] += b[: e - k] * (0.06 + 0.1 * tt)
+        tpos += r.uniform(22, 34)
+    # 6) heartbeat that fades in and speeds up with danger
+    bpm = 52 + 50 * T
+    phase = np.cumsum(bpm / 60.0 / SR)
+    beat = phase % 1.0
+    hb = (np.sin(2 * np.pi * 48 * t) * (np.exp(-beat * 26) + 0.7 * np.exp(-np.clip(beat - 0.22, 0, None) * 26)
+                                         * (beat > 0.22)))
+    out += hb * np.clip((T - 0.45) / 0.3, 0, 1) * 0.55
+    # 7) dissonant cluster rising with tension (the "dread" layer)
+    g = np.clip((T - 0.35) / 0.5, 0, 1) ** 1.6
+    for semi, a in ((0, 1.0), (1, 0.8), (6, 0.6), (13, 0.35)):
+        f = 220 * 2 ** (semi / 12) * (1 + 0.015 * T)
+        out += np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.11 * t + semi)) * a * g * 0.07
+    out /= (np.max(np.abs(out)) + 1e-9)
+    return stereo(out * 0.85, 0.9)

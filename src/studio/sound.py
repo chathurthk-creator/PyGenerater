@@ -106,7 +106,7 @@ def build_soundtrack(p: Project, log=print) -> dict:
         mix.add("sfx", Clip(synth.impact(seed=9), segs["outro"].start + 0.4, -7))
 
     # music
-    adaptive = p.render.score == "adaptive"
+    adaptive = p.render.score in ("adaptive", "horror")
     if adaptive:
         _adaptive_music(p, mix, segs, length, lib, credits, synth_used)
     msegs = music_segments(p) if not adaptive or lib.music else []
@@ -257,12 +257,14 @@ def _adaptive_music(p, mix, segs, length, lib, credits, synth_used) -> dict:
     start = max(0.0, first.start - 1.0)
     n = int((length - start) * SR)
     curve = tension_curve(p, {k: type(v)(v.id, v.kind, v.start - start, v.length) for k, v in segs.items()}, n)
-    score = synth.adaptive_score(curve, seed=11)
+    horror = p.render.score == "horror"
+    score = synth.horror_score(curve, seed=11) if horror else synth.adaptive_score(curve, seed=11)
     mix.add("music", Clip(score, start, -7.0, fade_in=3.0, fade_out=4.0, label="score"))
     synth_used.append("music:adaptive_score")
     if "cold" in segs:                   # the cold open gets its own low, uneasy bed
         c = segs["cold"]
-        bed = synth.adaptive_score(np.full(int((c.length + 1.0) * SR), 0.38, np.float32), seed=5)
+        flat = np.full(int((c.length + 1.0) * SR), 0.42, np.float32)
+        bed = synth.horror_score(flat, seed=5) if horror else synth.adaptive_score(flat, seed=5)
         mix.add("music", Clip(bed, 0.6, -11.0, fade_in=1.2, fade_out=1.0, label="score:cold"))
     return {"score_start": start}
 
@@ -277,6 +279,7 @@ def _line_times(p: Project, sid: str):
 
 def _story_cues(p, mix, segs, lib, credits, synth_used, missing) -> None:
     """Sound effects and silences anchored to specific narration sentences."""
+    horror = p.render.score == "horror"
     for i, sc in enumerate(p.scenes):
         if not sc.cues:
             continue
@@ -289,20 +292,30 @@ def _story_cues(p, mix, segs, lib, credits, synth_used, missing) -> None:
             if cue.kind == "silence":
                 mix.mutes.append((anchor - cue.dur, anchor))
                 continue
-            audio, e = _sfx_audio(lib, cue.tag, seed=100 + i * 10 + j)
+            tag = _horror_tag(cue.tag) if horror else cue.tag
+            if tag is None:
+                continue
+            audio, e = _sfx_audio(lib, tag, seed=100 + i * 10 + j)
             if audio is None:
                 missing.append(f"sfx:{cue.tag}")
                 continue
-            at = anchor - len(audio) / SR if cue.tag in ("riser", "swell") else anchor
-            mix.add("sfx", Clip(audio, max(0.0, at), cue.volume_db, label=cue.tag))
-            (credits if e else synth_used).append(e.credit if e else f"sfx:{cue.tag}")
+            at = anchor - len(audio) / SR if tag in ("riser", "swell", "horror_build", "reverse_metal") else anchor
+            mix.add("sfx", Clip(audio, max(0.0, at), cue.volume_db, label=tag))
+            (credits if e else synth_used).append(e.credit if e else f"sfx:{tag}")
     if "cold" in segs:                   # cold open: a lone pulse in the dark, a riser, a drop into the logo
         c, spans = segs["cold"], _line_times(p, "cold")
-        mix.add("sfx", Clip(synth.count_tone(10), c.start + 0.7, -9, label="cold:pulse"))
-        if spans:
-            r = synth.riser(seed=4, dur=2.4)
-            mix.add("sfx", Clip(r, c.start + spans[-1]["end"] - len(r) / SR + 0.3, -15, label="cold:riser"))
-        mix.add("sfx", Clip(synth.sub_drop(), c.end - 0.25, -10, label="cold:drop"))
+        if horror:                       # the signal motif, alone in the dark, then dread builds
+            mix.add("sfx", Clip(stereo_tail(synth.signal_pulses(3)), c.start + 0.5, -11, label="cold:motif"))
+            if spans:
+                r = synth.horror_build(seed=4, dur=3.2)
+                mix.add("sfx", Clip(r, c.start + spans[-1]["end"] - len(r) / SR + 0.4, -14, label="cold:build"))
+            mix.add("sfx", Clip(synth.deep_drop(), c.end - 0.3, -10, label="cold:drop"))
+        else:
+            mix.add("sfx", Clip(synth.count_tone(10), c.start + 0.7, -9, label="cold:pulse"))
+            if spans:
+                r = synth.riser(seed=4, dur=2.4)
+                mix.add("sfx", Clip(r, c.start + spans[-1]["end"] - len(r) / SR + 0.3, -15, label="cold:riser"))
+            mix.add("sfx", Clip(synth.sub_drop(), c.end - 0.25, -10, label="cold:drop"))
 
 
 def _transition_sounds(p, mix, segs) -> None:
@@ -316,6 +329,15 @@ def _transition_sounds(p, mix, segs) -> None:
         else:
             kind = scenes[b.id].transition
         B = b.start
+        if p.render.score == "horror":   # no whooshes: metal, thumps and drops
+            if kind in ("dissolve", "light"):
+                rm = synth.reverse_metal(seed=int(B))
+                mix.add("sfx", Clip(rm, B - len(rm) / SR + 0.1, -22 if kind == "dissolve" else -17, label="tr:metal"))
+            elif kind == "cut":
+                mix.add("sfx", Clip(synth.dark_thump(seed=int(B)), B - 0.02, -14, label="tr:cut"))
+            elif kind == "fade_black":
+                mix.add("sfx", Clip(synth.deep_drop(seed=int(B)), B - 0.3, -14, label="tr:fade"))
+            continue
         if kind == "dissolve":
             mix.add("sfx", Clip(synth.soft_whoosh(seed=int(B)), B - 0.6, -24, label="tr:dissolve"))
         elif kind == "cut":
@@ -337,3 +359,20 @@ def _voice_over_bed_db(stems: dict):
     if talk.sum() < 10:
         return None
     return float(20 * np.log10(vr[talk].mean() / (br[talk].mean() + 1e-9)))
+
+
+HORROR_TAGS = {"riser": "horror_build", "impact": "deep_drop", "sub_drop": "dark_thump", "swell": "reverse_metal",
+               "whoosh": None, "soft_whoosh": None}
+
+
+def _horror_tag(tag: str):
+    """Swap bright/whooshy effects for the horror palette; dark metallic countdown tones."""
+    if tag and tag.startswith("count_"):
+        return "dark_" + tag
+    return HORROR_TAGS.get(tag, tag)
+
+
+def stereo_tail(x: np.ndarray) -> np.ndarray:
+    """Give a stereo effect a long echo tail (used for the distant signal motif)."""
+    m = synth._tail(x[:, 0], decay=2.2, mix=0.6)
+    return synth.stereo(m.astype(np.float32), 0.8)

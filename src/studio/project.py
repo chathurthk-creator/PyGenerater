@@ -195,7 +195,7 @@ class RenderSettings(BaseModel):
     cold_open_voice: Optional[str] = None   # narrated teaser BEFORE the channel intro
     cold_open_image: Optional[str] = None   # scene id whose image the cold open uses
     cold_seconds: float = 0.0               # set from the voice by the narration stage
-    score: Literal["pad", "adaptive"] = "pad"   # adaptive = tension-driven suspense score
+    score: Literal["pad", "adaptive", "horror"] = "pad"   # adaptive = suspense score; horror = psychological horror bed
     voice_fx: bool = False                  # clarity EQ + gentle compression on the narration
     transition_sfx: bool = False            # automatic sounds on scene transitions + ambience crossfades
     intro_voice: Optional[str] = None    # narrated channel intro (sets intro length from the voice)
