@@ -96,8 +96,9 @@ def make(name, fn):
 
 
 def A():   # two shadows at noon (recommended)
-    im = vignette(side_shade(base("s10", sat=1.1, bright=1.05), "left", 0.6, 0.5), 0.3)
-    im = text(im, [("TWO", 150, WHITE, BLACK), ("SHADOWS", 132, (150, 205, 255, 255), BLACK)], 48, 300, glow=(90, 170, 255, 90))
+    im = vignette(base("s10", sat=1.1, bright=1.02), 0.3)          # the shadows on the ground stay clear
+    im = text(im, [("TWO", 118, WHITE, BLACK), ("SHADOWS", 104, (150, 205, 255, 255), BLACK)], W - 44, 150, anchor="ra",
+              glow=(90, 170, 255, 90))
     save(emblem(badge(im)), "A_two_shadows")
 
 

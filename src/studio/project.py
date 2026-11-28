@@ -211,6 +211,7 @@ class RenderSettings(BaseModel):
     tagline: str = "AN ORIGINAL FICTIONAL STORY"
     fiction_notice: str = "This story is fiction. Characters and events are invented."
     subscribe_line: str = "SUBSCRIBE TO CS VAULT"
+    subtitle_box: bool = False              # soft dark box behind subtitles (readable over snow / bright frames)
     subtitle_font: str = "Inter Medium"     # e.g. "Noto Sans Kannada Medium" for Kannada
 
 

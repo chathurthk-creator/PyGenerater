@@ -206,6 +206,7 @@ def build() -> Project:
     r.outro_voice = plan.OUTRO
     r.outro_kicker, r.outro_line = "TO BE CONTINUED", "PART 4 · THE OTHER LISTENER"
     r.subscribe_line = "LIKE · SHARE · SUBSCRIBE TO CS VAULT"
+    r.subtitle_box = True              # bright snow scenes: a soft dark box keeps subtitles readable on phones
     for d in ("images", "audio", "render", "publish"):
         (p.dir / d).mkdir(parents=True, exist_ok=True)
     p.save()
@@ -228,7 +229,7 @@ if __name__ == "__main__":
         import time
         t0 = time.time()
         # narration is cached line by line, so forcing it only re-places the stems and restores every scene's timing
-        pipeline.run(p, until="render", ctx=pipeline.Context(log=print, force={"narration"}))
+        pipeline.run(p, until="render", ctx=pipeline.Context(log=print, force={"narration", "subtitles", "render"}))
         p = Project.load(SLUG)
         final = p.dir / "render" / "final.mp4"
         fresh = final.exists() and final.stat().st_mtime > t0     # never ship an older render under the final name

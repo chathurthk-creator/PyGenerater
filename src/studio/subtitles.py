@@ -180,8 +180,10 @@ def write(p: Project) -> dict:
         "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
         "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
         "Alignment, MarginL, MarginR, MarginV, Encoding\n"
-        f"Style: Default,{p.render.subtitle_font},{size},&H00EDEDED,&H000000FF,&H00141414,&H64000000,0,0,0,0,100,100,{sp},0,1,"
-        f"{max(1, size // 22)},1,2,{W // 8},{W // 8},{round(H * 0.07)},1\n"
+        + (f"Style: Default,{p.render.subtitle_font},{size},&H00F2F2F2,&H000000FF,&H8C0A0A0A,&H8C0A0A0A,0,0,0,0,100,100,"
+           f"{sp},0,3,{max(6, size // 5)},0,2,{W // 8},{W // 8},{round(H * 0.07)},1\n" if p.render.subtitle_box else
+           f"Style: Default,{p.render.subtitle_font},{size},&H00EDEDED,&H000000FF,&H00141414,&H64000000,0,0,0,0,100,100,{sp},0,1,"
+           f"{max(1, size // 22)},1,2,{W // 8},{W // 8},{round(H * 0.07)},1\n") +
         f"Style: Kicker,Inter Display SemiBold,{round(H * 0.022)},&H00D9E4EE,&H000000FF,&H00000000,&H64000000,"
         f"0,0,0,0,100,100,12,0,1,0,1.5,5,0,0,{round(H * 0.07)},1\n"
         f"Style: Title,{p.render.subtitle_font if indic else 'Inter Display Light'},{round(H * 0.075)},&H00F0ECE6,&H000000FF,&H00000000,&H50000000,"
