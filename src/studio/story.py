@@ -132,7 +132,7 @@ def write_script(p: Project, llm, max_tries: int = 2) -> tuple[Script, list[tupl
 
 
 # ── scene plan + visual style ────────────────────────────────────────────────
-_SENT = re.compile(r"(?<=[.!?…])[\"”’)]*\s+(?=[\"“‘(]?[A-Z0-9\u0C80-\u0CFF])")
+_SENT = re.compile(r"(?:(?<=[.!?…][\"”’)])|(?<=[.!?…]))\s+(?=[\"“‘(]?[A-Z0-9\u0C80-\u0CFF])")  # keeps closing quotes
 
 
 def split_sentences(text: str) -> list[str]:
@@ -142,6 +142,32 @@ def split_sentences(text: str) -> list[str]:
             s = " ".join(s.split())
             if s:
                 out.append(s)
+    return out
+
+
+def voice_chunks(text: str, quote_speakers: list[str] | None = None, default: str = "narrator") -> list[dict]:
+    """Narration split into voice lines: every sentence is a line, and “quoted” passages can be given to another
+    voice (ORCA, a transmission…). Quotes assigned to the narrator stay inside the narrator's sentence.
+    Returns [{"text", "speaker", "ends"}] where `ends` marks the end of a sentence (used for subtitles/gaps)."""
+    if not quote_speakers:
+        return [{"text": s, "speaker": default, "ends": True} for s in split_sentences(text)]
+    parts, q = re.split(r"(“[^”]*”)", " ".join(text.split())), iter(quote_speakers)
+    segs = []
+    for part in parts:
+        if not part.strip():
+            if segs:
+                segs[-1][0] += part
+            continue
+        spk = (next(q, "") or default) if part.startswith("“") else default
+        if segs and segs[-1][1] == spk:
+            segs[-1][0] += part
+        else:
+            segs.append([part, spk])
+    out = []
+    for txt, spk in segs:
+        # a character's quoted passage is ONE voice take (natural delivery); the narrator is split per sentence
+        for s in ([" ".join(txt.split())] if spk != default else split_sentences(txt.strip())):
+            out.append({"text": s, "speaker": spk, "ends": bool(re.search(r"[.!?…][”\"’)]*$", s))})
     return out
 
 

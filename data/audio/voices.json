@@ -6,7 +6,8 @@
     "speed": 0.95,
     "volume_db": 0.0,
     "lang": null,
-    "notes": "Warm storyteller; default narration voice."
+    "notes": "Warm storyteller; default narration voice.",
+    "fx": null
   },
   "hero": {
     "name": "hero",
@@ -15,7 +16,8 @@
     "speed": 1.0,
     "volume_db": 0.0,
     "lang": null,
-    "notes": "CS Vault host / main character. Change once you pick a voice."
+    "notes": "CS Vault host / main character. Change once you pick a voice.",
+    "fx": null
   },
   "kn_narrator": {
     "name": "kn_narrator",
@@ -24,6 +26,27 @@
     "speed": 0.97,
     "volume_db": 0.0,
     "lang": "kn",
-    "notes": "Kannada storyteller (AI4Bharat Indic Parler-TTS, male). Alternative: Anu (female)."
+    "notes": "Kannada storyteller (AI4Bharat Indic Parler-TTS, male). Alternative: Anu (female).",
+    "fx": null
+  },
+  "orca": {
+    "name": "orca",
+    "engine": "kokoro",
+    "voice": "bm_lewis",
+    "speed": 0.9,
+    "volume_db": 0.0,
+    "lang": null,
+    "notes": "ORCA: calm, controlled, slightly synthetic (subtle processing, not a robot voice).",
+    "fx": "orca"
+  },
+  "lena_tx": {
+    "name": "lena_tx",
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 0.94,
+    "volume_db": 0.0,
+    "lang": null,
+    "notes": "Lena's voice arriving as a transmission: distant, strained, radio interference.",
+    "fx": "radio"
   }
 }

@@ -16,17 +16,18 @@ import json
 from src.audio.lines import render_scene_voice
 from src.audio.timeline import Episode, Line, Scene as AScene
 from src.studio.project import Project
-from src.studio.story import split_sentences
+from src.studio.story import split_sentences, voice_chunks
 
 TAIL = 0.7
 
 
 def _audio_scene(p: Project, s, first: bool) -> AScene:
     lead = 0.6 if first else p.render.transition + 0.15
-    sents = split_sentences(s.narration)
-    lines = [Line(id=f"{s.id}.L{i}", kind="narration", speaker=p.narrator_voice, text=t,
-                  gap_after=0.32 + float(s.pauses.get(str(i), 0.0)), speed=s.voice_speed)
-             for i, t in enumerate(sents, 1)]
+    sents = voice_chunks(s.narration, s.quote_speakers, p.narrator_voice)
+    lines = [Line(id=f"{s.id}.L{i}", kind="narration", speaker=c["speaker"], text=c["text"],
+                  gap_after=(0.32 if c["ends"] else 0.14) + float(s.pauses.get(str(i), 0.0)),
+                  speed=s.voice_speed if c["speaker"] == p.narrator_voice else 1.0)
+             for i, c in enumerate(sents, 1)]
     # a pause after the LAST sentence holds the scene open (a beat of silence before the next one)
     return AScene(id=s.id, lead_in=lead, tail=TAIL + float(s.pauses.get(str(len(sents)), 0.0)), lines=lines)
 

@@ -543,3 +543,77 @@ def horror_score(tension: np.ndarray, seed: int = 0) -> np.ndarray:
         out += np.sin(2 * np.pi * np.cumsum(f) / SR) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.11 * t + semi)) * a * g * 0.07
     out /= (np.max(np.abs(out)) + 1e-9)
     return stereo(out * 0.85, 0.9)
+
+
+# ── Part 3 additions ─────────────────────────────────────────────────────────
+def power_up(seed=0, dur=2.4) -> np.ndarray:
+    """The observatory waking: a reversed power-down, ending in a steady hum."""
+    x = power_down(seed, dur)[::-1].copy()
+    t = _t(dur)
+    hum = (np.sin(2 * np.pi * 50 * t) + 0.4 * np.sin(2 * np.pi * 100 * t)) * np.clip((t - dur * 0.6) / (dur * 0.4), 0, 1)
+    return (x + stereo((hum * 0.18).astype(np.float32))).astype(np.float32)
+
+
+def breath(seed=0, dur=3.2) -> np.ndarray:
+    """Slow, close breathing buried in tape hiss (the 41-year-old recording)."""
+    t = _t(dur)
+    air = shaped_noise(dur, 250, 2600, seed, tilt=-3)
+    env = np.clip(np.sin(2 * np.pi * t / 1.6 - 1.2), 0, 1) ** 2.2          # in … out … in
+    return stereo((air * env * 0.5).astype(np.float32), 0.2)
+
+
+def whisper_word(seed=0, dur=0.7) -> np.ndarray:
+    """One unintelligible whispered syllable."""
+    t = _t(dur)
+    x = shaped_noise(dur, 900, 6500, seed) * np.exp(-((t - 0.3) / 0.14) ** 2)
+    x += shaped_noise(dur, 300, 900, seed + 1) * np.exp(-((t - 0.36) / 0.1) ** 2) * 0.5
+    return stereo((x * 0.6).astype(np.float32), 0.3)
+
+
+def tape_hiss(seed=0, dur=6.0) -> np.ndarray:
+    x = shaped_noise(dur, 1500, 9000, seed, tilt=-2) * 0.35
+    wow = 1 + 0.15 * np.sin(2 * np.pi * 0.9 * _t(dur))
+    return stereo((x * wow).astype(np.float32), 0.3)
+
+
+def radio_broadcast(seed=0, dur=6.0) -> np.ndarray:
+    """A small valley radio station: warm lo-fi music and a murmuring presenter, band-limited (original)."""
+    t = _t(dur)
+    r = _rng(seed)
+    chords = [[0, 4, 7], [5, 9, 12], [-3, 0, 4], [7, 11, 14]]
+    mus = np.zeros_like(t)
+    for k, ch in enumerate(chords * 3):
+        i0, i1 = int(k * 1.2 * SR), int((k + 1) * 1.2 * SR)
+        if i0 >= len(t):
+            break
+        seg = t[: min(len(t), i1) - i0]
+        for st in ch:
+            mus[i0:i0 + len(seg)] += np.sin(2 * np.pi * 261.6 * 2 ** (st / 12) * seg) * np.exp(-seg * 1.2) * 0.25
+    syll = np.clip(np.sin(2 * np.pi * 4.3 * t + r.uniform(0, 6)), 0, 1) ** 3 * (0.6 + 0.4 * np.sin(2 * np.pi * 0.5 * t))
+    talk = shaped_noise(dur, 300, 2500, seed + 3) * syll * 0.35
+    x = mus * 0.5 + talk
+    spec = np.fft.rfft(x)
+    f = np.fft.rfftfreq(len(x), 1 / SR)
+    spec *= (f > 250) & (f < 3800)
+    x = np.fft.irfft(spec, len(x))
+    return stereo((x / (np.abs(x).max() + 1e-9) * 0.5).astype(np.float32))
+
+
+def radio_tune(seed=0, dur=0.8) -> np.ndarray:
+    return static(seed, dur) * np.linspace(1, 0.3, int(dur * SR))[:, None]
+
+
+def shimmer(seed=0, dur=3.0) -> np.ndarray:
+    """A high crystalline shimmer (the second shadow)."""
+    x = _bell(dur, 1174.7, seed, bowed=True) * 0.5 + _bell(dur, 1567.98, seed + 1, bowed=True) * 0.3
+    return stereo((x / (np.abs(x).max() + 1e-9) * 0.4).astype(np.float32), 0.9)
+
+
+def speaker_crackle(seed=0, dur=0.6) -> np.ndarray:
+    x = static(seed, dur)[:, 0] * np.exp(-_t(dur) * 6)
+    return stereo((x * 0.8).astype(np.float32))
+
+
+SFX.update({"power_up": power_up, "breath": breath, "whisper_word": whisper_word, "tape_hiss": tape_hiss,
+            "radio_broadcast": radio_broadcast, "radio_tune": radio_tune, "shimmer": shimmer,
+            "speaker_crackle": speaker_crackle})

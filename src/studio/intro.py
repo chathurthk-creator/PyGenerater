@@ -27,7 +27,7 @@ def _font(size: int):
     return _studio_font(size, "medium")
 
 
-def render_cinematic_intro(out: Path, music_wav: Path, events: dict, *, W: int = 1920, H: int = 1080, fps: int = 30,
+def render_cinematic_intro(out: Path, music_wav: Path | None, events: dict, *, W: int = 1920, H: int = 1080, fps: int = 30,
                            dur: float = 18.0, logo: str = "assets/branding/cs_vault_logo.webp",
                            tagline: str = "MYSTERIES  ·  SECRETS  ·  STORIES BEYOND THE IMAGINABLE") -> Path:
     from src.studio.render import _cover
@@ -65,10 +65,11 @@ def render_cinematic_intro(out: Path, music_wav: Path, events: dict, *, W: int =
         d = d[(d >= 0) & (d < decay * 6)]
         return float(np.exp(-d / decay).sum()) if d.size else 0.0
 
-    enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                            "-r", str(fps), "-i", "-", "-i", str(music_wav), "-map", "0:v", "-map", "1:a",
-                            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
-                            "-c:a", "aac", "-b:a", "256k", "-shortest", str(out)], stdin=subprocess.PIPE)
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-"]
+    if music_wav:                                   # standalone preview with its music; in the episode it's video-only
+        cmd += ["-i", str(music_wav), "-map", "0:v", "-map", "1:a", "-c:a", "aac", "-b:a", "256k", "-shortest"]
+    cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", str(out)]
+    enc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for i in range(int(dur * fps)):
         t = i / fps
         if t < gap:

@@ -152,6 +152,7 @@ class AudioCue(BaseModel):
     tag: Optional[str] = None
     volume_db: float = -10.0
     dur: float = 1.2
+    until_line: Optional[int] = None     # sfx only: cut the effect where this line (1-based) begins
 
 
 class Scene(BaseModel):
@@ -169,6 +170,7 @@ class Scene(BaseModel):
     tension: Optional[int] = None        # 0..10 drives the adaptive score (None = from mood)
     cues: list[AudioCue] = Field(default_factory=list)
     voice_speed: float = 1.0             # narration pacing for this scene
+    quote_speakers: list[str] = Field(default_factory=list)   # voice profile per “quoted” passage, in order ("" = narrator)
     pauses: dict[str, float] = Field(default_factory=dict)   # extra pause after sentence n ("3": 1.2)
     ambience: Optional[str] = None
     sfx: list[SceneSfx] = Field(default_factory=list)
@@ -198,6 +200,7 @@ class RenderSettings(BaseModel):
     score: Literal["pad", "adaptive", "horror"] = "pad"   # adaptive = suspense score; horror = psychological horror bed
     voice_fx: bool = False                  # clarity EQ + gentle compression on the narration
     transition_sfx: bool = False            # automatic sounds on scene transitions + ambience crossfades
+    intro_style: Literal["classic", "cinematic"] = "classic"   # cinematic = music-only 18 s intro (src/studio/intro.py)
     intro_voice: Optional[str] = None    # narrated channel intro (sets intro length from the voice)
     outro_voice: Optional[str] = None    # narrated ending message (sets outro length from the voice)
     logo_image: Optional[str] = None     # full-frame channel artwork for intro/ending (path from repo root)

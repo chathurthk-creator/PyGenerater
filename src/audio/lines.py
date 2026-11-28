@@ -118,6 +118,9 @@ def render_scene_voice(episode: Episode, scene: Scene, *, book: VoiceBook | None
         gain = db_to_gain(ln.volume_db + prof.volume_db + EMOTIONS[ln.emotion].volume_db)
         i0 = int(span["start"] * sr)
         a = a.astype(np.float32).copy()
+        if getattr(book.get(ln.speaker), "fx", None):          # character processing (ORCA, transmissions)
+            from src.audio.voicefx import apply as voice_fx
+            a = voice_fx(a, sr, book.get(ln.speaker).fx, seed=abs(hash(ln.id)) % 10000)
         a *= _level_gain(a, sr)                          # same speech loudness for every sentence
         fi, fo = min(len(a) // 4, int(0.012 * sr)), min(len(a) // 4, int(0.045 * sr))
         if fi:

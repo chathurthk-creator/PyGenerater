@@ -13,7 +13,7 @@ import re
 
 from src.studio.narration import scene_manifest
 from src.studio.project import Project
-from src.studio.story import split_sentences
+from src.studio.story import split_sentences, voice_chunks
 from src.studio.timeline import segments
 
 MAX_CHARS = 84
@@ -53,19 +53,28 @@ def _chunks(text: str) -> list[str]:
 def cues(p: Project) -> list[tuple[float, float, str]]:
     segs = {s.id: s for s in segments(p)}
     out = []
-    voiced = [(sc.id, sc.narration) for sc in p.scenes]
+    voiced = [(sc.id, sc) for sc in p.scenes]
     if p.render.intro_voice and "intro" in segs:
         voiced.insert(0, ("intro", p.render.intro_voice))
     if p.render.cold_open_voice and "cold" in segs:
         voiced.insert(0, ("cold", p.render.cold_open_voice))
     if p.render.outro_voice and "outro" in segs:
         voiced.append(("outro", p.render.outro_voice))
-    for sid, narration in voiced:
-        sc = type("S", (), {"id": sid})
-        m = scene_manifest(p, sc.id)
-        texts = split_sentences(narration)
-        for span, text in zip(m["lines"], texts):
-            a, b = segs[sc.id].start + span["start"], segs[sc.id].start + span["end"]
+    for sid, src in voiced:
+        m = scene_manifest(p, sid)
+        if isinstance(src, str):
+            groups = [(sp, sp, t) for sp, t in zip(m["lines"], split_sentences(src))]
+        else:                                    # a scene: one cue per sentence, even when several voices speak it
+            groups, cur = [], None
+            for sp, c in zip(m["lines"], voice_chunks(src.narration, src.quote_speakers, p.narrator_voice)):
+                cur = [sp, sp, c["text"]] if cur is None else [cur[0], sp, cur[2] + " " + c["text"]]
+                if c["ends"]:
+                    groups.append(tuple(cur))
+                    cur = None
+            if cur:
+                groups.append(tuple(cur))
+        for first, last, text in groups:
+            a, b = segs[sid].start + first["start"], segs[sid].start + last["end"]
             parts = _chunks(text)
             total = sum(len(x) for x in parts)
             t = a

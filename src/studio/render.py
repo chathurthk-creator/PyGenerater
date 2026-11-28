@@ -257,9 +257,12 @@ def _plan(p: Project) -> list[dict]:
             item.update(image=p.dir / sc.image.path, motion=sc.motion, z=sc.motion_strength,
                         pace=sc.pace, layers=list(sc.overlays), seed=sc.index,
                         key=[sc.image.sha, sc.motion, sc.motion_strength, sc.pace, sc.overlays])
+        elif seg.kind == "intro" and p.render.intro_style == "cinematic":
+            item.update(key=["cinematic-intro-v1", p.render.logo_image, p.render.tagline])
         else:
             item.update(key=[p.script.title if p.script else "", seg.kind, p.render.outro_kicker,
-                             p.render.outro_line, "cards-v4", p.render.logo_image])
+                             p.render.outro_line, p.render.subscribe_line, p.render.fiction_notice,
+                             "cards-v4", p.render.logo_image])
         r = p.render
         item["fp"] = fingerprint([item["key"], round(item["dur"], 3), r.width, r.height, r.fps,
                                   r.vignette, r.letterbox, seg.kind])
@@ -307,7 +310,13 @@ def render_video(p: Project, log=print, workers: int | None = None) -> dict:
 
     def work(it):
         tmp = it["clip"].with_suffix(".part.mp4")
-        if "image" in it:
+        if it["seg"].kind == "intro" and p.render.intro_style == "cinematic":
+            from src.audio.intro_score import cinematic_intro
+            from src.studio.intro import render_cinematic_intro
+            _, ev = cinematic_intro(dur=it["seg"].length)
+            render_cinematic_intro(tmp, None, ev, W=r.width, H=r.height, fps=r.fps, dur=it["dur"],
+                                   logo=p.render.logo_image or "assets/branding/cs_vault_logo.webp")
+        elif "image" in it:
             _motion_clip(it["image"], tmp, it["dur"], it["motion"], it["z"], p, look,
                          it.get("pace", "normal"), it.get("layers"), it.get("seed", 0))
         else:

@@ -89,7 +89,19 @@ def build_soundtrack(p: Project, log=print) -> dict:
 
     # intro: the logo lands with a riser → impact at LOGO_HIT, then a warm bed under the welcome
     LOGO_HIT = 1.6
-    if "intro" in segs:
+    if "intro" in segs and p.render.intro_style == "cinematic":
+        # the CS Vault signature intro: an original score whose hit is locked to the logo reveal (src/studio/intro.py)
+        from src.audio.intro_score import cinematic_intro
+        I, I0 = segs["intro"].length, segs["intro"].start
+        score, _ = cinematic_intro(dur=I)
+        hop = int(0.05 * SR)
+        m = score.mean(1)[: len(score) // hop * hop].reshape(-1, hop)
+        loud = np.sqrt((m ** 2).mean(1))
+        level = 20 * np.log10(np.sqrt(np.mean(loud[loud > np.percentile(loud, 50)] ** 2)) + 1e-9)
+        mix.add("sfx", Clip(score, I0, -21.0 - level, label="intro:cinematic"))   # sits ~3 dB over narration level
+        mix.mutes.append((I0 + 0.05, I0 + I - 2.0))   # story music/ambience out under the intro, back for the hand-off
+        synth_used.append("music:cs-vault-intro")
+    elif "intro" in segs:
         I, I0 = segs["intro"].length, segs["intro"].start     # the intro may follow a cold open
         mix.add("sfx", Clip(synth.riser(seed=1, dur=LOGO_HIT), I0, -9, fade_in=0.2))
         mix.add("sfx", Clip(synth.impact(seed=2), I0 + LOGO_HIT, -6))
@@ -300,6 +312,14 @@ def _story_cues(p, mix, segs, lib, credits, synth_used, missing) -> None:
                 missing.append(f"sfx:{cue.tag}")
                 continue
             at = anchor - len(audio) / SR if tag in ("riser", "swell", "horror_build", "reverse_metal") else anchor
+            if cue.until_line:                       # cut exactly where a later line begins (e.g. a radio dropping out)
+                stop = seg.start + spans[min(len(spans), cue.until_line) - 1]["start"]
+                keep = max(0, int((stop - max(0.0, at)) * SR))
+                if keep < len(audio):
+                    audio = audio[:keep].copy()
+                    ramp = min(len(audio), int(0.012 * SR))
+                    if ramp:
+                        audio[-ramp:] *= np.linspace(1, 0, ramp)[:, None]
             mix.add("sfx", Clip(audio, max(0.0, at), cue.volume_db, label=tag))
             (credits if e else synth_used).append(e.credit if e else f"sfx:{tag}")
     if "cold" in segs:                   # cold open: a lone pulse in the dark, a riser, a drop into the logo
@@ -324,6 +344,8 @@ def _transition_sounds(p, mix, segs) -> None:
     for a, b in zip(order, order[1:]):
         if a.kind == "cold" or b.kind == "intro":
             continue                     # those boundaries have their own designed hits
+        if a.kind == "intro" and p.render.intro_style == "cinematic":
+            continue                     # the intro score breathes into the story on its own
         if b.kind == "outro" or a.kind == "intro":
             kind = "fade_black"
         else:
