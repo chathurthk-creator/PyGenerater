@@ -46,12 +46,9 @@ INTRO_L = [
   "For more stories like this, subscribe to CS Vault."),
 ]
 OUTRO_L = [
- ("ನಲವತ್ತೊಂದು ವರ್ಷಗಳ ಹಿಂದೆ, ಆಕಾಶ ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಿತ್ತು.", "Forty-one years ago, the sky asked a question."),
- ("ಇವತ್ತು ರಾತ್ರಿ, ಓರ್ಕಾ ಉತ್ತರ ಕೊಟ್ಟಿದೆ.", "Tonight, ORCA answered."),
- ("ಈಗ ಆ ಉತ್ತರ, ಯಾರ ಕೈ ಸೇರಿದೆ?", "Now, whose hands has that answer reached?"),
- ("ಮೌನ ತರಂಗ, ಭಾಗ ಮೂರು.", "The Quiet Frequency, Part Three."),
- ("ಸಿ ಎಸ್ ವಾಲ್ಟ್‌ನಲ್ಲಿ, ಶೀಘ್ರದಲ್ಲೇ.", "Coming soon, on CS Vault."),
- ("ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ, ಮುಂದಿನ ಸಿಗ್ನಲ್ ತಪ್ಪಿಸಿಕೊಳ್ಳಬೇಡಿ.", "Subscribe, and don't miss the next signal."),
+ ("ಆಕಾಶ ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಿತ್ತು.", "The sky asked a question."),
+ ("ಓರ್ಕಾ ಉತ್ತರ ಕೊಟ್ಟಿದೆ.", "ORCA has answered."),
+ ("ಮೌನ ತರಂಗ, ಭಾಗ ಮೂರು. ಸಿ ಎಸ್ ವಾಲ್ಟ್‌ನಲ್ಲಿ ಮಾತ್ರ.", "The Silent Wave, Part Three. Only on CS Vault."),
 ]
 
 # scene id → (chapter heading, [(Kannada, English), ...]). Same scenes, order and images as the English Part 2.
@@ -122,8 +119,8 @@ SCRIPT = {
   ("ಲೀನಾ ಅದನ್ನು ಒಮ್ಮೆ ಓದ್ತಾಳೆ.", "Lena reads it once."),
   ("ಎರಡು ಸಲ.", "Twice."),
   ("ಮೂರು ಸಲ.", "Three times."),
-      ("ಪ್ರತಿಯೊಂದು ಸಿಗ್ನಲ್ ಹುಟ್ಟಿದ್ದು ಇಲ್ಲೇ, ಅವಳ ಸುತ್ತ ಮಿನುಗುತ್ತಿರೋ ಇದೇ ದೀಪಗಳ ನಡುವೆ.",
-   "Every signal was born right here, among these same lights blinking all around her."),
+      ("ಪ್ರತಿಯೊಂದು ಸಿಗ್ನಲ್ ಹುಟ್ಟಿದ್ದು, ಇದೇ ವೀಕ್ಷಣಾಲಯದ ಒಳಗೆ.", "Every single signal was born inside this observatory."),
+  ("ಅವಳ ಕಾಲ ಕೆಳಗೆ, ನಲವತ್ತು ಮೀಟರ್ ಆಳದಲ್ಲಿ.", "Forty metres beneath her feet."),
  ]),
  "s07": ("ಎಂಟು. ಏಳು.", [
   ("ಎಂಟು.", "Eight."),
@@ -200,8 +197,9 @@ SCRIPT = {
    "Then, like an eye that has finally found its prey, it burns without blinking."),
  ]),
  "s14": ("ನಾವೆಲ್ಲರೂ", [
-  ("ಲೀನಾಗೆ ಆ ಕೇಬಲ್ ನೆನಪಾಗುತ್ತೆ. ಆ ಸೂರ್ಯೋದಯ. ಅವಳಿಗೆ ಹೇಗೆ ಗೊತ್ತಾಯ್ತು ಅಂತ, ಒಮ್ಮೆಯೂ ಕೇಳದ ಆ ಇಂಜಿನಿಯರುಗಳು.",
-   "Lena remembers the cable. The sunrise. The engineers who never once asked how she knew."),
+  ("ಲೀನಾಗೆ ಆ ಕೇಬಲ್ ನೆನಪಾಗುತ್ತೆ.", "Lena remembers the cable."),
+  ("ಆ ಸೂರ್ಯೋದಯ.", "The sunrise."),
+  ("ಅವಳಿಗೆ ಹೇಗೆ ಗೊತ್ತಾಯ್ತು ಅಂತ, ಒಮ್ಮೆಯೂ ಕೇಳದ ಆ ಇಂಜಿನಿಯರುಗಳು.", "The engineers who never once asked how she knew."),
   ("ಓರ್ಕಾ ಅವರನ್ನು ಉಳಿಸಿತ್ತು.", "ORCA had saved them."),
   ("ಓರ್ಕಾ ಅವಳನ್ನೂ ಉಳಿಸಿತ್ತು.", "ORCA had saved her too."),
   ("ಆದರೆ ಈಗ, ಅದೇ ಓರ್ಕಾ, ಕತ್ತಲಲ್ಲಿರೋ ಯಾವುದಕ್ಕೋ ಅವರೆಲ್ಲರ ವಿಳಾಸ ಹೇಳೋಕೆ ಹೊರಟಿದೆ.",
@@ -292,18 +290,18 @@ C = [
  ("s05", "ಒಂಬತ್ತು.", "sfx", "count_9", "start", -0.1, -8, 0),
  ("s05", "ಲೀನಾ ಮೆಟ್ಟಿಲು", "sfx", "footsteps", "start", 0.2, -13, 0),
  ("s06", "ಅವಳು ಲಾಗ್", "sfx", "static", "start", 0.3, -17, 0),
- ("s06", "ಅದನ್ನು ಕಳಿಸಿದ್ದೇ ಓರ್ಕಾ", "sfx", "riser", "start", -1.3, -13, 0),     # builds… then cuts to silence
+ ("s06", "ಅದನ್ನು ಕಳಿಸಿದ್ದೇ ಓರ್ಕಾ", "sfx", "riser", "start", -1.3, -15, 0),     # builds… then cuts to silence
  ("s06", "ಅದನ್ನು ಕಳಿಸಿದ್ದೇ ಓರ್ಕಾ", "silence", None, "start", -0.05, 0, 1.3),
- ("s06", "ಅದನ್ನು ಕಳಿಸಿದ್ದೇ ಓರ್ಕಾ", "sfx", "impact", "start", -0.05, -6, 0),
- ("s06", "ಅದನ್ನು ಕಳಿಸಿದ್ದೇ ಓರ್ಕಾ", "sfx", "sub_drop", "start", -0.05, -9, 0),
+ ("s06", "ಅದನ್ನು ಕಳಿಸಿದ್ದೇ ಓರ್ಕಾ", "sfx", "impact", "start", -0.05, -16, 0),
+ ("s06", "ಅದನ್ನು ಕಳಿಸಿದ್ದೇ ಓರ್ಕಾ", "sfx", "sub_drop", "start", -0.05, -16, 0),
  ("s07", "ಎಂಟು.", "sfx", "count_8", "start", -0.1, -8, 0),
  ("s07", "ಏಳು.", "sfx", "count_7", "start", -0.1, -8, 0),
- ("s09", "ನಂತರ, ಉತ್ತರ", "silence", None, "start", -0.05, 0, 1.0),           # new: the eleven seconds of silence
+ ("s09", "ನಂತರ, ಉತ್ತರ", "silence", None, "start", -0.05, 0, 5.6),           # the "eleven seconds": a held dead silence
  ("s10", "ಆರು.", "sfx", "count_6", "start", -0.1, -8, 0),
  ("s11", "ಐದು.", "sfx", "count_5", "start", -0.1, -7, 0),
  ("s12", "ಇದು ಒಂದು ವಿಳಾಸ", "silence", None, "start", -0.05, 0, 1.2),
- ("s12", "ಇದು ಒಂದು ವಿಳಾಸ", "sfx", "impact", "start", -0.05, -6, 0),
- ("s12", "ಇದು ಒಂದು ವಿಳಾಸ", "sfx", "sub_drop", "start", -0.05, -9, 0),
+ ("s12", "ಇದು ಒಂದು ವಿಳಾಸ", "sfx", "impact", "start", -0.05, -15, 0),
+ ("s12", "ಇದು ಒಂದು ವಿಳಾಸ", "sfx", "sub_drop", "start", -0.05, -13, 0),
  ("s13", "ನಾಲ್ಕು.", "sfx", "count_4", "start", -0.1, -7, 0),
  ("s13", "ಡಿಶ್ ತಿರುಗೋದನ್ನು", "sfx", "rumble", "start", 0, -10, 0),
  ("s15", "ಮೂರು.", "sfx", "count_3", "start", -0.1, -7, 0),
@@ -319,9 +317,10 @@ C = [
  ("s19", "ಆಗಲೇ, ಅವಳ ಜೇಬಿನಲ್ಲಿ", "sfx", "phone_buzz", "start", 1.3, -10, 0),
  ("s20", "ಪ್ರಸಾರ ಪೂರ್ಣಗೊಂಡಿದೆ", "silence", None, "start", -0.05, 0, 1.6),
  ("s20", "ಪ್ರಸಾರ ಪೂರ್ಣಗೊಂಡಿದೆ", "sfx", "thump", "start", -0.05, -10, 0),
- ("s20", "ಹನ್ನೊಂದು ಗಂಟೆಗಳ", "sfx", "impact", "start", -0.05, -5, 0),
- ("s20", "ಹನ್ನೊಂದು ಗಂಟೆಗಳ", "sfx", "sub_drop", "start", -0.05, -8, 0),
- ("s21", "ಯಾರೋ, ಆ ವಿಳಾಸವನ್ನು", "sfx", "riser", "end", 0.4, -11, 0),
+ ("s20", "ಹನ್ನೊಂದು ಗಂಟೆಗಳ", "sfx", "impact", "start", -0.05, -14, 0),
+ ("s20", "ಹನ್ನೊಂದು ಗಂಟೆಗಳ", "sfx", "sub_drop", "start", -0.05, -12, 0),
+ ("s21", "ಯಾರೋ, ಆ ವಿಳಾಸವನ್ನು", "sfx", "riser", "start", -1.6, -14, 0),
+ ("s21", "ಯಾರೋ, ಆ ವಿಳಾಸವನ್ನು", "silence", None, "end", 3.0, 0, 2.9),          # let the final line breathe
 ]
 # dramatic pauses AFTER these sentences (seconds)
 PAUSE = [("s01", "ಅಲ್ಲಿ ಅವಳಿಗಾಗಿ", 0.5), ("s02", "ಲೀನಾ.", 0.7),
@@ -334,7 +333,7 @@ PAUSE = [("s01", "ಅಲ್ಲಿ ಅವಳಿಗಾಗಿ", 0.5), ("s02", "ಲ�
          ("s06", "ಅದನ್ನು ಕಳಿಸಿದ್ದೇ", 0.9), 
          ("s07", "ಅವೆಲ್ಲವನ್ನೂ", 0.4),
          ("s08", "ಮಾತಾಡೋಕೆ ಅಲ್ಲ.", 0.3), ("s08", "ತಾನು ಹಿಂಜರಿಯೋದನ್ನೂ", 0.4), ("s08", "ಕೊನೆಗೆ, ಒಂದೇ", 0.6),
-         ("s09", "ಹನ್ನೊಂದು ಸೆಕೆಂಡುಗಳ", 0.9), ("s09", "ಯಾಕಂದ್ರೆ", 0.5), ("s09", "ಅದನ್ನು ಕೇಳಿಸಿಕೊಂಡಿದ್ದು", 0.3),
+         ("s09", "ಹನ್ನೊಂದು ಸೆಕೆಂಡುಗಳ", 5.2), ("s09", "ಯಾಕಂದ್ರೆ", 0.5), ("s09", "ಅದನ್ನು ಕೇಳಿಸಿಕೊಂಡಿದ್ದು", 0.3),
          ("s10", "ಲೀನಾಗೆ ಮೈ", 0.5),
          ("s11", "ಎಲ್ಲವೂ, ಒಂದೇ ಜಾಗದ", 0.7),
          ("s12", "ಲೀನಾಳ ಗಂಟಲು", 0.4), ("s12", "ಈ ಕೌಂಟ್", 1.0), ("s12", "ಇದು ಒಂದು ವಿಳಾಸ", 0.5),
@@ -345,7 +344,7 @@ PAUSE = [("s01", "ಅಲ್ಲಿ ಅವಳಿಗಾಗಿ", 0.5), ("s02", "ಲ�
          ("s18", "ಮೌನ.", 0.8), ("s18", "ನಲವತ್ತೊಂದು", 0.5),
          ("s19", "ನಂಬರ್ ಇಲ್ಲ.", 0.4),
          ("s20", "ಪ್ರಸಾರ ಪೂರ್ಣಗೊಂಡಿದೆ", 0.6), ("s20", "ರಾತ್ರಿ ಮೂರು ಗಂಟೆ", 1.0), ("s20", "ಹನ್ನೊಂದು ಗಂಟೆಗಳ", 0.5),
-         ("s21", "ಮತ್ತು ಪ್ರತಿ ಕ್ಷಣ", 0.9)]
+         ("s21", "ಮತ್ತು ಪ್ರತಿ ಕ್ಷಣ", 0.9), ("s21", "ಯಾರೋ, ಆ ವಿಳಾಸವನ್ನು", 2.4)]
 
 
 def idx(sc, prefix):

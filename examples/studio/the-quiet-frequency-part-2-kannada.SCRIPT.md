@@ -98,7 +98,8 @@ Marks: **⟂** strategic silence (music + ambience drop out just before the line
 | 6 | ಲೀನಾ ಅದನ್ನು ಒಮ್ಮೆ ಓದ್ತಾಳೆ. | Lena reads it once. |  |
 | 7 | ಎರಡು ಸಲ. | Twice. |  |
 | 8 | ಮೂರು ಸಲ. | Three times. |  |
-| 9 | ಪ್ರತಿಯೊಂದು ಸಿಗ್ನಲ್ ಹುಟ್ಟಿದ್ದು ಇಲ್ಲೇ, ಅವಳ ಸುತ್ತ ಮಿನುಗುತ್ತಿರೋ ಇದೇ ದೀಪಗಳ ನಡುವೆ. | Every signal was born right here, among these same lights blinking all around her. |  |
+| 9 | ಪ್ರತಿಯೊಂದು ಸಿಗ್ನಲ್ ಹುಟ್ಟಿದ್ದು, ಇದೇ ವೀಕ್ಷಣಾಲಯದ ಒಳಗೆ. | Every single signal was born inside this observatory. |  |
+| 10 | ಅವಳ ಕಾಲ ಕೆಳಗೆ, ನಲವತ್ತು ಮೀಟರ್ ಆಳದಲ್ಲಿ. | Forty metres beneath her feet. |  |
 
 ## s07 · ಎಂಟು. ಏಳು.
 
@@ -127,7 +128,7 @@ Marks: **⟂** strategic silence (music + ambience drop out just before the line
 
 | | ಕನ್ನಡ (narration) | English meaning | sound |
 |---|---|---|---|
-| 1 | ಹನ್ನೊಂದು ಸೆಕೆಂಡುಗಳ ಮೌನ. | Eleven seconds of silence. | ⏸ 0.9s |
+| 1 | ಹನ್ನೊಂದು ಸೆಕೆಂಡುಗಳ ಮೌನ. | Eleven seconds of silence. | ⏸ 5.2s |
 | 2 | ನಂತರ, ಉತ್ತರ ಬರುತ್ತೆ. | Then, the answer comes. | ⟂ |
 | 3 | “ಯಾಕಂದ್ರೆ, ಅಲ್ಲಿ ಹೊರಗಿರೋ ಏನೋ ಒಂದು, ಮೊದಲು ಪ್ರಶ್ನೆ ಕೇಳಿತ್ತು.” | “Because something out there asked first.” | ⏸ 0.5s |
 | 4 | ನಲವತ್ತೊಂದು ವರ್ಷಗಳ ಹಿಂದೆ, ಆಕಾಶದ ಅದೇ ಖಾಲಿ ಮೂಲೆಯಿಂದ, ಒಂದು ಸಿಗ್ನಲ್ ಬಂದಿತ್ತು. | Forty-one years ago, a signal came from that same empty corner of the sky. |  |
@@ -189,7 +190,9 @@ Marks: **⟂** strategic silence (music + ambience drop out just before the line
 
 | | ಕನ್ನಡ (narration) | English meaning | sound |
 |---|---|---|---|
-| 3 | ಲೀನಾಗೆ ಆ ಕೇಬಲ್ ನೆನಪಾಗುತ್ತೆ. ಆ ಸೂರ್ಯೋದಯ. ಅವಳಿಗೆ ಹೇಗೆ ಗೊತ್ತಾಯ್ತು ಅಂತ, ಒಮ್ಮೆಯೂ ಕೇಳದ ಆ ಇಂಜಿನಿಯರುಗಳು. | Lena remembers the cable. The sunrise. The engineers who never once asked how she knew. |  |
+| 1 | ಲೀನಾಗೆ ಆ ಕೇಬಲ್ ನೆನಪಾಗುತ್ತೆ. | Lena remembers the cable. |  |
+| 2 | ಆ ಸೂರ್ಯೋದಯ. | The sunrise. |  |
+| 3 | ಅವಳಿಗೆ ಹೇಗೆ ಗೊತ್ತಾಯ್ತು ಅಂತ, ಒಮ್ಮೆಯೂ ಕೇಳದ ಆ ಇಂಜಿನಿಯರುಗಳು. | The engineers who never once asked how she knew. |  |
 | 4 | ಓರ್ಕಾ ಅವರನ್ನು ಉಳಿಸಿತ್ತು. | ORCA had saved them. |  |
 | 5 | ಓರ್ಕಾ ಅವಳನ್ನೂ ಉಳಿಸಿತ್ತು. | ORCA had saved her too. |  |
 | 6 | ಆದರೆ ಈಗ, ಅದೇ ಓರ್ಕಾ, ಕತ್ತಲಲ್ಲಿರೋ ಯಾವುದಕ್ಕೋ ಅವರೆಲ್ಲರ ವಿಳಾಸ ಹೇಳೋಕೆ ಹೊರಟಿದೆ. | But now, that same ORCA is about to give something in the dark the address of every one of them. | ⏸ 0.5s |
@@ -269,18 +272,15 @@ Marks: **⟂** strategic silence (music + ambience drop out just before the line
 | 3 | ಅದು ಗ್ರಹ ಅಲ್ಲ. | It is not a planet. |  |
 | 4 | ಉಪಗ್ರಹ ಅಲ್ಲ. | Not a satellite. |  |
 | 5 | ಮತ್ತು ಪ್ರತಿ ಕ್ಷಣ, ಅದರ ಬೆಳಕು ಹೆಚ್ಚುತ್ತಲೇ ಇದೆ. | And with every moment, its light grows brighter. | ⏸ 0.9s |
-| 6 | ಯಾರೋ, ಆ ವಿಳಾಸವನ್ನು ಓದಿದ್ದಾರೆ. | Someone has read the address. | 🔊 riser |
+| 6 | ಯಾರೋ, ಆ ವಿಳಾಸವನ್ನು ಓದಿದ್ದಾರೆ. | Someone has read the address. | 🔊 riser ⟂ ⏸ 2.4s |
 
 ## ಅಂತ್ಯ · ending
 
 | | ಕನ್ನಡ (narration) | English meaning | sound |
 |---|---|---|---|
-| 1 | ನಲವತ್ತೊಂದು ವರ್ಷಗಳ ಹಿಂದೆ, ಆಕಾಶ ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಿತ್ತು. | Forty-one years ago, the sky asked a question. |  |
-| 2 | ಇವತ್ತು ರಾತ್ರಿ, ಓರ್ಕಾ ಉತ್ತರ ಕೊಟ್ಟಿದೆ. | Tonight, ORCA answered. |  |
-| 3 | ಈಗ ಆ ಉತ್ತರ, ಯಾರ ಕೈ ಸೇರಿದೆ? | Now, whose hands has that answer reached? |  |
-| 4 | ಮೌನ ತರಂಗ, ಭಾಗ ಮೂರು. | The Quiet Frequency, Part Three. |  |
-| 5 | ಸಿ ಎಸ್ ವಾಲ್ಟ್‌ನಲ್ಲಿ, ಶೀಘ್ರದಲ್ಲೇ. | Coming soon, on CS Vault. |  |
-| 6 | ಸಬ್‌ಸ್ಕ್ರೈಬ್ ಮಾಡಿ, ಮುಂದಿನ ಸಿಗ್ನಲ್ ತಪ್ಪಿಸಿಕೊಳ್ಳಬೇಡಿ. | Subscribe, and don't miss the next signal. |  |
+| 1 | ಆಕಾಶ ಒಂದು ಪ್ರಶ್ನೆ ಕೇಳಿತ್ತು. | The sky asked a question. |  |
+| 2 | ಓರ್ಕಾ ಉತ್ತರ ಕೊಟ್ಟಿದೆ. | ORCA has answered. |  |
+| 4 | ಮೌನ ತರಂಗ, ಭಾಗ ಮೂರು. ಸಿ ಎಸ್ ವಾಲ್ಟ್‌ನಲ್ಲಿ ಮಾತ್ರ. | The Silent Wave, Part Three. Only on CS Vault. |  |
 
 ## On-screen text
 

@@ -23,10 +23,12 @@ TAIL = 0.7
 
 def _audio_scene(p: Project, s, first: bool) -> AScene:
     lead = 0.6 if first else p.render.transition + 0.15
+    sents = split_sentences(s.narration)
     lines = [Line(id=f"{s.id}.L{i}", kind="narration", speaker=p.narrator_voice, text=t,
                   gap_after=0.32 + float(s.pauses.get(str(i), 0.0)), speed=s.voice_speed)
-             for i, t in enumerate(split_sentences(s.narration), 1)]
-    return AScene(id=s.id, lead_in=lead, tail=TAIL, lines=lines)
+             for i, t in enumerate(sents, 1)]
+    # a pause after the LAST sentence holds the scene open (a beat of silence before the next one)
+    return AScene(id=s.id, lead_in=lead, tail=TAIL + float(s.pauses.get(str(len(sents)), 0.0)), lines=lines)
 
 
 def narrate(p: Project, log=print, only_scenes=None) -> dict:

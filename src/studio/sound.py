@@ -110,7 +110,7 @@ def build_soundtrack(p: Project, log=print) -> dict:
     if adaptive:
         _adaptive_music(p, mix, segs, length, lib, credits, synth_used)
     msegs = music_segments(p) if not adaptive or lib.music else []
-    if "outro" in segs:
+    if "outro" in segs and msegs:       # adaptive / horror scores have no mood segments
         msegs[-1]["end"] = segs["outro"].end
     for k, m in enumerate(msegs):
         start = max(0.0, m["start"] - (XFADE / 2 if k else 0))
