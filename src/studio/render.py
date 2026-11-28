@@ -140,9 +140,9 @@ def _title_clip(out: Path, dur: float, p: Project, look: _Look, kind: str) -> No
     def text_layer(txt, size, y, color, spacing=0, weight="semibold"):
         lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         d = ImageDraw.Draw(lay)
-        if spacing:
+        if spacing and not _is_indic(txt):      # letter-spacing would break Kannada conjuncts
             txt = (" " * spacing).join(txt)
-        d.text((W // 2, y), txt, font=_studio_font(size, weight), fill=color, anchor="mm")
+        d.text((W // 2, y), txt, font=_studio_font(size, weight, txt), fill=color, anchor="mm")
         return lay
 
     D = dur
@@ -155,7 +155,7 @@ def _title_clip(out: Path, dur: float, p: Project, look: _Look, kind: str) -> No
         logo_blur = logo.filter(ImageFilter.GaussianBlur(28 * W / 1920))
     if kind == "intro" and logo is not None:
         layers = [
-            (text_layer("AN ORIGINAL FICTIONAL STORY", round(H * 0.022), round(H * 0.43),
+            (text_layer(p.render.tagline, round(H * 0.022), round(H * 0.43),
                         (170, 188, 206, 255), 0, "medium"), D - 5.0, D - 4.2, D + 1, D + 2),
             (text_layer(title, round(H * 0.07), round(H * 0.52), (240, 236, 228, 255), 0, "light"),
              D - 4.6, D - 3.4, D + 1, D + 2),
@@ -168,7 +168,7 @@ def _title_clip(out: Path, dur: float, p: Project, look: _Look, kind: str) -> No
             (logo, 1.1, 1.8, D - 6.2, D - 5.4),
             (text_layer("MYSTERIES  ·  SECRETS  ·  STORIES BEYOND THE IMAGINABLE", round(H * 0.022),
                         round(H * 0.57), (170, 188, 206, 255), 0, "medium"), 2.6, 3.8, D - 6.2, D - 5.4),
-            (text_layer("AN ORIGINAL FICTIONAL STORY", round(H * 0.022), round(H * 0.43),
+            (text_layer(p.render.tagline, round(H * 0.022), round(H * 0.43),
                         (170, 188, 206, 255), 0, "medium"), D - 5.0, D - 4.2, D + 1, D + 2),
             (text_layer(title, round(H * 0.07), round(H * 0.52), (240, 236, 228, 255), 0, "light"),
              D - 4.6, D - 3.4, D + 1, D + 2),
@@ -182,9 +182,9 @@ def _title_clip(out: Path, dur: float, p: Project, look: _Look, kind: str) -> No
              0.4, 1.4, D - 1.0, D),
             (text_layer(p.render.outro_line, round(H * 0.026), round(H * 0.53), (230, 200, 140, 255), 0, "semibold"),
              1.8, 2.8, D - 1.0, D),
-            (text_layer("SUBSCRIBE TO CS VAULT", round(H * 0.02), round(H * 0.62), (200, 208, 220, 255), 2, "medium"),
+            (text_layer(p.render.subscribe_line, round(H * 0.02), round(H * 0.62), (200, 208, 220, 255), 2, "medium"),
              D * 0.55, D * 0.55 + 1.0, D - 1.0, D),
-            (text_layer("This story is fiction. Characters and events are invented.", round(H * 0.017),
+            (text_layer(p.render.fiction_notice, round(H * 0.017),
                         round(H * 0.67), (130, 145, 165, 255), 0, "medium"), D * 0.6, D * 0.6 + 1.0, D - 1.0, D),
         ]
         fx = ["bokeh"]
@@ -274,11 +274,18 @@ def _fonts_dir():
     return d if d.exists() else None
 
 
-def _studio_font(size: int, weight: str = "medium"):
+def _is_indic(text: str) -> bool:
+    return any("\u0c80" <= c <= "\u0cff" for c in text or "")
+
+
+def _studio_font(size: int, weight: str = "medium", text: str = ""):
     from PIL import ImageFont
     from src.utils import get_font
     d = _fonts_dir()
     name = {"light": "InterDisplay-Light.otf", "semibold": "InterDisplay-SemiBold.otf"}.get(weight, "Inter-Medium.otf")
+    if _is_indic(text):                  # Kannada: Noto Sans Kannada (OFL), shaped by raqm
+        name = {"light": "NotoSansKannada-Regular.ttf", "semibold": "NotoSansKannada-SemiBold.ttf"}.get(
+            weight, "NotoSansKannada-Medium.ttf")
     try:
         return ImageFont.truetype(str(d / name), size) if d else get_font(size, bold=weight != "light")
     except Exception:

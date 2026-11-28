@@ -6,3 +6,6 @@ kokoro-onnx>=0.4.9,<0.7      # Kokoro-82M TTS (Apache-2.0) via ONNX Runtime
 numpy>=1.26
 pydantic>=2.7
 pytest>=8.0                  # offline tests: pytest tests/test_audio_foundation.py
+# Kannada / Indian-language narration (AI4Bharat Indic Parler-TTS, Apache-2.0) — optional
+#   python -m src.audio setup-indic  # one-time model download (~4.6 GB)
+tokenizers>=0.15             # text tokenizers for Indic Parler-TTS (onnxruntime comes with kokoro-onnx)

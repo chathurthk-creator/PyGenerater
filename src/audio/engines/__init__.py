@@ -10,9 +10,10 @@ from __future__ import annotations
 
 from src.audio.engines.base import TTSEngine, Synth
 from src.audio.engines.fake import FakeEngine
+from src.audio.engines.indic_parler import IndicParlerEngine
 from src.audio.engines.kokoro import KokoroEngine
 
-_REGISTRY: dict[str, type] = {"kokoro": KokoroEngine, "fake": FakeEngine}
+_REGISTRY: dict[str, type] = {"kokoro": KokoroEngine, "indic_parler": IndicParlerEngine, "fake": FakeEngine}
 _INSTANCES: dict[str, TTSEngine] = {}
 
 

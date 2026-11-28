@@ -19,19 +19,30 @@ from src.studio.timeline import segments
 MAX_CHARS = 84
 
 
+def _is_indic(text: str) -> bool:
+    return any("\u0c80" <= c <= "\u0cff" for c in text or "")
+
+
+def _vlen(s: str) -> int:
+    """Visible width: Kannada vowel signs / viramas don't take their own column."""
+    import unicodedata
+    return sum(0 if unicodedata.category(c) in ("Mn", "Mc") else 1 for c in s)
+
+
 def _chunks(text: str) -> list[str]:
-    if len(text) <= MAX_CHARS:
+    lim = 68 if any("\u0c80" <= c <= "\u0cff" for c in text) else MAX_CHARS
+    if _vlen(text) <= lim:
         return [text]
     parts = re.split(r"(?<=[,;:—])\s+", text)
     out, cur = [], ""
     for part in parts:
         for w in part.split():
-            if len(cur) + len(w) + 1 > MAX_CHARS and cur:
+            if _vlen(cur) + _vlen(w) + 1 > lim and cur:
                 out.append(cur)
                 cur = w
             else:
                 cur = f"{cur} {w}".strip()
-        if len(cur) > MAX_CHARS * 0.55:
+        if _vlen(cur) > lim * 0.55:
             out.append(cur)
             cur = ""
     if cur:
@@ -76,9 +87,11 @@ def _ts_ass(t: float) -> str:
 
 
 def _wrap(text: str, width: int = 42) -> list[str]:
+    if any("\u0c80" <= c <= "\u0cff" for c in text):
+        width = 34                       # Kannada glyphs are wider than Latin letters
     words, lines, cur = text.split(), [], ""
     for w in words:
-        if len(cur) + len(w) + 1 > width and cur:
+        if _vlen(cur) + _vlen(w) + 1 > width and cur:
             lines.append(cur)
             cur = w
         else:
@@ -112,7 +125,7 @@ def _title_events(p: Project, cs) -> list[str]:
           f"{{\\an5\\pos({W // 2},{round(H * 0.415)})\\fad(900,700)}}CS VAULT PRESENTS",
           f"Dialogue: 1,{_ts_ass(at + 0.4)},{_ts_ass(end)},Title,,0,0,0,,"
           f"{{\\an5\\pos({W // 2},{round(H * 0.49)})\\fad(1100,700)\\blur0.6}}{title}"]
-    if r.brand_mark:
+    if r.brand_mark and not r.emblem_image:          # the emblem image replaces the text mark
         last = segs[-1].start if segs[-1].kind == "outro" else segs[-1].end
         ev.append(f"Dialogue: 0,{_ts_ass(end + 1)},{_ts_ass(last)},Brand,,0,0,0,,{{\\fad(1500,800)}}CS VAULT")
     return ev
@@ -126,18 +139,22 @@ def write(p: Project) -> dict:
     p.path("render", "subtitles.srt").write_text("\n".join(srt), encoding="utf-8")
     W, H = p.render.width, p.render.height
     size = round(H * 0.043)
+    # libass shapes each letter on its own when letter-spacing is non-zero, which breaks Kannada
+    # conjuncts and vowel signs, so Indic text gets zero spacing (English keeps the airy look)
+    indic = any(_is_indic(t) for _, _, t in cs) or _is_indic(p.script.title if p.script else "")
+    sp, sp_title = (0, 0) if indic else (0.6, 6)
     header = (
         "[Script Info]\nScriptType: v4.00+\n"
         f"PlayResX: {W}\nPlayResY: {H}\nWrapStyle: 2\nScaledBorderAndShadow: yes\n\n"
         "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
         "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, "
         "Alignment, MarginL, MarginR, MarginV, Encoding\n"
-        f"Style: Default,Inter Medium,{size},&H00EDEDED,&H000000FF,&H00141414,&H64000000,0,0,0,0,100,100,0.6,0,1,"
+        f"Style: Default,{p.render.subtitle_font},{size},&H00EDEDED,&H000000FF,&H00141414,&H64000000,0,0,0,0,100,100,{sp},0,1,"
         f"{max(1, size // 22)},1,2,{W // 8},{W // 8},{round(H * 0.07)},1\n"
         f"Style: Kicker,Inter Display SemiBold,{round(H * 0.022)},&H00D9E4EE,&H000000FF,&H00000000,&H64000000,"
         f"0,0,0,0,100,100,12,0,1,0,1.5,5,0,0,{round(H * 0.07)},1\n"
-        f"Style: Title,Inter Display Light,{round(H * 0.075)},&H00F0ECE6,&H000000FF,&H00000000,&H50000000,"
-        f"0,0,0,0,100,100,6,0,1,0,2,5,0,0,0,1\n"
+        f"Style: Title,{p.render.subtitle_font if indic else 'Inter Display Light'},{round(H * 0.075)},&H00F0ECE6,&H000000FF,&H00000000,&H50000000,"
+        f"0,0,0,0,100,100,{sp_title},0,1,0,2,5,0,0,0,1\n"
         f"Style: Brand,Inter Display SemiBold,{round(H * 0.018)},&H90FFFFFF,&H000000FF,&H00000000,&H00000000,"
         f"0,0,0,0,100,100,8,0,1,0,0,9,0,{round(W * 0.03)},{round(H * 0.045)},1\n\n"
         "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")

@@ -204,6 +204,11 @@ class RenderSettings(BaseModel):
     emblem_image: Optional[str] = None   # small mark shown in the corner during the story
     outro_kicker: str = "TO BE CONTINUED"
     outro_line: str = "PART 2 · COMING SOON"
+    # card / subtitle text, translatable (defaults = the English channel look)
+    tagline: str = "AN ORIGINAL FICTIONAL STORY"
+    fiction_notice: str = "This story is fiction. Characters and events are invented."
+    subscribe_line: str = "SUBSCRIBE TO CS VAULT"
+    subtitle_font: str = "Inter Medium"     # e.g. "Noto Sans Kannada Medium" for Kannada
 
 
 class Publish(BaseModel):

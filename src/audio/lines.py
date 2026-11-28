@@ -53,7 +53,9 @@ def render_line(line: Line, book: VoiceBook, *, engine_override: str | None = No
     syn = engine.synthesize(spec["text"], spec["voice"], speed=spec["speed"], lang=spec["lang"])
     audio = _trim_silence(syn.audio, syn.sample_rate)
     write_wav(path, audio, syn.sample_rate)
-    path.with_suffix(".json").write_text(json.dumps({**spec, "created": time.time()}, indent=2))
+    qa = getattr(engine, "last_info", None) or {}        # e.g. retries / issues from a sampled engine
+    path.with_suffix(".json").write_text(json.dumps({**spec, "created": time.time(), "qa": qa}, indent=2,
+                                                    ensure_ascii=False))
     return path, len(audio) / syn.sample_rate, False
 
 

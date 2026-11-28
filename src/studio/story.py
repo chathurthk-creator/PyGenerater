@@ -132,7 +132,7 @@ def write_script(p: Project, llm, max_tries: int = 2) -> tuple[Script, list[tupl
 
 
 # ── scene plan + visual style ────────────────────────────────────────────────
-_SENT = re.compile(r"(?<=[.!?…])[\"”’)]*\s+(?=[\"“‘(]?[A-Z0-9])")
+_SENT = re.compile(r"(?<=[.!?…])[\"”’)]*\s+(?=[\"“‘(]?[A-Z0-9\u0C80-\u0CFF])")
 
 
 def split_sentences(text: str) -> list[str]:

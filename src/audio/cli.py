@@ -3,6 +3,7 @@ Command line for the audio system.
 
   python -m src.audio hardware [--bench] [--json out.json]
   python -m src.audio setup [--voices am_michael am_fenrir ...]
+  python -m src.audio setup-indic          (Kannada voice: Indic Parler-TTS ONNX, ~4.6 GB, one time)
   python -m src.audio engines
   python -m src.audio voices
   python -m src.audio voice-set hero --voice am_fenrir [--speed 1.0] [--engine kokoro]
@@ -30,6 +31,7 @@ def main(argv: list[str] | None = None) -> int:
     s = sub.add_parser("setup", help="download the Kokoro model + voices (one time)")
     s.add_argument("--voices", nargs="*", default=["am_michael", "am_fenrir"])
 
+    sub.add_parser("setup-indic", help="download the Kannada / Indic voice model (one time, ~4.6 GB)")
     sub.add_parser("engines", help="list TTS engines and their cost")
     sub.add_parser("voices", help="list voice profiles and available Kokoro voices")
 
@@ -79,6 +81,15 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  voice {vname} ✓")
         print("Done. Everything now works offline.")
         return 0
+
+    if a.cmd == "setup-indic":
+        from src.audio.engines.indic_parler import IndicParlerEngine
+        eng = IndicParlerEngine()
+        print(f"Downloading Indic Parler-TTS (ONNX) → {eng.dir}")
+        eng.ensure_model()
+        ok, why = eng.available()
+        print("Done. Kannada narration now works offline." if ok else f"Not ready: {why}")
+        return 0 if ok else 1
 
     if a.cmd == "engines":
         from src.audio.engines import get_engine, list_engines

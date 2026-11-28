@@ -54,6 +54,8 @@ EMOTIONS: dict[Emotion, EmotionStyle] = {
 DEFAULT_PROFILES = {
     "narrator": VoiceProfile("narrator", voice="am_michael", speed=0.95,
                              notes="Warm storyteller; default narration voice."),
+    "kn_narrator": VoiceProfile("kn_narrator", engine="indic_parler", voice="Suresh", speed=0.97, lang="kn",
+                                notes="Kannada storyteller (AI4Bharat Indic Parler-TTS, male). Alternative: Anu (female)."),
     "hero": VoiceProfile("hero", voice="am_fenrir", speed=1.0,
                          notes="CS Vault host / main character. Change once you pick a voice."),
 }
