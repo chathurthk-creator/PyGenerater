@@ -59,6 +59,23 @@ def render_line(line: Line, book: VoiceBook, *, engine_override: str | None = No
     return path, len(audio) / syn.sample_rate, False
 
 
+LINE_LEVEL_DB = -24.0
+
+
+def _level_gain(a: np.ndarray, sr: int, target_db: float = LINE_LEVEL_DB) -> float:
+    """Gain that brings a sentence's SPEECH (not its pauses) to the common narration level."""
+    hop = max(1, int(0.02 * sr))
+    n = len(a) // hop
+    if n < 3:
+        return 1.0
+    rms = np.sqrt((a[: n * hop].reshape(n, hop).astype(np.float64) ** 2).mean(1))
+    speech = rms[rms > max(1e-4, np.percentile(rms, 90) * 0.25)]
+    if not speech.size:
+        return 1.0
+    lvl = 20 * np.log10(np.sqrt(np.mean(speech ** 2)) + 1e-9)
+    return float(np.clip(10 ** ((target_db - lvl) / 20), 0.25, 4.0))
+
+
 def _trim_silence(a: np.ndarray, sr: int, thresh: float = 0.01, pad: float = 0.05) -> np.ndarray:
     idx = np.where(np.abs(a) > thresh)[0]
     if idx.size == 0:
@@ -101,6 +118,7 @@ def render_scene_voice(episode: Episode, scene: Scene, *, book: VoiceBook | None
         gain = db_to_gain(ln.volume_db + prof.volume_db + EMOTIONS[ln.emotion].volume_db)
         i0 = int(span["start"] * sr)
         a = a.astype(np.float32).copy()
+        a *= _level_gain(a, sr)                          # same speech loudness for every sentence
         fi, fo = min(len(a) // 4, int(0.012 * sr)), min(len(a) // 4, int(0.045 * sr))
         if fi:
             a[:fi] *= np.linspace(0, 1, fi)              # no clicks or hard starts between sentences

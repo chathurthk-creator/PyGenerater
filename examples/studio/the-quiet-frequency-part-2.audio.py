@@ -5,7 +5,7 @@ from src.studio.story import split_sentences
 
 p = Project.load("the-quiet-frequency-part-2")
 r = p.render
-r.score, r.voice_fx, r.transition_sfx = "adaptive", True, True
+r.score, r.voice_fx, r.transition_sfx = "horror", True, True
 r.cold_open_voice = ("Last time, a voice that sounded like her own saved her life. "
                      "Tonight, she finds out who it really was.")
 r.cold_open_image = "s03"
@@ -27,17 +27,17 @@ C = [
  ("s05", "Nine.", "sfx", "count_9", "start", -0.1, -8, 0),
  ("s05", "She runs to the server room", "sfx", "footsteps", "start", 0.2, -13, 0),
  ("s06", "She finds the log files", "sfx", "static", "start", 0.3, -17, 0),
- ("s06", "ORCA sent it.", "sfx", "riser", "start", -1.3, -13, 0),          # builds… then cuts to silence
+ ("s06", "ORCA sent it.", "sfx", "riser", "start", -1.3, -15, 0),          # builds… then cuts to silence
  ("s06", "ORCA sent it.", "silence", None, "start", -0.05, 0, 1.3),
- ("s06", "ORCA sent it.", "sfx", "impact", "start", -0.05, -6, 0),
- ("s06", "ORCA sent it.", "sfx", "sub_drop", "start", -0.05, -9, 0),
+ ("s06", "ORCA sent it.", "sfx", "impact", "start", -0.05, -16, 0),   # sits under the voice
+ ("s06", "ORCA sent it.", "sfx", "sub_drop", "start", -0.05, -16, 0),
  ("s07", "Eight.", "sfx", "count_8", "start", -0.1, -8, 0),
  ("s07", "Seven.", "sfx", "count_7", "start", -0.1, -8, 0),
  ("s10", "Six.", "sfx", "count_6", "start", -0.1, -8, 0),
  ("s11", "Five.", "sfx", "count_5", "start", -0.1, -7, 0),
  ("s12", "It is an address.", "silence", None, "start", -0.05, 0, 1.2),
- ("s12", "It is an address.", "sfx", "impact", "start", -0.05, -6, 0),
- ("s12", "It is an address.", "sfx", "sub_drop", "start", -0.05, -9, 0),
+ ("s12", "It is an address.", "sfx", "impact", "start", -0.05, -15, 0),
+ ("s12", "It is an address.", "sfx", "sub_drop", "start", -0.05, -13, 0),
  ("s13", "Four.", "sfx", "count_4", "start", -0.1, -7, 0),
  ("s13", "The dish locks into position", "sfx", "rumble", "start", 0, -10, 0),
  ("s15", "Three.", "sfx", "count_3", "start", -0.1, -7, 0),
@@ -53,14 +53,17 @@ C = [
  ("s19", "Then, in her pocket", "sfx", "phone_buzz", "start", 1.3, -10, 0),
  ("s20", "Transmission completed", "silence", None, "start", -0.05, 0, 1.6),
  ("s20", "Transmission completed", "sfx", "thump", "start", -0.05, -10, 0),
- ("s20", "Eleven hours ago.", "sfx", "impact", "start", -0.05, -5, 0),
- ("s20", "Eleven hours ago.", "sfx", "sub_drop", "start", -0.05, -8, 0),
- ("s21", "And it is getting brighter.", "sfx", "riser", "end", 0.4, -11, 0),
+ ("s20", "Eleven hours ago.", "sfx", "impact", "start", -0.05, -14, 0),
+ ("s20", "Eleven hours ago.", "sfx", "sub_drop", "start", -0.05, -12, 0),
+ ("s09", "Because something out there", "silence", None, "start", -0.05, 0, 5.6),  # the eleven seconds: held dead silence
+ ("s21", "And it is getting brighter.", "sfx", "riser", "start", -1.6, -14, 0),       # builds INTO the last line
+ ("s21", "And it is getting brighter.", "silence", None, "end", 3.0, 0, 2.9),        # …then let it breathe
 ]
 # extra pauses so the silences have room (pause AFTER the sentence before the reveal)
 PAUSE = [("s02", "Lena.", 0.6), ("s06", "At three seventeen, ORCA did not receive", 1.3),
          ("s12", "The countdown is not a warning.", 1.2), ("s17", "She pulls the handle.", 0.9),
-         ("s19", "No name.", 0.6), ("s20", "Transmission completed", 1.0), ("s21", "Something that was not there", 0.7)]
+         ("s19", "No name.", 0.6), ("s20", "Transmission completed", 1.0), ("s21", "Something that was not there", 0.7),
+         ("s09", "The answer comes in eleven seconds.", 5.2), ("s21", "And it is getting brighter.", 2.4)]
 
 
 def idx(sc, prefix):
