@@ -16,7 +16,7 @@ from src.studio.project import Project
 from src.studio.story import split_sentences, voice_chunks
 from src.studio.timeline import segments
 
-MAX_CHARS = 84
+MAX_CHARS = 64                 # per cue (2 lines); short enough to read on a phone
 
 
 def _is_indic(text: str) -> bool:
@@ -30,21 +30,30 @@ def _vlen(s: str) -> int:
 
 
 def _chunks(text: str) -> list[str]:
+    """Split a long line into readable subtitle cues: whole sentences and clauses first,
+    words only when a single clause is too long."""
     lim = 68 if any("\u0c80" <= c <= "\u0cff" for c in text) else MAX_CHARS
     if _vlen(text) <= lim:
         return [text]
-    parts = re.split(r"(?<=[,;:—])\s+", text)
+    parts = [x for x in re.split(r"(?:(?<=[.!?…][”\"’])|(?<=[.!?…])|(?<=[,;:—]))\s+", text) if x]
     out, cur = [], ""
     for part in parts:
-        for w in part.split():
-            if _vlen(cur) + _vlen(w) + 1 > lim and cur:
+        if _vlen(part) > lim:                     # one very long clause: break it by words
+            if cur:
                 out.append(cur)
-                cur = w
-            else:
-                cur = f"{cur} {w}".strip()
-        if _vlen(cur) > lim * 0.55:
+                cur = ""
+            for w in part.split():
+                if cur and _vlen(cur) + _vlen(w) + 1 > lim:
+                    out.append(cur)
+                    cur = w
+                else:
+                    cur = f"{cur} {w}".strip()
+            continue
+        if cur and _vlen(cur) + _vlen(part) + 1 > lim:
             out.append(cur)
-            cur = ""
+            cur = part
+        else:
+            cur = f"{cur} {part}".strip()
     if cur:
         out.append(cur)
     return out
@@ -95,22 +104,35 @@ def _ts_ass(t: float) -> str:
     return f"{cs // 360000:d}:{cs // 6000 % 60:02d}:{cs // 100 % 60:02d}.{cs % 100:02d}"
 
 
-def _wrap(text: str, width: int = 42) -> list[str]:
+_WEAK = {"a", "an", "the", "of", "to", "in", "on", "at", "for", "and", "or", "but", "with", "from", "by", "her", "his",
+         "its", "my", "our", "your", "their", "that", "this", "has", "had", "is", "was", "are", "were", "be", "will",
+         "would", "can", "not", "no", "every", "into", "than", "as", "so", "if", "it", "i", "she", "he", "they", "we"}
+
+
+_COMPOUNDS = {("control", "room"), ("server", "room"), ("junction", "box"), ("log", "files"), ("transistor", "radio"),
+              ("warning", "light"), ("radio", "telescope"), ("star", "map"), ("phone", "screen"), ("three", "seventeen"),
+              ("two", "seventeen"), ("two", "sixteen"), ("forty-one", "years"), ("eleven", "seconds"), ("eleven", "hours")}
+
+
+def _wrap(text: str, width: int = 38) -> list[str]:
+    """One line if it fits, otherwise the two most balanced lines, breaking after a comma when one is close."""
     if any("\u0c80" <= c <= "\u0cff" for c in text):
         width = 34                       # Kannada glyphs are wider than Latin letters
-    words, lines, cur = text.split(), [], ""
-    for w in words:
-        if _vlen(cur) + _vlen(w) + 1 > width and cur:
-            lines.append(cur)
-            cur = w
-        else:
-            cur = f"{cur} {w}".strip()
-    if cur:
-        lines.append(cur)
-    if len(lines) > 2:   # rebalance into two lines
-        half = len(words) // 2
-        lines = [" ".join(words[:half]), " ".join(words[half:])]
-    return lines
+    words = text.split()
+    if _vlen(text) <= width or len(words) < 2:
+        return [text]
+
+    def cost(k):
+        a, b = " ".join(words[:k]), " ".join(words[k:])
+        over = max(0, _vlen(a) - width) + max(0, _vlen(b) - width)
+        comma = -14 if words[k - 1].endswith((",", ";", ":", "—")) else 0
+        dangling = 25 if words[k - 1].lower().strip("“\"") in _WEAK else 0     # never end a line on "the", "of"…
+        pair = (words[k - 1].lower().strip(",.“\""), words[k].lower().strip(",.”\""))
+        dangling += 25 if pair in _COMPOUNDS else 0
+        return over * 100 + abs(_vlen(a) - _vlen(b)) + comma + dangling
+
+    k = min(range(1, len(words)), key=cost)
+    return [" ".join(words[:k]), " ".join(words[k:])]
 
 
 def _title_events(p: Project, cs) -> list[str]:

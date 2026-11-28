@@ -41,6 +41,7 @@ rows, problems = [], []
 
 
 def check(n, name, ok, detail):
+    ok = None if ok is None else bool(ok)
     rows.append((n, name, "✅" if ok is True else ("⚠️" if ok is None else "❌"), detail))
     if ok is False:
         problems.append(f"{n}. {name}: {detail}")
@@ -130,20 +131,24 @@ for spk in ("narrator", "orca", "lena_tx"):
             continue
         x = st["voice"][int(a0 * SR):int(b0 * SR)]
         vs = voice_stats(x, SR)
-        if vs["f0"]:
+        # identity = pitch on sentence-length lines (short phrases rise and fall with intonation) + voice texture
+        if vs["f0"] and b0 - a0 >= 2.0:
             F.append(vs["f0"])
         L.append(vs["lvl"])
         mp = mel_profile(x, SR)
         if mp is not None:
             M.append(mp)
-    F, L = np.array(F), np.array(L)
+    F, L, Ms = np.array(F), np.array(L), np.stack(M)
     semis = 12 * np.log2(F / np.median(F))
-    prof[spk] = {"f0": float(np.median(F)), "p90": float(np.percentile(np.abs(semis), 90)),
-                 "lvl_range": float(np.percentile(L, 95) - np.percentile(L, 5)), "mel": np.median(np.stack(M), 0)}
-cons = all(v_["p90"] < 3.0 and v_["lvl_range"] < 6.0 for v_ in prof.values())
-check(6, "Each voice stays consistent", cons, " · ".join(
-    f"{k}: median {v_['f0']:.0f} Hz, 90% of lines within ±{v_['p90']:.1f} st, loudness spread {v_['lvl_range']:.1f} dB"
-    for k, v_ in prof.items()))
+    med = np.median(Ms, 0)
+    tex = np.sqrt(((Ms - med) ** 2).mean(1))
+    prof[spk] = {"f0": float(np.median(F)), "p90": float(np.percentile(np.abs(semis), 90)), "n": len(F),
+                 "lvl_range": float(np.percentile(L, 95) - np.percentile(L, 5)), "mel": med,
+                 "tex90": float(np.percentile(tex, 90))}
+cons = all(v_["p90"] < 2.0 and v_["tex90"] < 4.0 and v_["lvl_range"] < 6.0 for v_ in prof.values())
+check(6, "Each voice stays consistent (identity)", cons, " · ".join(
+    f"{k}: {v_['f0']:.0f} Hz, pitch within ±{v_['p90']:.1f} st on {v_['n']} sentence-length lines, texture within "
+    f"{v_['tex90']:.1f} dB of its own average, loudness spread {v_['lvl_range']:.1f} dB" for k, v_ in prof.items()))
 dist = lambda a_, b_: float(np.sqrt(np.mean((prof[a_]["mel"] - prof[b_]["mel"]) ** 2)))
 pair = {("narrator", "orca"): dist("narrator", "orca"), ("narrator", "lena_tx"): dist("narrator", "lena_tx"),
         ("orca", "lena_tx"): dist("orca", "lena_tx")}
@@ -224,7 +229,8 @@ for c in cues:
     prev_end = b0
 check(11, "Subtitles in sync and readable", not bad and len(fast) <= 3 and not long_,
       f"{len(cues)} cues from exact line timings, no overlaps; {len(fast)} faster than 22 chars/s; "
-      f"max 2 lines × 44 chars" + (f"; fast: {fast}" if fast else ""))
+      + (f"{len(long_)} cue(s) over 2 lines × 44 chars: {long_}" if long_ else "all within 2 lines × 44 chars")
+      + (f"; fast: {fast}" if fast else ""))
 
 # 13 ending
 s14 = segs["s14"]
@@ -241,10 +247,11 @@ check(13, "Ending cliffhanger lands", after < -45 and hit > -40,
 x = st["sfx"][int(I0 * SR):int((I0 + 18) * SR)]
 env = np.array([np.abs(x[i:i + 480]).max() for i in range(0, len(x) - 480, 480)])
 breath = env[int(12.28 / 0.01):int(12.55 / 0.01)].max()
-peak_t = (np.argmax(env[int(12.0 / 0.01):int(13.5 / 0.01)]) * 0.01 + 12.0)
-check(14, "CS Vault intro: logo hit in sync", breath < 1e-4 and abs(peak_t - 12.6) < 0.12,
-      f"silent breath 12.25–12.6 s, then the hit at {peak_t:.2f} s; the logo flash is rendered from the same "
-      f"event time (12.6 s)")
+win = env[int(12.5 / 0.01):int(13.5 / 0.01)]
+onset = 12.5 + int(np.argmax(win > 0.5 * win.max())) * 0.01           # the hit's attack, not its later peak
+check(14, "CS Vault intro: logo hit in sync", breath < 1e-4 and abs(onset - 12.6) < 0.05,
+      f"silent breath 12.25–12.6 s, then the hit lands at {onset:.2f} s; the logo flash is rendered from the same "
+      f"event time (12.60 s)")
 
 rep = ["# QC report — The Quiet Frequency Part 3", "", f"File: `{final.relative_to(ROOT)}`", "",
        "| # | Check | Result | Detail |", "|---|---|---|---|"]
