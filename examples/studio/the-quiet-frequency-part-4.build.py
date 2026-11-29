@@ -41,17 +41,17 @@ def curly(t: str) -> str:
 # scene → (mood, motion, strength, pace, transition INTO the scene, overlays, ambience, tension, narrator speed)
 LOOK = {
  "s01": ("mysterious", "zoom_out", 0.08, "slow", "dissolve", ["dust"], "suspense_drone", 3, 1.0),
- "s02": ("tense", "zoom_in", 0.10, "slow", "dissolve", ["dust"], "room_tone", 4, 1.0),
+ "s02": ("tense", "zoom_in", 0.05, "slow", "dissolve", ["dust"], "room_tone", 4, 1.0),
  "s03": ("dark", "zoom_in", 0.10, "slow", "cut", ["dust"], "room_tone", 4, 1.0),
  "s04": ("emotional", "zoom_in", 0.12, "slow", "dissolve", ["dust"], "room_tone", 5, 0.97),
  "s05": ("mysterious", "pan_left", 0.10, "normal", "cut", ["dust"], "room_tone", 4, 1.0),
- "s06": ("dark", "zoom_in", 0.14, "slow", "cut", ["dust"], "room_tone", 5, 0.98),
+ "s06": ("dark", "zoom_out", 0.06, "slow", "cut", ["dust"], "room_tone", 5, 0.98),
  "s07": ("emotional", "drift", 0.08, "slow", "dissolve", ["dust"], "room_tone", 4, 0.96),
  "s08": ("tense", "zoom_in", 0.12, "normal", "cut", ["flicker"], "server_room", 7, 0.98),
  "s09": ("emotional", "zoom_in", 0.12, "slow", "cut", ["dust"], "room_tone", 6, 0.95),
  "s10": ("emotional", "zoom_out", 0.10, "slow", "dissolve", ["dust"], "room_tone", 6, 0.96),
  "s11": ("dark", "zoom_in", 0.14, "slow", "cut", ["dust"], "room_tone", 7, 0.97),
- "s12": ("tense", "pan_left", 0.12, "normal", "cut", ["flicker"], "room_tone", 8, 1.0),
+ "s12": ("tense", "zoom_out", 0.06, "normal", "cut", ["flicker"], "room_tone", 8, 1.0),
  "s13": ("dark", "zoom_in", 0.16, "slow", "cut", ["dust", "flicker"], "room_tone", 9, 0.95),
 }
 # (scene, line prefix, kind, tag, at, offset, volume_db, dur, until-line prefix)
