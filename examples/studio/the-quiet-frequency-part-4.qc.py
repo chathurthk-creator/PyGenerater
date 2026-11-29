@@ -134,7 +134,7 @@ for spk in ("narrator", "lena", "orca", "elena_tape"):   # lena_tx: 1 recap line
         if vs["f0"] and b0 - a0 >= (2.0 if spk != "lena" else 1.0):   # Lena's lines are short replies
             F.append(vs["f0"])
         L.append(vs["lvl"])
-        mp = mel_profile(x, SR)
+        mp = mel_profile(x, SR) if b0 - a0 >= 1.0 else None    # one-word replies ("Why?") have no stable texture
         if mp is not None:
             M.append(mp)
     F, L, Ms = np.array(F), np.array(L), np.stack(M)
@@ -191,14 +191,16 @@ for sc in p.scenes:
         mus = max(db(st["music"][int(a0 * SR):int(b0 * SR)]), db(st["ambience"][int(a0 * SR):int(b0 * SR)]))
         sil.append((sc.id, round(anchor - c.dur, 1), c.dur, mus))
 quiet = [s_ for s_ in sil if s_[3] < -60]
-bigs = [s_ for s_ in sil if s_[2] >= 10]                       # the two long held silences (s06, s13)
+# the two long cues (s06, s13) are music-out windows UNDER Elena's tapes (plan: "music out under Elena's line",
+# "tape hiss only, music out"): her voice and the tape hiss are meant to be there, the music is not
+bigs = [s_ for s_ in sil if s_[2] >= 10]
 big_lv = []
 for b_ in bigs:
     a0, b0 = b_[1] + 0.3, b_[1] + b_[2] - 0.2
-    big_lv.append(max(db(st[k][int(a0 * SR):int(b0 * SR)]) for k in ("music", "ambience", "voice")))
+    big_lv.append(max(db(st[k][int(a0 * SR):int(b0 * SR)]) for k in ("music", "ambience")))
 check(9, "Silences at the intended moments", len(quiet) == len(sil) and all(x < -50 for x in big_lv),
-      f"{len(quiet)}/{len(sil)} planned silences have music and ambience fully out; long silences "
-      + ", ".join(f"{b_[0]} {b_[2]:.0f} s (loudest music/voice {x:.0f} dBFS; tape hiss may remain)" for b_, x in zip(bigs, big_lv)))
+      f"{len(quiet)}/{len(sil)} planned silences have music and ambience fully out; music-out under Elena's tapes: "
+      + ", ".join(f"{b_[0]} {b_[2]:.0f} s (music/ambience {x:.0f} dBFS)" for b_, x in zip(bigs, big_lv)))
 
 # 10 transitions (clip joins: no audio clicks at boundaries, video has fades/dissolves as planned)
 jumps = []
