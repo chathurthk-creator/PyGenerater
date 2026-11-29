@@ -15,7 +15,7 @@ File: `projects/the-quiet-frequency-part-4/render/final.mp4`
 | 9 | Silences at the intended moments | ✅ | 16/16 planned silences have music and ambience fully out; music-out under Elena's tapes: s06 12 s (music/ambience -240 dBFS), s13 11 s (music/ambience -240 dBFS) |
 | 10 | Smooth transitions | ✅ | 15 joins; no clicks (largest sample step 0.063); transitions as planned (cut, dissolve) |
 | 11 | Subtitles in sync and readable | ✅ | 223 cues from exact line timings, no overlaps; 0 faster than 22 chars/s; all within 2 lines × 44 chars |
-| 12 | Resolution / frame rate / audio | ✅ | 1920×1080 h264 30/1 fps · aac 48 kHz 2 ch · 10.18 min · 6.7 Mbit/s |
+| 12 | Resolution / frame rate / audio | ✅ | 1920×1080 h264 30/1 fps · aac 48 kHz 2 ch · 10.18 min · 6.6 Mbit/s |
 | 13 | Ending: Elena's final line, nothing after it | ✅ | last line (elena_tape): "“Lena, if you're hearing this… don't cut the power.”" → 3.7 s of silence (loudest music/voice/sfx -240 dBFS) → 'to be continued' card |
 | 14 | CS Vault intro: logo hit in sync | ✅ | silent breath 12.25–12.6 s, then the hit lands at 12.60 s; the logo flash is rendered from the same event time (12.60 s) |
 
