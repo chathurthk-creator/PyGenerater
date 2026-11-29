@@ -61,6 +61,10 @@ DEFAULT_PROFILES = {
                          notes="ORCA: calm, controlled, slightly synthetic (subtle processing, not a robot voice)."),
     "lena_tx": VoiceProfile("lena_tx", voice="af_heart", speed=0.94, fx="radio",
                             notes="Lena's voice arriving as a transmission: distant, strained, radio interference."),
+    "lena": VoiceProfile("lena", voice="af_heart", speed=0.97,
+                         notes="Lena speaking in person (same voice as her Part 3 transmission, without the radio)."),
+    "elena_tape": VoiceProfile("elena_tape", voice="bf_emma", speed=0.9, fx="tape",
+                               notes="Elena Varga on 40-year-old reel-to-reel tapes: warm, mature, tired, composed."),
     "hero": VoiceProfile("hero", voice="am_fenrir", speed=1.0,
                          notes="CS Vault host / main character. Change once you pick a voice."),
 }

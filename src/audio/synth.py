@@ -617,3 +617,74 @@ def speaker_crackle(seed=0, dur=0.6) -> np.ndarray:
 SFX.update({"power_up": power_up, "breath": breath, "whisper_word": whisper_word, "tape_hiss": tape_hiss,
             "radio_broadcast": radio_broadcast, "radio_tune": radio_tune, "shimmer": shimmer,
             "speaker_crackle": speaker_crackle})
+
+
+# ── Part 4 additions ─────────────────────────────────────────────────────────
+def hum_lullaby(seed=0, dur=7.0) -> np.ndarray:
+    """A woman softly humming an original, simple lullaby ("mm" vowel: low formants, gentle vibrato)."""
+    notes = [(62, 0.7), (65, 0.5), (64, 0.5), (62, 0.9), (57, 0.6), (60, 0.6), (62, 1.4), (0, 0.3), (65, 0.6),
+             (64, 0.6), (60, 1.2)]
+    out = np.zeros(int(dur * SR), np.float32)
+    t0 = 0.2
+    for midi, d in notes:
+        if t0 + d > dur:
+            break
+        if midi:
+            n = int(d * SR)
+            t = np.arange(n) / SR
+            f0 = 440 * 2 ** ((midi - 69) / 12) * (1 + 0.006 * np.sin(2 * np.pi * 5.2 * t))
+            ph = 2 * np.pi * np.cumsum(f0) / SR
+            x = sum(np.sin(k * ph) * (1 / k) * np.exp(-((k * f0.mean() - 260) / 380) ** 2) for k in range(1, 12))
+            env = np.minimum(1, t / 0.08) * np.minimum(1, (d - t) / 0.12) ** 1.5
+            i = int(t0 * SR)
+            out[i:i + n] += (x * env).astype(np.float32)
+        t0 += d
+    breath = shaped_noise(dur, 300, 2500, seed) * 0.02
+    x = out / (np.abs(out).max() + 1e-9) * 0.5 + breath
+    return stereo(x.astype(np.float32))
+
+
+def tape_start(seed=0, dur=1.2) -> np.ndarray:
+    """Reel-to-reel play: a mechanical clunk, then the motor and the hiss coming up."""
+    t = _t(dur)
+    clunk = shaped_noise(dur, 150, 2500, seed) * np.exp(-t * 40) * 0.9
+    motor = np.sin(2 * np.pi * (55 + 5 * np.minimum(1, t / 0.4)) * t) * np.minimum(1, t / 0.3) * 0.12
+    hiss = shaped_noise(dur, 2000, 9000, seed + 1) * np.minimum(1, t / 0.5) * 0.12
+    return stereo((clunk + motor + hiss).astype(np.float32), 0.2)
+
+
+def tape_stop(seed=0, dur=0.6) -> np.ndarray:
+    t = _t(dur)
+    return stereo((shaped_noise(dur, 150, 3000, seed) * np.exp(-t * 35) * 0.8).astype(np.float32))
+
+
+def page_turn(seed=0, dur=0.7) -> np.ndarray:
+    t = _t(dur)
+    x = shaped_noise(dur, 1200, 9000, seed) * np.exp(-((t - 0.25) / 0.12) ** 2) * 0.6
+    return stereo(x.astype(np.float32), 0.4)
+
+
+def heavy_door(seed=0, dur=2.4) -> np.ndarray:
+    t = _t(dur)
+    groan = np.sin(2 * np.pi * np.cumsum(95 + 25 * np.sin(2 * np.pi * 0.8 * t)) / SR) * np.exp(-t * 0.9) * 0.4
+    scrape = shaped_noise(dur, 300, 3000, seed) * np.exp(-t * 1.2) * 0.25
+    thud = np.sin(2 * np.pi * 50 * t) * np.exp(-(t - 1.6).clip(0) * 9) * (t > 1.6) * 0.8
+    return stereo((groan + scrape + thud).astype(np.float32), 0.5)
+
+
+def flicker_buzz(seed=0, dur=2.5) -> np.ndarray:
+    """Lights dimming: a mains buzz that stutters and drops out."""
+    t = _t(dur)
+    r = _rng(seed)
+    buzz = (np.sign(np.sin(2 * np.pi * 100 * t)) * 0.3 + np.sin(2 * np.pi * 50 * t)) * 0.25
+    gate = np.repeat((r.random(int(dur * 14) + 1) > 0.35).astype(np.float32), int(SR / 14) + 1)[: len(t)]
+    return stereo((buzz * gate * np.exp(-t * 0.4)).astype(np.float32), 0.3)
+
+
+def torch_click(seed=0, dur=0.3) -> np.ndarray:
+    t = _t(dur)
+    return stereo((shaped_noise(dur, 2000, 8000, seed) * np.exp(-t * 120) * 0.7).astype(np.float32))
+
+
+SFX.update({"hum_lullaby": hum_lullaby, "tape_start": tape_start, "tape_stop": tape_stop, "page_turn": page_turn,
+            "heavy_door": heavy_door, "flicker_buzz": flicker_buzz, "torch_click": torch_click})

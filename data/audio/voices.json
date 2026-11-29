@@ -48,5 +48,25 @@
     "lang": null,
     "notes": "Lena's voice arriving as a transmission: distant, strained, radio interference.",
     "fx": "radio"
+  },
+  "lena": {
+    "name": "lena",
+    "engine": "kokoro",
+    "voice": "af_heart",
+    "speed": 0.97,
+    "volume_db": 0.0,
+    "lang": null,
+    "notes": "Lena speaking in person (same voice as her Part 3 transmission, without the radio).",
+    "fx": null
+  },
+  "elena_tape": {
+    "name": "elena_tape",
+    "engine": "kokoro",
+    "voice": "bf_emma",
+    "speed": 0.9,
+    "volume_db": 0.0,
+    "lang": null,
+    "notes": "Elena Varga on 40-year-old reel-to-reel tapes: warm, mature, tired, composed.",
+    "fx": "tape"
   }
 }
