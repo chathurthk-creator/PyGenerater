@@ -688,3 +688,65 @@ def torch_click(seed=0, dur=0.3) -> np.ndarray:
 
 SFX.update({"hum_lullaby": hum_lullaby, "tape_start": tape_start, "tape_stop": tape_stop, "page_turn": page_turn,
             "heavy_door": heavy_door, "flicker_buzz": flicker_buzz, "torch_click": torch_click})
+
+
+# ── Part 5 additions ─────────────────────────────────────────────────────────
+def radio_dropout(seed=0, dur=17.0) -> np.ndarray:
+    """A station mid-broadcast that drops to dead air for exactly eleven seconds, then carries on."""
+    on = radio_broadcast(seed, dur)
+    t = _t(dur)
+    gate = np.where((t > 3.0) & (t < 14.0), 0.0, 1.0)
+    k = int(0.03 * SR)
+    gate = np.convolve(gate, np.ones(k) / k, mode="same")              # tiny ramps, no clicks
+    air = shaped_noise(dur, 2000, 7000, seed + 5) * 0.012 * (1 - gate)   # the faint hiss of a dead carrier
+    return (on * gate[:, None] + stereo(air.astype(np.float32))).astype(np.float32)
+
+
+def car_climb(seed=0, dur=9.0) -> np.ndarray:
+    """An old car labouring up a mountain road at night, heard as if through its own radio static."""
+    t = _t(dur)
+    rpm = 38 + 10 * np.minimum(1, t / dur) + 2.5 * np.sin(2 * np.pi * 0.21 * t)
+    ph = 2 * np.pi * np.cumsum(rpm) / SR
+    eng = (np.sin(ph) + 0.5 * np.sin(2 * ph) + 0.25 * np.sin(3 * ph + 0.4)) * 0.22
+    tyres = shaped_noise(dur, 120, 900, seed) * 0.10
+    x = (eng + tyres) * np.minimum(1, t / 1.5) * np.minimum(1, (dur - t) / 1.5)
+    return stereo(x.astype(np.float32), 0.2)
+
+
+def long_tone(seed=0, dur=6.0) -> np.ndarray:
+    """A thin tone rising out of radio static, then cut off."""
+    t = _t(dur)
+    f = 900 + 500 * (t / dur) ** 1.5
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, t / 1.0) * 0.18
+    x = x * (t < dur - 0.05) + shaped_noise(dur, 1500, 6000, seed) * 0.05 * np.exp(-t * 0.4)
+    return stereo(x.astype(np.float32))
+
+
+def dish_motor(seed=0, dur=7.0) -> np.ndarray:
+    """The dish slewing on its own: a deep geared groan with metal creaks."""
+    t = _t(dur)
+    g = motor_groan(seed, dur)
+    creak = np.sin(2 * np.pi * np.cumsum(420 + 60 * np.sin(2 * np.pi * 0.7 * t)) / SR)
+    creak *= (np.sin(2 * np.pi * 0.35 * t) > 0.92) * 0.08
+    return (g + stereo(creak.astype(np.float32), 0.6)).astype(np.float32)
+
+
+def mic_on(seed=0, dur=2.0) -> np.ndarray:
+    """An old console microphone switching on: a click, then a faint live hum."""
+    t = _t(dur)
+    click = shaped_noise(dur, 1500, 7000, seed) * np.exp(-t * 90) * 0.8
+    hum = (np.sin(2 * np.pi * 50 * t) + 0.4 * np.sin(2 * np.pi * 150 * t)) * 0.05 * np.minimum(1, t / 0.3)
+    return stereo((click + hum).astype(np.float32))
+
+
+def pencil(seed=0, dur=2.6) -> np.ndarray:
+    """A pencil writing quickly on paper."""
+    t = _t(dur)
+    r = _rng(seed)
+    strokes = np.clip(np.sin(2 * np.pi * 5.5 * t + r.uniform(0, 6)), 0, 1) ** 2
+    x = shaped_noise(dur, 2500, 9000, seed) * strokes * 0.25
+    return stereo(x.astype(np.float32), 0.2)
+
+
+SFX.update({"radio_dropout": radio_dropout, "car_climb": car_climb, "long_tone": long_tone,
+            "dish_motor": dish_motor, "mic_on": mic_on, "pencil": pencil})
