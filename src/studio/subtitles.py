@@ -56,6 +56,31 @@ def _chunks(text: str) -> list[str]:
             cur = f"{cur} {part}".strip()
     if cur:
         out.append(cur)
+    return _no_orphans(out, lim)
+
+
+def _no_orphans(out: list[str], lim: int, short: int = 16) -> list[str]:
+    """No tiny cue ('a name.', 'Back inside,') flashing on its own: merge it with its neighbour, or re-split the pair
+    into two balanced cues at the word boundary nearest the middle (a comma is preferred)."""
+    i = 0
+    while len(out) > 1 and i < len(out):
+        if _vlen(out[i]) >= short:
+            i += 1
+            continue
+        j = i - 1 if i == len(out) - 1 else i + 1          # the tail joins the cue before it; others the cue after
+        a, b = (out[j], out[i]) if j < i else (out[i], out[j])
+        both = f"{a} {b}"
+        k = min(i, j)
+        if _vlen(both) <= lim:
+            out[k:k + 2] = [both]
+        else:
+            w = both.split()
+            best = min(range(1, len(w)), key=lambda n: abs(_vlen(" ".join(w[:n])) - _vlen(both) / 2)
+                       - (6 if w[n - 1].endswith(",") else 0))
+            out[k:k + 2] = [" ".join(w[:best]), " ".join(w[best:])]
+            i = k + 2
+            continue
+        i = k
     return out
 
 
