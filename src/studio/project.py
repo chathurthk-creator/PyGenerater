@@ -170,6 +170,7 @@ class Scene(BaseModel):
     tension: Optional[int] = None        # 0..10 drives the adaptive score (None = from mood)
     cues: list[AudioCue] = Field(default_factory=list)
     voice_speed: float = 1.0             # narration pacing for this scene
+    subtitle_top: bool = False               # burn this scene's subtitles at the top (key detail at the bottom of the shot)
     quote_speakers: list[str] = Field(default_factory=list)   # voice profile per “quoted” passage, in order ("" = narrator)
     pauses: dict[str, float] = Field(default_factory=dict)   # extra pause after sentence n ("3": 1.2)
     ambience: Optional[str] = None

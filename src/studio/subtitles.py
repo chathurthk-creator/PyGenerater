@@ -198,7 +198,10 @@ def write(p: Project) -> dict:
         if "intro" in segs:
             i0, i1 = segs["intro"].start, segs["intro"].end
             burn = [c for c in cs if not (i0 <= c[0] < i1)]
-    ev += [f"Dialogue: 0,{_ts_ass(a)},{_ts_ass(b)},Default,,0,0,0,,{{\\fad(120,120)}}" +
+    segs_ = {s.id: s for s in segments(p)}
+    top = [(segs_[sc.id].start, segs_[sc.id].end) for sc in p.scenes if sc.subtitle_top and sc.id in segs_]
+    pos = lambda a: "\\an8" if any(x <= a < y for x, y in top) else ""      # top-centre for those scenes only
+    ev += [f"Dialogue: 0,{_ts_ass(a)},{_ts_ass(b)},Default,,0,0,0,,{{{pos(a)}\\fad(120,120)}}" +
           "\\N".join(x.replace("{", "(").replace("}", ")") for x in _wrap(t)) for a, b, t in burn]
     p.path("render", "subtitles.ass").write_text(header + "\n".join(ev) + "\n", encoding="utf-8")
     return {"cues": len(cs), "srt": f"projects/{p.slug}/render/subtitles.srt"}

@@ -2,7 +2,7 @@
 
 *Production script. Every line has its speaker.*
 
-**Story:** 1253 words · **estimated runtime:** about 9.4 min (cold open ~18 s · CS Vault intro ~21 s · story ~8.6 min · ending ~8 s)
+**Story:** 1252 words · **estimated runtime:** about 9.4 min (cold open ~18 s · CS Vault intro ~21 s · story ~8.6 min · ending ~8 s)
 
 **Voices (all established):** Narrator · **Lena** (af_heart) · **ORCA** (bm_lewis, machine texture) · **Elena (recording)** (bf_emma, old-recording texture: her last tape in the recap, and her car-radio call from nineteen years ago) · **Lena (the first call)**: Lena's voice as a 41-year-old transmission, the voice found under the pulses.
 
@@ -29,7 +29,7 @@
 **ORCA:** You didn't cut it.
 **Lena:** She asked me not to.
 **ORCA:** Yes. She did.
-**Narrator:** Upstairs, the sun is going down. Lena slips the photograph into her coat, picks up the third reel, and climbs toward the last of the daylight.
+**Narrator:** Upstairs, the sun is going down. Lena slips the photograph into her coat, picks up the three reels, and climbs toward the last of the daylight.
 
 *Visual:* Close on Lena's hand on the breaker lever, slowly letting go; her face behind it in flickering amber.  
 *Music:* Tension 5. A held low note; the mother theme answers once when she lets go.  
@@ -148,7 +148,7 @@
 
 ## Scene 11 (s11) · Warn her
 
-**Narrator:** Lena sits very still. And the thought arrives quietly, the way the worst ideas do. The channel runs backwards. Whatever she sends tonight will be heard in the past. She could warn her. One sentence. Don't drive up the mountain. Stay home. Stay with her.
+**Narrator:** Lena doesn't move. And the thought arrives quietly, the way the worst ideas do. The channel runs backwards. Whatever she sends tonight will be heard in the past. She could warn her. One sentence. Don't drive up the mountain. Stay home. Stay with her.
 **Lena:** If I tell her not to come…
 **ORCA:** Then she never hears the call the way it was sent. And the loop doesn't close.
 **Lena:** And if it doesn't close?

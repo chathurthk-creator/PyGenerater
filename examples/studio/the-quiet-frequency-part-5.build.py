@@ -56,6 +56,7 @@ LOOK = {
  "s12": ("dark", "zoom_out", 0.07, "slow", "cut", ["dust"], "wind", 8, 0.98),
  "s13": ("dark", "zoom_in", 0.08, "slow", "cut", ["dust", "flicker"], "room_tone", 9, 0.96),
 }
+SUB_TOP = {"s04"}          # the pencil loop sits where bottom subtitles go
 # (scene, line prefix, kind, tag, at, offset, volume_db, dur, until-line prefix)
 CUES = [
  ("s01", "Previously.", "sfx", "interference", "start", 0.3, -24, 0, None),
@@ -130,7 +131,7 @@ CUES = [
  ("s13", "The same night", "sfx", "dark_count_4", "start", 0.6, -15, 0, None),
  ("s13", "This time, you have to send it.", "silence", None, "start", -0.05, 0, 1.2, None),
  ("s13", "This time, you have to send it.", "sfx", "dark_count_3", "end", 0.8, -13, 0, None),
- ("s13", "This time, you have to send it.", "silence", None, "end", 3.0, 0, 2.6, None),
+ ("s13", "This time, you have to send it.", "silence", None, "end", 6.0, 0, 5.7, None),   # silent to the card
 ]
 # extra pause AFTER a line (seconds); a pause after a scene's last line holds the scene open
 PAUSES = [
@@ -205,7 +206,8 @@ def build() -> Project:
         sc = Scene(id=sid, index=i, narration=plan.scene_text(d), visual=d["visual"], mood=mood, motion=mo,
                    motion_strength=z, pace=pace, transition=tr, overlays=ov, ambience=amb, tension=ten,
                    voice_speed=spd, quote_speakers=plan.quote_speakers(d),
-                   image=SceneImage(prompt=plan.prompt(d) if d["image"] else ""))
+                   image=SceneImage(prompt=plan.prompt(d) if d["image"] else ""),
+                   subtitle_top=sid in SUB_TOP)
         sc.duration = old_dur.get(sid)
         scenes.append(sc)
         sections.append(Section(heading=title, text=sc.narration))

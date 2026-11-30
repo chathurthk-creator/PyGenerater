@@ -278,7 +278,7 @@ S = [
   sfx="The three pulses, distant; an old car climbing; car-radio static under Elena; a long rising tone, cut off.",
   silence="2.0 s of nothing after the tone; 1.0 s before 'She was coming to listen.'", transition="Dissolve to Lena."),
  dict(id="s11", title="Warn her", lines=[
-   ("N", "Lena sits very still. And the thought arrives quietly, the way the worst ideas do. The channel runs backwards. "
+   ("N", "Lena doesn't move. And the thought arrives quietly, the way the worst ideas do. The channel runs backwards. "
          "Whatever she sends tonight will be heard in the past. She could warn her. One sentence. Don't drive up the "
          "mountain. Stay home. Stay with her."),
    ("LENA", "If I tell her not to come…"),
