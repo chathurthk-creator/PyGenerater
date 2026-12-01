@@ -1,0 +1,105 @@
+{
+ "name": "CS Vault · Inside the Quiet Mind: narrator voice profile",
+ "version": 1,
+ "status": "APPROVED REFERENCE. Do not change the voice identity, style or these values without the creator's approval.",
+ "reference": {
+  "file": "psych/voice/reference/recording1_original.m4a",
+  "label": "Recording 1",
+  "recorded_as": "AAC (m4a), 44.1 kHz, mono, ~64 kbps, phone voice-recorder app (device: to confirm)",
+  "text": "It's almost two in the morning. The evening went well. But one sentence keeps coming back. The same few seconds, again and again. Here's the strange part. The other person is probably not replaying it at all.",
+  "notes": [
+   "The recorder app gates silence (pauses sit near -80 dBFS): it already applies its own noise suppression.",
+   "One natural breath at 13.7 s (about 160 ms) - breaths are kept."
+  ]
+ },
+ "character": [
+  "Natural Indian English accent (never imitate American or British accents)",
+  "Calm, warm, thoughtful; conversational, like explaining something to a friend",
+  "Natural pacing and breathing; clear pronunciation without formality",
+  "Subtle emotional expression; no dramatic, announcer, motivational, news, therapist or documentary-narrator delivery"
+ ],
+ "reference_measurements": {
+  "pace": {
+   "overall_wpm": 106,
+   "articulation_wpm": 155,
+   "sentence_pause_median_s": 1.11,
+   "short_pause_median_s": null,
+   "longest_pause_s": 1.18
+  },
+  "pitch": {
+   "median_hz": 110,
+   "p10_hz": 88,
+   "p90_hz": 135,
+   "range_semitones": 7.3
+  },
+  "noise": {
+   "pause_floor_median_dbfs": -78.8,
+   "speech_median_dbfs": -34.6,
+   "snr_db": 44.2,
+   "peak_dbfs": -2.8,
+   "clipped_samples": 0
+  },
+  "timbre_db_vs_300_1000": {
+   "80-300": -1.5,
+   "300-1000": 0.0,
+   "1000-3000": -9.9,
+   "3000-6000": -18.9,
+   "6000-10000": -35.0
+  },
+  "loudness": {
+   "integrated_lufs": -26.3,
+   "lra_lu": 4.2,
+   "true_peak_dbfs": -2.8
+  }
+ },
+ "tolerances": {
+  "pitch_median_semitones": 1.5,
+  "pitch_range_semitones": [
+   4.5,
+   10.5
+  ],
+  "articulation_rate_pct": 12,
+  "sentence_pause_s": [
+   0.8,
+   1.5
+  ],
+  "timbre_band_db": 2.0,
+  "noise_floor_max_dbfs": -55,
+  "min_recorded_lufs": -34
+ },
+ "processing": {
+  "highpass_hz": 70,
+  "denoise_if_floor_above_dbfs": -60,
+  "denoise_target_floor_dbfs": -72,
+  "denoise_max_db": 10,
+  "deess_if_sibilance_above_ref_db": 4.0,
+  "compressor": {
+   "threshold_dbfs": -30,
+   "ratio": 2.0,
+   "attack_ms": 10,
+   "release_ms": 150
+  },
+  "loudness": {
+   "integrated_lufs": -16,
+   "true_peak_dbtp": -1.5,
+   "lra": 11
+  },
+  "never": [
+   "aggressive noise removal",
+   "gating or deleting breaths",
+   "pitch or formant changes",
+   "time-stretching the voice",
+   "EQ that changes the voice's character",
+   "limiting harder than needed for the true-peak ceiling"
+  ],
+  "peak_ceiling_floor_dbfs": -25,
+  "max_median_reduction_db": 2.5,
+  "max_tone_change_db": 1.0
+ },
+ "mix": {
+  "program_loudness_lufs": -14,
+  "music_under_voice_db": "median at least 12 dB below the voice in the speech band (300-3400 Hz), loudest 1% never above the voice",
+  "sfx_under_voice_db": "never above the voice while it speaks",
+  "pauses": "keep the narrator's pauses; never shorten a sentence pause below 0.8 s; trim only accidental gaps over 2 s (to ~1.2 s) unless the script marks a long silence"
+ }
+}
