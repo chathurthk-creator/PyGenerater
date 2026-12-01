@@ -60,3 +60,7 @@ data/hardware_report.json
 # CS Vault Studio projects (per-video working folders) and dashboard run logs
 projects/
 data/studio_runs/
+
+# Remotion
+psych/remotion/node_modules/
+psych/remotion/out/
