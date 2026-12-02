@@ -66,3 +66,22 @@ class Doc:
         bg = f'<rect width="{self.w}" height="{self.h}" fill="{self.bg}"/>' if self.bg else ""
         return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" '
                 f'width="{self.w}" height="{self.h}" viewBox="0 0 {self.w} {self.h}"><defs>{"".join(self.defs)}</defs>{bg}{body}</svg>')
+
+def lock_edge(path_d, s0, s1, n, bulge=9, length=None, side=1, fill="#24150F", ink="#120906", hi=None, K_=None):
+    """Break a smooth hair silhouette into locks: leaf-shaped tufts placed along part of an outline (arc-length
+    fractions s0..s1), each bulging outward by `bulge` with its own inked outer edge (and an optional highlight)."""
+    p = parse_path(path_d); L = p.length(); out = []
+    seg = (s1 - s0) * L / n; ln = length or seg * 1.25
+    f = lambda z: f"{z.real:.1f},{z.imag:.1f}"
+    for i in range(n):
+        s = s0 + (i + .5) * (s1 - s0) / n
+        t = p.ilength(s * L, s_tol=1e-3)
+        c = p.point(t); tg = p.unit_tangent(t); nv = tg * 1j * side
+        b = bulge * (0.75 + 0.5 * ((i * 37) % 10) / 10)
+        a0, a1 = c - tg * ln / 2 - nv * 2, c + tg * ln / 2 - nv * 2
+        cp = c + nv * b * 2
+        out.append(f'<path d="M {f(a0)} Q {f(cp)} {f(a1)} Q {f(c - nv * 6)} {f(a0)} Z" fill="{fill}"/>')
+        out.append(taper(f"M {f(a0)} Q {f(cp)} {f(a1)}", .3, 2.4, .3, fill=ink))
+        if hi:
+            out.append(taper(f"M {f(c - tg * ln * .25 + nv * b * .4)} Q {f(c + nv * b * .9)} {f(c + tg * ln * .25 + nv * b * .4)}", .2, 2, .2, fill=hi, opacity=.8))
+    return "".join(out)

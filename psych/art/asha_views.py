@@ -3,7 +3,7 @@ head drawn at translate(0,58) scale(1.06) (crown ≈ -205, eye line 58, chin ≈
 waist ≈ 830, crotch ≈ 1250, kurti hem ≈ 1440-1480, knee ≈ 1785, ankle ≈ 2315, sole ≈ 2420."""
 import sys
 sys.path.insert(0, 'tools')
-from brush import Doc, taper
+from brush import Doc, taper, lock_edge
 from asha_q import (eye_art, braid, SKIN, SKIN_SH, SKIN_DP, SKIN_HI, LINE, HAIR, HAIR_MID, HAIR_HI, HAIR_LN, LIP_U, LIP_L, LIP_HI, IRIS)
 from asha_body import (KURTI, KURTI_SH, KURTI_DP, KURTI_HI, TRIM, GOLD, DENIM, DENIM_SH, DENIM_HI, DENIM_LN, SHOE, SHOE_SH, SOLE, CLOTH_LN, bangles)
 from hands5 import relaxed as relaxed5, phone as phone5
@@ -193,15 +193,22 @@ def head_side(d, E=None):
     cap = ("M 124,-148 C 110,-214 30,-256 -50,-252 C -152,-246 -228,-170 -230,-80 C -232,-10 -206,60 -160,112 C -140,132 -110,140 -88,128 "
            "C -96,100 -96,70 -76,48 C -60,30 -50,0 -48,-30 C -30,-80 30,-120 124,-148 Z")
     csh = [("M -230,-60 C -220,20 -190,80 -140,120 L -240,160 Z", '#000', .3), ("M -48,-30 C -30,-80 30,-120 124,-148 L 124,-130 C 40,-104 -20,-70 -36,-20 Z", '#000', .35)]
-    strands = "".join(taper(p, .5, w, .5, peak=.4, fill=c) for p, w, c in [
-        ("M 110,-170 C 40,-220 -80,-236 -170,-170", 6, HAIR_HI), ("M 100,-150 C 20,-180 -80,-180 -160,-120", 5, HAIR_MID),
-        ("M 80,-136 C 0,-150 -80,-130 -140,-60", 4, HAIR_HI), ("M -180,-150 C -220,-90 -216,0 -176,70", 4, HAIR_MID), ("M -200,-100 C -214,-40 -204,30 -170,90", 3, HAIR_HI)])
+    strands = "".join(taper(p, .5, w, .5, peak=.35, fill=c) for p, w, c in [
+        ("M 110,-170 C 20,-216 -130,-196 -136,96", 6, HAIR_HI), ("M 96,-146 C 10,-164 -96,-110 -118,100", 5, HAIR_MID),
+        ("M 60,-212 C -50,-236 -190,-160 -150,98", 5, HAIR_HI), ("M -40,-248 C -170,-230 -232,-90 -158,104", 4, HAIR_MID),
+        ("M 70,-128 C 0,-128 -76,-70 -100,104", 3.5, HAIR_HI)])
+    strands += "".join(taper(p, .3, 2.2, .3, fill=HAIR_LN, opacity=.85) for p in [
+        "M 104,-160 C 16,-196 -112,-160 -128,96", "M 20,-232 C -100,-226 -206,-130 -154,100", "M 84,-138 C 0,-144 -90,-90 -110,100"])
     sheen = "".join(taper(p, .3, w, .3, fill='#8A5A40', opacity=.9) for p, w in [("M 60,-214 C 20,-232 -40,-236 -100,-222", 5), ("M -130,-206 C -170,-184 -200,-150 -214,-110", 4)])
     knot = "M -150,92 C -180,110 -176,168 -136,180 C -100,190 -74,160 -80,128 C -88,100 -124,80 -150,92 Z"
-    L.append(d.layer('hair', d.shaded(cap, HAIR, csh, line=HAIR_LN, lw=2.2) + strands + sheen
+    edge = lock_edge(cap, .04, .56, 9, bulge=9, side=-1, fill=HAIR, ink=HAIR_LN, hi=HAIR_MID)
+    twist = "".join(taper(p, .3, 2.6, .3, fill=c) for p, c in [("M -160,110 C -140,120 -110,124 -86,118", HAIR_HI), ("M -168,140 C -140,150 -112,150 -84,140", HAIR_LN),
+                                                                   ("M -160,166 C -136,172 -110,170 -92,160", HAIR_HI)])
+    L.insert(0, d.layer('braid_root', braid(d, 0, 0, "M -128,168 C -112,222 -76,258 -24,278", n=3, w=36)))
+    L.append(d.layer('hair', edge + d.shaded(cap, HAIR, csh, line=HAIR_LN, lw=2.2) + strands + sheen
                      + d.shaded(knot, HAIR, [("M -170,140 C -150,176 -110,186 -80,160 L -80,200 L -180,200 Z", '#000', .35)], line=HAIR_LN, lw=2)
-                     + taper("M -150,104 C -126,96 -100,104 -88,124", .3, 3, .3, fill=HAIR_HI)
-                     + "".join(taper(p, .2, 1.6, .2, fill=HAIR) for p in ["M 0,-250 C -10,-266 -24,-270 -36,-266"])))
+                     + twist
+                     + "".join(taper(p, .2, 1.6, .2, fill=HAIR) for p in ["M 0,-250 C -10,-266 -24,-270 -36,-266", "M -180,-200 C -196,-210 -206,-224 -208,-236"])))
     ear = "M -30,-26 C -60,-34 -74,-4 -70,24 C -66,50 -52,62 -34,58 C -26,40 -24,-6 -30,-26 Z"
     L.append(d.layer('ear', d.shaded(ear, SKIN, [("M -30,-26 C -26,-6 -26,40 -34,58 L -20,58 L -20,-26 Z", SKIN_SH, .8)], line=LINE, lw=2.2)
                      + taper("M -56,-6 C -64,10 -60,30 -48,40", 1, 3.5, 1, fill=SKIN_DP) + '<circle cx="-48" cy="70" r="12" fill="none" stroke="#D8A23A" stroke-width="4"/>'))
@@ -229,17 +236,22 @@ def body_side(d, E=None, sit=False, head=True):
                '<path d="M -560,1262 C -500,1270 -420,1270 -360,1264" stroke="#D9CDBA" stroke-width="4" fill="none"/>')
         L.append(d.layer('bed', bed))
         legs = ""
-        for dx, col, sh in ((-34, DENIM_SH, DENIM_SH), (0, DENIM, DENIM_SH)):
-            leg = (f"M {-110 + dx},1250 C {0 + dx},1236 {200 + dx},1240 {320 + dx},1244 C {372 + dx},1248 {396 + dx},1270 {392 + dx},1310 "
-                   f"C {388 + dx},1430 {386 + dx},1560 {380 + dx},1690 L {314 + dx},1694 C {314 + dx},1560 {308 + dx},1430 {300 + dx},1350 C {200 + dx},1352 {40 + dx},1356 {-110 + dx},1340 Z")
-            legs += d.shaded(leg, col, [(f"M {300 + dx},1350 C {308 + dx},1430 {314 + dx},1560 {314 + dx},1694 L {340 + dx},1694 C {340 + dx},1560 {336 + dx},1430 {330 + dx},1350 Z", sh, .8),
-                                        (f"M {-110 + dx},1310 C {40 + dx},1326 {200 + dx},1322 {320 + dx},1316 L {320 + dx},1360 L {-110 + dx},1360 Z", sh, .7)], line=DENIM_LN, lw=2.4)
-            legs += taper(f"M {330 + dx},1290 C {350 + dx},1300 {370 + dx},1300 {386 + dx},1290", .5, 3, .5, fill=DENIM_LN, opacity=.6)
-            legs += d.shaded(f"M {300 + dx},1680 C {290 + dx},1730 {300 + dx},1770 {340 + dx},1776 L {450 + dx},1778 C {482 + dx},1778 {488 + dx},1754 {470 + dx},1740 C {440 + dx},1720 {410 + dx},1702 {380 + dx},1680 Z",
-                             SHOE if dx == 0 else SHOE_SH, [(f"M {280 + dx},1758 L {500 + dx},1760 L {500 + dx},1800 L {280 + dx},1800 Z", SOLE, .9)], line=SOLE, lw=2.4)
+        for dx, a, col, sh in ((-34, -40, DENIM_SH, DENIM_SH), (0, 70, DENIM, DENIM_SH)):   # far foot tucked back, near foot forward
+            X = lambda v: v + dx
+            leg = (f"M {X(-150)},1250 C {X(0)},1236 {X(200)},1252 {X(320)},1266 C {X(372)},1272 {X(398)},1296 {X(394)},1336 "
+                   f"C {X(390 + a * .3)},1450 {X(390 + a * .7)},1580 {X(384 + a)},1690 L {X(318 + a)},1694 "
+                   f"C {X(318 + a * .7)},1580 {X(306 + a * .3)},1470 {X(300)},1372 C {X(200)},1372 {X(40)},1362 {X(-150)},1342 Z")
+            legs += d.shaded(leg, col, [(f"M {X(300)},1372 C {X(306 + a * .3)},1470 {X(318 + a * .7)},1580 {X(318 + a)},1694 L {X(344 + a)},1694 C {X(344 + a * .7)},1580 {X(334 + a * .3)},1470 {X(330)},1372 Z", sh, .8),
+                                        (f"M {X(-110)},1316 C {X(40)},1334 {X(200)},1340 {X(320)},1338 L {X(320)},1380 L {X(-110)},1380 Z", sh, .7)], line=DENIM_LN, lw=2.4)
+            legs += taper(f"M {X(334)},1308 C {X(354)},1318 {X(372)},1318 {X(388)},1306", .5, 3, .5, fill=DENIM_LN, opacity=.6)
+            legs += taper(f"M {X(220)},1268 C {X(250)},1290 {X(260)},1320 {X(250)},1350", .5, 2.4, .5, fill=DENIM_LN, opacity=.4)
+            fx = a
+            legs += d.shaded(f"M {X(300 + fx)},1680 C {X(290 + fx)},1730 {X(300 + fx)},1770 {X(340 + fx)},1776 L {X(450 + fx)},1778 C {X(482 + fx)},1778 {X(488 + fx)},1754 {X(470 + fx)},1740 C {X(440 + fx)},1720 {X(410 + fx)},1702 {X(380 + fx)},1680 Z",
+                             SHOE if dx == 0 else SHOE_SH, [(f"M {X(280 + fx)},1758 L {X(500 + fx)},1760 L {X(500 + fx)},1800 L {X(280 + fx)},1800 Z", SOLE, .9)], line=SOLE, lw=2.4)
         L.append(d.layer('legs', legs))
+    n_before = len(L)
     if head:
-        L.append(d.layer('head', head_side(d, E), transform=HEAD_T))
+        L.append(d.layer('head', head_side(d, E), transform=HEAD_T + (' rotate(5,0,240)' if sit else '')))
     if sit:   # kurti draped over the lap (thighs horizontal at hip height, knee at +x)
         kurti = ("M -40,326 C -80,340 -110,380 -112,440 C -116,560 -98,700 -86,830 C -96,950 -130,1060 -150,1180 C -150,1230 -120,1250 -60,1250 "
                  "C -40,1300 100,1304 250,1302 C 310,1302 370,1304 406,1292 C 402,1252 382,1236 332,1232 "
@@ -249,7 +261,10 @@ def body_side(d, E=None, sit=False, head=True):
                ("M 40,700 C 90,712 140,712 168,700 C 140,730 90,734 40,716 Z", KURTI_DP, .45)]
         folds = "".join(taper(p, .5, w, .5, fill=KURTI_DP, opacity=.8) for p, w in [
             ("M 20,1200 C 80,1240 180,1262 300,1270", 3), ("M 60,1140 C 100,1190 180,1226 260,1244", 2.5), ("M 400,1260 C 396,1272 392,1282 384,1290", 2.5),
-            ("M -100,1000 C -110,1080 -126,1160 -140,1220", 3), ("M 330,1240 C 350,1260 370,1276 396,1284", 2.5), ("M 100,860 C 106,920 110,980 110,1040", 2)])
+            ("M -100,1000 C -116,1100 -134,1180 -146,1260", 3), ("M 330,1240 C 350,1260 370,1276 396,1284", 2.5), ("M 100,860 C 106,920 110,980 110,1040", 2),
+            ("M 140,1000 C 150,1080 160,1140 176,1180", 2)])
+        drape = d.shaded("M 364,1286 C 394,1306 410,1338 406,1374 C 390,1360 374,1330 356,1298 Z", KURTI, [("M 380,1300 C 400,1330 406,1350 404,1374 L 420,1374 L 420,1300 Z", KURTI_SH, .8)], line=CLOTH_LN, lw=2.4)
+        folds += drape + taper("M 406,1374 C 396,1366 388,1356 380,1344", 6, 7, 6, fill=TRIM)
     else:
         kurti = ("M -40,326 C -80,340 -110,380 -112,440 C -116,560 -98,700 -86,830 C -100,960 -128,1180 -156,1446 C -100,1466 -20,1458 40,1472 "
                  "C 100,1482 160,1466 214,1478 C 190,1240 150,1000 126,830 C 134,780 150,720 168,700 C 194,676 206,610 196,560 "
@@ -264,7 +279,7 @@ def body_side(d, E=None, sit=False, head=True):
     hem = "" if sit else taper("M -156,1446 C -100,1466 -20,1458 40,1472 C 100,1482 160,1466 214,1478", 15, 16, 15, fill=TRIM)
     L.append(d.layer('torso', d.shaded(kurti, KURTI, ksh, khi, line=CLOTH_LN, lw=2.6) + folds + hem
                      + taper("M 46,330 C 70,360 96,380 120,384", 6, 8, 6, fill=TRIM)
-                     + (taper("M -100,1300 C 60,1296 260,1306 406,1292", 12, 14, 12, fill=TRIM) if sit else "")))
+                     + (taper("M -130,1306 C 60,1298 260,1306 406,1292", 12, 14, 12, fill=TRIM) if sit else "")))
     # arm (side view: hangs at the side, slightly forward; or rests on the lap when sitting)
     if sit:
         sleeve = ("M -60,350 C -110,354 -124,420 -120,480 C -118,580 -112,700 -100,800 C -96,850 -60,870 -20,850 "
@@ -285,6 +300,8 @@ def body_side(d, E=None, sit=False, head=True):
                                     [("M -90,370 C -70,362 -48,366 -34,380 C -54,382 -74,386 -90,398 Z", KURTI_HI, .7)], line=CLOTH_LN, lw=2.6)
                          + taper("M -110,810 C -80,804 -50,808 -22,822", .5, 3, .5, fill=KURTI_DP, opacity=.8) + taper("M -108,846 C -80,842 -50,848 -24,860", .5, 2.5, .5, fill=KURTI_DP, opacity=.7)
                          + taper("M -102,1036 C -72,1048 -42,1050 -14,1042", 12, 14, 12, fill=TRIM) + taper("M -102,1022 C -72,1034 -42,1036 -14,1028", 1.5, 2.5, 1.5, fill=GOLD)))
+    if sit:
+        L[n_before:] = [f'<g transform="rotate(7,40,1300)">' + "".join(L[n_before:]) + '</g>']
     return "".join(L)
 
 # ─────────────────────────── BACK ───────────────────────────
@@ -297,15 +314,19 @@ def head_back(d, E=None):
         ears += d.shaded(mirror(e) if k else e, SKIN, [((mirror if k else (lambda z: z))("M 150,-10 L 190,-10 L 190,80 L 150,80 Z"), SKIN_SH, .7)], line=LINE, lw=2.2)
         ears += f'<circle cx="{-162 if k else 162}" cy="74" r="12" fill="none" stroke="#D8A23A" stroke-width="4"/>'
     L.append(d.layer('ears', ears))
-    mass = sym((0, -250), [((100, -252), (192, -214), (196, -110)), ((200, -40), (182, 30), (140, 80)), ((100, 120), (50, 136), (0, 140))])
+    mass = sym((0, -252), [((80, -256), (162, -236), (186, -160)), ((206, -80), (186, 30), (124, 86)), ((84, 120), (44, 130), (0, 132))])
     strands = "".join(taper(p if k == 0 else mirror(p), .5, w, .5, peak=.45, fill=c) for p, w, c in [
-        ("M 10,-246 C 80,-240 150,-190 170,-90", 5, HAIR_HI), ("M 10,-220 C 70,-200 120,-140 130,-40", 5, HAIR_MID), ("M 8,-190 C 50,-150 80,-80 70,20", 4, HAIR_HI),
-        ("M 6,-150 C 30,-100 40,-30 30,80", 4, HAIR_MID), ("M 150,-140 C 180,-80 184,0 160,90", 3.5, HAIR_MID)] for k in (0, 1))
+        ("M 10,-246 C 120,-240 190,-140 30,128", 5, HAIR_HI), ("M 12,-220 C 100,-200 150,-90 24,126", 5, HAIR_MID), ("M 8,-190 C 60,-150 80,-40 16,124", 4, HAIR_HI),
+        ("M 150,-170 C 196,-90 160,40 40,130", 4, HAIR_MID), ("M 186,-80 C 190,0 150,70 52,134", 3.5, HAIR_HI)] for k in (0, 1))
+    strands += "".join(taper(p if k == 0 else mirror(p), .3, 2.2, .3, fill=HAIR_LN, opacity=.85) for p in
+                       ["M 40,-240 C 150,-210 170,-70 28,126", "M 120,-200 C 186,-120 150,30 36,128", "M 6,-200 C 40,-120 40,0 10,122"] for k in (0, 1))
+    edge = lock_edge(mass, .04, .40, 6, bulge=5, side=-1, fill=HAIR, ink=HAIR_LN, hi=HAIR_MID) + lock_edge(mass, .60, .96, 6, bulge=5, side=-1, fill=HAIR, ink=HAIR_LN, hi=HAIR_MID)
     sheen = "".join(taper(p if k == 0 else mirror(p), .3, w, .3, fill='#8A5A40', opacity=.9) for p, w in [("M 20,-236 C 70,-232 120,-214 150,-186", 5)] for k in (0, 1))
     knot = "M -40,110 C -60,150 -40,196 0,200 C 40,204 64,170 54,130 C 46,100 -20,90 -40,110 Z"
-    L.append(d.layer('hair', d.shaded(mass, HAIR, [("M 150,-100 C 200,-20 190,60 160,110 L 240,120 L 240,-100 Z", '#000', .3)], line=HAIR_LN, lw=2.2) + strands + sheen
+    L.append(d.layer('hair', edge + d.shaded(mass, HAIR, [("M -150,-100 C -200,-20 -190,60 -150,110 L -240,120 L -240,-100 Z", '#000', .3)], line=HAIR_LN, lw=2.2) + strands + sheen
                      + d.shaded(knot, HAIR, [("M -50,160 C -20,200 30,206 60,170 L 60,220 L -60,220 Z", '#000', .35)], line=HAIR_LN, lw=2)
-                     + taper("M -30,120 C -10,108 20,110 44,128", .3, 3, .3, fill=HAIR_HI) + taper("M -34,160 C -10,172 20,172 46,158", .3, 2.5, .3, fill=HAIR_MID)))
+                     + taper("M -36,118 C -10,104 24,108 48,126", .3, 3, .3, fill=HAIR_HI) + taper("M -44,146 C -14,156 22,156 54,144", .3, 2.4, .3, fill=HAIR_LN)
+                     + taper("M -36,174 C -12,186 22,186 46,172", .3, 2.6, .3, fill=HAIR_HI)))
     return "".join(L)
 
 def body_back(d, E=None):
@@ -321,7 +342,7 @@ def body_back(d, E=None):
     kurti = sym((0, 326), [((50, 322), (90, 322), (112, 326)), ((170, 336), (218, 350), (236, 380)), ((250, 420), (246, 500), (232, 560)),
                            ((222, 640), (198, 760), (180, 830)), ((196, 960), (250, 1150), (290, 1446)), ((250, 1470), (210, 1458), (170, 1470)),
                            ((120, 1488), (60, 1478), (0, 1486))])
-    ksh = [("M 260,340 C 220,500 200,700 186,840 C 200,1000 236,1250 262,1480 L 330,1480 L 330,340 Z", KURTI_SH, 1),
+    ksh = [("M -260,340 C -220,500 -200,700 -186,840 C -200,1000 -236,1250 -262,1480 L -330,1480 L -330,340 Z", KURTI_SH, 1),
            ("M -150,470 C -100,520 -60,560 -40,620 C -80,580 -120,540 -150,500 Z", KURTI_SH, .4), ("M 150,470 C 100,520 60,560 40,620 C 80,580 120,540 150,500 Z", KURTI_SH, .5),
            ("M -180,830 C -100,846 100,846 180,830 C 120,866 -120,866 -180,848 Z", KURTI_SH, .45)]
     folds = "".join(taper(p, .5, w, .5, fill=KURTI_DP, opacity=.75) for p, w in [
@@ -330,7 +351,7 @@ def body_back(d, E=None):
     HEM = "M -290,1446 C -250,1470 -210,1458 -170,1470 C -120,1488 -60,1478 0,1486 C 60,1478 120,1488 170,1470 C 210,1458 250,1470 290,1446"
     L.append(d.layer('torso', d.shaded(kurti, KURTI, ksh, line=CLOTH_LN, lw=2.6) + folds + taper(HEM, 15, 16, 15, fill=TRIM) + taper("M -70,326 C -30,344 30,344 70,326", 6, 8, 6, fill=TRIM)))
     # braid: from the nape knot over her right shoulder (viewer's right in back view)
-    L.append(d.layer('braid', braid(d, 0, 0, "M 10,264 C 70,290 140,320 180,360", n=5, w=40)))
+    L.append(d.layer('braid', braid(d, 0, 0, "M 8,236 C 40,276 116,316 178,364", n=6, w=40)))
     sleeveR = ("M 210,352 C 262,346 286,384 288,440 C 292,520 284,580 284,640 C 286,720 296,780 298,830 C 300,900 296,980 292,1040 "
                "L 212,1048 C 214,980 216,900 214,840 C 214,790 206,740 206,700 C 204,620 204,540 206,480 C 206,420 200,380 210,352 Z")
     for k in (0, 1):
