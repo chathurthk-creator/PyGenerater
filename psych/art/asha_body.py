@@ -29,7 +29,7 @@ def relaxed_hand(d, flip=1, sk=SKIN, sh=SKIN_SH):
 def bangles(cx, cy, w):
     return "".join(f'<path d="M {cx - w},{cy + i * 9} Q {cx},{cy + 14 + i * 9} {cx + w},{cy + i * 9}" fill="none" stroke="{GOLD if i % 2 == 0 else "#C99A3A"}" stroke-width="5" stroke-linecap="round"/>' for i in range(2))
 
-def body_q(d: Doc, E=None):
+def body_q(d: Doc, E=None, pose='stand'):
     L = []
     # far arm (behind)
     far_sleeve = "M 150,350 C 196,360 220,420 222,520 C 226,640 232,760 236,880 C 238,960 238,1010 236,1040 L 176,1046 C 176,1000 172,940 168,880 C 162,760 150,640 140,520 Z"
@@ -54,7 +54,7 @@ def body_q(d: Doc, E=None):
                  + taper("M -160,1840 C -130,1856 -90,1856 -60,1842", .5, 2.5, .5, fill=DENIM_LN, opacity=.4)
                  + taper("M -100,1330 C -96,1500 -104,1650 -116,1770", .5, 3, .5, fill=DENIM_HI, opacity=.7)
                  + taper("M -104,1900 C -98,2000 -96,2120 -96,2250", .5, 2.5, .5, fill=DENIM_HI, opacity=.6)))
-    L.append(d.layer('head', head_q(d, E or {}), transform='translate(0,58) scale(1.06)'))
+    L.append(d.layer('head', head_q(d, E or {}), transform='translate(0,58) scale(1.06)' + (' rotate(8,0,200)' if pose == 'phone' else '')))
     # kurti (torso), with yoke, embroidery, side slit, hem border and fabric folds
     kurti = ("M -56,318 C -110,326 -170,336 -200,356 C -228,372 -244,400 -246,440 C -244,520 -226,600 -212,660 C -200,720 -186,780 -182,830 "
              "C -194,940 -236,1120 -288,1420 C -250,1440 -220,1450 -190,1440 C -150,1470 -110,1478 -60,1466 C -10,1486 50,1488 100,1470 "
@@ -92,11 +92,25 @@ def body_q(d: Doc, E=None):
     # braid forward over the near shoulder
     L.append(d.layer('braid_full', braid(d, 0, 0, "M -150,178 C -182,330 -172,520 -130,760", n=17, w=42)))
     # near arm: sleeve to mid-forearm, forearm, hand, bangles
+    if pose == 'phone':
+        from hands5 import phone as phone5
+        up = ("M -150,350 C -200,338 -252,360 -264,420 C -274,480 -274,560 -278,640 C -282,700 -286,760 -284,800 C -280,840 -250,850 -214,830 "
+              "C -196,780 -190,720 -186,660 C -182,600 -178,540 -174,480 C -168,420 -150,380 -150,350 Z")
+        L.append(d.layer('arm_near', d.shaded("M -160,741 L -48,702 L -32,738 L -140,789 Z", SKIN, [("M -140,789 L -32,738 L -40,720 L -150,765 Z", SKIN_SH, .8)], line=LINE, lw=2.4)
+                         + f'<g transform="translate(-40,722) rotate(16) scale(1.0)">{phone5(d)}</g>' + bangles(-54, 720, 22)
+                         + d.shaded(up, KURTI, [("M -300,340 C -262,480 -262,700 -270,830 L -320,830 L -320,340 Z", KURTI_SH, 1)],
+                                    [("M -232,390 C -212,380 -190,384 -176,400 C -196,400 -216,404 -232,416 Z", KURTI_HI, .7)], line=CLOTH_LN, lw=2.6)
+                         + d.shaded("M -266,773 C -220,758 -180,742 -148,727 L -120,793 C -160,810 -200,830 -234,847 C -270,850 -290,800 -266,773 Z", KURTI,
+                                    [("M -234,847 C -200,830 -160,810 -120,793 L -126,780 C -170,796 -210,816 -250,834 Z", KURTI_SH, .8)], line=CLOTH_LN, lw=2.6)
+                         + "".join(taper(p, .5, w, .5, fill=KURTI_DP, opacity=.8) for p, w in [("M -262,792 C -240,786 -222,782 -204,782", 3), ("M -266,816 C -246,812 -228,812 -212,814", 2.5),
+                                                                                              ("M -240,500 C -236,600 -238,700 -246,770", 2.5), ("M -168,366 C -200,380 -232,410 -248,446", 2)])
+                         + taper("M -148,727 L -120,793", 12, 14, 12, fill=TRIM)))
+        return "".join(L)
     sleeve = ("M -150,350 C -200,338 -252,360 -264,420 C -274,480 -274,560 -278,640 C -284,720 -292,790 -292,830 "
               "C -294,900 -288,980 -282,1040 L -198,1050 C -194,980 -190,900 -194,840 C -188,800 -182,760 -184,720 "
               "C -182,640 -178,560 -174,480 C -168,420 -150,380 -150,350 Z")
     ssh = [("M -300,340 C -262,480 -258,700 -256,1060 L -320,1060 L -320,340 Z", KURTI_SH, 1),
-           ("M -194,800 C -220,790 -250,800 -276,820 C -250,840 -220,850 -194,846 Z", KURTI_DP, .5),
+           ("M -194,800 C -220,790 -250,800 -276,820 C -250,840 -220,850 -194,846 Z", KURTI_DP, .22),
            ("M -180,470 C -186,560 -188,640 -186,720 L -170,720 L -166,470 Z", KURTI_SH, .6)]
     shi = [("M -232,390 C -212,380 -190,384 -176,400 C -196,400 -216,404 -232,416 Z", KURTI_HI, .7),
            ("M -220,880 C -214,940 -212,990 -214,1030 C -224,990 -226,940 -220,880 Z", KURTI_HI, .5)]

@@ -39,6 +39,33 @@ def braid(d: Doc, x0, y0, pts, n=9, w=34):
     return "".join(out)
 
 
+def eye_art(d, E, eid, shape, cx, cy, rx, ry, lash, lower, crease, flick, ext, sc=.88):
+    gx, gy = E.get('gaze', (0, 0)); lid = E.get('lid', .08); closed = E.get('closed')
+    if closed:
+        x0, x1 = ext
+        arc = (f"M {x0},{cy + 2} Q {(x0 + x1) / 2},{cy - 22} {x1},{cy + 4}" if closed == 'happy'
+               else f"M {x0},{cy - 2} Q {(x0 + x1) / 2},{cy + 16} {x1},{cy}")
+        return d.layer(eid, f'<g transform="translate({cx},{cy}) scale({sc}) translate({-cx},{-cy})">' + taper(arc, 2, 7, 2, fill='#1A0C08') + taper(crease, .5, 2.2, .5, fill=SKIN_DP, opacity=.6)
+                       + "".join(taper(f, 3, 2.5, .5, peak=.1, fill='#1A0C08') for f in flick[:1]) + '</g>')
+    c = d.clip(shape); ix, iy = cx + gx * rx * .55, cy + gy * ry * .35
+    dy = lid * ry * 1.7
+    lidshape = f'<g transform="translate(0,{dy:.1f})"><path d="{lash} L {ext[1] + 30},{cy - 80} L {ext[0] - 30},{cy - 80} Z" fill="{SKIN}"/></g>' if lid > .05 else ""
+    lowlid = f'<ellipse cx="{cx}" cy="{cy + ry * 1.9 - E.get("cheek", 0) * ry * .8}" rx="{rx * 3}" ry="{ry}" fill="{SKIN}"/>' if E.get('cheek') else ""
+    g = (f'<path d="{shape}" fill="#FBF4EA"/>'
+         f'<g clip-path="url(#{c})"><path d="{shape}" fill="none" stroke="#D9C5B0" stroke-width="10" transform="translate(0,-5)"/>'
+         f'<ellipse cx="{ix}" cy="{iy}" rx="{rx}" ry="{ry}" fill="{IRIS}"/>'
+         f'<ellipse cx="{ix}" cy="{iy - ry * .25}" rx="{rx}" ry="{ry * .75}" fill="{IRIS_DK}" opacity=".55"/>'
+         f'<ellipse cx="{ix}" cy="{iy + ry * .35}" rx="{rx * .7}" ry="{ry * .45}" fill="#A0693E" opacity=".7"/>'
+         f'<ellipse cx="{ix}" cy="{iy}" rx="{rx * .45}" ry="{ry * .47}" fill="#0E0603"/>'
+         f'<ellipse cx="{ix}" cy="{iy}" rx="{rx}" ry="{ry}" fill="none" stroke="#1A0C05" stroke-width="2.2"/>'
+         f'<ellipse cx="{ix - rx * .35}" cy="{iy - ry * .38}" rx="{rx * .26}" ry="{ry * .24}" fill="#FFF"/>'
+         f'<circle cx="{ix + rx * .4}" cy="{iy + ry * .35}" r="{rx * .1}" fill="#FFF" opacity=".85"/>{lidshape}{lowlid}</g>')
+    g += f'<g transform="translate(0,{dy:.1f})">' + taper(lash, 1.5, 8.5, 2.5, peak=.4, fill='#1A0C08') + "".join(taper(f, 4, 3, .5, peak=.1, fill='#1A0C08') for f in flick) + '</g>'
+    g += f'<g transform="translate(0,{-E.get("cheek", 0) * ry * .5:.1f})">' + taper(lower, .5, 2.4, .5, fill=LINE, opacity=.65) + '</g>'
+    g += taper(crease, .5, 2.6, .5, fill=SKIN_DP, opacity=.8)
+    return d.layer(eid, f'<g transform="translate({cx},{cy}) scale({sc}) translate({-cx},{-cy})">{g}</g>')
+
+
 def _lips(d, up, lo, line, hi=True):
     return (d.shaded(lo, LIP_L, lights=[("M 30,132 C 40,128 56,128 64,131 C 54,136 38,137 30,132 Z", LIP_HI, .9)] if hi else [])
             + d.shaded(up, LIP_U) + taper(line, 1, 3.8, 1, fill='#4E1E17'))
@@ -58,12 +85,12 @@ MOUTHS = {
     'smile': lambda d: _lips(d, "M 0,118 C 16,112 34,108 48,112 C 52,113 54,113 57,112 C 64,108 78,106 92,110 C 66,124 28,126 0,118 Z",
                              "M 4,120 C 28,128 64,126 88,114 C 82,136 60,148 44,146 C 24,144 10,134 4,120 Z", "M -6,114 C 26,130 62,128 96,106")
                      + taper("M -8,108 C -10,114 -8,120 -4,124", .5, 3, .5, fill='#7A3A2A', opacity=.7) + taper("M 96,100 C 100,106 100,112 96,116", .5, 3, .5, fill='#7A3A2A', opacity=.7),
-    'laugh': lambda d: _open(d, "M -4,112 C 26,124 66,122 96,104 C 94,150 70,180 46,180 C 20,180 0,150 -4,112 Z", 127, True, "M -6,112 C 26,124 66,122 98,103")
+    'laugh': lambda d: _open(d, "M 0,116 C 28,126 64,124 92,108 C 88,144 68,164 46,164 C 22,164 4,144 0,116 Z", 129, True, "M -2,116 C 28,126 64,124 94,107")
                      + taper("M -10,104 C -12,112 -10,118 -6,122", .5, 3, .5, fill='#7A3A2A', opacity=.7),
     'worried': lambda d: _lips(d, "M 12,128 C 24,120 38,116 48,119 C 54,120 56,120 60,119 C 68,116 78,120 84,128 C 64,128 30,130 12,128 Z",
                                "M 14,129 C 30,130 64,130 82,129 C 76,140 60,144 46,144 C 32,144 20,138 14,129 Z", "M 6,132 C 30,126 62,126 90,132"),
-    'o': lambda d: _open(d, "M 28,118 C 40,108 62,108 72,122 C 78,142 64,162 48,162 C 32,162 20,142 28,118 Z", 112, False)
-                   + '<path d="M 28,118 C 40,108 62,108 72,122 C 78,142 64,162 48,162 C 32,162 20,142 28,118 Z" fill="none" stroke="#B45A4C" stroke-width="6"/>',
+    'o': lambda d: _open(d, "M 32,120 C 42,112 60,112 68,124 C 72,140 62,152 48,152 C 36,152 26,140 32,120 Z", 112, False)
+                   + '<path d="M 32,120 C 42,112 60,112 68,124 C 72,140 62,152 48,152 C 36,152 26,140 32,120 Z" fill="none" stroke="#B45A4C" stroke-width="6"/>',
     'sheepish': lambda d: _lips(d, "M 6,126 C 20,120 34,120 48,122 C 60,120 76,114 90,110 C 70,122 30,128 6,126 Z",
                                 "M 8,128 C 30,130 62,126 86,114 C 80,132 60,140 44,140 C 28,140 14,136 8,128 Z", "M 2,128 C 20,122 34,130 50,124 C 64,120 78,118 94,108", hi=False),
     'confused': lambda d: _lips(d, "M 8,122 C 20,116 36,114 48,118 C 54,119 58,118 62,117 C 70,115 80,118 90,126 C 66,124 30,124 8,122 Z",
@@ -76,9 +103,15 @@ def head_q(d: Doc, E=None):
     FACE = ("M -160,-40 C -164,30 -148,84 -114,122 C -80,160 -22,190 30,190 C 66,189 90,172 100,146 C 108,124 118,100 126,80 "
             "C 134,60 142,40 141,18 C 140,-2 135,-22 137,-42 C 142,-84 136,-140 96,-178 C 46,-216 -98,-214 -148,-150 C -164,-122 -164,-82 -160,-40 Z")
     # --- hair behind the head ---
-    back = ("M -150,-150 C -205,-90 -205,40 -175,110 C -165,140 -150,160 -130,170 C -110,150 -100,120 -100,90 "
+    back = ("M -160,-160 C -236,-100 -238,30 -196,112 C -180,144 -158,166 -130,176 C -110,150 -100,120 -100,90 "
             "C -60,40 80,-20 150,-40 C 168,-120 130,-226 20,-238 C -70,-246 -130,-206 -160,-150 Z")
-    L.append(d.layer('hair_back', d.shaded(back, HAIR, shadows=[("M -210,40 C -170,100 -130,140 -100,170 L -220,200 Z", '#000', .3)], line=HAIR_LN, lw=2)))
+    bstr = "".join(taper(p, .3, w, .3, fill=c, opacity=.9) for p, w, c in [
+        ("M -150,-150 C -200,-110 -214,-40 -206,30", 4, HAIR_HI), ("M -170,-120 C -204,-60 -210,10 -192,80", 2.5, HAIR_MID),
+        ("M -190,40 C -186,80 -172,120 -150,150", 2.5, HAIR_MID), ("M -130,-190 C -170,-170 -196,-130 -210,-80", 2.5, HAIR_HI)])
+    knot = "M -176,96 C -196,120 -186,168 -150,176 C -120,182 -100,160 -104,132 C -110,104 -150,84 -176,96 Z"
+    L.append(d.layer('hair_back', d.shaded(back, HAIR, shadows=[("M -230,40 C -180,110 -136,150 -100,176 L -240,220 Z", '#000', .3)], line=HAIR_LN, lw=2) + bstr
+                     + d.shaded(knot, HAIR, [("M -190,140 C -170,170 -140,180 -110,160 L -110,200 L -200,200 Z", '#000', .35)], line=HAIR_LN, lw=2)
+                     + taper("M -170,110 C -150,100 -126,106 -112,124", .3, 3, .3, fill=HAIR_HI) + taper("M -176,140 C -156,150 -134,150 -116,140", .3, 2.5, .3, fill=HAIR_MID)))
     # --- neck ---
     neck = "M -86,124 C -80,190 -84,250 -100,320 L 60,320 C 44,262 38,206 44,170 Z"
     L.append(d.layer('neck', d.shaded(neck, SKIN, shadows=[("M -110,110 C -70,210 10,214 60,160 L 70,250 L -130,250 Z", SKIN_SH, 1),
@@ -111,30 +144,7 @@ def head_q(d: Doc, E=None):
                      + taper("M -162,-30 C -164,30 -148,84 -114,122 C -80,160 -22,190 30,190", 1, 5.5, 1.5, peak=.55, fill=LINE)))
     # --- eyes (gaze, lids, closed 'happy' and 'soft' variants) ---
     gx, gy = E.get('gaze', (0, 0)); lid = E.get('lid', .08); closed = E.get('closed')
-    def eye(eid, shape, cx, cy, rx, ry, lash, lower, crease, flick, ext):
-        if closed:
-            x0, x1 = ext
-            arc = (f"M {x0},{cy + 2} Q {(x0 + x1) / 2},{cy - 22} {x1},{cy + 4}" if closed == 'happy'
-                   else f"M {x0},{cy - 2} Q {(x0 + x1) / 2},{cy + 16} {x1},{cy}")
-            return d.layer(eid, taper(arc, 2, 7, 2, fill='#1A0C08') + taper(crease, .5, 2.2, .5, fill=SKIN_DP, opacity=.6)
-                           + "".join(taper(f, 3, 2.5, .5, peak=.1, fill='#1A0C08') for f in flick[:1]))
-        c = d.clip(shape); ix, iy = cx + gx * rx * .55, cy + gy * ry * .35
-        dy = lid * ry * 1.7
-        lidshape = f'<g transform="translate(0,{dy:.1f})"><path d="{lash} L {ext[1] + 30},{cy - 80} L {ext[0] - 30},{cy - 80} Z" fill="{SKIN}"/></g>' if lid > .05 else ""
-        lowlid = f'<ellipse cx="{cx}" cy="{cy + ry * 1.9 - E.get("cheek", 0) * ry * .8}" rx="{rx * 3}" ry="{ry}" fill="{SKIN}"/>' if E.get('cheek') else ""
-        g = (f'<path d="{shape}" fill="#FBF4EA"/>'
-             f'<g clip-path="url(#{c})"><path d="{shape}" fill="none" stroke="#D9C5B0" stroke-width="10" transform="translate(0,-5)"/>'
-             f'<ellipse cx="{ix}" cy="{iy}" rx="{rx}" ry="{ry}" fill="{IRIS}"/>'
-             f'<ellipse cx="{ix}" cy="{iy - ry * .25}" rx="{rx}" ry="{ry * .75}" fill="{IRIS_DK}" opacity=".55"/>'
-             f'<ellipse cx="{ix}" cy="{iy + ry * .35}" rx="{rx * .7}" ry="{ry * .45}" fill="#A0693E" opacity=".7"/>'
-             f'<ellipse cx="{ix}" cy="{iy}" rx="{rx * .45}" ry="{ry * .47}" fill="#0E0603"/>'
-             f'<ellipse cx="{ix}" cy="{iy}" rx="{rx}" ry="{ry}" fill="none" stroke="#1A0C05" stroke-width="2.2"/>'
-             f'<ellipse cx="{ix - rx * .35}" cy="{iy - ry * .38}" rx="{rx * .26}" ry="{ry * .24}" fill="#FFF"/>'
-             f'<circle cx="{ix + rx * .4}" cy="{iy + ry * .35}" r="{rx * .1}" fill="#FFF" opacity=".85"/>{lidshape}{lowlid}</g>')
-        g += f'<g transform="translate(0,{dy:.1f})">' + taper(lash, 1.5, 8.5, 2.5, peak=.4, fill='#1A0C08') + "".join(taper(f, 4, 3, .5, peak=.1, fill='#1A0C08') for f in flick) + '</g>'
-        g += f'<g transform="translate(0,{-E.get("cheek", 0) * ry * .5:.1f})">' + taper(lower, .5, 2.4, .5, fill=LINE, opacity=.65) + '</g>'
-        g += taper(crease, .5, 2.6, .5, fill=SKIN_DP, opacity=.8)
-        return d.layer(eid, g)
+    eye = lambda *a: eye_art(d, E, *a)
     L.append(eye('eye_near', "M -78,-2 C -66,-32 -18,-38 4,6 C -12,24 -56,26 -78,-2 Z", -34, 0, 20, 22,
                  "M -84,-4 C -68,-36 -18,-42 6,6", "M -72,8 C -52,24 -14,22 0,12", "M -76,-30 C -56,-50 -16,-50 4,-26",
                  ["M -78,-6 C -86,-14 -92,-16 -100,-16", "M -72,-16 C -78,-26 -82,-28 -88,-30"], (-80, 6)))
@@ -189,12 +199,12 @@ def head_q(d: Doc, E=None):
 EXPR = {
   'Neutral': {},
   'Happy': {'brow': .3, 'cheek': .5, 'mouth': 'smile'},
-  'Laughing': {'brow': .5, 'closed': 'happy', 'mouth': 'laugh', 'blush': .4},
-  'Overthinking': {'brow': .4, 'tilt': 1, 'lid': .25, 'gaze': (-.6, .7), 'mouth': 'worried'},
-  'Embarrassed': {'brow': .3, 'tilt': .7, 'lid': .45, 'gaze': (-.8, .8), 'mouth': 'sheepish', 'blush': 1},
-  'Confused': {'asym': 1, 'gaze': (.5, -.6), 'lid': .1, 'mouth': 'confused'},
-  'Relieved': {'brow': .25, 'tilt': .4, 'closed': 'soft', 'mouth': 'smile'},
-  'Surprised': {'brow': 1.1, 'lid': 0, 'mouth': 'o'},
+  'Laughing': {'brow': .35, 'closed': 'happy', 'mouth': 'laugh', 'blush': .25},
+  'Overthinking': {'brow': .2, 'tilt': .55, 'lid': .3, 'gaze': (-.5, .6), 'mouth': 'worried'},
+  'Embarrassed': {'brow': .15, 'tilt': .4, 'lid': .4, 'gaze': (-.7, .7), 'mouth': 'sheepish', 'blush': .55},
+  'Confused': {'asym': .55, 'gaze': (.4, -.4), 'lid': .12, 'mouth': 'confused'},
+  'Relieved': {'brow': .1, 'tilt': .2, 'closed': 'soft', 'mouth': 'smile'},
+  'Surprised': {'brow': .75, 'lid': 0, 'mouth': 'o'},
 }
 
 if __name__ == '__main__':

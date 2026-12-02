@@ -101,17 +101,42 @@ def phone(d):
     g += ln("M 0,-66 C 10,-58 24,-56 36,-62", .3, 1.8, .3, op=.6)
     return g
 
+def _finger(path, w0, w1, fill=SKIN):
+    """a finger as a tapered, inked brush shape"""
+    return taper(path, w0 + 5, w0 + 5, w1 + 5, peak=.2, fill=LINE) + taper(path, w0, w0, w1, peak=.2, fill=fill)
+
 def present(d):
-    """Side view, palm up, offered forward (+x): the explaining gesture."""
-    sil = ("M 0,-26 C 30,-30 66,-28 90,-20 C 110,-14 134,-14 152,-22 C 162,-28 172,-20 166,-12 C 158,-2 142,8 116,14 C 80,20 40,18 0,10 Z")
-    sh = [("M 0,0 C 40,8 90,10 130,6 C 160,2 178,-6 188,-14 L 190,30 L 0,30 Z", SKIN_SH, .85)]
-    hi = [("M 30,-22 C 60,-24 90,-20 110,-14 C 90,-12 60,-14 30,-22 Z", SKIN_HI, .6)]
-    g = d.shaded(sil, SKIN, sh, hi, line=LINE, lw=2.4)
-    g += ln("M 92,-16 C 116,-10 138,-10 158,-18", .3, 2, .3, op=.7) + ln("M 96,-6 C 120,0 142,-2 162,-10", .3, 1.8, .3, op=.6)
-    g += ln("M 112,-20 C 114,-14 114,-8 112,-2", .3, 1.4, .3, op=.6) + ln("M 136,-18 C 138,-12 138,-6 136,0", .3, 1.4, .3, op=.6)
-    g += thumb(d, "M 20,-28 C 44,-38 62,-48 80,-48 C 92,-48 94,-36 84,-32 C 70,-26 60,-22 54,-14 L 20,-14 Z",
-               "M 40,-34 C 56,-42 68,-48 80,-48 C 92,-48 94,-36 84,-32 C 74,-28 64,-24 58,-18",
-               [("M 54,-14 C 62,-22 72,-28 86,-32 L 90,-20 L 54,-6 Z", SKIN_SH, .7)]) + nail(84, -42, 6, 4, -15)
+    """Side view, palm up, offered forward (+x): the explaining gesture. Fingers drawn separately and fanned."""
+    g = ""
+    for path, w, col in [("M 80,8 C 100,12 120,11 136,6", 21, SKIN_SH), ("M 84,0 C 108,3 132,1 152,-6", 23, SKIN_SH),
+                         ("M 86,-8 C 112,-7 138,-12 160,-20", 24, SKIN), ("M 84,-17 C 108,-19 132,-25 150,-36", 23, SKIN)]:
+        g += _finger(path, w, w * .8, col)
+    g += nail(150, -35, 6, 4, -35) + nail(158, -19, 6, 4, -20)
+    palm = "M 0,-26 C 30,-30 70,-30 100,-26 C 108,-10 106,8 96,18 C 60,22 30,20 0,12 Z"
+    g += d.shaded(palm, SKIN, [("M 0,0 C 40,10 70,12 96,6 L 96,30 L 0,30 Z", SKIN_SH, .8)], [("M 20,-22 C 50,-26 76,-26 90,-22 C 70,-18 44,-18 20,-22 Z", SKIN_HI, .6)], line=LINE, lw=2.4)
+    g += ln("M 60,-20 C 70,-10 76,0 80,10", .3, 1.8, .3, op=.6)
+    g += thumb(d, "M 10,-28 C 40,-40 60,-56 76,-64 C 88,-68 94,-58 86,-50 C 74,-40 64,-30 56,-20 L 10,-14 Z",
+               "M 36,-36 C 52,-46 64,-58 76,-64 C 88,-68 94,-58 86,-50 C 76,-42 66,-32 58,-22",
+               [("M 56,-20 C 64,-30 74,-40 86,-50 L 94,-36 L 60,-10 Z", SKIN_SH, .7)]) + nail(84, -60, 6, 4, -40)
+    return g
+
+def phone(d):
+    """Holding a phone upright, screen toward Asha: palm cradles the back, fingertips wrap the left edge,
+    the little finger supports the base, the thumb steadies the right edge."""
+    body = ('<rect x="-40" y="-196" width="96" height="190" rx="14" fill="#2C2F38" stroke="#14161B" stroke-width="3"/>'
+            '<rect x="-30" y="-184" width="26" height="32" rx="8" fill="#1A1C22"/><circle cx="-17" cy="-175" r="5" fill="#3A3F4C"/><circle cx="-17" cy="-160" r="5" fill="#3A3F4C"/>'
+            '<path d="M -36,-190 L -36,-12" stroke="#4A4F5C" stroke-width="2" opacity=".6"/>')
+    g = body
+    for y, ln_ in ((-150, 34), (-118, 36), (-86, 34)):      # index/middle/ring wrap round the left edge
+        g += _finger(f"M -18,{y + 8} C -34,{y + 8} -46,{y + 2} -50,{y - 10}", 22, 19)
+    g += nail(-52, -165, 4, 6, 10) + nail(-52, -133, 4, 6, 10)
+    palm = "M -34,40 C -40,10 -44,-30 -42,-62 C -30,-72 30,-72 44,-62 C 58,-50 62,-20 58,6 C 54,24 46,36 36,44 Z"
+    g += d.shaded(palm, SKIN, [("M -34,40 C -40,10 -44,-30 -42,-62 L -26,-60 C -26,-20 -20,10 -12,44 Z", SKIN_SH, 1)],
+                  [("M 10,-50 C 26,-46 40,-30 44,-10 C 32,-24 22,-36 10,-50 Z", SKIN_HI, .6)], line=LINE, lw=2.4)
+    g += thumb(d, "M 40,-60 C 54,-80 64,-104 66,-124 C 68,-138 54,-140 50,-128 C 46,-110 36,-90 16,-70 Z",
+               "M 52,-74 C 60,-90 64,-108 66,-124 C 68,-138 54,-140 50,-128 C 46,-114 40,-100 32,-86",
+               [("M 16,-70 C 36,-90 46,-110 50,-128 L 38,-128 L 6,-74 Z", SKIN_SH, .7)]) + nail(59, -128, 5, 7, 10)
+    g += ln("M 0,-62 C 12,-54 26,-52 38,-58", .3, 1.8, .3, op=.6)
     return g
 
 POSES5 = {'relaxed': (relaxed, 0, 0), 'open / wave': (open_palm, 0, 290), 'point': (point, -90, 30), 'fist': (fist, -60, 30),
