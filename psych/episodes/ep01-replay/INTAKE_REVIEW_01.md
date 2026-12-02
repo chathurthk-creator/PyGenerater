@@ -218,3 +218,15 @@
   is acceptable. I'll keep each chapter's bedroom shots within its own version.
 - **Edit (your note):** a slow zoom toward Asha, a drift to the symbol, then a short hold on the pause icon. I can
   add a soft "settle" glow to the icon in the edit.
+
+## Update: IL43 accepted. All new and redo images are now received
+
+- **Scene:** a high, wide, foliage-framed view. Asha sits small on her bed, hugging her knees under the quilt, with
+  a thoughtful expression. Moonlight and a warm lattice lamp. No text or symbols.
+- **Continuity:** the same bedroom version as IL42, IL46 and IL47 (leaf-print bedding, lattice lamp, curtains), so
+  chapter 5 is consistent.
+- **Edit (your note):** a very slow pull-back during N27 (self-distancing), with the foreground leaves giving a
+  little natural depth.
+- **On file:** 13 images (IL18–IL22, IL27, IL28, IL30, IL32, IL37, IL42, IL43, IL45).
+- **Remaining:** attach the images that were pasted earlier as files. That's IL01–IL12, IL14–IL17, IL23, IL25,
+  IL26, IL29, IL31, IL35, IL36, IL38–IL41, IL44 and IL46–IL51.
