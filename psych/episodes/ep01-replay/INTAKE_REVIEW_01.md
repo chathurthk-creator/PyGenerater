@@ -159,3 +159,16 @@
 - **IL20 must match this corridor:** same doors, lanterns and reflective floor. Asha at one door, opening it
   hesitantly, warm light on her face.
 - **Edit:** a slow forward move down the corridor toward the light.
+
+## Update: IL20 accepted
+
+- **Corridor matches IL19:** arched ceiling, lanterns, reflective floor, glowing doors, blue-and-amber light, and
+  the same backpack.
+- **Asha:** in profile, hesitant, her hand on the handle; the café table and two cups glow through the door.
+- **Minor:** her face is drawn a little more angular than on the sheet. Acceptable at this distance. No text.
+- **Edit (from your production note):**
+  1. IL19.
+  2. Cut to IL20.
+  3. A slow push toward her hand on the handle.
+  4. A gentle light-bloom dissolve through the door into the café memory: IL04, or IL05 for N12's alternate
+     sentence.
