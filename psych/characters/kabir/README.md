@@ -65,3 +65,19 @@ He is about 3.5% taller than Asha, with broader shoulders (about ±290 against h
 - His thighs come toward the viewer, his shins go down and both feet are planted.
 - His near hand rests on his thigh and his far hand on his knee, with the watch visible. His face is shown with a
   warm smile.
+
+## Hand-library check (before lock)
+
+- **Source:** `psych/art/kabir_hands.py`. It imports only the generic drawing helpers in `tools/brush.py` and
+  nothing from Asha's hand code (`hands5.py`).
+- **Drawings:** each of the six poses has its own outline, knuckle bumps, finger creases and square nails.
+- **Layers:** `kabir_hand_sheet_v2.svg` now has one named layer per pose:
+  - `hand_relaxed`
+  - `hand_open`
+  - `hand_point`
+  - `hand_fist`
+  - `hand_phone`
+  - `hand_explaining`
+
+  The re-rendered sheet is pixel-identical to the reviewed PNG.
+- **Other sheets:** the turnaround, expression and pose SVGs have named part layers (54, 81 and 66).

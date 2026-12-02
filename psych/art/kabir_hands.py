@@ -124,5 +124,6 @@ if __name__ == '__main__':
     p = [T(60, 80, 'Kabir · hand library', 54, 700, '#2A1F1B', 'start'), T(60, 120, 'Drawn independently: broader palms, thicker fingers, defined knuckles, squarer fingertips and nails', 26, 500, '#7A6D60', 'start')]
     for i, (n, (fn, dx, dy)) in enumerate(POSES.items()):
         x = 230 + i * 390
-        p.append(f'<g transform="translate({x + dx * 1.5},{190 + dy * 1.5}) scale(1.5)">{fn(d)}</g>' + T(x, 790, n, 28, 600))
+        name = 'hand_' + n.split(' ')[0]
+        p.append(d.layer(name, fn(d), transform=f'translate({x + dx * 1.5},{190 + dy * 1.5}) scale(1.5)') + T(x, 790, n, 28, 600))
     open('out/kabir_hand_sheet.svg', 'w').write(d.svg("".join(p)))
