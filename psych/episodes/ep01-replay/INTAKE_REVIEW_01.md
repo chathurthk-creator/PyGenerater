@@ -172,3 +172,16 @@
   3. A slow push toward her hand on the handle.
   4. A gentle light-bloom dissolve through the door into the café memory: IL04, or IL05 for N12's alternate
      sentence.
+
+## Update: IL21 accepted (two small edit fixes)
+
+- **Characters:** both on-model. Asha smiles, slightly unsure; Kabir rubs his neck, sheepish. Friendly and
+  hesitant, not upset or romantic.
+- **Sign:** "The Corner Cup" is spelled correctly, so it needs no correction.
+- **Fix 1, chalkboard:** the A-frame chalkboard has a garbled generated word ("Cothhhen…"). I'll blur or soften it
+  in the edit; the camera push also moves past it.
+- **Fix 2, the storefront:** it differs from IL03. There's no red-and-white striped awning or flowers, and the
+  wooden sign and glass front look different. The close framing hides most of it, so it's acceptable. A
+  regeneration with "the striped awning and flower pots from IL03 visible above them" would make it exact. Your
+  call.
+- **Edit:** a slow push-in, a brief hold on their expressions, then on to the next scene.
