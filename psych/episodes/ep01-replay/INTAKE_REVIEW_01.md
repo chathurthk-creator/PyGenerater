@@ -197,3 +197,13 @@
   interlude this works, and the cut from IL21 and into IL23 bridges it.
 - **Edit:** a very slow push toward the gap between them (N13, "an incomplete picture of the other person's
   mind").
+
+## Update: IL30 accepted (one minor drift)
+
+- **The metaphor reads clearly:** Asha is calm and smiling at the café table, and the red alarm glows only behind
+  frosted glass. No text. Kurti, hoops, braid and café style match.
+- **Drift:** she wears a **brown leather wristwatch** instead of her thin gold bangle. The watch is Kabir's prop,
+  so a careful viewer could notice. It's small at normal framing, and the push-in keeps her wrist low in the frame.
+  For an exact match, regenerate with "a thin gold bangle on her wrist, no watch".
+- **Edit (your note):** a slow push toward her calm face, then a gentle drift right toward the alarm behind the
+  glass (N18).
