@@ -111,3 +111,11 @@
 - **Scene:** a warm kitchen at night; he pours tea, smiling to himself. That matches "thinking warmly about the
   evening".
 - **Edit:** a slow push-in, held while the narration contrasts Asha's estimate with what Kabir actually felt.
+
+## Update: IL37 replacement accepted
+
+- **Kabir is on-model:** fade and wavy top, trimmed beard, rolled denim shirt over a white T-shirt, beige chinos,
+  dark watch on his left wrist.
+- **Scene:** on his sofa, typing a message, with a slightly concerned but caring expression. The phone faces away,
+  so there's no confusing message text.
+- **Edit:** a gentle push-in during N21 ("how we notice we hurt someone…").
