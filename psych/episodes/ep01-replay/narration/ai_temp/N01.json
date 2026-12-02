@@ -1,0 +1,42 @@
+{
+ "id": "N01",
+ "source": "AI-temporary (Kokoro)",
+ "voices": {
+  "narrator": "hm_omega",
+  "asha": "hf_beta",
+  "kabir": "hm_psi"
+ },
+ "duration": 14.672,
+ "phrases": [
+  {
+   "speaker": "narrator",
+   "text": "It's seven minutes past two in the morning.",
+   "start": 0.25,
+   "end": 2.689
+  },
+  {
+   "speaker": "narrator",
+   "text": "Asha should be asleep.",
+   "start": 3.789,
+   "end": 5.459
+  },
+  {
+   "speaker": "narrator",
+   "text": "Instead,",
+   "start": 5.959,
+   "end": 6.848
+  },
+  {
+   "speaker": "narrator",
+   "text": "she's in the middle of a conversation",
+   "start": 7.348,
+   "end": 9.924
+  },
+  {
+   "speaker": "narrator",
+   "text": "that ended five hours ago.",
+   "start": 10.424,
+   "end": 12.672
+  }
+ ]
+}

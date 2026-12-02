@@ -1,0 +1,48 @@
+{
+ "id": "N08",
+ "source": "AI-temporary (Kokoro)",
+ "voices": {
+  "narrator": "hm_omega",
+  "asha": "hf_beta",
+  "kabir": "hm_psi"
+ },
+ "duration": 26.515,
+ "phrases": [
+  {
+   "speaker": "narrator",
+   "text": "Psychologists have a name for this kind of after-the-fact review.",
+   "start": 0.25,
+   "end": 4.263
+  },
+  {
+   "speaker": "narrator",
+   "text": "They call it post-event processing.",
+   "start": 4.763,
+   "end": 7.101
+  },
+  {
+   "speaker": "narrator",
+   "text": "It was described in research on social anxiety,",
+   "start": 8.201,
+   "end": 11.661
+  },
+  {
+   "speaker": "narrator",
+   "text": "most notably by David Clark and Adrian Wells in 1995,",
+   "start": 12.161,
+   "end": 17.77
+  },
+  {
+   "speaker": "narrator",
+   "text": "but you don't need an anxiety disorder to do it.",
+   "start": 18.27,
+   "end": 21.67
+  },
+  {
+   "speaker": "narrator",
+   "text": "Most people do some version of it.",
+   "start": 22.17,
+   "end": 24.515
+  }
+ ]
+}

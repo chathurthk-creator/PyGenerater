@@ -1,0 +1,54 @@
+{
+ "id": "N05",
+ "source": "AI-temporary (Kokoro)",
+ "voices": {
+  "narrator": "hm_omega",
+  "asha": "hf_beta",
+  "kabir": "hm_psi"
+ },
+ "duration": 23.258,
+ "phrases": [
+  {
+   "speaker": "narrator",
+   "text": "Let's go back to the evening.",
+   "start": 0.25,
+   "end": 2.078
+  },
+  {
+   "speaker": "narrator",
+   "text": "Asha and Kabir have known each other since college.",
+   "start": 3.178,
+   "end": 6.652
+  },
+  {
+   "speaker": "narrator",
+   "text": "Tonight is the first time they've met in almost a year.",
+   "start": 7.152,
+   "end": 10.83
+  },
+  {
+   "speaker": "narrator",
+   "text": "The conversation is easy.",
+   "start": 11.33,
+   "end": 13.545
+  },
+  {
+   "speaker": "narrator",
+   "text": "He tells a story about getting lost on a work trip,",
+   "start": 14.045,
+   "end": 17.3
+  },
+  {
+   "speaker": "narrator",
+   "text": "with his hands,",
+   "start": 17.8,
+   "end": 19.038
+  },
+  {
+   "speaker": "narrator",
+   "text": "the way he always does.",
+   "start": 19.538,
+   "end": 21.258
+  }
+ ]
+}

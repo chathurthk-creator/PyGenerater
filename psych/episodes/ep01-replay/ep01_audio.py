@@ -115,3 +115,22 @@ if __name__ == '__main__':
     B = HERE / 'build'; B.mkdir(exist_ok=True)
     build(data, B / 'review_mix.wav')
     print('mix ok')
+
+
+def mix_section(data, voice_wav, out_dir, name):
+    """music+SFX bed (stem) + voice (stem) -> final mix. Music is ducked under speech (≥ 12 dB below the voice in
+    the speech band), programme −14 LUFS / −1.5 dBTP, AAC-ready 48 kHz stereo. Stems are kept separately."""
+    import soundfile as sf
+    bed_wav = out_dir / f'{name}_music_sfx.wav'
+    build(data, bed_wav, review=True)                       # −23 LUFS bed stem
+    v, _ = sf.read(voice_wav, dtype='float32'); m, _ = sf.read(bed_wav, dtype='float32')
+    n = max(len(v), len(m)); v = np.pad(v, (0, n - len(v))); m = np.pad(m, ((0, n - len(m)), (0, 0)))
+    env = np.sqrt(np.convolve(v ** 2, np.ones(int(.3 * SR)) / int(.3 * SR), 'same'))
+    talk = np.clip(env / (env.max() * .08 + 1e-9), 0, 1)
+    talk = np.convolve(talk, np.ones(int(.5 * SR)) / int(.5 * SR), 'same')
+    duck = 10 ** (-(8 * talk) / 20)                          # extra 8 dB of ducking while speaking
+    mix = np.stack([v, v], 1) * 10 ** (4 / 20) + m * duck[:, None] * 10 ** (-6 / 20)
+    tmp = out_dir / f'{name}_mix.raw.wav'; sf.write(tmp, mix / (np.abs(mix).max() + 1e-9) * .6, SR)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(tmp), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '2', str(out_dir / f'{name}_mix.wav')], check=True)
+    tmp.unlink()
+    return out_dir / f'{name}_mix.wav'

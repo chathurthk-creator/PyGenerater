@@ -10,7 +10,7 @@ import {FONT} from '../brand';
 export type Cam = {s: number; x: number; y: number};
 export type Shot = {img: string; start: number; end: number; from: Cam | null; to: Cam | null; fx: string | null;
   lower: [string, string] | null; text: string | null; in: string; layers: string[]};
-export type EpData = {fps: number; duration: number; shots: Shot[]; subs: [number, number, string][]; estimated?: boolean};
+export type EpData = {fps: number; duration: number; shots: Shot[]; subs: [number, number, string][]; estimated?: boolean; tag?: string};
 
 const CW = 2880, CH = 1620, FW = 1920, FH = 1080;
 const PAR: Record<string, number> = {bg: 0.9, ch: 1, fg: 1.12};
@@ -41,10 +41,10 @@ const ReplayFX: React.FC<{f: number; dur: number; dark: number}> = ({f, dur, dar
     <AbsoluteFill style={{border: '26px solid #0B0C10', boxShadow: 'inset 0 0 120px rgba(0,0,0,.75)'}} />
     {[0, 1].map(i => <div key={i} style={{position: 'absolute', left: 0, right: 0, top: i ? undefined : 0, bottom: i ? 0 : undefined, height: 26, display: 'flex', gap: 28, paddingLeft: 20, alignItems: 'center'}}>
       {Array.from({length: 40}).map((_, j) => <div key={j} style={{width: 18, height: 12, borderRadius: 3, background: '#2A2C34'}} />)}</div>)}
-    <div style={{position: 'absolute', left: 120, right: 120, bottom: 64, height: 8, borderRadius: 4, background: 'rgba(255,255,255,.25)'}}>
+    <div style={{position: 'absolute', left: 120, right: 120, top: 74, height: 8, borderRadius: 4, background: 'rgba(255,255,255,.25)'}}>
       <div style={{width: `${pos * 100}%`, height: '100%', borderRadius: 4, background: '#E2574C'}} />
       <div style={{position: 'absolute', left: `calc(${pos * 100}% - 12px)`, top: -8, width: 24, height: 24, borderRadius: 12, background: '#F2EBE0'}} /></div>
-    <div style={{position: 'absolute', left: 120, bottom: 86, fontFamily: FONT, fontWeight: 700, fontSize: 30, color: '#F2EBE0', letterSpacing: 3, opacity: .85}}>◀◀ REPLAY</div>
+    <div style={{position: 'absolute', left: 120, top: 96, fontFamily: FONT, fontWeight: 700, fontSize: 30, color: '#F2EBE0', letterSpacing: 3, opacity: .85}}>◀◀ REPLAY</div>
     {jolt ? <AbsoluteFill style={{background: 'rgba(255,255,255,.10)'}} /> : null}
   </AbsoluteFill>;
 };
@@ -80,13 +80,13 @@ const Title: React.FC<{f: number}> = ({f}) => {
 const Timeline: React.FC<{f: number}> = ({f}) => {
   const grow = interpolate(f, [10, 70], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const hi = interpolate(f, [80, 110], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-  const zoom = interpolate(f, [120, 210], [1, 1.12], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease});
+  const zoom = interpolate(f, [100, 420], [1, 1.14], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease});
   const L = 1500, x0 = 210, X = x0 + L * 0.63;
   return <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #2A2238 0%, #12101A 70%)', fontFamily: FONT}}>
     <AbsoluteFill style={{transform: `scale(${zoom})`, transformOrigin: `${X}px 540px`}}>
       <div style={{position: 'absolute', left: x0, top: 520, width: L * grow, height: 26, borderRadius: 13, background: 'linear-gradient(90deg,#E8A458,#F0C27A)'}} />
       {Array.from({length: 13}).map((_, i) => <div key={i} style={{position: 'absolute', left: x0 + i * L / 12, top: 556, width: 3, height: i % 4 === 0 ? 30 : 16, background: '#8A7A6A', opacity: grow}} />)}
-      {['7 PM', '8 PM', '9 PM', '10 PM'].map((s, i) => <div key={s} style={{position: 'absolute', left: x0 + i * L / 3 - 40, top: 596, width: 80, textAlign: 'center', color: '#BBA88E', fontSize: 26, opacity: grow}}>{s}</div>)}
+      {['0 h', '1 h', '2 h', '3 h'].map((s, i) => <div key={s} style={{position: 'absolute', left: x0 + i * L / 3 - 40, top: 596, width: 80, textAlign: 'center', color: '#BBA88E', fontSize: 26, opacity: grow}}>{s}</div>)}
       <div style={{position: 'absolute', left: X - 4, top: 488, width: 8, height: 90, borderRadius: 4, background: '#E2574C', opacity: hi, boxShadow: `0 0 ${30 * hi}px #E2574C`}} />
       <div style={{position: 'absolute', left: x0, top: 420, color: '#F0D8B0', fontSize: 40, fontWeight: 600, opacity: grow}}>3 hours</div>
       <div style={{position: 'absolute', left: X - 160, top: 650, width: 320, textAlign: 'center', color: '#F2A39A', fontSize: 40, fontWeight: 700, opacity: hi}}>3 seconds</div>
@@ -114,7 +114,7 @@ export const Episode: React.FC<{data: EpData; subs?: boolean}> = ({data, subs = 
     })}
     <AbsoluteFill style={{boxShadow: 'inset 0 0 260px rgba(0,0,0,.45)', pointerEvents: 'none'}} />
     {subs && <Subs subs={data.subs} t={t} />}
-    {data.estimated && <div style={{position: 'absolute', right: 30, top: 24, fontFamily: FONT, fontSize: 20, color: 'rgba(255,255,255,.55)'}}>REVIEW · timing estimated · narration pending</div>}
+    {(data.estimated || data.tag) && <div style={{position: 'absolute', right: 30, top: 24, fontFamily: FONT, fontSize: 20, color: 'rgba(255,255,255,.55)'}}>{data.tag ?? 'REVIEW · timing estimated · narration pending'}</div>}
   </AbsoluteFill>;
 };
 

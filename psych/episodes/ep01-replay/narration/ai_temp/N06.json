@@ -1,0 +1,78 @@
+{
+ "id": "N06",
+ "source": "AI-temporary (Kokoro)",
+ "voices": {
+  "narrator": "hm_omega",
+  "asha": "hf_beta",
+  "kabir": "hm_psi"
+ },
+ "duration": 23.958,
+ "phrases": [
+  {
+   "speaker": "narrator",
+   "text": "Then Kabir mentions he's thinking of leaving his job.",
+   "start": 0.25,
+   "end": 4.148
+  },
+  {
+   "speaker": "narrator",
+   "text": "And Asha,",
+   "start": 4.648,
+   "end": 5.722
+  },
+  {
+   "speaker": "narrator",
+   "text": "wanting to be supportive,",
+   "start": 6.222,
+   "end": 8.156
+  },
+  {
+   "speaker": "narrator",
+   "text": "says:",
+   "start": 8.656,
+   "end": 9.373
+  },
+  {
+   "speaker": "asha",
+   "text": "\"Well, you were never really happy there anyway.\"",
+   "start": 9.873,
+   "end": 12.102
+  },
+  {
+   "speaker": "narrator",
+   "text": "Kabir pauses.",
+   "start": 13.202,
+   "end": 14.5
+  },
+  {
+   "speaker": "narrator",
+   "text": "Just for a second.",
+   "start": 15.0,
+   "end": 16.371
+  },
+  {
+   "speaker": "narrator",
+   "text": "Then he laughs,",
+   "start": 16.871,
+   "end": 18.044
+  },
+  {
+   "speaker": "narrator",
+   "text": "and says,",
+   "start": 18.544,
+   "end": 19.446
+  },
+  {
+   "speaker": "kabir",
+   "text": "\"Yeah,",
+   "start": 19.946,
+   "end": 20.578
+  },
+  {
+   "speaker": "kabir",
+   "text": "that's fair.\"",
+   "start": 21.078,
+   "end": 21.958
+  }
+ ]
+}

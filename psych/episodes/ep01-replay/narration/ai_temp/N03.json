@@ -1,0 +1,54 @@
+{
+ "id": "N03",
+ "source": "AI-temporary (Kokoro)",
+ "voices": {
+  "narrator": "hm_omega",
+  "asha": "hf_beta",
+  "kabir": "hm_psi"
+ },
+ "duration": 18.223,
+ "phrases": [
+  {
+   "speaker": "narrator",
+   "text": "She plays it again.",
+   "start": 0.25,
+   "end": 1.72
+  },
+  {
+   "speaker": "narrator",
+   "text": "And again.",
+   "start": 2.22,
+   "end": 3.117
+  },
+  {
+   "speaker": "narrator",
+   "text": "Each time, the pause gets longer.",
+   "start": 3.617,
+   "end": 5.926
+  },
+  {
+   "speaker": "narrator",
+   "text": "Each time,",
+   "start": 6.426,
+   "end": 7.469
+  },
+  {
+   "speaker": "narrator",
+   "text": "her friend's face gets harder to read.",
+   "start": 7.969,
+   "end": 10.479
+  },
+  {
+   "speaker": "narrator",
+   "text": "If you've ever done this,",
+   "start": 11.579,
+   "end": 13.36
+  },
+  {
+   "speaker": "narrator",
+   "text": "you are in very large company.",
+   "start": 13.86,
+   "end": 16.223
+  }
+ ]
+}

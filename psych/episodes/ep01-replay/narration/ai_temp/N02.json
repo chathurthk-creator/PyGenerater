@@ -1,0 +1,66 @@
+{
+ "id": "N02",
+ "source": "AI-temporary (Kokoro)",
+ "voices": {
+  "narrator": "hm_omega",
+  "asha": "hf_beta",
+  "kabir": "hm_psi"
+ },
+ "duration": 22.177,
+ "phrases": [
+  {
+   "speaker": "narrator",
+   "text": "The evening went well.",
+   "start": 0.25,
+   "end": 1.78
+  },
+  {
+   "speaker": "narrator",
+   "text": "Dinner with an old friend,",
+   "start": 2.28,
+   "end": 4.082
+  },
+  {
+   "speaker": "narrator",
+   "text": "easy laughter,",
+   "start": 4.582,
+   "end": 5.771
+  },
+  {
+   "speaker": "narrator",
+   "text": "a long walk to the bus stop.",
+   "start": 6.271,
+   "end": 8.183
+  },
+  {
+   "speaker": "narrator",
+   "text": "But one sentence keeps coming back.",
+   "start": 9.283,
+   "end": 11.584
+  },
+  {
+   "speaker": "narrator",
+   "text": "Her sentence.",
+   "start": 12.084,
+   "end": 13.209
+  },
+  {
+   "speaker": "narrator",
+   "text": "The one she said a little too fast,",
+   "start": 13.709,
+   "end": 16.137
+  },
+  {
+   "speaker": "narrator",
+   "text": "a little too loud,",
+   "start": 16.637,
+   "end": 18.037
+  },
+  {
+   "speaker": "narrator",
+   "text": "right before the pause.",
+   "start": 18.537,
+   "end": 20.177
+  }
+ ]
+}

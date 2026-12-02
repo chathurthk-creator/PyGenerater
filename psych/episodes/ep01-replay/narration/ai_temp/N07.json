@@ -1,0 +1,66 @@
+{
+ "id": "N07",
+ "source": "AI-temporary (Kokoro)",
+ "voices": {
+  "narrator": "hm_omega",
+  "asha": "hf_beta",
+  "kabir": "hm_psi"
+ },
+ "duration": 23.918,
+ "phrases": [
+  {
+   "speaker": "narrator",
+   "text": "That's it.",
+   "start": 0.25,
+   "end": 1.146
+  },
+  {
+   "speaker": "narrator",
+   "text": "That's the moment.",
+   "start": 1.646,
+   "end": 2.924
+  },
+  {
+   "speaker": "narrator",
+   "text": "Three seconds out of three hours.",
+   "start": 4.024,
+   "end": 6.275
+  },
+  {
+   "speaker": "narrator",
+   "text": "And it's the only part Asha's mind wants to talk about tonight.",
+   "start": 6.775,
+   "end": 11.354
+  },
+  {
+   "speaker": "narrator",
+   "text": "Her body joins in, too:",
+   "start": 12.454,
+   "end": 14.239
+  },
+  {
+   "speaker": "narrator",
+   "text": "a tight chest,",
+   "start": 14.739,
+   "end": 15.981
+  },
+  {
+   "speaker": "narrator",
+   "text": "a warm face,",
+   "start": 16.481,
+   "end": 17.63
+  },
+  {
+   "speaker": "narrator",
+   "text": "as if the moment were happening again,",
+   "start": 18.13,
+   "end": 20.454
+  },
+  {
+   "speaker": "narrator",
+   "text": "right now.",
+   "start": 20.954,
+   "end": 21.918
+  }
+ ]
+}

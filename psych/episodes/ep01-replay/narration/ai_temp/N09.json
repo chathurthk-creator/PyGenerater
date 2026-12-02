@@ -1,0 +1,36 @@
+{
+ "id": "N09",
+ "source": "AI-temporary (Kokoro)",
+ "voices": {
+  "narrator": "hm_omega",
+  "asha": "hf_beta",
+  "kabir": "hm_psi"
+ },
+ "duration": 18.021,
+ "phrases": [
+  {
+   "speaker": "narrator",
+   "text": "Post-event processing tends to have a particular shape.",
+   "start": 0.25,
+   "end": 3.998
+  },
+  {
+   "speaker": "narrator",
+   "text": "It focuses on the moments that felt awkward,",
+   "start": 4.498,
+   "end": 7.581
+  },
+  {
+   "speaker": "narrator",
+   "text": "it fills the gaps with our own worst guesses,",
+   "start": 8.081,
+   "end": 11.158
+  },
+  {
+   "speaker": "narrator",
+   "text": "and it tends to make the memory a little worse each time we replay it.",
+   "start": 11.658,
+   "end": 16.021
+  }
+ ]
+}

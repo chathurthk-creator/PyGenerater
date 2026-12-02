@@ -1,0 +1,30 @@
+{
+ "id": "N04",
+ "source": "AI-temporary (Kokoro)",
+ "voices": {
+  "narrator": "hm_omega",
+  "asha": "hf_beta",
+  "kabir": "hm_psi"
+ },
+ "duration": 13.316,
+ "phrases": [
+  {
+   "speaker": "narrator",
+   "text": "Tonight, we're going to look at why the mind does this,",
+   "start": 0.25,
+   "end": 3.609
+  },
+  {
+   "speaker": "narrator",
+   "text": "and at a question we almost never ask at two in the morning:",
+   "start": 4.109,
+   "end": 7.84
+  },
+  {
+   "speaker": "narrator",
+   "text": "what does the other person actually remember?",
+   "start": 8.34,
+   "end": 11.316
+  }
+ ]
+}
