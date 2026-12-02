@@ -101,8 +101,9 @@ def phone(d):
     g += ln("M 0,-66 C 10,-58 24,-56 36,-62", .3, 1.8, .3, op=.6)
     return g
 
-def _finger(path, w0, w1, fill=SKIN):
+def _finger(path, w0, w1, fill=None):
     """a finger as a tapered, inked brush shape"""
+    fill = fill or SKIN
     return taper(path, w0 + 5, w0 + 5, w1 + 5, peak=.2, fill=LINE) + taper(path, w0, w0, w1, peak=.2, fill=fill)
 
 def present(d):
