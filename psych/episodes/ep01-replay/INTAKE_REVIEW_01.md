@@ -1,0 +1,81 @@
+# Episode 1: image intake review 1 (visual check against the character sheets, STYLE_REFERENCE_cafe and CONTINUITY_NOTES)
+
+**Status:**
+- About 40 images were reviewed by eye from the chat.
+- **None are on disk yet.** Images pasted into the chat aren't saved as files here.
+- Please attach them as files named by ID (`IL01.png` …) so `ingest_images.py` can process them.
+
+## Chapter 1 (IL01–IL17): 17 of 17 usable
+
+| ID | Image | Verdict |
+|---|---|---|
+| IL01 | Asha in bed with phone, clock "2:07" | ✅ Use. Master bedroom |
+| IL02 | Clock "2:07", glass, phone | ✅ Use. Digits correct |
+| IL03 | The Corner Cup exterior | ✅ Use. Sign spelled correctly |
+| IL04 | Two-shot laughing at the table | ✅ Use |
+| IL05 | Asha speaking eagerly | ✅ Use |
+| IL06 | Kabir neutral, fist at chin | ✅ Use. Thoughtful, not upset |
+| IL07 | Asha on the bed edge, chin on hand | ✅ Use. Minor: no phone beside her, and she's looking up, not at the floor |
+| IL08 | Night city through the window | ✅ Use. No text; title goes on the left |
+| IL09 | Kabir telling the story, Asha amused | ✅ Use |
+| IL10 | Asha laughing, cup and croissant | ✅ Use |
+| IL11 | Kabir serious, gesturing | ✅ Use |
+| IL12 | Kabir laughing, head on hand | ✅ Use |
+| IL14 | Asha in bed, thought bubble of the café | ✅ Use. Hand behind her head, not on her chest; the narration still fits |
+| IL15 | Asha at a desk, monitor showing the café | ⚠ Usable. Profile view, not from behind. It has generated text ("Asha's Edit Room", "Rewind Replay Edit?"), spelled correctly. Your call |
+| IL16 | Monitor close-up, REWIND, timeline | ✅ Use. The sticky note says "Memory Rewind ♥"; it can be cropped out |
+| IL17 | Asha at the window, arms folded, moon | ✅ Use |
+
+## Chapters 2–5 and ending: received
+
+| ID | Verdict | Issue |
+|---|---|---|
+| IL23 puzzle | ✅ Use | — |
+| IL25 Kabir walking, warm thought | ✅ Use | — |
+| IL26 Kabir rubbing his head | ⚠ Usable | The thought bubble contains "The Corner Cup" text and a rewind bar; your notes say no thought-bubble text |
+| IL28 Room 204, students busy | ✅ Use | — |
+| IL29 spotlight stage | ⚠ Usable | Asha wears **white trousers**, not indigo jeans |
+| IL31 Asha, phone, sad-face thought | ✅ Use | — |
+| IL35 memory jars | ⚠ Usable | Labels read correctly. Kabir in the jar is off-model (curly hair, no beard) but seen from behind |
+| IL36 Asha journaling | ✅ Use | — |
+| IL38 two paths | ⚠ Regenerate recommended | Signs say "Replay, Analyse, Worry, Assume / Be Present…". These aren't the script's terms (reflection against brooding). Ask for **no signs**; I'll add the labels |
+| IL39 Asha onto the forward path | ✅ Use | A backpack was added; harmless |
+| IL40 Asha thoughtful | ✅ Use | Hair looser and curlier than the sheet; acceptable |
+| IL41 counselling room | ✅ Use | — |
+| IL44 Asha comforting a friend | ✅ Use | — |
+| IL46 reminder 6:00 PM | ✅ Use | The inset phone circle can stay or be cropped |
+| IL47 Asha asleep | ✅ Use | — |
+| IL48 hands typing | ✅ Use | No readable text; correct |
+| IL49 morning phone notification | ✅ Use | The morning bedroom bedding differs from IL01; acceptable for daylight |
+| IL50 Kabir's message | ✅ Use | Message text is exactly right. The avatar has no beard; I can cover it |
+| IL51 Asha smiling at her phone, morning | ✅ Use | — |
+
+## Rejected: please regenerate
+
+| Image | Why |
+|---|---|
+| **IL27** (Asha at the Room 204 door) | Your notes require an **unfamiliar student, not Asha**. The seated students are also looking at her, which contradicts the spotlight-effect point |
+| **IL32** (Kabir with a hoodie and glasses) | Off-model: your notes forbid glasses and hoodies. Needs the denim shirt, beard and fade |
+| **IL37** (Kabir texting) | Off-model: no beard, green shirt, looks younger. The bubble is also confusing: the header says "Asha" and the message is addressed to Asha |
+| **IL45**, three versions | None match the script (N28). The evidence must be **what Kabir actually did**: he laughed, stayed three hours, walked her to the bus. The "You & Me" hug version also implies a romance the story doesn't have. Ask for **no captions**; I'll add the labels |
+| Extra: Corner Cup daylight two-shot | Kabir is off-model (no fade, longer hair), and Asha wears a dupatta. Not in the storyboard |
+| Extra: two latte cups, daylight | Not in the storyboard. Could be a spare b-roll shot if you want it |
+| Extra: Asha alone under one spotlight | Not needed if IL29 is used |
+
+## Still missing
+
+| ID | Image | Status |
+|---|---|---|
+| IL18 | Balance scale | Missing |
+| IL19 | Door corridor | Missing |
+| IL20 | Asha opening a door | Missing |
+| IL21 | Awkward goodbye outside the café | Missing |
+| IL22 | Two head silhouettes | Missing |
+| IL27 | Redo | Missing |
+| IL30 | Frosted-glass panel | Missing |
+| IL32 | Redo | Missing |
+| IL37 | Redo | Missing |
+| IL42 | Pausing the replay loop | Missing |
+| IL43 | Asha seen from above | Missing |
+| IL45 | Redo | Missing |
+| IL13, IL24, IL33, IL34, IL52 | Graphics | **Made by me in editing** |
