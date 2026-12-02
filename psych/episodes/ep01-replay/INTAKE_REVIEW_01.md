@@ -185,3 +185,15 @@
   regeneration with "the striped awning and flower pots from IL03 visible above them" would make it exact. Your
   call.
 - **Edit:** a slow push-in, a brief hold on their expressions, then on to the next scene.
+
+## Update: IL22 accepted
+
+- **Matches your notes exactly:**
+  - Two profile silhouettes face each other, readable as Asha (braid) and Kabir (wavy hair, beard) without any
+    detailed faces.
+  - Soft, blurred thought clouds sit between them, with no text, labels or bubbles.
+  - Deep-blue background with warm amber rim light.
+- **Style note:** it's more photographic, with real-lens bokeh, than the illustrated scenes. As a symbolic
+  interlude this works, and the cut from IL21 and into IL23 bridges it.
+- **Edit:** a very slow push toward the gap between them (N13, "an incomplete picture of the other person's
+  mind").
