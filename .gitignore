@@ -64,3 +64,7 @@ data/studio_runs/
 # Remotion
 psych/remotion/node_modules/
 psych/remotion/out/
+
+# Episode renders (rebuilt from committed SVG sources and scripts; delivered directly, too large for git)
+psych/remotion/public/ep01/IL*/
+psych/episodes/*/review/*.mp4

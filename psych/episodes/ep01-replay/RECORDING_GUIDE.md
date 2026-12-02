@@ -33,7 +33,7 @@ or chapter by chapter.
 **Batch 1 is enough for me to produce the first review version (checkpoint 3).** I'll build it while you record
 the rest.
 
-## Character dialogue (lip-synced on screen)
+## Character dialogue: **no longer needed** (the narrator quotes the lines; no lip-sync)
 
 | ID | Character | Line | Delivery |
 |---|---|---|---|

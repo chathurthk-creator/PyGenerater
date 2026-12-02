@@ -1,0 +1,888 @@
+{
+ "fps": 30,
+ "duration": 203.02,
+ "takes": {
+  "N01": [
+   1.2,
+   15.69
+  ],
+  "N02": [
+   16.29,
+   39.15
+  ],
+  "N03": [
+   39.75,
+   57.74
+  ],
+  "N04": [
+   58.34,
+   73.34
+  ],
+  "TITLE": [
+   73.93548387096773,
+   82.93548387096773
+  ],
+  "N05": [
+   82.94,
+   107.5
+  ],
+  "N06": [
+   108.1,
+   130.84
+  ],
+  "N07": [
+   131.44,
+   155.28
+  ],
+  "N08": [
+   155.88,
+   180.34
+  ],
+  "N09": [
+   180.94,
+   199.92
+  ]
+ },
+ "shots": [
+  {
+   "img": "IL01",
+   "start": 0,
+   "end": 6.71,
+   "from": {
+    "s": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "to": {
+    "s": 1.18,
+    "x": 0.45,
+    "y": 0.55
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "fade",
+   "layers": [
+    "bg",
+    "ch",
+    "fg"
+   ]
+  },
+  {
+   "img": "IL02",
+   "start": 6.71,
+   "end": 10.18,
+   "from": {
+    "s": 1.05,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "to": {
+    "s": 1.14,
+    "x": 0.5,
+    "y": 0.48
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg"
+   ]
+  },
+  {
+   "img": "IL01",
+   "start": 10.18,
+   "end": 15.99,
+   "from": {
+    "s": 2.2,
+    "x": 0.41,
+    "y": 0.58
+   },
+   "to": {
+    "s": 2.45,
+    "x": 0.42,
+    "y": 0.58
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "dissolve",
+   "layers": [
+    "bg",
+    "ch",
+    "fg"
+   ]
+  },
+  {
+   "img": "IL03",
+   "start": 15.989999999999998,
+   "end": 23.15,
+   "from": {
+    "s": 1.12,
+    "x": 0.42,
+    "y": 0.52
+   },
+   "to": {
+    "s": 1.12,
+    "x": 0.58,
+    "y": 0.52
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "dissolve",
+   "layers": [
+    "bg",
+    "fg"
+   ]
+  },
+  {
+   "img": "IL04",
+   "start": 23.15,
+   "end": 28.86,
+   "from": {
+    "s": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "to": {
+    "s": 1.4,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch",
+    "fg"
+   ]
+  },
+  {
+   "img": "IL05",
+   "start": 28.86,
+   "end": 39.449999999999996,
+   "from": {
+    "s": 1.45,
+    "x": 0.52,
+    "y": 0.34
+   },
+   "to": {
+    "s": 1.6,
+    "x": 0.52,
+    "y": 0.34
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL05",
+   "start": 39.55,
+   "end": 47.85,
+   "from": {
+    "s": 1.6,
+    "x": 0.52,
+    "y": 0.34
+   },
+   "to": {
+    "s": 1.72,
+    "x": 0.52,
+    "y": 0.34
+   },
+   "fx": "replay",
+   "lower": null,
+   "text": null,
+   "in": "replay",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL06",
+   "start": 47.85,
+   "end": 53.78,
+   "from": {
+    "s": 1.55,
+    "x": 0.48,
+    "y": 0.33
+   },
+   "to": {
+    "s": 1.72,
+    "x": 0.48,
+    "y": 0.33
+   },
+   "fx": "replay2",
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL01",
+   "start": 53.78,
+   "end": 58.04,
+   "from": {
+    "s": 2.45,
+    "x": 0.42,
+    "y": 0.58
+   },
+   "to": {
+    "s": 2.55,
+    "x": 0.42,
+    "y": 0.58
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch",
+    "fg"
+   ]
+  },
+  {
+   "img": "IL07",
+   "start": 58.14,
+   "end": 66.59,
+   "from": {
+    "s": 1.45,
+    "x": 0.45,
+    "y": 0.5
+   },
+   "to": {
+    "s": 1.15,
+    "x": 0.48,
+    "y": 0.5
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch",
+    "fg"
+   ]
+  },
+  {
+   "img": "IL12",
+   "start": 66.59,
+   "end": 74.34,
+   "from": {
+    "s": 1.4,
+    "x": 0.48,
+    "y": 0.36
+   },
+   "to": {
+    "s": 1.55,
+    "x": 0.48,
+    "y": 0.34
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "dissolve",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL08",
+   "start": 73.93548387096773,
+   "end": 82.93548387096773,
+   "from": {
+    "s": 1.0,
+    "x": 0.5,
+    "y": 0.5
+   },
+   "to": {
+    "s": 1.1,
+    "x": 0.55,
+    "y": 0.45
+   },
+   "fx": null,
+   "lower": null,
+   "text": "TITLE",
+   "in": "fade",
+   "layers": [
+    "bg"
+   ]
+  },
+  {
+   "img": "IL03",
+   "start": 82.53999999999999,
+   "end": 89.82,
+   "from": {
+    "s": 1.12,
+    "x": 0.55,
+    "y": 0.5
+   },
+   "to": {
+    "s": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "fade",
+   "layers": [
+    "bg",
+    "fg"
+   ]
+  },
+  {
+   "img": "IL04",
+   "start": 89.82,
+   "end": 97.18,
+   "from": {
+    "s": 1.15,
+    "x": 0.5,
+    "y": 0.52
+   },
+   "to": {
+    "s": 1.3,
+    "x": 0.5,
+    "y": 0.55
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "dissolve",
+   "layers": [
+    "bg",
+    "ch",
+    "fg"
+   ]
+  },
+  {
+   "img": "IL09",
+   "start": 97.18,
+   "end": 103.57,
+   "from": {
+    "s": 1.35,
+    "x": 0.52,
+    "y": 0.42
+   },
+   "to": {
+    "s": 1.45,
+    "x": 0.5,
+    "y": 0.42
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL10",
+   "start": 103.57,
+   "end": 107.8,
+   "from": {
+    "s": 1.5,
+    "x": 0.49,
+    "y": 0.34
+   },
+   "to": {
+    "s": 1.6,
+    "x": 0.49,
+    "y": 0.34
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL11",
+   "start": 107.89999999999999,
+   "end": 115.38,
+   "from": {
+    "s": 1.5,
+    "x": 0.48,
+    "y": 0.34
+   },
+   "to": {
+    "s": 1.62,
+    "x": 0.48,
+    "y": 0.34
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL05",
+   "start": 115.38,
+   "end": 121.74,
+   "from": {
+    "s": 1.6,
+    "x": 0.52,
+    "y": 0.34
+   },
+   "to": {
+    "s": 1.78,
+    "x": 0.52,
+    "y": 0.34
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL06",
+   "start": 121.74,
+   "end": 125.84,
+   "from": {
+    "s": 1.7,
+    "x": 0.48,
+    "y": 0.33
+   },
+   "to": {
+    "s": 1.78,
+    "x": 0.48,
+    "y": 0.33
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL12",
+   "start": 125.84,
+   "end": 131.14000000000001,
+   "from": {
+    "s": 1.55,
+    "x": 0.48,
+    "y": 0.34
+   },
+   "to": {
+    "s": 1.65,
+    "x": 0.48,
+    "y": 0.34
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "TIMELINE",
+   "start": 131.24,
+   "end": 144.55,
+   "from": null,
+   "to": null,
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": []
+  },
+  {
+   "img": "IL14",
+   "start": 144.55,
+   "end": 155.58,
+   "from": {
+    "s": 1.6,
+    "x": 0.44,
+    "y": 0.56
+   },
+   "to": {
+    "s": 2.0,
+    "x": 0.42,
+    "y": 0.57
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "dissolve",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL15",
+   "start": 155.57999999999998,
+   "end": 168.11,
+   "from": {
+    "s": 1.05,
+    "x": 0.45,
+    "y": 0.5
+   },
+   "to": {
+    "s": 1.15,
+    "x": 0.5,
+    "y": 0.49
+   },
+   "fx": null,
+   "lower": [
+    "Clark & Wells (1995)",
+    "Post-event processing"
+   ],
+   "text": null,
+   "in": "dissolve",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL15",
+   "start": 168.11,
+   "end": 180.54,
+   "from": {
+    "s": 1.9,
+    "x": 0.62,
+    "y": 0.37
+   },
+   "to": {
+    "s": 2.1,
+    "x": 0.62,
+    "y": 0.37
+   },
+   "fx": null,
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL06",
+   "start": 180.74,
+   "end": 189.48,
+   "from": {
+    "s": 1.6,
+    "x": 0.48,
+    "y": 0.33
+   },
+   "to": {
+    "s": 1.75,
+    "x": 0.48,
+    "y": 0.33
+   },
+   "fx": "replay2",
+   "lower": null,
+   "text": null,
+   "in": "replay",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL05",
+   "start": 189.48,
+   "end": 195.17,
+   "from": {
+    "s": 1.7,
+    "x": 0.52,
+    "y": 0.34
+   },
+   "to": {
+    "s": 1.8,
+    "x": 0.52,
+    "y": 0.34
+   },
+   "fx": "replay2",
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  },
+  {
+   "img": "IL14",
+   "start": 195.17,
+   "end": 203.02258064516127,
+   "from": {
+    "s": 1.7,
+    "x": 0.43,
+    "y": 0.56
+   },
+   "to": {
+    "s": 1.95,
+    "x": 0.42,
+    "y": 0.57
+   },
+   "fx": "darken",
+   "lower": null,
+   "text": null,
+   "in": "cut",
+   "layers": [
+    "bg",
+    "ch"
+   ]
+  }
+ ],
+ "subs": [
+  [
+   1.2,
+   4.3,
+   "It's seven minutes past two in the morning."
+  ],
+  [
+   5.4,
+   8.05,
+   "Asha should be asleep. Instead,"
+  ],
+  [
+   8.55,
+   11.25,
+   "she's in the middle of a conversation"
+  ],
+  [
+   11.75,
+   13.69,
+   "that ended five hours ago."
+  ],
+  [
+   16.29,
+   20.27,
+   "The evening went well. Dinner with an old friend,"
+  ],
+  [
+   20.77,
+   24.76,
+   "easy laughter, a long walk to the bus stop."
+  ],
+  [
+   25.86,
+   29.45,
+   "But one sentence keeps coming back. Her sentence."
+  ],
+  [
+   29.95,
+   33.05,
+   "The one she said a little too fast,"
+  ],
+  [
+   33.55,
+   37.15,
+   "a little too loud, right before the pause."
+  ],
+  [
+   39.75,
+   42.57,
+   "She plays it again. And again."
+  ],
+  [
+   43.07,
+   46.67,
+   "Each time, the pause gets longer. Each time,"
+  ],
+  [
+   47.17,
+   49.88,
+   "her friend's face gets harder to read."
+  ],
+  [
+   50.98,
+   52.91,
+   "If you've ever done this,"
+  ],
+  [
+   53.41,
+   55.74,
+   "you are in very large company."
+  ],
+  [
+   58.34,
+   62.59,
+   "Tonight, we're going to look at why the mind does this,"
+  ],
+  [
+   63.09,
+   68.13,
+   "and at a question we almost never ask at two in the morning:"
+  ],
+  [
+   68.63,
+   71.34,
+   "what does the other person actually remember?"
+  ],
+  [
+   82.94,
+   85.26,
+   "Let's go back to the evening."
+  ],
+  [
+   86.36,
+   89.84,
+   "Asha and Kabir have known each other since college."
+  ],
+  [
+   90.34,
+   94.6,
+   "Tonight is the first time they've met in almost a year."
+  ],
+  [
+   95.1,
+   96.65,
+   "The conversation is easy."
+  ],
+  [
+   97.15,
+   101.41,
+   "He tells a story about getting lost on a work trip,"
+  ],
+  [
+   101.91,
+   105.5,
+   "with his hands, the way he always does."
+  ],
+  [
+   108.1,
+   111.59,
+   "Then Kabir mentions he's thinking of leaving his job."
+  ],
+  [
+   112.09,
+   116.01,
+   "And Asha, wanting to be supportive, says:"
+  ],
+  [
+   116.51,
+   119.61,
+   "\"Well, you were never really happy there anyway.\""
+  ],
+  [
+   120.71,
+   125.19,
+   "Kabir pauses. Just for a second. Then he laughs,"
+  ],
+  [
+   125.69,
+   128.84,
+   "and says, \"Yeah, that's fair.\""
+  ],
+  [
+   131.44,
+   133.87,
+   "That's it. That's the moment."
+  ],
+  [
+   134.97,
+   137.3,
+   "Three seconds out of three hours."
+  ],
+  [
+   137.8,
+   142.44,
+   "And it's the only part Asha's mind wants to talk about tonight."
+  ],
+  [
+   143.54,
+   147.14,
+   "Her body joins in, too: a tight chest,"
+  ],
+  [
+   147.64,
+   148.8,
+   "a warm face,"
+  ],
+  [
+   149.3,
+   153.28,
+   "as if the moment were happening again, right now."
+  ],
+  [
+   155.88,
+   159.75,
+   "Psychologists have a name for this kind of after-the-fact review."
+  ],
+  [
+   160.25,
+   162.19,
+   "They call it post-event processing."
+  ],
+  [
+   163.29,
+   166.39,
+   "It was described in research on social anxiety,"
+  ],
+  [
+   166.89,
+   170.76,
+   "most notably by David Clark and Adrian Wells in 1995,"
+  ],
+  [
+   171.26,
+   175.13,
+   "but you don't need an anxiety disorder to do it."
+  ],
+  [
+   175.63,
+   178.34,
+   "Most people do some version of it."
+  ],
+  [
+   180.94,
+   184.04,
+   "Post-event processing tends to have a particular shape."
+  ],
+  [
+   184.54,
+   187.63,
+   "It focuses on the moments that felt awkward,"
+  ],
+  [
+   188.13,
+   191.62,
+   "it fills the gaps with our own worst guesses,"
+  ],
+  [
+   192.12,
+   197.92,
+   "and it tends to make the memory a little worse each time we replay it."
+  ]
+ ],
+ "estimated": true
+}

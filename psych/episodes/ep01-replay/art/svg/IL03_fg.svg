@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="2880" height="1620" viewBox="0 0 2880 1620"><defs>
+<filter id="gNight" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.52 0 0 0 0.02  0 0.56 0 0 0.03  0 0 0.70 0 0.09  0 0 0 1 0"/></filter>
+<filter id="gDim" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0.40 0 0 0 0.01  0 0.42 0 0 0.02  0 0 0.52 0 0.05  0 0 0 1 0"/></filter>
+<filter id="gWarm" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.02 0 0 0 0.02  0 0.96 0 0 0.01  0 0 0.84 0 0  0 0 0 1 0"/></filter>
+<filter id="gMorning" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="1.03 0 0 0 0.02  0 1.01 0 0 0.02  0 0 0.97 0 0.03  0 0 0 1 0"/></filter>
+<filter id="toWhite"><feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0"/></filter>
+<filter id="blur8"><feGaussianBlur stdDeviation="8"/></filter>
+<filter id="blur14"><feGaussianBlur stdDeviation="14"/></filter>
+<filter id="blur30"><feGaussianBlur stdDeviation="30"/></filter>
+<filter id="soft3"><feGaussianBlur stdDeviation="3"/></filter>
+</defs><g inkscape:groupmode="layer" inkscape:label="fg" id="fg"><path d="M 600,1320 L 720,1320 L 700,1180 L 620,1180 Z" fill="#7A4A30" stroke="#2A1A10" stroke-width="4"/><path d="M 660,1180 q -30,-80 -60,-130" stroke="#3E6A3E" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M 660,1180 q -10,-80 -20,-130" stroke="#3E6A3E" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M 660,1180 q 10,-80 20,-130" stroke="#3E6A3E" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M 660,1180 q 30,-80 60,-130" stroke="#3E6A3E" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M 2200,1320 L 2320,1320 L 2300,1180 L 2220,1180 Z" fill="#7A4A30" stroke="#2A1A10" stroke-width="4"/><path d="M 2260,1180 q -30,-80 -60,-130" stroke="#3E6A3E" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M 2260,1180 q -10,-80 -20,-130" stroke="#3E6A3E" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M 2260,1180 q 10,-80 20,-130" stroke="#3E6A3E" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M 2260,1180 q 30,-80 60,-130" stroke="#3E6A3E" stroke-width="16" fill="none" stroke-linecap="round"/></g></svg>

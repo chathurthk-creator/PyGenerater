@@ -7,6 +7,8 @@ import {FONT} from './brand';
 import {DesignSheet, HandSheet, PoseSheet} from './toon/Sheets';
 import {BedroomScene, CafeScene, MotionTest} from './toon/Scenes';
 import {ProFaces, ProParts, ProSheet} from './pro/ProSheet';
+import {Episode, EpData} from './ep01/Episode';
+import ep01review from '../public/ep01/review.json';
 import {ProDebug} from './pro/ProDebug';
 import {ProMotion} from './pro/ProMotion';
 
@@ -25,6 +27,7 @@ export const Root: React.FC = () => (
     <Composition id="V2Motion" component={MotionTest} durationInFrames={330} fps={30} width={1920} height={1080} />
     <Still id="V3DebugA" component={() => <><Fonts /><ProDebug mode="A" /></>} width={1920} height={1080} />
     <Still id="V3DebugB" component={() => <><Fonts /><ProDebug mode="B" /></>} width={1920} height={1080} />
+    <Composition id="Ep01Review" component={() => <><Fonts /><Episode data={ep01review as unknown as EpData} /></>} durationInFrames={Math.round((ep01review as any).duration * 30)} fps={30} width={1920} height={1080} />
     <Composition id="V3Motion" component={() => <><Fonts /><ProMotion /></>} durationInFrames={210} fps={30} width={1920} height={1080} />
     <Still id="V3FacesA" component={() => <><Fonts /><ProFaces mode="A" /></>} width={1920} height={1080} />
     <Still id="V3FacesB" component={() => <><Fonts /><ProFaces mode="B" /></>} width={1920} height={1080} />

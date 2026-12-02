@@ -1,5 +1,11 @@
 # Episode 1: scene and asset requirements
 
+> **Updated:** the episode is now produced as **static illustrations with a cinematic camera**. See
+> `STORYBOARD_STATIC.md` for the illustration and shot list. The rig export, walk cycle, lip-sync mouth set,
+> stand-up motion and A01/K01/K02 recordings below are **dropped**. The characters, environments, graphics and
+> audio sections still apply.
+
+
 The status column uses these labels:
 
 | Label | Meaning |
