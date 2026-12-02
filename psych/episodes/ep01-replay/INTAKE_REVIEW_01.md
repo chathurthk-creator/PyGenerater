@@ -128,3 +128,20 @@
 - **Characters:** both on-model.
 - **Edit:** a pan across the board, with one photo highlighted per clause ("Kabir laughed. He stayed for three
   hours. He walked her to the bus."). I'll add these as editing labels, spelled to match the script.
+
+## Update: IL18 received, accepted provisionally
+
+- **Works:**
+  - The brass scale is in the approved finish.
+  - Many warm café memories sit on one side, with Asha and Kabir on-model (café, laughing, bus stop) and no labels.
+  - The beam tips toward the single photo, so the one moment "wins", as N11 needs.
+- **Concern 1, the dark photo:** it shows Kabir with his head in his hand, distressed. That never happened. The
+  story's point is that his pause was neutral and he was fine, and the ending depends on that. A viewer could read
+  this as "Kabir was hurt".
+- **Concern 2, the pans:** the pans sit at almost the same height while the beam tilts, so the tip reads
+  ambiguously.
+- **Regenerate option:** "Same brass scale and style. The single photo on the right pan is a dark, cold,
+  desaturated frame of the café pause moment (Kabir's neutral face with lowered eyes, as in IL06), not distress.
+  The right pan hangs clearly lower and the pile of warm photos clearly rises."
+- **If kept:** I'll darken that photo and keep the camera on the whole scale, so it reads as Asha's distorted
+  memory.
