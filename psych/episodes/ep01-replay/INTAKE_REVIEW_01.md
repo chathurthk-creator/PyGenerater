@@ -91,3 +91,15 @@
   back toward the door**: the same students (hoodie and glasses at a laptop, green T-shirt with headphones, purple
   sweater with a book, plaid shirt), the same daylight, the red-T-shirt student visible small in the doorway, and
   nobody looking at him. No wall sign or text.
+
+## Update: IL28 replacement accepted
+
+- **Image:** the reverse view of the IL27 classroom. The windows are now on the left, which is correct for the
+  opposite side.
+- **Continuity with IL27:** the same students are recognisable (beige hoodie and glasses at a laptop, purple
+  sweater reading, plaid shirt, green T-shirt with headphones). The red-T-shirt student stands in the doorway, and
+  nobody looks at him. No signs or text.
+- **Minor:** faces are rendered a little more realistically than in the rest of the episode. Acceptable for
+  background students.
+- **Edit:** IL27 (wide shot, push toward the newcomer), then a cut to IL28 (slow pan across the busy students,
+  ending on the doorway).
