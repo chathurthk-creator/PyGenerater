@@ -145,3 +145,17 @@
   The right pan hangs clearly lower and the pile of warm photos clearly rises."
 - **If kept:** I'll darken that photo and keep the camera on the whole scale, so it reads as Asha's distorted
   memory.
+
+## Update: IL19 accepted
+
+- **Scene:** a blue-and-amber surreal corridor, as your continuity notes ask. The open doors show alternate
+  versions of the evening (the café table, the bus stop, sunsets), which fits the "if only" idea in N12.
+- **Asha:** seen from behind, with her braid, gold hoop and embroidered mustard kurti.
+- **Minor:**
+  - She has a backpack, which isn't on her sheet but is harmless in a mind space and also appears in IL38 and
+    IL39.
+  - Her braid hangs down her back rather than forward over her right shoulder, which is natural when seen from
+    behind.
+- **IL20 must match this corridor:** same doors, lanterns and reflective floor. Asha at one door, opening it
+  hesitantly, warm light on her face.
+- **Edit:** a slow forward move down the corridor toward the light.
