@@ -40,9 +40,22 @@ def palette():
             setattr(mod, k, v)
 
 def hand(fn_name, d, broad=True):
-    with palette():
-        g = getattr(hands5, fn_name)(d)
-    return f'<g transform="scale(1.12,1.05)">{g}</g>' if broad else g
+    """Kabir's own hand drawings (kabir_hands.py)."""
+    import kabir_hands as kh
+    return getattr(kh, fn_name)(d)
+
+def fade_fill(d):
+    """soft vertical blend for the faded sides: dark hair at the top melting into the skin"""
+    if not any('id="kfade"' in x for x in d.defs):
+        d.defs.append(f'<linearGradient id="kfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{HAIR}" stop-opacity=".95"/>'
+                      '<stop offset=".45" stop-color="#3B2A1F" stop-opacity=".75"/><stop offset="1" stop-color="#7A5640" stop-opacity=".3"/></linearGradient>'
+                      f'<linearGradient id="kfadeH" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="{HAIR}" stop-opacity=".95"/>'
+                      '<stop offset=".5" stop-color="#3B2A1F" stop-opacity=".7"/><stop offset="1" stop-color="#7A5640" stop-opacity=".25"/></linearGradient>')
+    return 'url(#kfade)'
+
+def stubble(points, d=None):
+    """short hair ticks that texture the fade"""
+    return "".join(taper(f"M {x},{y} l {dx},{dy}", .2, 1.5, .2, fill=HAIR, opacity=.55) for x, y, dx, dy in points)
 
 def watch(x, y, ang=0, w=30):
     return (f'<g transform="translate({x},{y}) rotate({ang})"><rect x="{-w / 2 - 2}" y="-12" width="{w + 4}" height="24" rx="6" fill="{STRAP}"/>'
@@ -55,14 +68,21 @@ def mouth(d, name, x=46, y=126):
 
 EXPR = {
     'Neutral': {},
-    'Happy': {'brow': .25, 'cheek': .5, 'mouth': 'smile'},
+    'Happy': {'brow': .3, 'cheek': .8, 'lid': .22, 'mouth': 'grin'},
     'Laughing': {'brow': .35, 'closed': 'happy', 'mouth': 'laugh'},
     'Concerned': {'brow': .15, 'tilt': .6, 'lid': .2, 'gaze': (-.2, .3), 'mouth': 'worried'},
     'Surprised': {'brow': .8, 'lid': 0, 'mouth': 'o'},
     'Thoughtful': {'asym': .5, 'gaze': (.6, -.6), 'lid': .2, 'mouth': 'confused'},
     'Explaining': {'brow': .4, 'mouth': 'talk'},
-    'Sheepish': {'brow': .2, 'tilt': .4, 'lid': .3, 'gaze': (-.6, .4), 'mouth': 'sheepish', 'blush': .35},
+    'Sheepish': {'brow': .35, 'tilt': .6, 'lid': .45, 'gaze': (-.85, .85), 'mouth': 'sheepgrin', 'blush': .6, 'rot': -6},
 }
+MOUTHS.setdefault('grin', lambda d: asha_q._open(d, "M -2,112 C 28,126 64,124 96,102 C 90,128 70,142 46,142 C 22,142 4,132 -2,112 Z", 136, False,
+                                                  "M -4,112 C 28,126 64,124 98,101") + taper("M -8,104 C -10,110 -8,116 -4,120", .5, 3, .5, fill='#5A2A1A', opacity=.7)
+                                  + taper("M 100,96 C 104,102 104,108 100,112", .5, 3, .5, fill='#5A2A1A', opacity=.7))
+MOUTHS.setdefault('sheepgrin', lambda d: asha_q._lips(d, "M 8,128 C 22,122 36,122 48,124 C 60,120 76,112 92,104 C 72,120 30,130 8,128 Z",
+                                                      "M 10,130 C 30,132 64,126 90,108 C 84,128 62,140 44,140 C 28,140 14,138 10,130 Z",
+                                                      "M 4,130 C 24,126 40,130 52,126 C 66,120 80,112 96,102", hi=False)
+                                      + taper("M 98,96 C 102,102 102,108 98,112", .5, 3, .5, fill='#5A2A1A', opacity=.7))
 if 'talk' not in MOUTHS:
     MOUTHS['talk'] = lambda d: asha_q._open(d, "M 6,118 C 30,126 62,124 88,112 C 84,138 66,150 46,150 C 26,150 10,138 6,118 Z", 128, True,
                                             "M 4,118 C 30,126 62,124 90,111")
@@ -87,7 +107,7 @@ def head_q(d, E=None):
     stub = "".join(taper(p, .3, 2.2, .3, fill=HAIR_MID, opacity=.9) for p in [
         "M -150,60 C -140,100 -116,140 -76,172", "M -96,140 C -60,166 -10,184 40,190", "M 60,190 C 86,184 104,168 112,146", "M -40,140 C -10,160 30,170 70,168"])
     edge = "".join(taper(p, .2, 3, .2, fill=HAIR, opacity=.55) for p in ["M -150,56 C -130,96 -76,130 -10,140", "M 108,126 C 116,114 124,104 132,94"])
-    moust = "M 4,128 C 20,116 40,112 50,117 C 60,112 80,116 94,124 C 80,124 64,121 50,125 C 36,121 20,124 4,128 Z"
+    moust = "M 8,128 C 22,120 40,117 50,121 C 60,117 78,120 92,126 C 78,126 64,124 50,127 C 36,124 22,126 8,128 Z"
     L.append(d.layer('beard', d.shaded(beard, HAIR, [("M -170,0 C -160,100 -120,170 -40,206 L -40,240 L -200,240 Z", '#000', .25)], line=HAIR_LN, lw=1.6) + stub + edge
                      + d.shaded(moust, HAIR, line=HAIR_LN, lw=1.4)))
     with palette():
@@ -111,17 +131,20 @@ def head_q(d, E=None):
     L.append(d.layer('ear', d.shaded(ear, SKIN, [("M -154,-14 C -164,20 -162,54 -150,78 L -132,78 L -132,-14 Z", SKIN_SH, 1)], line=LINE, lw=2.4)
                      + taper("M -176,12 C -184,26 -180,48 -168,58", 1, 4, 1, fill=SKIN_DP) + taper("M -168,24 C -172,32 -170,40 -164,44", .5, 2.5, .5, fill=SKIN_DP)))
     # hair: short, wavy on top, faded at the sides
-    fade = "M -176,-120 C -186,-60 -184,-10 -170,30 L -150,26 C -156,-10 -156,-60 -148,-110 Z"
+    fade = "M -178,-130 C -190,-70 -188,-10 -166,26 C -158,20 -154,10 -152,-4 C -156,-40 -154,-80 -144,-118 Z"
     top = ("M -158,-96 C -178,-170 -120,-252 -14,-264 C 84,-274 156,-232 166,-150 C 170,-110 158,-80 150,-56 C 144,-88 132,-112 114,-128 "
            "C 84,-124 46,-132 18,-150 C -20,-132 -70,-124 -110,-118 C -130,-112 -146,-104 -158,-96 Z")
     tsh = [("M -158,-96 C -170,-150 -150,-200 -110,-230 L -200,-240 L -200,-80 Z", '#000', .3), ("M 114,-128 C 84,-124 46,-132 18,-150 L 18,-170 C 50,-150 90,-146 130,-150 Z", '#000', .35)]
     waves = "".join(taper(p, .4, w, .4, peak=.45, fill=c) for p, w, c in [
         ("M -120,-200 C -90,-236 -50,-226 -20,-246 C 10,-262 50,-254 80,-246", 6, HAIR_HI), ("M -140,-150 C -110,-190 -70,-176 -40,-204 C -10,-226 30,-214 60,-218", 5, HAIR_MID),
         ("M 70,-236 C 100,-226 120,-206 140,-196 C 152,-180 156,-160 158,-140", 5, HAIR_HI), ("M -40,-180 C -10,-196 20,-180 50,-196 C 80,-206 110,-190 130,-170", 4, HAIR_HI),
-        ("M -130,-120 C -100,-150 -70,-140 -40,-160", 3, HAIR_MID)])
+        ("M -130,-120 C -100,-150 -70,-140 -40,-160", 3, HAIR_MID),
+        ("M -150,-176 C -130,-214 -96,-204 -70,-226", 3.5, HAIR_HI), ("M 100,-214 C 120,-196 134,-176 150,-170", 3, HAIR_HI), ("M -60,-150 C -30,-166 0,-150 30,-166", 3, HAIR_MID)])
     curl = "".join(taper(p, .3, 2.4, .3, fill=HAIR_LN, opacity=.8) for p in ["M -100,-214 C -76,-230 -50,-216 -30,-232", "M 0,-236 C 24,-248 46,-236 68,-246", "M 20,-196 C 44,-206 66,-194 90,-206"])
     fringe = d.shaded("M 40,-140 C 70,-156 110,-152 130,-126 C 110,-132 90,-130 74,-120 C 64,-128 52,-134 40,-140 Z", HAIR, line=HAIR_LN, lw=1.8)
-    L.append(d.layer('hair', f'<path d="{fade}" fill="#5C4232"/>' + "".join(taper(f"M {-170 + i * 3},{-110 + i * 26} l 10,6", .3, 1.6, .3, fill=HAIR, opacity=.5) for i in range(5))
+    import random; rnd = random.Random(7)
+    ticks = stubble([(-176 + rnd.random() * 26, -120 + rnd.random() * 140, 3 + rnd.random() * 4, 6 + rnd.random() * 4) for _ in range(26)])
+    L.append(d.layer('hair', f'<path d="{fade}" fill="{fade_fill(d)}"/>' + ticks
                      + lock_edge(top, .02, .62, 10, bulge=11, side=-1, fill=HAIR, ink=HAIR_LN, hi=HAIR_MID)
                      + d.shaded(top, HAIR, tsh, line=HAIR_LN, lw=2.4) + waves + curl + fringe))
     return "".join(L)
@@ -157,7 +180,7 @@ def body_q(d, E=None, pose='stand'):
                             "M -200,2470 L 90,2472 L 90,2520 L -200,2520 Z", "M 0,2420 C 40,2440 66,2456 66,2476 L 96,2476 L 96,2400 Z",
                             ["M -120,2392 L -92,2398", "M -110,2408 L -80,2414", "M -100,2424 L -70,2430"])))
     # head
-    L.append(d.layer('head', head_q(d, E), transform=HEAD_T + (' rotate(13,0,200)' if pose == 'phone' else ' rotate(-3,0,200)' if pose == 'talk' else '')))
+    L.append(d.layer('head', head_q(d, E), transform=HEAD_T + (' rotate(13,0,200)' if pose == 'phone' else ' rotate(-3,0,200)' if pose in ('talk', 'sit') else '')))
     # shirt over the white tee
     shirt = ("M -70,346 C -140,354 -232,360 -272,390 C -302,414 -308,474 -298,564 C -288,684 -272,804 -264,904 C -264,1004 -272,1154 -278,1304 "
              "C -150,1328 60,1334 240,1306 C 232,1164 222,1004 216,904 C 216,804 228,684 234,584 C 238,484 224,424 198,388 C 168,356 112,348 76,346 Z")
@@ -203,6 +226,13 @@ def body_q(d, E=None, pose='stand'):
                          + f'<g transform="translate(-262,866) rotate(8)">' + d.shaded("M -22,-44 C -10,-48 12,-48 24,-44 L 24,44 C 12,48 -10,48 -22,44 Z", SHIRT, [("M 6,-46 L 26,-46 L 26,46 L 6,46 Z", SHIRT_SH, .7)], line=SHIRT_LN, lw=2.4)
                          + taper("M 2,-44 L 2,44", .5, 2.5, .5, fill=SHIRT_DP) + '</g>'
                          + "".join(taper(p, .5, w, .5, fill=SHIRT_DP, opacity=.8) for p, w in [("M -300,820 C -284,840 -266,850 -246,852", 3), ("M -306,846 C -290,866 -270,874 -250,874", 2.5)])))
+    elif pose == 'sit':      # forearm resting on the thigh, hand near the knee
+        L.append(d.layer('arm_near', d.shaded("M -229,886 L -115,1169 L -165,1191 L -291,914 Z", SKIN, [("M -291,914 L -165,1191 L -140,1180 L -262,898 Z", SKIN_SH, .8)], line=LINE, lw=2.4)
+                         + f'<g transform="translate(-140,1180) rotate(-23) scale(1.0)">{hand("relaxed", d)}</g>'
+                         + d.shaded(up, SHIRT, upsh, uphi, line=SHIRT_LN, lw=2.6) + upf
+                         + f'<g transform="translate(-262,898) rotate(-23)">' + d.shaded("M -24,-44 C -10,-48 12,-48 26,-44 L 26,44 C 12,48 -10,48 -24,44 Z", SHIRT, [("M 6,-46 L 28,-46 L 28,46 L 6,46 Z", SHIRT_SH, .7)], line=SHIRT_LN, lw=2.4)
+                         + taper("M 2,-44 L 2,44", .5, 2.5, .5, fill=SHIRT_DP) + '</g>'
+                         + taper("M -306,846 C -292,866 -276,880 -258,886", .5, 3, .5, fill=SHIRT_DP, opacity=.8)))
     else:                    # phone
         L.append(d.layer('arm_near', d.shaded("M -281,810 L -73,698 L -47,742 L -247,868 Z", SKIN, [("M -247,868 L -47,742 L -60,720 L -264,839 Z", SKIN_SH, .8)], line=LINE, lw=2.4)
                          + f'<g transform="translate(-60,720) rotate(-6) scale(1.08)">{hand("phone", d)}</g>'
@@ -210,7 +240,41 @@ def body_q(d, E=None, pose='stand'):
                          + f'<g transform="translate(-264,839) rotate(-30)">' + d.shaded("M -22,-44 C -10,-48 12,-48 24,-44 L 24,44 C 12,48 -10,48 -22,44 Z", SHIRT, [("M 6,-46 L 26,-46 L 26,46 L 6,46 Z", SHIRT_SH, .7)], line=SHIRT_LN, lw=2.4)
                          + taper("M 2,-44 L 2,44", .5, 2.5, .5, fill=SHIRT_DP) + '</g>'
                          + "".join(taper(p, .5, w, .5, fill=SHIRT_DP, opacity=.8) for p, w in [("M -306,812 C -290,820 -276,830 -262,846", 3), ("M -310,840 C -296,852 -282,862 -266,872", 2.5)])))
+    if pose == 'sit':
+        L = [x for x in L if not any(f'id="{n}"' in x for n in ('leg_far', 'leg_near', 'arm_far'))]
+        L = sit_lower(d) + L
     return "".join(L)
+
+def sit_lower(d):
+    """¾ seated: café chair, far arm resting on the far knee, thighs coming toward the viewer, shins down, feet planted."""
+    out = []
+    out.append(d.layer('chair_back', '<path d="M -330,1330 C -340,1150 -346,1000 -340,860 M -250,1320 C -256,1150 -260,1000 -256,880" stroke="#6A4430" stroke-width="22" fill="none" stroke-linecap="round"/>'
+                       '<path d="M -340,960 C -310,952 -280,952 -256,960 M -342,1080 C -310,1072 -280,1072 -258,1080" stroke="#7A5038" stroke-width="14" fill="none"/>'))
+    out.append(d.layer('arm_far', d.shaded("M 214,930 C 240,1010 270,1080 300,1150 L 352,1130 C 326,1060 300,990 282,926 Z", SKIN_SH, line=LINE, lw=2.4)
+                       + f'<g transform="translate(326,1142) rotate(-20) scale(.95)"><g style="filter:brightness(.82)">{hand("relaxed", d)}</g></g>' + watch(318, 1122, -20, 46)
+                       + d.shaded("M 186,390 C 236,396 262,460 266,540 C 270,640 274,760 278,880 L 212,890 C 206,770 198,650 188,540 Z", SHIRT_SH, line=SHIRT_LN, lw=2.4)
+                       + d.shaded("M 208,882 C 236,874 264,876 284,884 L 286,936 C 262,928 236,928 210,936 Z", SHIRT_SH, [("M 208,914 L 288,912 L 288,940 L 208,940 Z", SHIRT_DP, .7)], line=SHIRT_LN, lw=2.2)))
+    out.append(d.layer('chair_seat', '<path d="M -360,1330 L 150,1306 L 290,1366 L -230,1398 Z" fill="#9A6A44" stroke="#5A3A24" stroke-width="3"/>'
+                       '<path d="M -230,1398 L 290,1366 L 290,1392 L -230,1426 Z" fill="#7A5038" stroke="#5A3A24" stroke-width="3"/>'
+                       '<path d="M -340,1340 L -350,2010 M -222,1424 L -232,2030 M 280,1390 L 290,1990" stroke="#6A4430" stroke-width="18" stroke-linecap="round"/>'
+                       '<path d="M -700,2030 L 800,2030" stroke="#BFAE96" stroke-width="4"/>'))
+    far = ("M -20,1246 C 100,1256 254,1296 366,1338 C 416,1358 434,1392 428,1436 C 424,1580 424,1720 422,1850 L 330,1854 "
+           "C 328,1720 324,1600 318,1494 C 254,1474 120,1434 -10,1414 Z")
+    out.append(d.layer('leg_far', d.shaded(far, CHINO_SH, [("M 318,1494 C 324,1600 328,1720 330,1854 L 356,1854 C 354,1720 350,1600 344,1490 Z", CHINO_DP, .5)], line=CHINO_LN, lw=2.4)
+                       + taper("M 340,1400 C 370,1410 396,1420 412,1440", .5, 3, .5, fill=CHINO_DP, opacity=.6)
+                       + shoe(d, "M 330,1836 C 320,1888 332,1936 368,1944 L 500,1946 C 532,1946 540,1920 524,1906 C 494,1884 462,1866 426,1842 Z",
+                              "M 316,1924 L 550,1926 L 550,1962 L 316,1962 Z", "M 470,1880 C 506,1898 530,1912 530,1930 L 556,1930 L 556,1870 Z")))
+    near = ("M -276,1236 C -150,1246 40,1310 154,1370 C 208,1398 230,1440 220,1500 C 214,1640 212,1780 210,1900 L 96,1906 "
+            "C 92,1780 88,1650 82,1556 C 30,1530 -100,1470 -236,1452 Z")
+    out.append(d.layer('leg_near', d.shaded(near, CHINO, [("M 82,1556 C 88,1650 92,1780 96,1906 L 128,1906 C 126,1780 122,1650 116,1556 Z", CHINO_SH, .8),
+                                                         ("M -236,1452 C -100,1470 30,1530 82,1556 L 86,1576 C 20,1552 -100,1494 -244,1478 Z", CHINO_SH, .7)],
+                                            [("M -150,1290 C -60,1310 40,1350 120,1400 C 40,1366 -60,1330 -150,1290 Z", CHINO_HI, .7)], line=CHINO_LN, lw=2.4)
+                       + "".join(taper(p, .5, w, .5, fill=CHINO_DP, opacity=.65) for p, w in [("M 130,1404 C 160,1420 188,1440 204,1470", 3.5), ("M 40,1360 C 70,1390 90,1430 96,1480", 2.6),
+                                                                                           ("M -120,1300 C -80,1340 -60,1380 -54,1430", 2.4), ("M 112,1860 C 140,1872 170,1872 196,1860", 3)])
+                       + shoe(d, "M 100,1886 C 88,1944 102,1996 142,2004 L 290,2006 C 326,2006 334,1978 316,1962 C 282,1938 246,1916 206,1892 Z",
+                              "M 86,1984 L 344,1986 L 344,2026 L 86,2026 Z", "M 254,1934 C 292,1952 316,1966 316,1986 L 344,1986 L 344,1924 Z",
+                              ["M 150,1906 L 176,1912", "M 160,1922 L 188,1928", "M 170,1938 L 198,1944"])))
+    return out
 
 if __name__ == '__main__':
     import brush

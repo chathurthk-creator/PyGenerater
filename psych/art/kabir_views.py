@@ -58,7 +58,9 @@ def head_front(d, E=None):
                      + f'<ellipse cx="2" cy="64" rx="8" ry="6" fill="{SKIN_HI}" opacity=".9"/>'))
     L.append(d.layer('mouth', lips_front(d, E.get('mouth', 'neutral'))))
     top = sym((0, -272), [((90, -276), (170, -240), (178, -150)), ((182, -110), (174, -84), (166, -62)), ((150, -100), (120, -134), (60, -142)), ((30, -146), (12, -152), (0, -150))])
-    fade = "".join(f'<path d="{(mirror if k else I)("M 166,-62 C 174,-20 172,10 166,22 L 152,22 C 156,-10 156,-40 150,-74 Z")}" fill="#5C4232"/>' for k in (0, 1))
+    import random; rnd = random.Random(3)
+    fade = "".join(f'<path d="{(mirror if k else I)("M 168,-80 C 178,-30 176,4 168,22 C 160,24 154,18 152,8 C 154,-24 154,-50 146,-84 Z")}" fill="{fade_fill(d)}"/>' for k in (0, 1))
+    fade += "".join(stubble([((1 if k else -1) * -(150 + rnd.random() * 22), -70 + rnd.random() * 86, 3, 7)]) for k in (0, 1) for _ in range(14))
     waves = "".join(taper(mirror(p) if k else p, .4, w, .4, fill=c) for p, w, c in [
         ("M 4,-264 C 40,-250 60,-262 100,-246 C 130,-234 150,-210 164,-180", 6, HAIR_HI), ("M 4,-222 C 40,-210 70,-222 104,-206 C 130,-194 146,-170 156,-140", 5, HAIR_MID),
         ("M 10,-186 C 40,-176 70,-186 100,-172", 4, HAIR_HI)] for k in (0, 1))
@@ -143,7 +145,9 @@ def head_side(d, E=None):
     waves = "".join(taper(p, .4, w, .4, fill=c) for p, w, c in [("M 120,-170 C 80,-200 60,-190 20,-220 C -20,-246 -70,-240 -110,-250", 6, HAIR_HI),
                                                               ("M 110,-150 C 70,-170 40,-160 0,-180 C -40,-200 -90,-196 -140,-210", 5, HAIR_MID),
                                                               ("M -150,-220 C -190,-190 -210,-150 -220,-100", 4, HAIR_HI)])
-    L.append(d.layer('hair', f'<path d="{fade}" fill="#5C4232"/>' + lock_edge(top, .02, .66, 13, bulge=11, side=-1, fill=HAIR, ink=HAIR_LN, hi=HAIR_MID)
+    import random; rnd = random.Random(5)
+    cf = d.clip(fade)
+    L.append(d.layer('hair', f'<path d="{fade}" fill="url(#kfadeH)"/>' + (fade_fill(d) and '') + f'<g clip-path="url(#{cf})">' + stubble([(-200 + rnd.random() * 110, -80 + rnd.random() * 180, 5, 6) for _ in range(30)]) + '</g>' + lock_edge(top, .02, .66, 13, bulge=11, side=-1, fill=HAIR, ink=HAIR_LN, hi=HAIR_MID)
                      + d.shaded(top, HAIR, [("M -236,-90 C -230,-40 -220,0 -204,30 L -250,40 Z", '#000', .3)], line=HAIR_LN, lw=2.4) + waves
                      + d.shaded("M 136,-148 C 150,-130 154,-112 150,-96 C 140,-110 126,-124 110,-132 Z", HAIR, line=HAIR_LN, lw=1.8)))
     L.append(d.layer('ear', d.shaded("M -30,-28 C -62,-36 -78,-4 -74,26 C -70,54 -54,66 -34,62 C -26,42 -24,-6 -30,-28 Z", SKIN, [("M -30,-28 C -26,-6 -26,42 -34,62 L -18,62 L -18,-28 Z", SKIN_SH, .8)], line=LINE, lw=2.4)
@@ -232,8 +236,12 @@ def head_back(d, E=None):
     fade = sym((0, -10), [((80, -10), (160, -24), (168, 0)), ((172, 50), (140, 96), (86, 110)), ((40, 120), (20, 120), (0, 120))])
     waves = "".join(taper(mirror(p) if k else p, .4, w, .4, fill=c) for p, w, c in [("M 4,-262 C 50,-250 80,-260 120,-236 C 150,-214 170,-180 176,-140", 6, HAIR_HI),
                                                                                   ("M 4,-210 C 50,-200 80,-210 116,-186 C 140,-166 154,-130 160,-90", 5, HAIR_MID),
-                                                                                  ("M 4,-150 C 50,-140 80,-148 116,-120 C 136,-100 146,-70 150,-40", 4, HAIR_HI)] for k in (0, 1))
-    L.append(d.layer('hair', f'<path d="{fade}" fill="#5C4232"/>' + "".join(taper((mirror if k else I)(f"M {20 + i * 30},{30 + (i % 2) * 20} l 4,14"), .3, 1.6, .3, fill=HAIR, opacity=.5) for i in range(5) for k in (0, 1))
+                                                                                  ("M 4,-150 C 50,-140 80,-148 116,-120 C 136,-100 146,-70 150,-40", 4, HAIR_HI), ("M 30,-240 C 70,-226 100,-236 140,-206", 3, HAIR_MID),
+        ("M 20,-180 C 60,-170 96,-178 130,-150", 3, HAIR_MID), ("M 10,-100 C 50,-92 90,-96 130,-70", 3, HAIR_HI)] for k in (0, 1))
+    waves += "".join(taper(mirror(p) if k else p, .3, 2.2, .3, fill=HAIR_LN, opacity=.8) for p in ["M 6,-236 C 60,-222 96,-230 136,-198", "M 6,-176 C 50,-166 90,-172 126,-140"] for k in (0, 1))
+    import random; rnd = random.Random(9)
+    cf = d.clip(fade)
+    L.append(d.layer('hair', f'<path d="{fade}" fill="{SKIN}"/><path d="{fade}" fill="{fade_fill(d)}"/>' + f'<g clip-path="url(#{cf})">' + stubble([(-160 + rnd.random() * 320, -6 + rnd.random() * 110, 1, 8) for _ in range(46)]) + '</g>'
                      + lock_edge(top, .03, .97, 16, bulge=10, side=-1, fill=HAIR, ink=HAIR_LN, hi=HAIR_MID)
                      + d.shaded(top, HAIR, [("M -184,-150 C -180,-90 -176,-50 -166,-20 L -230,-20 L -230,-150 Z", '#000', .3)], line=HAIR_LN, lw=2.4) + waves))
     return "".join(L)

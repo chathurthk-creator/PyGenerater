@@ -25,7 +25,7 @@ def expressions():
     for i, (n, E) in enumerate(EXPR.items()):
         x, y = 320 + (i % 4) * 580, 420 + (i // 4) * 560
         p.append(f'<clipPath id="t{i}"><rect x="{x - 260}" y="{y - 250}" width="520" height="470" rx="28"/></clipPath><rect x="{x - 260}" y="{y - 250}" width="520" height="470" rx="28" fill="#EAE0D0"/>'
-                 f'<g clip-path="url(#t{i})"><g transform="translate({x - 10},{y + 20}) scale(.9)">{head_q(d, E)}</g></g>' + T(x, y + 262, n, 28, 600))
+                 f'<g clip-path="url(#t{i})"><g transform="translate({x - 10},{y + 20}) rotate({E.get('rot', 0)},0,200) scale(.9)">{head_q(d, E)}</g></g>' + T(x, y + 262, n, 28, 600))
     open('out/kabir_expr_sheet.svg', 'w').write(d.svg("".join(p)))
 
 def hands():
@@ -43,7 +43,7 @@ def poses():
     d = Doc(2800, 1620, bg='#F2EBE0')
     p = [T(60, 80, 'Kabir · practical poses', 54, 700, '#2A1F1B', 'start'), T(60, 120, 'Same drawn parts as the turnaround, re-posed', 26, 500, '#7A6D60', 'start')]
     p.append(f'<g transform="translate(330,280) scale(.5)">{body_q(d)}</g>' + T(330, 1600, 'Standing', 28, 600))
-    p.append(f'<g transform="translate(860,310) scale(.6)">{chair_and_legs(d)}{body_side(d, {"mouth": "smile", "brow": .15, "lid": .2}, sit=True)}</g>' + T(1000, 1600, 'Sitting', 28, 600))
+    p.append(f'<g transform="translate(1000,330) scale(.5)">{body_q(d, {"mouth": "grin", "brow": .2, "cheek": .5, "lid": .2}, "sit")}</g>' + T(1040, 1600, 'Sitting (¾)', 28, 600))
     p.append(f'<g transform="translate(1720,280) scale(.5)">{body_q(d, {"mouth": "talk", "brow": .35}, "talk")}</g>' + T(1740, 1600, 'Talking', 28, 600))
     p.append(f'<g transform="translate(2420,280) scale(.5)">{body_q(d, {"gaze": (-.75, 1), "lid": .42, "mouth": "neutral"}, "phone")}</g>' + T(2420, 1600, 'Using his phone', 28, 600))
     open('out/kabir_poses.svg', 'w').write(d.svg("".join(p)))

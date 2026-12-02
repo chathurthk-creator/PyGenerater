@@ -1,4 +1,4 @@
-# Kabir: character design v1 (for review, not yet approved)
+# Kabir: character design v2 (for review, not yet approved; v1 kept for comparison)
 
 Kabir is drawn with Asha v7's system: tapered warm ink, flat-cel shadow and highlight shapes, light from screen-right,
 and named layers. His shapes are his own.
@@ -40,3 +40,28 @@ He is about 3.5% taller than Asha, with broader shoulders (about ±290 against h
 - **Hands:** each pose is its own drawing. They derive from Asha's approved hand drawings, widened about 12% for
   broader palms and fingers and in his skin tone. If you want his hands drawn independently (heavier knuckles,
   squarer nails), that's a separate pass.
+
+## v2 refinements (only the four requested areas)
+
+**Hair:**
+- The faded sides now blend with a soft gradient, from dark under the top hair into the skin, with short
+  hair-stroke texture instead of a flat stripe.
+- More strand detail on top in the ¾ view and on the back.
+- The hairstyle and silhouette are unchanged.
+
+**Expressions:**
+- **Happy** is warmer: a visible upper-teeth smile, raised cheeks, a slight squint and smile creases.
+- **Sheepish** now differs clearly from **thoughtful**: a lopsided closed smile, eyes down and away, inner brows
+  up, a blush and a slight head tilt. Thoughtful keeps its upward glance, one raised brow and pressed lips.
+- The moustache is thinner, and the mouth always sits above the beard.
+
+**Hands:** six new drawings in `psych/art/kabir_hands.py`, not derived from Asha's.
+- Broader palms, thicker fingers, knuckle bumps on the outline, squarer fingertips and short square nails.
+- **Phone grip:** the palm cradles the back, three fingers wrap the left edge with their pads visible, the little
+  finger supports the base and the thumb steadies the right edge.
+
+**Sitting:** a ¾ view on a café chair.
+- His shoulders and torso are relaxed.
+- His thighs come toward the viewer, his shins go down and both feet are planted.
+- His near hand rests on his thigh and his far hand on his knee, with the watch visible. His face is shown with a
+  warm smile.
