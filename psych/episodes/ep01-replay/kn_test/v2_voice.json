@@ -1,0 +1,92 @@
+[
+ {
+  "speaker": "Suresh",
+  "text": "ಈಗ ರಾತ್ರಿ ಎರಡು ಗಂಟೆ ಏಳು ನಿಮಿಷ.",
+  "start": 0.3,
+  "end": 2.61,
+  "tries": 5,
+  "voice_distance": 1.04,
+  "f0": 143.7
+ },
+ {
+  "speaker": "Suresh",
+  "text": "ಆಶಾ ಈ ಹೊತ್ತಿಗೆ ನಿದ್ದೆ ಮಾಡ್ಬೇಕಿತ್ತು.",
+  "start": 3.41,
+  "end": 5.674,
+  "tries": 6,
+  "voice_distance": 1.05,
+  "f0": 145.5
+ },
+ {
+  "speaker": "Suresh",
+  "text": "ಆದ್ರೆ, ಅವಳು ಇನ್ನೂ ಒಂದು conversation ಮಧ್ಯದಲ್ಲೇ ಇದ್ದಾಳೆ.",
+  "start": 6.124,
+  "end": 9.921,
+  "tries": 6,
+  "voice_distance": 0.94,
+  "f0": 138.7
+ },
+ {
+  "speaker": "Suresh",
+  "text": "ಆ conversation ಮುಗಿದು ಐದು ಗಂಟೆ ಆಯ್ತು.",
+  "start": 10.371,
+  "end": 13.668,
+  "tries": 3,
+  "voice_distance": 0.9,
+  "f0": 138.7
+ },
+ {
+  "speaker": "Suresh",
+  "text": "ಆಮೇಲೆ ಕಬೀರ್ ಹೇಳ್ತಾನೆ, job ಬಿಡೋಣ ಅಂತ ಯೋಚನೆ ಮಾಡ್ತಿದ್ದೀನಿ ಅಂತ.",
+  "start": 14.968,
+  "end": 19.717,
+  "tries": 2,
+  "voice_distance": 0.9,
+  "f0": 138.7
+ },
+ {
+  "speaker": "Suresh",
+  "text": "ಆಶಾ, support ಮಾಡೋಣ ಅಂತ, ಹೇಳ್ತಾಳೆ:",
+  "start": 20.167,
+  "end": 22.872,
+  "tries": 4,
+  "voice_distance": 1.05,
+  "f0": 140.4
+ },
+ {
+  "speaker": "Anu",
+  "text": "\"ಅಯ್ಯೋ, ನೀನು ಅಲ್ಲಿ ಯಾವತ್ತೂ happy ಆಗಿರ್ಲೇ ಇಲ್ಲ ಬಿಡು.\"",
+  "start": 24.172,
+  "end": 28.688,
+  "tries": 2,
+  "voice_distance": 1.12,
+  "f0": 244.9
+ },
+ {
+  "speaker": "Suresh",
+  "text": "ಕಬೀರ್ ಸುಮ್ಮನಾಗ್ತಾನೆ. ಒಂದೇ ಒಂದು second.",
+  "start": 29.488,
+  "end": 33.598,
+  "tries": 3,
+  "voice_distance": 0.94,
+  "f0": 133.0
+ },
+ {
+  "speaker": "Suresh",
+  "text": "ಆಮೇಲೆ ನಗ್ತಾನೆ, ಹೇಳ್ತಾನೆ,",
+  "start": 34.048,
+  "end": 35.789,
+  "tries": 3,
+  "voice_distance": 1.31,
+  "f0": 136.4
+ },
+ {
+  "speaker": "Chetan",
+  "text": "\"ಹೂಂ, ಅದೂ ನಿಜ ಬಿಡು.\"",
+  "start": 37.089,
+  "end": 38.522,
+  "tries": 1,
+  "voice_distance": 0.94,
+  "f0": 150.9
+ }
+]
