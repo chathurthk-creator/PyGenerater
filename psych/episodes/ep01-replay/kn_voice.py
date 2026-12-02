@@ -22,11 +22,15 @@ Q = "The recording is of very high quality, with the speaker's voice sounding cl
 DESC = {
     'Suresh': "Suresh speaks in a warm, friendly and expressive voice at a moderate pace, like someone telling an interesting story to a close friend. " + Q,
     'Anu': "Anu speaks in a bright, warm and lively voice with a friendly, casual tone, at a moderate pace. " + Q,
+    'Vidya': "Vidya speaks in a natural, clear and calm voice with a warm, casual tone, at a moderate pace, like an adult woman chatting with a close friend. " + Q,
+    'Female': "A woman in her early thirties speaks in a natural, clear, mid-pitched voice with a warm, relaxed and casual tone, at a moderate pace, like she is chatting with a close friend. " + Q,
     'Chetan': "Chetan speaks in a relaxed, warm voice with a casual, slightly amused tone, at a moderate pace. " + Q,
 }
 SPEAKER = {'n': 'Suresh', 'a': 'Anu', 'k': 'Chetan'}
 ANCHOR_TEXT = {'Suresh': "ಆಶಾ ಈ ಹೊತ್ತಿಗೆ ನಿದ್ದೆ ಮಾಡ್ಬೇಕಿತ್ತು, ಆದ್ರೆ ಅವಳು ಇನ್ನೂ ಒಂದು ಕಾನ್ವರ್ಸೇಶನ್ ಮಧ್ಯದಲ್ಲೇ ಇದ್ದಾಳೆ.",
                'Anu': "ಅಯ್ಯೋ, ನಾನು ಅದನ್ನ ಹಾಗೆ ಹೇಳ್ಬಾರ್ದಿತ್ತು, ಸುಮ್ಮನೆ ಬಾಯಿ ತಪ್ಪಿ ಬಂತು ಅಷ್ಟೇ.",
+               'Vidya': "ಅಯ್ಯೋ, ನಾನು ಅದನ್ನ ಹಾಗೆ ಹೇಳ್ಬಾರ್ದಿತ್ತು, ಸುಮ್ಮನೆ ಬಾಯಿ ತಪ್ಪಿ ಬಂತು ಅಷ್ಟೇ.",
+               'Female': "ಅಯ್ಯೋ, ನಾನು ಅದನ್ನ ಹಾಗೆ ಹೇಳ್ಬಾರ್ದಿತ್ತು, ಸುಮ್ಮನೆ ಬಾಯಿ ತಪ್ಪಿ ಬಂತು ಅಷ್ಟೇ.",
                'Chetan': "ಹೂಂ, ಪರವಾಗಿಲ್ಲ ಬಿಡು, ಅದರಲ್ಲಿ ಏನೂ ತಪ್ಪಿಲ್ಲ, ನಿಜಾನೇ ಹೇಳಿದ್ದೀಯ."}
 TRANSLIT = {'evening': 'ಈವನಿಂಗ್', 'friend': 'ಫ್ರೆಂಡ್', 'dinner': 'ಡಿನ್ನರ್', 'bus stop': 'ಬಸ್ ಸ್ಟಾಪ್', 'long walk': 'ಲಾಂಗ್ ವಾಕ್', 'sentence': 'ಸೆಂಟೆನ್ಸ್', 'conversation': 'ಕಾನ್ವರ್ಸೇಶನ್', 'job': 'ಜಾಬ್', 'support': 'ಸಪೋರ್ಟ್', 'happy': 'ಹ್ಯಾಪಿ', 'second': 'ಸೆಕೆಂಡ್'}
 GAP = {'': .45, '/': .45, '//': .8, '///': 1.3}
@@ -99,9 +103,11 @@ def units(script_lines):
                 sent += ','
         if sent:
             out.append([spk, sent, '///'])
-    merged = []                                         # join very short sentences to the next one (same speaker)
+    merged = []                                         # join very short sentences to a neighbour (same speaker)
     for u in out:
         if merged and merged[-1][0] == u[0] and len(merged[-1][1].split()) < 3 and merged[-1][2] != '///':
+            merged[-1] = [u[0], merged[-1][1] + ' ' + u[1], u[2]]
+        elif merged and merged[-1][0] == u[0] and len(u[1].split()) < 3 and merged[-1][2] != '///':
             merged[-1] = [u[0], merged[-1][1] + ' ' + u[1], u[2]]
         else:
             merged.append(u)
@@ -110,10 +116,17 @@ def units(script_lines):
 def render(script_lines, out_path, e):
     buf, timing, t = [np.zeros(int(.3 * SR), np.float32)], [], .3
     for spk, disp, tts, gap in units(script_lines):
-        v = SPEAKER[spk]; use_anchor(v)
-        e.temperature = 0.8
-        s = e.synthesize(tts, v)
-        a = soft_trim(s.audio)
+        v = SPEAKER[spk]
+        import hashlib
+        cf = HERE / 'narration' / 'kn_cache' / (hashlib.sha1(f'{v}|{DESC[v]}|{tts}'.encode()).hexdigest()[:16] + '.wav')
+        cf.parent.mkdir(parents=True, exist_ok=True)
+        if cf.exists():
+            a, _ = sf.read(cf, dtype='float32'); info = json.loads(cf.with_suffix('.json').read_text())
+        else:
+            use_anchor(v); e.temperature = 0.8
+            s = e.synthesize(tts, v); a = soft_trim(s.audio); info = dict(e.last_info)
+            sf.write(cf, a, SR); cf.with_suffix('.json').write_text(json.dumps({k: info[k] for k in ('attempts', 'voice_distance', 'f0')}))
+        e.last_info = info
         timing.append({'speaker': v, 'text': disp, 'start': round(t, 3), 'end': round(t + len(a) / SR, 3), 'tries': e.last_info['attempts'],
                        'voice_distance': e.last_info['voice_distance'], 'f0': e.last_info['f0']})
         buf += [a, np.zeros(int(gap * SR), np.float32)]; t += len(a) / SR + gap
@@ -124,14 +137,20 @@ def render(script_lines, out_path, e):
     out_path.with_suffix('.json').write_text(json.dumps(timing, indent=1, ensure_ascii=False))
     return timing
 
+TRANSLIT.update({'post-event processing': 'ಪೋಸ್ಟ್ ಇವೆಂಟ್ ಪ್ರೋಸೆಸಿಂಗ್'})
+
+TEST_V3 = [('n', "ಈಗ ರಾತ್ರಿ ಎರಡು ಗಂಟೆ ಏಳು ನಿಮಿಷ. // ಆಶಾ ಈ ಹೊತ್ತಿಗೆ ನಿದ್ದೆ ಮಾಡ್ಬೇಕಿತ್ತು. / ಆದ್ರೆ, / ಅವಳ ತಲೆ ಇನ್ನೂ ಐದು ಗಂಟೆ ಹಿಂದೆ ಮುಗಿದ ಒಂದು ಮಾತುಕತೆಯಲ್ಲೇ ಸಿಕ್ಕಾಕೊಂಡಿದೆ. ///"),
+           ('n', "ಸಂಜೆ ಚೆನ್ನಾಗೇ ಕಳೀತು. / ಹಳೇ ಸ್ನೇಹಿತನ ಜೊತೆ ಊಟ, / ಸಿಕ್ಕಾಪಟ್ಟೆ ನಗು, / ಬಸ್ ಸ್ಟಾಪ್ ತನಕ ಮಾತಾಡ್ತಾ ನಡ್ಕೊಂಡು ಹೋಗಿದ್ದು. // ಆದ್ರೆ ಒಂದೇ ಒಂದು ಮಾತು ಮಾತ್ರ ಮತ್ತೆ ಮತ್ತೆ ತಲೆಗೆ ಬರ್ತಾನೇ ಇದೆ. / ಅವಳೇ ಹೇಳಿದ ಮಾತು. ///"),
+           ('n', "ಆಮೇಲೆ ಕಬೀರ್, ಕೆಲಸ ಬಿಡೋ ಯೋಚನೆ ಇದೆ ಅಂತ ಹೇಳ್ತಾನೆ. / ಆಶಾ, / ಅವನಿಗೆ ಧೈರ್ಯ ಕೊಡೋಣ ಅಂತ, / ಹೇಳ್ತಾಳೆ: //"),
+           ('a', "\"ಅಯ್ಯೋ, ನೀನು ಅಲ್ಲಿ ಇದ್ದಾಗ ಖುಷಿಯಾಗೇ ಇರಲಿಲ್ಲ ಅಲ್ವಾ.\" //"),
+           ('n', "ಕಬೀರ್ ಒಂದು ಕ್ಷಣ ಸುಮ್ಮನಾಗ್ತಾನೆ. / ಒಂದೇ ಒಂದು ಕ್ಷಣ. / ಆಮೇಲೆ ನಕ್ಕು, ಹೇಳ್ತಾನೆ, //"),
+           ('k', "\"ಹೂಂ, / ಅದೂ ನಿಜ ಬಿಡು.\" ///")]
+
 if __name__ == '__main__':
+    import sys as _s
     e = Engine(); anchors(e)
-    TEST = [('n', "ಈಗ ರಾತ್ರಿ ಎರಡು ಗಂಟೆ ಏಳು ನಿಮಿಷ. // ಆಶಾ ಈ ಹೊತ್ತಿಗೆ ನಿದ್ದೆ ಮಾಡ್ಬೇಕಿತ್ತು. / ಆದ್ರೆ, / ಅವಳು ಇನ್ನೂ ಒಂದು conversation ಮಧ್ಯದಲ್ಲೇ ಇದ್ದಾಳೆ. / ಆ conversation ಮುಗಿದು ಐದು ಗಂಟೆ ಆಯ್ತು. ///"),
-            ('n', "Evening ಚೆನ್ನಾಗೇ ಹೋಯ್ತು. / ಹಳೇ friend ಜೊತೆ dinner, / ಸಿಕ್ಕಾಪಟ್ಟೆ ನಗು, / bus stop ತನಕ ಒಂದು long walk. // ಆದ್ರೆ ಒಂದು sentence ಮಾತ್ರ ಮತ್ತೆ ಮತ್ತೆ ತಲೆಗೆ ಬರ್ತಾನೇ ಇದೆ. / ಅವಳದೇ sentence. ///"),
-            ('n', "ಆಮೇಲೆ ಕಬೀರ್ ಹೇಳ್ತಾನೆ, job ಬಿಡೋಣ ಅಂತ ಯೋಚನೆ ಮಾಡ್ತಿದ್ದೀನಿ ಅಂತ. / ಆಶಾ, / support ಮಾಡೋಣ ಅಂತ, / ಹೇಳ್ತಾಳೆ: /"),
-            ('a', "\"ಅಯ್ಯೋ, ನೀನು ಅಲ್ಲಿ ಯಾವತ್ತೂ happy ಆಗಿರ್ಲೇ ಇಲ್ಲ ಬಿಡು.\" //"),
-            ('n', "ಕಬೀರ್ ಸುಮ್ಮನಾಗ್ತಾನೆ. / ಒಂದೇ ಒಂದು second. / ಆಮೇಲೆ ನಗ್ತಾನೆ, / ಹೇಳ್ತಾನೆ, /"),
-            ('k', "\"ಹೂಂ, / ಅದೂ ನಿಜ ಬಿಡು.\" ///")]
-    out = HERE / 'kn_test' / 'v2_voice.wav'
-    for u in units(TEST): print('UNIT', u[0], '|', u[1], '| gap', u[3])
-    render(TEST, out, e)
+    for opt, voice in (('A_Vidya', 'Vidya'), ('B_Female', 'Female')):
+        SPEAKER['a'] = voice
+        out = HERE / 'kn_test' / f'v3_asha_{opt}.wav'
+        print('==', opt)
+        render(TEST_V3, out, e)

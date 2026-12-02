@@ -1,21 +1,21 @@
-# Episode 1: Kannada-English adaptation, batch 1 (N01–N09). DRAFT for review
+# Episode 1: Kannada adaptation v2, batch 1 (N01–N09). DRAFT for review
 
-**What this is:** a separate adaptation of `SCRIPT.md`. The English script is unchanged.
+**What this is:** a separate adaptation of `SCRIPT.md`. The English script is unchanged. The previous, more mixed
+draft is kept as `SCRIPT_KN_v1_mixed.md`.
 
-**Style:**
-- Everyday spoken Bengaluru Kannada with natural English words.
+**Direction:**
+- Mainly everyday spoken Bengaluru Kannada.
+- English only where people naturally use it: ಬಸ್ ಸ್ಟಾಪ್, ಕಾಲೇಜ್, ಆಫೀಸ್, ಸೆಕೆಂಡು.
+- Psychology terms stay in English: post-event processing, social anxiety, anxiety disorder, research.
 - No textbook or literary Kannada.
-- Same story, same psychology, same examples, same take IDs.
 
-**Psychology terms stay in English:** post-event processing, social anxiety, anxiety disorder.
-
-**Pause marks** are the same as in the English script:
+**Pause marks:**
 
 | Mark | Pause |
 |---|---|
-| `/` | about 0.5 s |
-| `//` | about 1.1 s |
-| `///` | 2 s or more |
+| `/` | short |
+| `//` | medium |
+| `///` | long |
 
 **Dialogue labels:**
 
@@ -25,77 +25,55 @@
 | 👩 ASHA | Asha's own line |
 | 👨 KABIR | Kabir's own line |
 
-When you record it yourself, you read the narrator. The two character lines can be voiced separately later (your
-choice).
-
 ---
 
 ## N01
-
 🎙 ಈಗ ರಾತ್ರಿ ಎರಡು ಗಂಟೆ ಏಳು ನಿಮಿಷ. //
-ಆಶಾ ಈ ಹೊತ್ತಿಗೆ ನಿದ್ದೆ ಮಾಡ್ಬೇಕಿತ್ತು. / ಆದ್ರೆ, / ಅವಳು ಇನ್ನೂ ಒಂದು conversation ಮಧ್ಯದಲ್ಲೇ ಇದ್ದಾಳೆ. / ಆ conversation ಮುಗಿದು ಐದು ಗಂಟೆ ಆಯ್ತು. ///
-
-> *English meaning:* It's seven minutes past two in the morning. Asha should be asleep. Instead, she's in the middle of a conversation that ended five hours ago.
+ಆಶಾ ಈ ಹೊತ್ತಿಗೆ ನಿದ್ದೆ ಮಾಡ್ಬೇಕಿತ್ತು. / ಆದ್ರೆ, / ಅವಳ ತಲೆ ಇನ್ನೂ ಐದು ಗಂಟೆ ಹಿಂದೆ ಮುಗಿದ ಒಂದು ಮಾತುಕತೆಯಲ್ಲೇ ಸಿಕ್ಕಾಕೊಂಡಿದೆ. ///
+> *Meaning:* It's 2:07 AM. Asha should be asleep. Instead, she's in the middle of a conversation that ended five hours ago.
 
 ## N02
-
-🎙 Evening ಚೆನ್ನಾಗೇ ಹೋಯ್ತು. / ಹಳೇ friend ಜೊತೆ dinner, / ಸಿಕ್ಕಾಪಟ್ಟೆ ನಗು, / bus stop ತನಕ ಒಂದು long walk. //
-ಆದ್ರೆ ಒಂದು sentence ಮಾತ್ರ ಮತ್ತೆ ಮತ್ತೆ ತಲೆಗೆ ಬರ್ತಾನೇ ಇದೆ. / ಅವಳದೇ sentence. / ಸ್ವಲ್ಪ ಜಾಸ್ತೀನೇ fast ಆಗಿ, / ಸ್ವಲ್ಪ ಜೋರಾಗಿ ಹೇಳಿದ್ದು, /
-ಆ pause ಬರೋದಕ್ಕೆ ಸರಿಯಾಗಿ ಮುಂಚೆ. ///
-
-> *English meaning:* The evening went well. Dinner with an old friend, easy laughter, a long walk to the bus stop. But one sentence keeps coming back. Her sentence. The one she said a little too fast, a little too loud, right before the pause.
+🎙 ಸಂಜೆ ಚೆನ್ನಾಗೇ ಕಳೀತು. / ಹಳೇ ಸ್ನೇಹಿತನ ಜೊತೆ ಊಟ, / ಸಿಕ್ಕಾಪಟ್ಟೆ ನಗು, / ಬಸ್ ಸ್ಟಾಪ್ ತನಕ ಮಾತಾಡ್ತಾ ನಡ್ಕೊಂಡು ಹೋಗಿದ್ದು. //
+ಆದ್ರೆ ಒಂದೇ ಒಂದು ಮಾತು ಮಾತ್ರ ಮತ್ತೆ ಮತ್ತೆ ತಲೆಗೆ ಬರ್ತಾನೇ ಇದೆ. / ಅವಳೇ ಹೇಳಿದ ಮಾತು. / ಸ್ವಲ್ಪ ಅವಸರದಲ್ಲಿ, / ಸ್ವಲ್ಪ ಜೋರಾಗಿ ಹೇಳಿದ್ದು, /
+ಆ ಮೌನ ಬರೋದಕ್ಕೆ ಸರಿಯಾಗಿ ಮುಂಚೆ. ///
+> *Meaning:* The evening went well… one sentence keeps coming back. Her sentence. Said a little too fast, a little too loud, right before the pause.
 
 ## N03
-
-🎙 ಅವಳು ಅದನ್ನ ಮತ್ತೆ play ಮಾಡ್ತಾಳೆ. / ಮತ್ತೊಮ್ಮೆ. / ಪ್ರತಿ ಸಲ, ಆ pause ಇನ್ನೂ ಉದ್ದ ಆಗ್ತಾ ಹೋಗುತ್ತೆ. / ಪ್ರತಿ ಸಲ, / friend ಮುಖದಲ್ಲಿ ಏನಿತ್ತು ಅಂತ ಅರ್ಥ ಮಾಡ್ಕೊಳ್ಳೋದು ಇನ್ನೂ ಕಷ್ಟ ಆಗುತ್ತೆ. //
+🎙 ಅವಳು ಆ ಕ್ಷಣವನ್ನ ಮತ್ತೆ ತಲೆಯಲ್ಲಿ ಓಡಿಸ್ತಾಳೆ. / ಮತ್ತೊಮ್ಮೆ. / ಪ್ರತಿ ಸಲ, ಆ ಮೌನ ಇನ್ನೂ ಉದ್ದ ಆಗ್ತಾ ಹೋಗುತ್ತೆ. / ಪ್ರತಿ ಸಲ, / ಸ್ನೇಹಿತನ ಮುಖದಲ್ಲಿ ಏನಿತ್ತು ಅಂತ ಅರ್ಥ ಆಗೋದು ಇನ್ನೂ ಕಷ್ಟ ಆಗುತ್ತೆ. //
 ನೀವೂ ಯಾವತ್ತಾದ್ರೂ ಹೀಗೆ ಮಾಡಿದ್ರೆ, / ನೀವೊಬ್ರೇ ಅಲ್ಲ. ತುಂಬಾ ಜನ ಹೀಗೇ ಮಾಡ್ತಾರೆ. ///
-
-> *English meaning:* She plays it again. And again. Each time, the pause gets longer. Each time, her friend's face gets harder to read. If you've ever done this, you are in very large company.
+> *Meaning:* She plays it again. And again. Each time the pause gets longer, her friend's face harder to read. If you've done this, you're in very large company.
 
 ## N04
-
-🎙 ಇವತ್ತು ನಾವು ನೋಡೋಣ, / ನಮ್ಮ mind ಯಾಕೆ ಹೀಗೆ ಮಾಡುತ್ತೆ ಅಂತ. /
-ಜೊತೆಗೆ, ರಾತ್ರಿ ಎರಡು ಗಂಟೆಗೆ ನಾವು ಯಾವತ್ತೂ ಕೇಳ್ಕೊಳ್ಳದೇ ಇರೋ ಒಂದು ಪ್ರಶ್ನೆ: / ಆ ಇನ್ನೊಬ್ಬರಿಗೆ actually ಏನು ನೆನಪಿರುತ್ತೆ? ///
-
-> *English meaning:* Tonight, we're going to look at why the mind does this, and at a question we almost never ask at two in the morning: what does the other person actually remember?
+🎙 ಇವತ್ತು ನಾವು ನೋಡೋಣ, / ನಮ್ಮ ಮನಸ್ಸು ಯಾಕೆ ಹೀಗೆ ಮಾಡುತ್ತೆ ಅಂತ. /
+ಜೊತೆಗೆ, ರಾತ್ರಿ ಎರಡು ಗಂಟೆಗೆ ನಾವು ಯಾವತ್ತೂ ಕೇಳ್ಕೊಳ್ಳದ ಒಂದು ಪ್ರಶ್ನೆ: / ಆ ಇನ್ನೊಬ್ಬರಿಗೆ ನಿಜವಾಗ್ಲೂ ಏನು ನೆನಪಿರುತ್ತೆ? ///
+> *Meaning:* Tonight: why the mind does this, and what does the other person actually remember?
 
 ## N05
-
-🎙 ಮತ್ತೆ ಆ evening ಗೆ ಹೋಗೋಣ. //
-ಆಶಾ ಮತ್ತೆ ಕಬೀರ್ college ದಿನಗಳಿಂದ friends. / ಸುಮಾರು ಒಂದು ವರ್ಷ ಆದ್ಮೇಲೆ, ಇವತ್ತೇ ಮೊದಲ ಸಲ ಮೀಟ್ ಆಗ್ತಿರೋದು. /
-ಮಾತು ಆರಾಮಾಗಿ ಹರೀತಿದೆ. / ಕಬೀರ್ ಒಂದು work trip ನಲ್ಲಿ ದಾರಿ ತಪ್ಪಿದ ಕಥೆ ಹೇಳ್ತಿದ್ದಾನೆ, / ಕೈ ಆಡಿಸ್ತಾ, / ಯಾವಾಗ್ಲೂ ಹೇಳೋ ಹಾಗೇ. ///
-
-> *English meaning:* Let's go back to the evening. Asha and Kabir have known each other since college. Tonight is the first time they've met in almost a year. The conversation is easy. He tells a story about getting lost on a work trip, with his hands, the way he always does.
+🎙 ಮತ್ತೆ ಆ ಸಂಜೆಗೆ ಹೋಗೋಣ. //
+ಆಶಾ ಮತ್ತೆ ಕಬೀರ್ ಕಾಲೇಜ್ ದಿನಗಳಿಂದ ಸ್ನೇಹಿತರು. / ಸುಮಾರು ಒಂದು ವರ್ಷ ಆದ್ಮೇಲೆ, ಇವತ್ತೇ ಮೊದಲ ಸಲ ಸಿಕ್ತಿರೋದು. /
+ಮಾತು ಆರಾಮಾಗಿ ಸಾಗ್ತಿದೆ. / ಕಬೀರ್, ಆಫೀಸ್ ಕೆಲಸದ ಮೇಲೆ ಹೋಗಿದ್ದಾಗ ದಾರಿ ತಪ್ಪಿದ ಕಥೆ ಹೇಳ್ತಿದ್ದಾನೆ, / ಕೈ ಆಡಿಸ್ತಾ, / ಯಾವಾಗ್ಲೂ ಹೇಳೋ ಹಾಗೇ. ///
+> *Meaning:* Back to the evening. Friends since college, first meeting in almost a year. Easy conversation. Kabir tells a story about getting lost on a work trip, with his hands, the way he always does.
 
 ## N06
-
-🎙 ಆಮೇಲೆ ಕಬೀರ್ ಹೇಳ್ತಾನೆ, job ಬಿಡೋಣ ಅಂತ ಯೋಚನೆ ಮಾಡ್ತಿದ್ದೀನಿ ಅಂತ. /
-ಆಶಾ, / support ಮಾಡೋಣ ಅಂತ, / ಹೇಳ್ತಾಳೆ: /
-👩 **ASHA:** "ಅಯ್ಯೋ, ನೀನು ಅಲ್ಲಿ ಯಾವತ್ತೂ happy ಆಗಿರ್ಲೇ ಇಲ್ಲ ಬಿಡು." //
-🎙 ಕಬೀರ್ ಸುಮ್ಮನಾಗ್ತಾನೆ. / ಒಂದೇ ಒಂದು second. / ಆಮೇಲೆ ನಗ್ತಾನೆ, / ಹೇಳ್ತಾನೆ, /
+🎙 ಆಮೇಲೆ ಕಬೀರ್, ಕೆಲಸ ಬಿಡೋ ಯೋಚನೆ ಇದೆ ಅಂತ ಹೇಳ್ತಾನೆ. / ಆಶಾ, / ಅವನಿಗೆ ಧೈರ್ಯ ಕೊಡೋಣ ಅಂತ, / ಹೇಳ್ತಾಳೆ: //
+👩 **ASHA:** "ಅಯ್ಯೋ, ನೀನು ಅಲ್ಲಿ ಇದ್ದಾಗ ಖುಷಿಯಾಗೇ ಇರಲಿಲ್ಲ ಅಲ್ವಾ." //
+🎙 ಕಬೀರ್ ಒಂದು ಕ್ಷಣ ಸುಮ್ಮನಾಗ್ತಾನೆ. / ಒಂದೇ ಒಂದು ಕ್ಷಣ. / ಆಮೇಲೆ ನಕ್ಕು, ಹೇಳ್ತಾನೆ, //
 👨 **KABIR:** "ಹೂಂ, / ಅದೂ ನಿಜ ಬಿಡು." ///
-
-> *English meaning:* Then Kabir mentions he's thinking of leaving his job. And Asha, wanting to be supportive, says: "Well, you were never really happy there anyway." Kabir pauses. Just for a second. Then he laughs, and says, "Yeah, that's fair."
+> *Meaning:* Kabir mentions he's thinking of leaving his job. Asha, wanting to be supportive, says: "Well, you were never really happy there anyway." Kabir pauses, just for a second, then laughs: "Yeah, that's fair."
 
 ## N07
-
-🎙 ಅಷ್ಟೇ. / ಅದೇ ಆ moment. //
-ಮೂರು ಗಂಟೆಯಲ್ಲಿ, ಮೂರೇ second. / ಆದ್ರೆ ಇವತ್ತು ರಾತ್ರಿ ಆಶಾ mind ಸುತ್ತೋದು ಅದೊಂದರ ಸುತ್ತಾನೇ. //
-ಅವಳ body ಕೂಡ react ಮಾಡುತ್ತೆ: / ಎದೆ ಬಿಗಿಯಾಗುತ್ತೆ, / ಮುಖ ಬಿಸಿ ಆಗುತ್ತೆ, / ಆ moment ಮತ್ತೆ ಈಗಲೇ ನಡೀತಿದೆಯೇನೋ ಅನ್ನೋ ಹಾಗೆ. ///
-
-> *English meaning:* That's it. That's the moment. Three seconds out of three hours. And it's the only part Asha's mind wants to talk about tonight. Her body joins in, too: a tight chest, a warm face, as if the moment were happening again, right now.
+🎙 ಅಷ್ಟೇ. / ಅದೇ ಆ ಕ್ಷಣ. //
+ಮೂರು ಗಂಟೆಯಲ್ಲಿ, ಮೂರೇ ಸೆಕೆಂಡು. / ಆದ್ರೆ ಇವತ್ತು ರಾತ್ರಿ ಆಶಾ ಮನಸ್ಸು ಸುತ್ತೋದು ಅದೊಂದರ ಸುತ್ತಾನೇ. //
+ಅವಳ ಮೈಯೂ ಅದನ್ನ ಅನುಭವಿಸುತ್ತೆ: / ಎದೆ ಬಿಗಿಯಾಗುತ್ತೆ, / ಮುಖ ಬಿಸಿ ಆಗುತ್ತೆ, / ಆ ಕ್ಷಣ ಮತ್ತೆ ಈಗಲೇ ನಡೀತಿದೆಯೇನೋ ಅನ್ನೋ ಹಾಗೆ. ///
+> *Meaning:* That's the moment. Three seconds out of three hours, the only part her mind wants to talk about. Her body joins in: tight chest, warm face, as if it were happening again.
 
 ## N08
-
-🎙 ಹೀಗೆ ಆದ್ಮೇಲೆ ಕೂತು ಮತ್ತೆ ಮತ್ತೆ review ಮಾಡೋದಕ್ಕೆ psychologists ಒಂದು ಹೆಸರು ಇಟ್ಟಿದ್ದಾರೆ. / ಅದನ್ನ *post-event processing* ಅಂತಾರೆ. //
-Social anxiety ಬಗ್ಗೆ ಇರೋ research ನಲ್ಲಿ ಇದನ್ನ describe ಮಾಡಿದ್ದಾರೆ, / ಅದರಲ್ಲೂ ಮುಖ್ಯವಾಗಿ 1995ರಲ್ಲಿ, David Clark ಮತ್ತೆ Adrian Wells. /
+🎙 ಹೀಗೆ ಏನಾದ್ರೂ ಆದ್ಮೇಲೆ, ಕೂತ್ಕೊಂಡು ಅದನ್ನೇ ಮತ್ತೆ ಮತ್ತೆ ಯೋಚಿಸೋದಕ್ಕೆ ಸೈಕಾಲಜಿಸ್ಟ್‌ಗಳು ಒಂದು ಹೆಸರು ಇಟ್ಟಿದ್ದಾರೆ. / ಅದನ್ನ *post-event processing* ಅಂತಾರೆ. //
+Social anxiety ಬಗ್ಗೆ ಆದ research ನಲ್ಲಿ ಇದರ ಬಗ್ಗೆ ಹೇಳಿದ್ದಾರೆ, / ಅದರಲ್ಲೂ ಮುಖ್ಯವಾಗಿ 1995ರಲ್ಲಿ, David Clark ಮತ್ತೆ Adrian Wells. /
 ಆದ್ರೆ ಇದನ್ನ ಮಾಡೋಕೆ ನಿಮಗೆ anxiety disorder ಇರ್ಬೇಕು ಅಂತೇನಿಲ್ಲ. / ಹೆಚ್ಚು ಕಡಿಮೆ ಎಲ್ಲರೂ, ಯಾವುದೋ ಒಂದು ರೀತಿಯಲ್ಲಿ ಇದನ್ನ ಮಾಡ್ತಾರೆ. ///
-
-> *English meaning:* Psychologists have a name for this kind of after-the-fact review. They call it post-event processing. It was described in research on social anxiety, most notably by David Clark and Adrian Wells in 1995, but you don't need an anxiety disorder to do it. Most people do some version of it.
+> *Meaning:* Psychologists call this after-the-fact review post-event processing, described in social anxiety research, notably by Clark & Wells in 1995, but you don't need an anxiety disorder to do it. Most people do some version of it.
 
 ## N09
-
-🎙 Post-event processing ಗೆ ಒಂದು particular pattern ಇರುತ್ತೆ. / ಅದು awkward ಅನ್ನಿಸಿದ moments ಮೇಲೇ focus ಮಾಡುತ್ತೆ, /
-ಗೊತ್ತಿಲ್ಲದ gaps ನ ನಮ್ಮದೇ worst guesses ಇಂದ ತುಂಬುತ್ತೆ, / ಮತ್ತೆ ಪ್ರತಿ ಸಲ replay ಮಾಡಿದಾಗ, ಆ memory ಇನ್ನೂ ಸ್ವಲ್ಪ ಕೆಟ್ಟದಾಗಿ ಕಾಣ್ಸುತ್ತೆ. ///
-
-> *English meaning:* Post-event processing tends to have a particular shape. It focuses on the moments that felt awkward, it fills the gaps with our own worst guesses, and it tends to make the memory a little worse each time we replay it.
+🎙 Post-event processing ಸಾಮಾನ್ಯವಾಗಿ ಹೀಗೆ ನಡೆಯುತ್ತೆ. / ಮುಜುಗರ ಆದ ಕ್ಷಣಗಳ ಮೇಲೇ ಗಮನ ಹೋಗುತ್ತೆ, /
+ಗೊತ್ತಿಲ್ಲದ ಕಡೆ, ನಮ್ಮದೇ ಕೆಟ್ಟ ಊಹೆಗಳನ್ನ ತುಂಬಿಸ್ಕೊಳ್ತೀವಿ, / ಮತ್ತೆ ಪ್ರತಿ ಸಲ ನೆನಪಿಸ್ಕೊಂಡಾಗ್ಲೂ, ಆ ನೆನಪು ಇನ್ನೂ ಸ್ವಲ್ಪ ಕೆಟ್ಟದಾಗಿ ಕಾಣ್ಸುತ್ತೆ. ///
+> *Meaning:* It focuses on the awkward moments, fills the gaps with our own worst guesses, and makes the memory a little worse each time we replay it.
