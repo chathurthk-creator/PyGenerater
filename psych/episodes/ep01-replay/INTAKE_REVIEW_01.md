@@ -54,7 +54,7 @@
 
 | Image | Why |
 |---|---|
-| **IL27** (Asha at the Room 204 door) | Your notes require an **unfamiliar student, not Asha**. The seated students are also looking at her, which contradicts the spotlight-effect point |
+| ~~**IL27**~~ **Replaced and accepted** (red T-shirt newcomer; nobody looks up). Saved as `images/IL27.webp`. Old version: | Your notes require an **unfamiliar student, not Asha**. The seated students are also looking at her, which contradicts the spotlight-effect point |
 | **IL32** (Kabir with a hoodie and glasses) | Off-model: your notes forbid glasses and hoodies. Needs the denim shirt, beard and fade |
 | **IL37** (Kabir texting) | Off-model: no beard, green shirt, looks younger. The bubble is also confusing: the header says "Asha" and the message is addressed to Asha |
 | **IL45**, three versions | None match the script (N28). The evidence must be **what Kabir actually did**: he laughed, stayed three hours, walked her to the bus. The "You & Me" hug version also implies a romance the story doesn't have. Ask for **no captions**; I'll add the labels |
@@ -79,3 +79,15 @@
 | IL43 | Asha seen from above | Missing |
 | IL45 | Redo | Missing |
 | IL13, IL24, IL33, IL34, IL52 | Graphics | **Made by me in editing** |
+
+## Update: IL27 replacement accepted
+
+- **Image:** an unfamiliar student in a red T-shirt enters; every seated student stays focused on their own work.
+  This matches the spotlight-effect point.
+- **Processing:** ingested to `public/ep01/IL27/bg.png` (1672×941 source, enlarged to 2880×1620 for camera moves).
+- **Continuity issue with IL28:** the IL28 received earlier (the "University Room 204" image) is a different room,
+  with different desks, windows and wall sign. It doesn't show the same classroom from the opposite side. To match
+  your continuity note, regenerate IL28 as **the same classroom as IL27, from the front by the whiteboard, looking
+  back toward the door**: the same students (hoodie and glasses at a laptop, green T-shirt with headphones, purple
+  sweater with a book, plaid shirt), the same daylight, the red-T-shirt student visible small in the doorway, and
+  nobody looking at him. No wall sign or text.
