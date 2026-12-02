@@ -103,3 +103,11 @@
   background students.
 - **Edit:** IL27 (wide shot, push toward the newcomer), then a cut to IL28 (slow pan across the busy students,
   ending on the doorway).
+
+## Update: IL32 replacement accepted
+
+- **Kabir is on-model:** wavy top with faded sides, trimmed beard and heavier brows, rolled denim shirt over a
+  white T-shirt, dark watch on his left wrist. No glasses and no hoodie.
+- **Scene:** a warm kitchen at night; he pours tea, smiling to himself. That matches "thinking warmly about the
+  evening".
+- **Edit:** a slow push-in, held while the narration contrasts Asha's estimate with what Kabir actually felt.
