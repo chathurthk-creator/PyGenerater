@@ -1,5 +1,15 @@
 # Episode 1 storyboard: static illustrations (replaces the animated storyboard)
 
+> **Approved direction (current):**
+> - All 46 scene images are generated **by you in ChatGPT** in the approved premium 2D illustrated storytelling
+>   style. The reference is `style/STYLE_REFERENCE_cafe.png`, and the prompts are in `IMAGE_PROMPTS.md`.
+> - Each image is a single flat picture, so the camera uses gentle zooms (≤ 1.3×) and pans without layer parallax.
+>   Close-ups are their own images.
+> - My earlier hand-built illustrations are **not used**. Their source (`art/ep01_art.py`, `art/svg/`) is kept
+>   only as history.
+> - The shot IDs, timings and transitions below still apply. The "illustration" descriptions are now covered by
+>   the ChatGPT prompts.
+
 ## Approach
 
 - **Illustrations:** every illustration is an original layered artwork, with background, characters and

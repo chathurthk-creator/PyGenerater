@@ -60,7 +60,15 @@ def main():
         a, b = tk[k]; return round(a + (b - a) * f, 2)
     # camera: s = zoom (1 = whole 2880×1620 canvas fills the frame), x/y = focus point on the canvas (0–1)
     S = []
+    ZMAX = 1.3      # ChatGPT images are flat and about 1672 px wide: keep zooms gentle so they stay sharp
+
+    def cap(c):
+        if not c: return c
+        z = min(c['s'], ZMAX)
+        return {'s': z, 'x': .5 + (c['x'] - .5) * min(1, (z - 1) / max(.01, c['s'] - 1)) if c['s'] > 1 else .5, 'y': .5 + (c['y'] - .5) * min(1, (z - 1) / max(.01, c['s'] - 1)) if c['s'] > 1 else .5}
+
     def shot(img, a, b, c0, c1, fx=None, lower=None, text=None, tr='cut'):
+        c0, c1 = cap(c0), cap(c1)
         S.append({'img': img, 'start': a, 'end': b, 'from': c0, 'to': c1, 'fx': fx, 'lower': lower, 'text': text, 'in': tr})
     shot('IL01', 0, at('N01', .38), {'s': 1.0, 'x': .5, 'y': .5}, {'s': 1.18, 'x': .45, 'y': .55}, tr='fade')
     shot('IL02', at('N01', .38), at('N01', .62), {'s': 1.05, 'x': .5, 'y': .5}, {'s': 1.14, 'x': .5, 'y': .48})

@@ -36,3 +36,17 @@ This is a large build. The parts that take the most work are:
 
 Expect several working sessions before the first review cut. Each later chapter then gets faster, because
 everything is reused. I'll redo any scene that falls short rather than accept a weak result, as you asked.
+
+## Update: approved workflow
+
+| Stage | Tool | Status |
+|---|---|---|
+| Images | **ChatGPT, run by you** (`IMAGE_PROMPTS.md`, style reference `style/STYLE_REFERENCE_cafe.png`) | Waiting for IL01–IL16 |
+| Intake | `ingest_images.py`: 16:9 centre crop (focus adjustable), Lanczos upscale to 2880×1620, written to `public/ep01/<ID>/bg.png` | Ready |
+| Shots and camera | `build_review.py` (the full-episode version follows): gentle Ken Burns moves (≤ 1.3×), cuts, dissolves, replay effect | Ready |
+| Graphics | Remotion: title, citation lower thirds, timeline diagram, research cards, subtitles | Ready |
+| Narration | `voice.py` processing, Whisper alignment to the script, then cut points follow your words | Waiting for N01–N09 |
+| Music and SFX | `ep01_audio.py`: original procedural bed and effects; final mix keeps music at least 12 dB under the voice, programme −14 LUFS | Ready |
+| Render | Remotion and FFmpeg: 1920×1080, 30 fps, H.264, AAC 48 kHz stereo | Ready |
+
+The **review render (3–3.5 min)** happens only after IL01–IL16 and narration takes N01–N09 arrive.

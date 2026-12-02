@@ -26,10 +26,11 @@ def ingest(p: Path):
     for old in ('ch.png', 'fg.png'):
         (d / old).unlink(missing_ok=True)          # a ChatGPT image is a single flat layer
     im.save(d / 'bg.png'); im.resize((960, 540)).save(d / 'composite.jpg', quality=88)
-    print(p.stem, im.size, 'from', (w, h))
+    note = '  ⚠ small source: keep zoom gentle' if w < 1600 else ''
+    print(p.stem, 'source', (w, h), '→', im.size, note)
 
 if __name__ == '__main__':
-    files = sorted((HERE / 'images').glob('IL*.*'))
+    files = sorted(f for f in (HERE / 'images').glob('IL*.*') if f.suffix.lower() in ('.png', '.jpg', '.jpeg', '.webp'))
     if not files:
         print('No images yet: add IL01.png, IL02.png … to', HERE / 'images'); sys.exit(0)
     for f in files:

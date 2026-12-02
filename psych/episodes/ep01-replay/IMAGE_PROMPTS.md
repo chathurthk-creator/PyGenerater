@@ -1,24 +1,43 @@
-# Episode 1: image prompts for ChatGPT
+# Episode 1: image prompts for ChatGPT (approved style: premium 2D illustrated storytelling)
 
 You create the images in ChatGPT. I handle everything after that: camera moves, diagrams and on-screen text,
 subtitles, audio, assembly and QC.
 
-## How to get consistent characters
+## Approved visual direction
 
-1. Start **one ChatGPT conversation** for the whole episode. Consistency is much better inside a single chat.
-2. Upload the locked character sheets first:
-   - `psych/characters/asha/asha_turnaround_v7.png` and `asha_expr_sheet_v7.png`
-   - `psych/characters/kabir/kabir_turnaround_v2.png` and `kabir_expr_sheet_v2.png`
-3. Send this first message once:
+**Style reference:** `style/STYLE_REFERENCE_cafe.png`, the café image you approved.
 
-> These are the master character sheets for two recurring characters, Asha and Kabir. In every image I ask for,
-> keep their faces, hair, clothes, colours and adult proportions exactly as on these sheets. Never redesign them.
-> Style for every image: clean 2D cartoon illustration, warm dark-brown outlines with varied line weight, flat
-> cel shading (one shadow tone plus soft highlights), detailed environments, cinematic lighting. Not anime, not
-> chibi, not photorealistic. No text, logos, captions or watermarks unless I ask. Landscape format.
+Every image should match its finish:
+- cinematic, premium 2D illustrated storytelling
+- expressive faces and natural adult proportions
+- rich warm colours, warm outlines and a subtle painterly texture
+- soft shadows, cinematic light with glow and bokeh
+- detailed, lived-in environments, with background people where it fits
 
-4. Then paste the prompts below one at a time. If a character drifts off-model, reply "Regenerate. Asha (or
-   Kabir) must match the sheet exactly: [the detail that's wrong]."
+**Avoid:** the flat character-sheet look, childish cartoons, anime and photorealism.
+
+## How to set up the ChatGPT conversation
+
+1. Use **one ChatGPT conversation** for the whole episode.
+2. Upload these five images first:
+   - **Asha turnaround v7** and **Asha expression sheet v7**: identity
+   - **Kabir turnaround v2** and **Kabir expression sheet v2**: identity
+   - **The approved style reference**, `STYLE_REFERENCE_cafe.png`: finish and lighting
+3. Send this setup message once:
+
+> The four character sheets define the identity of two recurring characters, Asha and Kabir: their faces, hair,
+> outfits, colours and adult proportions. Keep these exactly in every image and never redesign them. The fifth
+> image is the approved visual style: render every new image in that same cinematic, premium 2D illustrated
+> storytelling style, with expressive faces, natural adult proportions, rich warm colours, warm outlines, subtle
+> painterly texture, soft shadows, cinematic lighting with glow and bokeh, and detailed environments. Not flat,
+> not childish, not anime, not photorealistic. No captions, logos or watermarks, and no text unless I ask. Every
+> image is a separate landscape (16:9) image at the highest resolution available.
+
+4. Paste the prompts below one at a time, in order.
+5. **If a character drifts off-model,** reply: "Regenerate. Asha (or Kabir) must match the reference sheets
+   exactly: [the detail that's wrong]."
+6. **If the finish drifts** (flatter, more childish, anime-like), reply: "Regenerate in the exact style of the
+   approved café reference image."
 
 ## Character reminders (repeated in each prompt where they appear)
 
@@ -38,8 +57,10 @@ subtitles, audio, assembly and QC.
 
 ## Technical requirements for every image
 
-- **Format:** landscape, as large as ChatGPT allows. I crop to 16:9 and upscale, so **keep faces and key objects
-  in the middle, away from the top and bottom edges**, and leave some margin all round for slow zooms and pans.
+- **Format:** landscape 16:9 at the highest resolution available. The approved sample is 1672×941. I enlarge
+  images to fit the 1920×1080 video, so **keep faces and key objects comfortably inside the frame**, with a little
+  margin all round for slow zooms and pans.
+- **Close-ups:** close-ups are separate images, never crops of wide shots, so faces stay sharp.
 - **No text** in the image, except where a prompt asks for it (clock digits, phone message).
 - **Saving:** save each image with its ID as the file name (`IL01.png`, `IL02.png` and so on) and upload them
   here. I put them in `psych/episodes/ep01-replay/images/`.
@@ -57,19 +78,19 @@ moon. Deep blue shadows with warm amber lamplight. Quiet, restless mood.
 it, a glass of water and a phone face-down. Background softly blurred, with dim city-light bokeh. Cinematic, warm
 glow against dark blue.
 
-**IL03:** Exterior of a small, warm neighbourhood café at dusk, called "The Corner Cup" on a wooden sign above
+**IL03:** Exterior of the café from the approved reference image, a small, warm neighbourhood café at night, called "The Corner Cup" on a wooden sign above
 the window. String lights, a striped awning, potted plants, a streetlamp. Through the big glowing window,
 two silhouettes sit at a small table laughing. Purple-blue evening sky, golden interior light.
 
-**IL04:** Inside the cosy café in the evening. Two-shot: ASHA and KABIR (as described) sit facing each other
+**IL04:** Inside the same café as the approved reference image (plants, warm pendant lamp, big window onto the night street, other customers softly in the background). Two-shot: ASHA and KABIR (as described) sit facing each other
 across a small round wooden table with two coffee mugs and a pastry, both laughing warmly. Pendant lamps, string
 lights, wooden shelves with plants and jars, a window showing the night street. Warm golden light.
 
 **IL05:** Medium close-up in the café: ASHA (as described) mid-sentence, leaning forward slightly, eager,
-eyebrows raised, speaking a little too quickly. Warm café background, softly blurred.
+eyebrows raised, speaking a little too quickly. Same café as the reference image, softly blurred behind her.
 
 **IL06:** Medium close-up in the café: KABIR (as described) in a brief pause, eyes lowered, expression neutral
-and unreadable, lips closed. Warm café background, softly blurred.
+and unreadable, lips closed. Same café as the reference image, softly blurred behind him.
 
 **IL07:** The same bedroom as IL01, at night. ASHA (as described) sits on the edge of her bed in side profile,
 shoulders slightly hunched, staring at the floor, the phone face-down beside her. Moonlight from the window,
@@ -78,16 +99,17 @@ amber lamp glow. Lonely, reflective mood.
 **IL08:** Title background, no characters and no text: a night city skyline under a large full moon, seen through
 a softly framed window, deep blue tones. Leave the left half calm and empty for a title.
 
-**IL09:** Café: KABIR (as described) telling a funny story with lively hand gestures, one palm open, smiling. Warm
-café background, softly blurred.
+**IL09:** Same café as the reference image: KABIR (as described) telling a funny story with lively, natural hand
+gestures, both palms open, smiling, while ASHA (as described) listens across the table, amused, chin on her hand.
+This is the moment of the approved reference image.
 
-**IL10:** Café: ASHA (as described) laughing genuinely, eyes crinkled, a hand near a coffee mug on the table. Warm
+**IL10:** Same café as the reference image: ASHA (as described) laughing genuinely, eyes crinkled, a hand near a coffee mug on the table. Warm
 café background.
 
-**IL11:** Café: KABIR (as described) more serious and thoughtful, looking slightly away, as if saying he's thinking
+**IL11:** Same café as the reference image: KABIR (as described) more serious and thoughtful, looking slightly away, as if saying he's thinking
 of leaving his job. Warm café light.
 
-**IL12:** Café: KABIR (as described) laughing easily, a relaxed, friendly grin, head tilted slightly back. Warm
+**IL12:** Same café as the reference image: KABIR (as described) laughing easily, a relaxed, friendly grin, head tilted slightly back. Warm
 café light.
 
 **IL14:** Bedroom at night (same room as IL01): ASHA (as described) lies in bed, one hand pressed to her chest,
@@ -115,7 +137,7 @@ stands at the start of the corridor, looking along it. Dreamlike blue and amber 
 **IL20:** Same surreal corridor: ASHA (as described) opening one door and looking in hesitantly, with warm light on
 her face.
 
-**IL21:** Night street outside the café: ASHA and KABIR (as described) standing at the café door, both lingering
+**IL21:** Night street outside the same café (as in IL03): ASHA and KABIR (as described) standing at the café door, both lingering
 awkwardly mid-goodbye: one half-turned to leave, the other still talking, smiling a little uncertainly. String
 lights, streetlamp.
 
@@ -155,7 +177,7 @@ Kabir found her annoying. A faint thought bubble with a frowning face.
 warmly about the evening.
 
 **IL35:** Symbolic: two glass jars on a wooden shelf in soft light. One holds a single tangled paper strip, an
-anxious sentence (no readable words). The other glows warmly with a tiny café scene, string lights and two
+anxious sentence (no readable words). The other glows warmly with a tiny scene of the café from IL04, string lights and two
 laughing figures, like a memory.
 
 ## Chapter 4: when the replay helps, and when it hurts
@@ -190,7 +212,7 @@ from a distance, as if observing herself kindly from outside. Calm moonlight.
 clothes, on a sofa, kind and reassuring.
 
 **IL45:** A cork evidence board with three pinned illustrated photos connected by warm thread: Kabir laughing at
-the café, the two of them chatting over coffee, Kabir walking her to a bus stop. Warm desk-lamp light.
+the café (same café as IL04), the two of them chatting over coffee, Kabir walking her to a bus stop. Warm desk-lamp light.
 
 **IL46:** ASHA (as described) in bed setting a reminder on her phone, the screen showing a simple reminder "6:00 PM"
 (the only text). Calmer expression.
