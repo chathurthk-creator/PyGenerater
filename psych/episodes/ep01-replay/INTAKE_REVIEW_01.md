@@ -207,3 +207,14 @@
   For an exact match, regenerate with "a thin gold bangle on her wrist, no watch".
 - **Edit (your note):** a slow push toward her calm face, then a gentle drift right toward the alarm behind the
   glass (N18).
+
+## Update: IL42 accepted
+
+- **The idea:** Asha sits up calmly, looking at a glowing loop of arrows around a pause symbol. It reads instantly
+  as "naming the replay" (N26). Braid, kurti and hoops are consistent, with cool moonlight and warm lamp light. No
+  text.
+- **Continuity:** this bedroom uses the blue leaf-print bedding and lattice lamp seen in IL46, IL47 and IL49. IL01,
+  IL07 and IL14 use a classic lampshade and different bedding. Chapters 1 and 5 are about 8 minutes apart, so this
+  is acceptable. I'll keep each chapter's bedroom shots within its own version.
+- **Edit (your note):** a slow zoom toward Asha, a drift to the symbol, then a short hold on the pause icon. I can
+  add a soft "settle" glow to the icon in the edit.
