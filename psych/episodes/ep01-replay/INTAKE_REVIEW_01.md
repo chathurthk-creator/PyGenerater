@@ -119,3 +119,12 @@
 - **Scene:** on his sofa, typing a message, with a slightly concerned but caring expression. The phone faces away,
   so there's no confusing message text.
 - **Edit:** a gentle push-in during N21 ("how we notice we hurt someone…").
+
+## Update: IL45 replacement accepted
+
+- **Script match:** the three pinned photos match N28 exactly: Kabir laughing, the two of them chatting over
+  coffee, and Kabir walking Asha to the bus stop. They're connected by red thread, with no captions and no text,
+  and the friendship tone is right.
+- **Characters:** both on-model.
+- **Edit:** a pan across the board, with one photo highlighted per clause ("Kabir laughed. He stayed for three
+  hours. He walked her to the bus."). I'll add these as editing labels, spelled to match the script.
