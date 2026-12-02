@@ -129,7 +129,7 @@ const ShotView: React.FC<{shot: Shot; len: number; fps: number}> = ({shot, len, 
     <AbsoluteFill style={{filter: grade}}>
       {shot.img === 'TIMELINE' ? <Timeline f={f} /> : <Layered shot={shot} t={t} />}
     </AbsoluteFill>
-    {shot.fx?.startsWith('replay') && <ReplayFX f={f} dur={len} dark={shot.fx === 'replay2' ? 1 : 0} />}
+    {(shot.fx?.startsWith('replay') || shot.fx === 'rewind') && <ReplayFX f={f} dur={len} dark={shot.fx === 'replay2' ? 1 : 0} />}
     {shot.text === 'TITLE' ? <Title f={f} /> : shot.text ? <Quote f={f} text={shot.text} /> : null}
     {shot.lower && <Lower f={f} a={shot.lower[0]} b={shot.lower[1]} />}
     {flash > 0 && <AbsoluteFill style={{background: `rgba(255,255,255,${flash})`}} />}
