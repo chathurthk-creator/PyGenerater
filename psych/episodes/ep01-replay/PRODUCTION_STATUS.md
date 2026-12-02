@@ -61,3 +61,27 @@ and limitations cards), IL52 (outro and sources), plus title and citation captio
 5. **Run full QC** and write the production report.
 
 **Partial option:** with batch 1 (N01–N09) plus IL01–IL17, I can first render the 3–3.5 min review section.
+
+---
+## Update: all images recovered, nothing to re-create
+
+The images pasted into the chat were recovered from this session's history and matched to scene IDs.
+
+**All 47 scene images are now on disk** (`images/IL01–IL51.webp`) and processed. The only exceptions are the
+graphics I make: IL13, IL24, IL33, IL34 and IL52.
+
+**Kept aside, not used** (in `images/_not_used/`):
+- the older versions of IL18–IL21, IL27 and IL28
+- the rejected IL32, IL37 and three IL45 boards
+- three extra images
+
+**Handled in the edit, no regeneration needed:**
+
+| ID | Fix |
+|---|---|
+| IL38 | Blur the two signs ("Replay, Analyse…"), whose words aren't the script's; add the script's own labels (reflection, brooding) |
+| IL21 | Blur the garbled chalkboard |
+| IL16 | Optional crop of the sticky note |
+| IL18 | Darken the single photo |
+
+**Only remaining blocker: the narration recordings (N01–N33, N19b).**
