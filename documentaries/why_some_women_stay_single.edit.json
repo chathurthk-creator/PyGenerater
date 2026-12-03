@@ -48,7 +48,7 @@
       {"anchor": "chapter_7", "offset": -1.0, "track": "C", "from": 31.0, "xfade": 2.5, "note": "586–613s: C 31–57, chapter motif"},
       {"anchor": "chapter_7_p3", "offset": -0.6, "track": "B", "from": 20.0, "xfade": 3.0, "note": "610–655s: B 20–65, same passage last heard ≥91s apart"},
       {"anchor": "conclusion", "offset": -1.0, "track": "C", "from": 0.0, "xfade": 2.5, "note": "652–679s: C 0–26, chapter motif"},
-      {"anchor": "conclusion_p5", "offset": -0.6, "track": "B", "from": 112.7, "xfade": 3.0, "note": "676–729s: B 113–166, natural ending"}
+      {"anchor": "conclusion_p5", "offset": -0.6, "track": "B", "from": 107.8, "xfade": 3.0, "note": "676–729s  B 108–161: the track's natural ending lands on the last seconds of the end card"}
     ]
   }
 }

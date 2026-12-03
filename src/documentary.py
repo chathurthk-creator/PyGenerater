@@ -1237,7 +1237,7 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
                          preview: float | None = None, preview_start: float = 0.0,
                          intro: Path | None = None,
                          allow_missing: bool = False, sample: bool = False,
-                         use_edit: bool = True) -> dict:
+                         use_edit: bool = True, audio_only: bool = False) -> dict:
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg is required on PATH")
     doc = parse_script(script_path)
@@ -1308,6 +1308,8 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
             mix += ambient_pad(tl.duration, tl.sr, mix)
         write_wav(audio_path, mix, tl.sr)
     body_audio = out_dir / "audio_body.wav" if lead else audio_path
+    if audio_only:                   # re-score without re-rendering pictures
+        return {"audio": str(audio_path), "lead": lead, "duration": lead + tl.duration}
     write_wav(out_dir / "narration.wav", tl.narration * 0.89 / peak, tl.sr)
     (out_dir / "timeline.json").write_text(json.dumps({
         "duration": round(tl.duration, 2), "anchors": {k: round(v, 2) for k, v in tl.anchors.items()},
