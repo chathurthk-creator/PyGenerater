@@ -35,7 +35,7 @@ S032,S032.png,The Child Who Learned to Stay Quiet,03:04,03:06,2.80,very slow pus
 S033,S033.png,The Child Who Learned to Stay Quiet,03:06,03:13,6.42,slow tilt up,cut,,"Children are constantly trying to work out one thing: am I safe, and am I loved?"
 S034,S034.png,The Child Who Learned to Stay Quiet,03:13,03:19,5.64,slow push-in,cross-dissolve 0.8s,Music warms briefly.,"When their feelings are met with warmth, they learn that emotions can be shared."
 S035,S035.png,The Child Who Learned to Stay Quiet,03:19,03:24,5.64,slow push-in,cut,Muffled adult voices behind a door.,"When their feelings are dismissed or ignored again and again, many learn something else—"
-S036,S036.png,The Child Who Learned to Stay Quiet,03:24,03:29,4.86,slow push-in on the reflection,cross-dissolve 0.8s,,"to hide, to perform, to anticipate other people's moods before their own."
+S036,S036.png,The Child Who Learned to Stay Quiet,03:24,03:29,4.86,slow push-in on the mask,cross-dissolve 0.8s,,"to hide, to perform, to anticipate other people's moods before their own."
 S037,S037.png,The Child Who Learned to Stay Quiet,03:29,03:32,2.90,slow push-in,cross-dissolve 1.0s,,Psychologists sometimes describe this as emotional neglect.
 S038,S038.png,The Child Who Learned to Stay Quiet,03:32,03:41,8.78,slow push-in,cut,"Wind outside, a creaking house.","It's not always about what parents did. It's often about what didn't happen: comfort that never came, questions that were never asked."
 S039,S039.png,The Child Who Learned to Stay Quiet,03:41,03:47,6.03,slow push-in,cross-dissolve 0.8s,Page turning.,"And because nothing visibly 'happened', it can take years for someone to even recognise it."
@@ -78,7 +78,7 @@ S075,S075.png,The Weight of Walking Away,06:48,06:55,6.82,slow push-in,cross-dis
 S076,S076.png,The Weight of Walking Away,06:55,07:05,10.01,slow pull-out,cross-dissolve 1.0s,,"Some describe it as mourning not just the relationship you had, but the one you never got—and the one you'll now never have."
 S077,S077.png,The Weight of Walking Away,07:05,07:11,6.03,slow push-in on Elena,cut,Dinner chatter.,And then there's the pressure from outside. 'Life is short.' 'They're your parents.'
 S078,S078.png,The Weight of Walking Away,07:11,07:13,2.90,ultra-slow push-in,cut,Repeated soft notification pings.,'You'll regret it when they're gone.'
-S079,S079.png,The Weight of Walking Away,07:13,07:22,8.39,slow push-in,cross-dissolve 0.8s,Heavy rain.,"These words are usually meant kindly. But for someone who already feels like they're failing, they can land like a verdict."
+S079,S079.png,The Weight of Walking Away,07:13,07:22,8.39,slow push-in,cross-dissolve 0.8s,"Washing-machine hum, fluorescent buzz.","These words are usually meant kindly. But for someone who already feels like they're failing, they can land like a verdict."
 S080,S080.png,The Weight of Walking Away,07:22,07:26,4.07,slow push-in,cut,"Quiet room tone, a clock.","Guilt, though, isn't always proof that we did something wrong."
 S081,S081.png,The Weight of Walking Away,07:26,07:32,6.03,slow push-in,cross-dissolve 0.8s,,Sometimes it's simply the feeling of breaking a rule we were taught never to break.
 S082,S082.png,The Weight of Walking Away,07:32,07:40,8.33,ultra-slow push-in,dip to black 1.2s,Metal key slipping off ring.,"For someone raised to keep the peace at any cost, protecting themselves can feel—at first—like betrayal."
@@ -102,7 +102,7 @@ S099,S099.png,"A Gate, Not a Wall",09:01,09:09,7.92,slow push-in,dip to black 1.
 S100,S100.png,The Silence After,09:09,09:17,7.44,ultra-slow push-in,fade from black 1.0s,Room tone only.,Chapter six. The silence after. Because what comes after walking away is rarely simple.
 S101,S101.png,The Silence After,09:17,09:21,4.46,slow pull-out,cross-dissolve 0.8s,"Window opening, birds, city morning.","In the first months, Elena felt something she didn't expect: relief."
 S102,S102.png,The Silence After,09:21,09:30,9.17,slow lateral pan,cut,"Market bustle, laughter.","She slept better. She stopped bracing herself every time her phone buzzed. For the first time in years, her weekends belonged to her."
-S103,S103.png,The Silence After,09:30,09:34,3.68,slow push-in past Elena,cross-dissolve 1.0s,"Muffled distant celebration, snow silence.",But relief doesn't cancel grief. Holidays were the hardest.
+S103,S103.png,The Silence After,09:30,09:34,3.68,slow push-in past Elena,cross-dissolve 1.0s,"Station announcements, laughter, the bustle muffling as we push in.",But relief doesn't cancel grief. Holidays were the hardest.
 S104,S104.png,The Silence After,09:34,09:38,4.46,slow rack-focus feel,cut,"Store ambience, a till beep.","Seeing other families together in shops, in films, on social media."
 S105,S105.png,The Silence After,09:38,09:42,4.07,static with gentle drift,cut,"Waiting room hush, a clock.",Filling out a medical form and pausing at 'emergency contact'.
 S106,S106.png,The Silence After,09:42,09:46,3.29,slow push-in,cross-dissolve 1.0s,A gentle hummed melody (original) bleeding in from a radio.,Hearing a song her mother used to hum.
