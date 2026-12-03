@@ -24,6 +24,8 @@ DESC = {
     'Anu': "Anu speaks in a bright, warm and lively voice with a friendly, casual tone, at a moderate pace. " + Q,
     'Vidya': "Vidya speaks in a natural, clear and calm voice with a warm, casual tone, at a moderate pace, like an adult woman chatting with a close friend. " + Q,
     'Female': "A woman in her early thirties speaks in a natural, clear, mid-pitched voice with a warm, relaxed and casual tone, at a moderate pace, like she is chatting with a close friend. " + Q,
+    'Mary': "Mary speaks in a warm, relaxed and natural voice with a clear Indian English accent and a casual, friendly tone, at a moderate pace, like an adult woman chatting with a close friend over coffee. " + Q,
+    'Thoma': "Thoma speaks in a relaxed, friendly voice with a clear Indian English accent and a casual, slightly amused tone, at a moderate pace, like a man chatting with an old friend. " + Q,
     'Chetan': "Chetan speaks in a relaxed, warm voice with a casual, slightly amused tone, at a moderate pace. " + Q,
 }
 SPEAKER = {'n': 'Suresh', 'a': 'Anu', 'k': 'Chetan'}
@@ -31,6 +33,8 @@ ANCHOR_TEXT = {'Suresh': "ಆಶಾ ಈ ಹೊತ್ತಿಗೆ ನಿದ್ದ
                'Anu': "ಅಯ್ಯೋ, ನಾನು ಅದನ್ನ ಹಾಗೆ ಹೇಳ್ಬಾರ್ದಿತ್ತು, ಸುಮ್ಮನೆ ಬಾಯಿ ತಪ್ಪಿ ಬಂತು ಅಷ್ಟೇ.",
                'Vidya': "ಅಯ್ಯೋ, ನಾನು ಅದನ್ನ ಹಾಗೆ ಹೇಳ್ಬಾರ್ದಿತ್ತು, ಸುಮ್ಮನೆ ಬಾಯಿ ತಪ್ಪಿ ಬಂತು ಅಷ್ಟೇ.",
                'Female': "ಅಯ್ಯೋ, ನಾನು ಅದನ್ನ ಹಾಗೆ ಹೇಳ್ಬಾರ್ದಿತ್ತು, ಸುಮ್ಮನೆ ಬಾಯಿ ತಪ್ಪಿ ಬಂತು ಅಷ್ಟೇ.",
+               'Mary': "Oh no, I really shouldn't have said it like that, it just came out wrong, that's all.",
+               'Thoma': "Hmm, no, it's fine, honestly, you weren't wrong, you know.",
                'Chetan': "ಹೂಂ, ಪರವಾಗಿಲ್ಲ ಬಿಡು, ಅದರಲ್ಲಿ ಏನೂ ತಪ್ಪಿಲ್ಲ, ನಿಜಾನೇ ಹೇಳಿದ್ದೀಯ."}
 TRANSLIT = {'evening': 'ಈವನಿಂಗ್', 'friend': 'ಫ್ರೆಂಡ್', 'dinner': 'ಡಿನ್ನರ್', 'bus stop': 'ಬಸ್ ಸ್ಟಾಪ್', 'long walk': 'ಲಾಂಗ್ ವಾಕ್', 'sentence': 'ಸೆಂಟೆನ್ಸ್', 'conversation': 'ಕಾನ್ವರ್ಸೇಶನ್', 'job': 'ಜಾಬ್', 'support': 'ಸಪೋರ್ಟ್', 'happy': 'ಹ್ಯಾಪಿ', 'second': 'ಸೆಕೆಂಡ್'}
 GAP = {'': .45, '/': .45, '//': .8, '///': 1.3}
@@ -115,8 +119,11 @@ def units(script_lines):
 
 def render(script_lines, out_path, e):
     buf, timing, t = [np.zeros(int(.3 * SR), np.float32)], [], .3
+    stem_marks = []
     for spk, disp, tts, gap in units(script_lines):
         v = SPEAKER[spk]
+        if v in ('Mary', 'Thoma'):                      # English dialogue: no Kannada transliteration
+            tts = IP._clean(disp.replace('"', ''))
         import hashlib
         cf = HERE / 'narration' / 'kn_cache' / (hashlib.sha1(f'{v}|{DESC[v]}|{tts}'.encode()).hexdigest()[:16] + '.wav')
         cf.parent.mkdir(parents=True, exist_ok=True)
@@ -130,10 +137,28 @@ def render(script_lines, out_path, e):
         timing.append({'speaker': v, 'text': disp, 'start': round(t, 3), 'end': round(t + len(a) / SR, 3), 'tries': e.last_info['attempts'],
                        'voice_distance': e.last_info['voice_distance'], 'f0': e.last_info['f0']})
         buf += [a, np.zeros(int(gap * SR), np.float32)]; t += len(a) / SR + gap
+        stem_marks.append(('narr' if spk == 'n' else 'dlg', sum(len(b) for b in buf[:-2]), len(a)))
         print(f"  {v:7s} tries {e.last_info['attempts']} dist {e.last_info['voice_distance']:.2f} f0 {e.last_info['f0']:.0f} | {disp[:60]}")
-    x = np.concatenate(buf); raw = out_path.with_suffix('.raw.wav'); sf.write(raw, x / (np.abs(x).max() + 1e-9) * .7, SR)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(raw), '-af', 'highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '48000', '-ac', '1', str(out_path)], check=True)
-    raw.unlink()
+    x = np.concatenate(buf)
+    stems = {}
+    for kind in ('narr', 'dlg'):                       # separate stems on the same timeline as the mix
+        st = np.zeros_like(x)
+        for k, i0, n in stem_marks:
+            if k == kind: st[i0:i0 + n] = x[i0:i0 + n]
+        stems[kind] = st
+    # one linear gain (measured on the mix) for mix and stems, so stems sum exactly to the mix
+    raw = out_path.with_suffix('.raw.wav'); sf.write(raw, x, SR)
+    r = subprocess.run(['ffmpeg', '-nostats', '-i', str(raw), '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    lufs = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', r)[-1]); raw.unlink()
+    g = 10 ** ((-16 - lufs) / 20)
+    g = min(g, 0.89 / (np.abs(x).max() + 1e-9))       # keep peaks below about -1 dBFS
+    def write(path, sig):
+        y = sig * g
+        y = np.interp(np.arange(0, len(y), SR / 48000), np.arange(len(y)), y).astype(np.float32)
+        sf.write(path, y, 48000)
+    write(out_path, x)
+    for kind, st in stems.items():
+        write(out_path.with_name(out_path.stem + f'_{kind}.wav'), st)
     out_path.with_suffix('.json').write_text(json.dumps(timing, indent=1, ensure_ascii=False))
     return timing
 
@@ -146,11 +171,12 @@ TEST_V3 = [('n', "ಈಗ ರಾತ್ರಿ ಎರಡು ಗಂಟೆ ಏಳು 
            ('n', "ಕಬೀರ್ ಒಂದು ಕ್ಷಣ ಸುಮ್ಮನಾಗ್ತಾನೆ. / ಒಂದೇ ಒಂದು ಕ್ಷಣ. / ಆಮೇಲೆ ನಕ್ಕು, ಹೇಳ್ತಾನೆ, //"),
            ('k', "\"ಹೂಂ, / ಅದೂ ನಿಜ ಬಿಡು.\" ///")]
 
+TEST_V4 = [t for t in TEST_V3 if t[0] == 'n'][:3] + [
+           ('a', "\"Well, you were never really happy there anyway, no?\" //"),
+           ('n', "ಕಬೀರ್ ಒಂದು ಕ್ಷಣ ಸುಮ್ಮನಾಗ್ತಾನೆ. / ಒಂದೇ ಒಂದು ಕ್ಷಣ. / ಆಮೇಲೆ ನಕ್ಕು, ಹೇಳ್ತಾನೆ, //"),
+           ('k', "\"Hmm, / yeah, that's fair.\" ///")]
+
 if __name__ == '__main__':
-    import sys as _s
     e = Engine(); anchors(e)
-    for opt, voice in (('A_Vidya', 'Vidya'), ('B_Female', 'Female')):
-        SPEAKER['a'] = voice
-        out = HERE / 'kn_test' / f'v3_asha_{opt}.wav'
-        print('==', opt)
-        render(TEST_V3, out, e)
+    SPEAKER['a'], SPEAKER['k'] = 'Mary', 'Thoma'
+    render(TEST_V4, HERE / 'kn_test' / 'v4_english_dialogue.wav', e)
