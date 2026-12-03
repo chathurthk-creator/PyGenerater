@@ -26,8 +26,11 @@ DESC = {
     'Female': "A woman in her early thirties speaks in a natural, clear, mid-pitched voice with a warm, relaxed and casual tone, at a moderate pace, like she is chatting with a close friend. " + Q,
     'Mary': "Mary speaks in a warm, relaxed and natural voice with a clear Indian English accent and a casual, friendly tone, at a moderate pace, like an adult woman chatting with a close friend over coffee. " + Q,
     'Thoma': "Thoma speaks in a relaxed, friendly voice with a clear Indian English accent and a casual, slightly amused tone, at a moderate pace, like a man chatting with an old friend. " + Q,
+    'SureshEN': "Suresh speaks in English with a clear Indian accent, in a warm, friendly and expressive voice at a moderate pace, like someone telling an interesting story to a close friend. " + Q,
+    'Dinesh': "Dinesh speaks in a warm, friendly and expressive voice with a clear Indian English accent, at a moderate pace, like someone telling an interesting story to a close friend. " + Q,
     'Chetan': "Chetan speaks in a relaxed, warm voice with a casual, slightly amused tone, at a moderate pace. " + Q,
 }
+ENGLISH = {'Mary', 'Thoma', 'SureshEN', 'Dinesh'}
 SPEAKER = {'n': 'Suresh', 'a': 'Anu', 'k': 'Chetan'}
 ANCHOR_TEXT = {'Suresh': "ಆಶಾ ಈ ಹೊತ್ತಿಗೆ ನಿದ್ದೆ ಮಾಡ್ಬೇಕಿತ್ತು, ಆದ್ರೆ ಅವಳು ಇನ್ನೂ ಒಂದು ಕಾನ್ವರ್ಸೇಶನ್ ಮಧ್ಯದಲ್ಲೇ ಇದ್ದಾಳೆ.",
                'Anu': "ಅಯ್ಯೋ, ನಾನು ಅದನ್ನ ಹಾಗೆ ಹೇಳ್ಬಾರ್ದಿತ್ತು, ಸುಮ್ಮನೆ ಬಾಯಿ ತಪ್ಪಿ ಬಂತು ಅಷ್ಟೇ.",
@@ -35,6 +38,8 @@ ANCHOR_TEXT = {'Suresh': "ಆಶಾ ಈ ಹೊತ್ತಿಗೆ ನಿದ್ದ
                'Female': "ಅಯ್ಯೋ, ನಾನು ಅದನ್ನ ಹಾಗೆ ಹೇಳ್ಬಾರ್ದಿತ್ತು, ಸುಮ್ಮನೆ ಬಾಯಿ ತಪ್ಪಿ ಬಂತು ಅಷ್ಟೇ.",
                'Mary': "Oh no, I really shouldn't have said it like that, it just came out wrong, that's all.",
                'Thoma': "Hmm, no, it's fine, honestly, you weren't wrong, you know.",
+               'SureshEN': "Asha should have been asleep by now, but her mind was still stuck in a conversation from earlier tonight.",
+               'Dinesh': "Asha should have been asleep by now, but her mind was still stuck in a conversation from earlier tonight.",
                'Chetan': "ಹೂಂ, ಪರವಾಗಿಲ್ಲ ಬಿಡು, ಅದರಲ್ಲಿ ಏನೂ ತಪ್ಪಿಲ್ಲ, ನಿಜಾನೇ ಹೇಳಿದ್ದೀಯ."}
 TRANSLIT = {'evening': 'ಈವನಿಂಗ್', 'friend': 'ಫ್ರೆಂಡ್', 'dinner': 'ಡಿನ್ನರ್', 'bus stop': 'ಬಸ್ ಸ್ಟಾಪ್', 'long walk': 'ಲಾಂಗ್ ವಾಕ್', 'sentence': 'ಸೆಂಟೆನ್ಸ್', 'conversation': 'ಕಾನ್ವರ್ಸೇಶನ್', 'job': 'ಜಾಬ್', 'support': 'ಸಪೋರ್ಟ್', 'happy': 'ಹ್ಯಾಪಿ', 'second': 'ಸೆಕೆಂಡ್'}
 GAP = {'': .45, '/': .45, '//': .8, '///': 1.3}
@@ -122,7 +127,7 @@ def render(script_lines, out_path, e):
     stem_marks = []
     for spk, disp, tts, gap in units(script_lines):
         v = SPEAKER[spk]
-        if v in ('Mary', 'Thoma'):                      # English dialogue: no Kannada transliteration
+        if v in ENGLISH:                      # English dialogue: no Kannada transliteration
             tts = IP._clean(disp.replace('"', ''))
         import hashlib
         cf = HERE / 'narration' / 'kn_cache' / (hashlib.sha1(f'{v}|{DESC[v]}|{tts}'.encode()).hexdigest()[:16] + '.wav')
@@ -176,7 +181,18 @@ TEST_V4 = [t for t in TEST_V3 if t[0] == 'n'][:3] + [
            ('n', "ಕಬೀರ್ ಒಂದು ಕ್ಷಣ ಸುಮ್ಮನಾಗ್ತಾನೆ. / ಒಂದೇ ಒಂದು ಕ್ಷಣ. / ಆಮೇಲೆ ನಕ್ಕು, ಹೇಳ್ತಾನೆ, //"),
            ('k', "\"Hmm, / yeah, that's fair.\" ///")]
 
+# English test: exact wording from SCRIPT.md (N01, start of N02, N06); dialogue lines as approved in v4
+TEST_EN = [('n', "It's seven minutes past two in the morning. // Asha should be asleep. / Instead, / she's in the middle of a conversation / that ended five hours ago. ///"),
+           ('n', "The evening went well. / Dinner with an old friend, / easy laughter, / a long walk to the bus stop. // But one sentence keeps coming back. / Her sentence. ///"),
+           ('n', "Then Kabir mentions he's thinking of leaving his job. / And Asha, / wanting to be supportive, / says: //"),
+           ('a', "\"Well, you were never really happy there anyway, no?\" //"),
+           ('n', "Kabir pauses. / Just for a second. / Then he laughs, / and says, //"),
+           ('k', "\"Hmm, / yeah, that's fair.\" ///")]
+
 if __name__ == '__main__':
     e = Engine(); anchors(e)
     SPEAKER['a'], SPEAKER['k'] = 'Mary', 'Thoma'
-    render(TEST_V4, HERE / 'kn_test' / 'v4_english_dialogue.wav', e)
+    for opt, nar in (('1_Suresh', 'SureshEN'), ('2_Dinesh', 'Dinesh')):
+        SPEAKER['n'] = nar
+        print('==', opt)
+        render(TEST_EN, HERE / 'kn_test' / f'v5_english_{opt}.wav', e)
