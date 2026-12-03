@@ -8,7 +8,7 @@ example is **Why Some Women Choose to Stay Single for Life**.
 | `why_some_women_stay_single.md` | Narration script (source of truth for the voice and subtitles) |
 | `../scripts/plans/why_some_women_stay_single.py` → `why_some_women_stay_single.shots.json` | Shot plan (edit the .py, run it): image file names and prompts for each section, the lead character, the shared style and research references |
 | `why_some_women_stay_single_PROMPTS.md` | ChatGPT-ready prompt pack, generated from the shot plan |
-| `why_some_women_stay_single_images/` | The images you generate (`shot_00.jpg` … `shot_18.jpg`, `shot_16b.jpg`, `broll_*.jpg`) |
+| `why_some_women_stay_single_images/` | The images you generate (`shot_00.jpg` … `shot_59.jpg`) |
 | `../assets/brand/cs_vault_intro_original.mp4` | Original logo animation (source of every logo pixel) |
 
 ## 1. Intro (once per channel)
