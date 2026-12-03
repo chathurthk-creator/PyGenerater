@@ -6,7 +6,7 @@ example is **Why Some Women Choose to Stay Single for Life**.
 | File | What it is |
 |---|---|
 | `why_some_women_stay_single.md` | Narration script (source of truth for the voice and subtitles) |
-| `why_some_women_stay_single.shots.json` | Shot plan: image file names and prompts for each section, the lead character, the shared style and research references |
+| `../scripts/plans/why_some_women_stay_single.py` → `why_some_women_stay_single.shots.json` | Shot plan (edit the .py, run it): image file names and prompts for each section, the lead character, the shared style and research references |
 | `why_some_women_stay_single_PROMPTS.md` | ChatGPT-ready prompt pack, generated from the shot plan |
 | `why_some_women_stay_single_images/` | The images you generate (`shot_00.jpg` … `shot_18.jpg`, `shot_16b.jpg`, `broll_*.jpg`) |
 | `../assets/brand/cs_vault_intro_original.mp4` | Original logo animation (source of every logo pixel) |
@@ -30,21 +30,20 @@ The sound design is synthesised in code: a riser into the reveal, a sub impact w
 ## 2. Images (ChatGPT)
 
 ```bash
+python scripts/plans/why_some_women_stay_single.py      # (only after editing the plan) → .shots.json
 python scripts/build_prompt_pack.py documentaries/why_some_women_stay_single.md
 ```
 
-Open `why_some_women_stay_single_PROMPTS.md` and follow its steps. Use one ChatGPT chat with the
-`shot_00` reference image so that **Maya**, the fictional lead, stays the same person throughout.
+This writes `why_some_women_stay_single_PROMPTS.md`: visual direction, the lead reference prompt,
+60 shot cards (narration, purpose, a ready-to-paste prompt, continuity, camera, lighting, negatives),
+the wardrobe continuity guide, a file-to-time map, a QC checklist and production risks. It also writes
+`why_some_women_stay_single_prompts.json`, which feeds the interactive prompt board.
 
-There are 49 images: the 19 main shots, a split-screen partner (`shot_16b`) and 29 B-roll
-shots. The B-roll exists because several sections have a single main shot for 50–85 seconds of narration.
-
-**Chapter 6 split screen.** The original visual asked for a split screen. Generating a collage looks
-artificial, so ChatGPT makes two normal photos (`shot_16`: couple walking; `shot_16b`: a woman with
-friends). The edit places them side by side with a thin gold divider.
-
-**Check each image before saving.** Look for natural faces, five fingers per hand, and no text or
-logos. Regenerate anything that looks off.
+- **Files** are `shot_00.jpg` … `shot_59.jpg`, sequential with no gaps. `shot_00` is the lead reference (your Maya image).
+- **Sync.** Every shot is tied to the narration paragraph it starts on, so the picture changes with the voice rather than at even intervals.
+- **Continuity.** Use one ChatGPT chat with `shot_00.jpg` attached. Maya keeps one outfit per sequence (wardrobe codes W1–W7).
+- **Split screens.** Shots 12+13 and 42+43 are generated as normal photos and placed side by side in the edit with a thin gold divider. Never ask ChatGPT for a collage.
+- **Check each image before saving.** Look for natural faces, five fingers per hand, and no text or logos. Regenerate anything that looks off.
 
 ## 3. Render
 
@@ -53,7 +52,7 @@ python generate_documentary.py documentaries/why_some_women_stay_single.md
 ```
 
 - **Missing images stop the render.** It lists every missing file name. `--allow-missing` renders red-labelled placeholders, for drafts only.
-- **Timeline.** Cold open (intro narration), then the title card, then for each chapter a black/blue/gold chapter card and the narration. After the conclusion comes an 18 s end screen. Within each section, images are evenly spaced. A picture is re-framed after 10 s at most and crossfades over 1 s.
+- **Timeline.** Cold open (intro narration), then the title card, then for each chapter a black/blue/gold chapter card and the narration. After the conclusion comes an 18 s end screen. Each image starts on its narration paragraph (minimum 4 s on screen). A picture is re-framed after 10 s at most and crossfades over 1 s.
 - **Grade.** Every image goes through the same grade: exposure normalised part-way, lifted blacks, slight desaturation, blue shadows and gold highlights, and a vignette. Images from different ChatGPT sessions therefore sit together.
 - **Branding.** The watermark (shield and CS VAULT, 62 % opacity) sits bottom-right and hides under cards and the end screen. Subtitles are limited to the centre 1300 px, so they never overlap it.
 - **End screen.** It shows the logo, two 640×360 slots with gold borders ("Watch next" and "Recommended", for YouTube end-screen elements) and a gold Subscribe pill. Voiceover: *"If you enjoyed this video, subscribe to CS Vault for more fascinating insights into psychology and human behaviour."*

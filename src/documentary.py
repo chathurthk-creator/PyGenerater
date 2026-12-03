@@ -62,6 +62,7 @@ CHAPTER_CARD = 3.6
 END_SCREEN = 18.0                        # branded end screen (subscribe + 2 video slots)
 END_VO_AT = 0.9                          # end-screen voiceover starts this far in
 XFADE = 1.0
+MIN_SHOT = 4.0
 MAX_SHOT = 10.0                          # longer shots are split into re-framed variants
 
 VOICES_DIR = config.BASE_DIR / "assets" / "voices"
@@ -387,7 +388,9 @@ def build_timeline(doc: DocScript, narrator: Narrator, cache_dir: Path | None = 
         else:
             tl.chapters.append((0.0, "Introduction"))
 
+        para_t: list[float] = []
         for pi, para in enumerate(sec.paragraphs):
+            para_t.append(t)
             for sent in split_sentences(para):
                 audio = _cached_synth(narrator, tts_text(sent, doc.channel), cache_dir)
                 dur = len(audio) / sr
@@ -412,9 +415,12 @@ def build_timeline(doc: DocScript, narrator: Narrator, cache_dir: Path | None = 
             tl.end_cues = _subtitle_chunks(END_VO.replace("C.S.", "CS"), t + END_VO_AT,
                                            t + END_VO_AT + len(vo) / sr)
             t += END_SCREEN
-        entries = (plan["sections"][si] if plan and si < len(plan["sections"])
-                   else [{"file": None, "prompt": p} for p in sec.shots])
-        _place_shots(tl, entries, si, sec_start, sec_end)
+        if plan and "shots" in plan:
+            partners = {e["split_with"] for e in plan["shots"] if e.get("split_with")}
+            entries = [e for e in plan["shots"] if e["section"] == si and e["file"] not in partners]
+        else:
+            entries = [{"file": None, "prompt": p} for p in sec.shots]
+        _place_shots(tl, entries, si, sec_start, sec_end, para_t)
 
     tl.duration = t
     audio = np.zeros(int(math.ceil(t * sr)) + sr, np.float32)
@@ -425,32 +431,52 @@ def build_timeline(doc: DocScript, narrator: Narrator, cache_dir: Path | None = 
     return tl
 
 
-def _place_shots(tl: Timeline, entries: list[dict], si: int, start: float, end: float) -> None:
+def _place_shots(tl: Timeline, entries: list[dict], si: int, start: float, end: float,
+                 para_t: list[float] | None = None) -> None:
+    """Each shot starts on the narration paragraph it illustrates (`para`), the
+    first shot of a section also covers its chapter card. Without `para`, the
+    section is split evenly. Shots longer than MAX_SHOT are broken into
+    re-framed Ken Burns variants so the picture keeps moving."""
     keys = []
     for e in entries:
-        tl.prompts.append({**e, "section": si})
+        tl.prompts.append({**e, "section": si, "prompt": e.get("scene") or e.get("prompt", "")})
         keys.append(len(tl.prompts) - 1)
-    # Split the section evenly between its listed shots, then break long shots
-    # into re-framed variants so the picture changes every ~6–11 s.
-    per = (end - start) / len(keys)
+    if para_t and all("para" in e for e in entries):
+        starts = [start] + [para_t[min(e["para"], len(para_t) - 1)] for e in entries[1:]]
+    else:
+        starts = [start + i * (end - start) / len(keys) for i in range(len(keys))]
+    for k in range(1, len(starts)):                 # every shot gets at least MIN_SHOT
+        starts[k] = min(max(starts[k], starts[k - 1] + MIN_SHOT), end - MIN_SHOT * (len(starts) - k))
+    bounds = starts + [end]
     for k_i, key in enumerate(keys):
-        s0 = start + k_i * per
-        n = max(1, math.ceil(per / MAX_SHOT))
-        sub = per / n
+        s0, s1 = bounds[k_i], bounds[k_i + 1]
+        n = max(1, math.ceil((s1 - s0) / MAX_SHOT))
+        sub = (s1 - s0) / n
         for v in range(n):
             tl.shots.append(Shot(s0 + v * sub, s0 + (v + 1) * sub, tl.prompts[key]["prompt"], key,
                                  variant=key * 7 + v, section=si))
 
 
-def _subtitle_chunks(sentence: str, start: float, end: float, max_chars: int = 74) -> list[Cue]:
-    words = sentence.split()
+def _subtitle_chunks(sentence: str, start: float, end: float, max_chars: int = 88) -> list[Cue]:
+    """Split a sentence into ≤2-line subtitle cues, breaking at punctuation
+    (commas, semicolons, colons) before ever breaking inside a phrase."""
+    phrases = [p for p in re.split(r"(?<=[,;:])\s+", sentence) if p]
     chunks: list[list[str]] = [[]]
-    for w in words:
-        if chunks[-1] and len(" ".join(chunks[-1] + [w])) > max_chars:
+    for ph in phrases:
+        words = ph.split()
+        if chunks[-1] and len(" ".join(chunks[-1] + words)) > max_chars:
             chunks.append([])
-        chunks[-1].append(w)
-    # Rebalance so the last chunk is not a dangling word or two.
-    if len(chunks) > 1 and len(chunks[-1]) < 4:
+        for w in words:                       # a single phrase longer than a cue
+            if chunks[-1] and len(" ".join(chunks[-1] + [w])) > max_chars:
+                chunks.append([])
+            chunks[-1].append(w)
+    i = 0
+    while i < len(chunks) - 1:                    # fold tiny cues ("Today,") into the next
+        if len(chunks[i]) < 3 and len(" ".join(chunks[i] + chunks[i + 1])) <= max_chars + 16:
+            chunks[i:i + 2] = [chunks[i] + chunks[i + 1]]
+        else:
+            i += 1
+    if len(chunks) > 1 and len(chunks[-1]) < 3:   # no dangling one- or two-word cue
         total = chunks[-2] + chunks[-1]
         half = len(total) // 2
         chunks[-2:] = [total[:half], total[half:]]
@@ -782,7 +808,7 @@ def render_end_screen() -> np.ndarray:
     d.rounded_rectangle([px, py, px + pw, py + ph], 39, fill=(*ACCENT, 255))
     _tracked(d, ((W - tw) / 2, py + 19), txt, sf, NAVY, 5)
     tf = font(SANS, 30)
-    tag = "More psychology and human behaviour every week"
+    tag = "Explore the psychology behind everyday human behaviour"
     d.text(((W - d.textlength(tag, font=tf)) / 2, 905), tag, font=tf, fill=(236, 230, 218, 230))
     return np.asarray(img.convert("RGB"), np.float32)
 
@@ -1116,9 +1142,6 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
     tl = build_timeline(doc, narrator, cache_dir=out_dir / "tts_cache", plan=plan)
     log.info("Timeline: %s total, %d shots, %d subtitle cues", _ts(tl.duration), len(tl.shots), len(tl.cues))
 
-    # Fail fast on missing images, before the long render.
-    plates = load_plates(tl, out_dir, images_dir, allow_missing)
-
     mix = tl.narration.copy()
     peak = np.abs(mix).max() or 1.0
     mix *= 0.89 / peak                                         # ≈ -1 dBFS voice peak
@@ -1132,13 +1155,17 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
     write_srt(out_dir / "subtitles.srt", tl.cues + tl.end_cues, offset=intro_dur)
 
     shotlist = [{"file": e.get("file"), "split_with": e.get("split_with"),
-                 "section": doc.sections[e["section"]].title, "prompt": e["prompt"]}
-                for e in tl.prompts]
+                 "section": doc.sections[e["section"]].title,
+                 "start": _ts(next(x.start for x in tl.shots if x.image_key == i) + intro_dur),
+                 "prompt": e["prompt"]}
+                for i, e in enumerate(tl.prompts)]
     (out_dir / "shotlist.json").write_text(json.dumps(shotlist, indent=2, ensure_ascii=False), encoding="utf-8")
 
     meta = youtube_metadata(doc, tl, offset=intro_dur, references=(plan or {}).get("references"))
     (out_dir / "youtube.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
     (out_dir / "description.txt").write_text(meta["description"], encoding="utf-8")
+    # Metadata/subtitles are written above; now require the real images.
+    plates = load_plates(tl, out_dir, images_dir, allow_missing)
     make_thumbnail(doc, plates[0], out_dir / "thumbnail.jpg")
 
     if preview:

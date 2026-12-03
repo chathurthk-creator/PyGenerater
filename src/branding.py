@@ -247,7 +247,7 @@ def build_intro(out_path: Path, narrator, work_dir: Path, duration: float = 8.0)
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "pipe:0", "-i", str(wav), "-map", "0:v", "-map", "1:a",
            "-c:v", "libx264", "-preset", "slow", "-crf", "17", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{duration}", "-movflags", "+faststart",
+           "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-t", f"{duration}", "-movflags", "+faststart",
            str(out_path)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for fi in range(int(duration * FPS)):
@@ -266,8 +266,9 @@ def build_intro(out_path: Path, narrator, work_dir: Path, duration: float = 8.0)
             ring = np.exp(-((_R - radius) / 0.03) ** 2)[..., None] * (1 - p)
             frame = logo * inside + (energy if energy is not None else logo * 0) * (1 - inside)
             frame += ring * np.array([120, 200, 255], np.float32) * 1.6
-            flash = max(0.0, 1 - (t - reveal_at) / 0.35)
-            frame += flash * 120
+            flash = max(0.0, 1 - (t - reveal_at) / 0.3) ** 2
+            core = np.exp(-(_R / 0.55) ** 2)[..., None]            # blue burst, brightest at the shield
+            frame += flash * core * np.array([90, 170, 255], np.float32)
         if t > out_t:
             # blue light sweep + fade to black into the documentary
             p = (t - out_t) / (duration - out_t)

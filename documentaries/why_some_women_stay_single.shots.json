@@ -1,228 +1,986 @@
 {
- "lead": "Maya, a South Asian woman in her mid-thirties with thick dark curly hair loosely pinned up, warm brown skin, natural makeup and small gold hoop earrings",
- "style": "Photorealistic cinematic documentary film still, 16:9 landscape, 1920x1080. Natural, believable expression; realistic hands and facial features; natural light; 35mm lens, shallow depth of field; subtle film grain; muted professional film colour grade with warm highlights and deep blue-black shadows.",
- "negative": "No text, no letters, no logos, no watermark, no collage or split image, no illustration or CGI look.",
- "sections": [
-  [
-   {
-    "file": "shot_00.jpg",
-    "prompt": "{lead}, wearing a dark charcoal knit sweater, sitting by a large apartment window at dusk, chin resting on her hand, gazing out at a busy city skyline with lit towers and traffic; a ceramic mug and two books on the sill; warm lamp light inside, pink-orange sky outside",
-    "note": "Already generated — save your existing image as shot_00.jpg"
-   },
-   {
-    "file": "shot_01.jpg",
-    "prompt": "{lead} seen from behind looking out of a tall window at a busy city skyline at dusk, wide shot, warm interior lamp"
-   },
-   {
-    "file": "broll_intro_a.jpg",
-    "prompt": "{lead} at a lively family dinner gathering, an older aunt leaning towards her asking a question, warm tungsten light"
-   },
-   {
-    "file": "broll_intro_b.jpg",
-    "prompt": "close-up of {lead} giving a polite small smile at a crowded family dinner table, warm light, bokeh"
-   },
-   {
-    "file": "broll_intro_c.jpg",
-    "prompt": "{lead} walking alone through a city street at dusk, seen from behind, neon reflections on wet pavement"
-   }
-  ],
-  [
-   {
-    "file": "shot_02.jpg",
-    "prompt": "a large South Asian family gathering in a warm living room, relatives talking and laughing, festive evening"
-   },
-   {
-    "file": "shot_03.jpg",
-    "prompt": "a South Asian wedding celebration, bride and groom under a marigold canopy, guests celebrating, golden light"
-   },
-   {
-    "file": "broll_ch1_a.jpg",
-    "prompt": "a little girl in a festive dress watching a bride at a wedding with admiration, shallow depth of field"
-   },
-   {
-    "file": "shot_04.jpg",
-    "prompt": "{lead} sitting quietly on a sofa among chatting relatives at a family gathering, thoughtful expression"
-   },
-   {
-    "file": "broll_ch1_b.jpg",
-    "prompt": "an elderly South Asian woman in a sari talking earnestly to {lead} in a living room, warm light"
-   },
-   {
-    "file": "broll_ch1_c.jpg",
-    "prompt": "{lead} alone on a rooftop terrace in the evening after a family gathering, string lights, contemplative"
-   }
-  ],
-  [
-   {
-    "file": "shot_05.jpg",
-    "prompt": "{lead} in a blazer working on a laptop in a modern bright office, focused, glass walls"
-   },
-   {
-    "file": "broll_ch2_a.jpg",
-    "prompt": "{lead} unlocking the front door of her own new apartment, smiling, hallway, soft daylight"
-   },
-   {
-    "file": "broll_ch2_b.jpg",
-    "prompt": "{lead} reviewing her budget in a notebook at a wooden desk with a laptop, morning light"
-   },
-   {
-    "file": "shot_06.jpg",
-    "prompt": "{lead} travelling alone with a backpack on a mountain viewpoint, looking at the valley, golden hour"
-   },
-   {
-    "file": "shot_07.jpg",
-    "prompt": "{lead} enjoying a cup of coffee alone at a quiet cafe table by the window, relaxed smile"
-   },
-   {
-    "file": "broll_ch2_c.jpg",
-    "prompt": "{lead} painting on a canvas in her sunlit apartment studio, absorbed in her work"
-   }
-  ],
-  [
-   {
-    "file": "shot_08.jpg",
-    "prompt": "{lead} reading a book on a small balcony with plants, peaceful morning, soft sunlight"
-   },
-   {
-    "file": "shot_09.jpg",
-    "prompt": "a peaceful morning, a cup of tea steaming on a windowsill, sheer curtains, soft sunrise light, no people"
-   },
-   {
-    "file": "broll_ch3_a.jpg",
-    "prompt": "{lead} laughing with two close female friends on a sofa, cups of tea, cosy living room"
-   },
-   {
-    "file": "broll_ch3_b.jpg",
-    "prompt": "a couple sitting apart on a sofa in a dim living room, both looking away from each other, emotional distance"
-   },
-   {
-    "file": "shot_10.jpg",
-    "prompt": "sunlight streaming into a quiet minimalist apartment, dust in the light beams, wooden floor, no people"
-   },
-   {
-    "file": "broll_ch3_c.jpg",
-    "prompt": "{lead} smiling during a video call with her parents on a laptop at her kitchen table, evening"
-   }
-  ],
-  [
-   {
-    "file": "shot_11.jpg",
-    "prompt": "{lead} sitting on the floor looking through a box of old printed photographs, nostalgic, lamp light"
-   },
-   {
-    "file": "broll_ch4_a.jpg",
-    "prompt": "an older couple sitting in silence at a kitchen table, tense atmosphere, seen through a doorway, muted light"
-   },
-   {
-    "file": "broll_ch4_b.jpg",
-    "prompt": "{lead} sitting alone on a park bench in autumn, calm and reflective, falling leaves"
-   },
-   {
-    "file": "broll_ch4_c.jpg",
-    "prompt": "close-up of {lead} with a calm, self-assured expression, soft window light, neutral background"
-   },
-   {
-    "file": "shot_12.jpg",
-    "prompt": "{lead} closing a book on a table and stepping outside into a sunny garden, fresh start"
-   },
-   {
-    "file": "broll_ch4_d.jpg",
-    "prompt": "{lead} walking on a forest trail in soft morning light, seen from behind, peaceful"
-   }
-  ],
-  [
-   {
-    "file": "shot_13.jpg",
-    "prompt": "{lead} confidently presenting to colleagues in a modern boardroom, large screen behind her"
-   },
-   {
-    "file": "broll_ch5_a.jpg",
-    "prompt": "{lead} studying in a grand university library with books, focused, warm light"
-   },
-   {
-    "file": "shot_14.jpg",
-    "prompt": "{lead} working on a creative design project at a drawing table with sketches and fabric samples"
-   },
-   {
-    "file": "broll_ch5_b.jpg",
-    "prompt": "{lead} packing a suitcase in her bedroom for a move to a new city, excited expression"
-   },
-   {
-    "file": "shot_15.jpg",
-    "prompt": "{lead} walking through a modern airport terminal with a carry-on suitcase, large windows, planes outside"
-   },
-   {
-    "file": "broll_ch5_c.jpg",
-    "prompt": "portrait of {lead} smiling confidently on a city street, golden hour, shallow depth of field"
-   }
-  ],
-  [
-   {
-    "file": "broll_ch6_a.jpg",
-    "prompt": "{lead} reading a psychology research journal at a desk lit by a lamp, evening, thoughtful"
-   },
-   {
-    "file": "shot_16.jpg",
-    "prompt": "a happy couple in their thirties enjoying a walk together in a park, holding hands, autumn afternoon",
-    "split_with": "shot_16b.jpg"
-   },
-   {
-    "file": "broll_ch6_b.jpg",
-    "prompt": "a researcher looking at survey data printouts and charts on a desk in a university office, no readable text"
-   },
-   {
-    "file": "broll_ch6_c.jpg",
-    "prompt": "a group of adult friends sharing dinner outdoors under string lights, laughing, warm evening"
-   },
-   {
-    "file": "broll_ch6_d.jpg",
-    "prompt": "{lead} doing yoga on a mat by a window in calm morning light, peaceful"
-   }
-  ],
-  [
-   {
-    "file": "shot_17.jpg",
-    "prompt": "{lead} walking confidently along a beach at sunset, wind in her hair, waves, wide shot"
-   },
-   {
-    "file": "broll_ch7_a.jpg",
-    "prompt": "{lead} sitting alone at a cafe window, looking out with a hopeful open expression, rainy afternoon"
-   },
-   {
-    "file": "broll_ch7_b.jpg",
-    "prompt": "silhouette of a couple holding hands on a beach at dusk, seen from far away"
-   },
-   {
-    "file": "broll_ch7_c.jpg",
-    "prompt": "{lead} sitting on the sand watching the waves at golden hour, seen from behind, serene"
-   }
-  ],
-  [
-   {
-    "file": "shot_18.jpg",
-    "prompt": "{lead} watching the sunset from a grassy hilltop, seen from behind, warm glowing sky, wide shot"
-   },
-   {
-    "file": "broll_end_a.jpg",
-    "prompt": "close-up of {lead} with a serene smile in golden sunset light, hair moving in the breeze"
-   },
-   {
-    "file": "broll_end_b.jpg",
-    "prompt": "{lead} standing on a hilltop with arms slightly open, facing the sunset, seen from behind, freedom"
-   },
-   {
-    "file": "broll_end_c.jpg",
-    "prompt": "{lead} walking down a hillside path at dusk, distant city lights, peaceful"
-   }
-  ]
- ],
- "extra_files": [
-  {
-   "file": "shot_16b.jpg",
-   "prompt": "a single woman in her thirties laughing with friends at a sunny cafe table, joyful"
-  }
- ],
+ "lead": "Maya, a South Asian woman in her mid-thirties with thick dark curly hair loosely pinned up with a few loose curls framing her face, warm brown skin, defined dark eyebrows, natural makeup and small gold hoop earrings",
+ "wardrobe": {
+  "W1": "an oversized dark charcoal knit sweater (exactly as in the reference image)",
+  "W2": "a deep emerald-green silk kurta with fine gold embroidery at the neckline",
+  "W3": "a tailored navy blazer over a cream silk blouse, hair pinned in a neat low bun",
+  "W4": "an olive-green utility jacket over a plain white T-shirt, dark jeans and a small brown leather backpack",
+  "W5": "a loose oatmeal-coloured linen shirt with sleeves rolled up",
+  "W6": "a camel wool coat over a cream knit top, with a soft cream scarf",
+  "W7": "a white linen shirt with rolled sleeves and rust-orange wide-leg linen trousers"
+ },
+ "style": "Photorealistic cinematic documentary photography, 16:9 widescreen composition for a 1920x1080 video. Natural skin texture, realistic anatomy and hands, believable natural expressions, professional film lighting, cinematic depth of field, rich but natural film colour grade with warm highlights and deep blue-black shadows.",
+ "negative": "No text, letters, numbers, signs, logos or watermarks. No collage or split image. No cartoon, illustration, anime, CGI or plastic-looking skin. No distorted faces, extra or fused fingers, extra limbs or warped objects.",
  "references": [
   "Hoan, E., & MacDonald, G. — single women reported greater satisfaction with singlehood and life than single men (5,941 single adults). Social Psychological and Personality Science. https://doi.org/10.1177/19485506241287960"
+ ],
+ "shots": [
+  {
+   "file": "shot_00.jpg",
+   "section": 0,
+   "para": 0,
+   "purpose": "Introduce Maya: a self-assured woman in her thirties, alone but at ease, looking out at a busy city. Establishes the film's look.",
+   "scene": "Maya sits beside a large floor-to-ceiling apartment window at dusk, chin resting lightly on her hand, gazing out at a busy Indian city skyline of lit high-rise towers and an elevated road full of traffic lights. A speckled ceramic mug and two hardcover books rest on the window ledge, a trailing green pothos plant hangs at the top of the frame, a warm table lamp glows behind her.",
+   "maya": true,
+   "wardrobe": "W1",
+   "expression": "calm, reflective, a faint contented smile; relaxed shoulders",
+   "camera": "medium shot from inside the room, Maya on the right third, city filling the left two-thirds",
+   "lens": "50mm, eye level, shallow depth of field with the city softly out of focus",
+   "lighting": "warm tungsten lamp key light on her face from the right, cool blue-hour window light as rim light",
+   "colour": "pink-orange sunset sky, teal-blue shadows, warm amber interior",
+   "details": "the window frame divides the image: her quiet inner world and the busy city outside",
+   "avoid": "",
+   "note": "Lead character reference. Use the image you already have and save it as shot_00.jpg. Only generate this prompt if you need to recreate it."
+  },
+  {
+   "file": "shot_01.jpg",
+   "section": 0,
+   "para": 1,
+   "purpose": "Show her full independent life: career, income, interests, travel, time alone.",
+   "scene": "Maya sits cross-legged on a sofa in her stylish apartment in the evening with a laptop on her knees. Behind her, a cork board of travel photographs from mountains and coastlines and a world map with pins. Shelves of books, a guitar against the wall and healthy plants.",
+   "maya": true,
+   "wardrobe": "W1",
+   "expression": "focused yet relaxed, a slight smile while typing",
+   "camera": "medium-wide shot, slightly off-centre, the room's details visible around her",
+   "lens": "35mm, eye level, moderate depth of field so the travel photos read as soft shapes",
+   "lighting": "warm practical lamps and a string of small warm fairy lights, gentle fill from the laptop screen",
+   "colour": "warm amber and deep teal, cosy evening tones",
+   "details": "every object hints at a self-made life: travel, music, reading, work",
+   "avoid": ""
+  },
+  {
+   "file": "shot_02.jpg",
+   "section": 0,
+   "para": 2,
+   "purpose": "The family gathering where the question always comes.",
+   "scene": "A lively Indian family dinner in a warm, crowded home dining room: relatives of three generations around a long table full of dishes, a grandmother at the head, cousins laughing. Maya sits halfway down the table, mid-ground, among them.",
+   "maya": true,
+   "wardrobe": "W2",
+   "expression": "Maya smiles warmly while listening; the relatives are animated and talkative",
+   "camera": "wide establishing shot along the length of the table from a slightly high angle",
+   "lens": "28mm, deep enough focus to read the room, Maya slightly sharper",
+   "lighting": "warm overhead pendant light and tungsten practicals, soft shadows",
+   "colour": "rich warm golds and reds, festive but natural",
+   "details": "steaming food, a small plate of sweets, marigold garland on a doorway in the background",
+   "avoid": ""
+  },
+  {
+   "file": "shot_03.jpg",
+   "section": 0,
+   "para": 3,
+   "purpose": "The question: \"When are you getting married?\"",
+   "scene": "Over-the-shoulder shot from behind an older aunt in a maroon sari who leans towards Maya across the dinner table, one hand raised mid-gesture as if asking a pointed question. Maya, in focus, faces the camera.",
+   "maya": true,
+   "wardrobe": "W2",
+   "expression": "Maya's polite, patient smile hides a flicker of weariness; eyebrows slightly raised",
+   "camera": "over-the-shoulder medium close-up, the aunt's shoulder and hair blurred in the foreground left",
+   "lens": "85mm, shallow depth of field, focus on Maya's eyes",
+   "lighting": "warm tungsten key from above, soft fill, gentle shadows",
+   "colour": "warm golds and maroon, background guests as soft bokeh",
+   "details": "the aunt's face is not visible, keeping attention on Maya's reaction",
+   "avoid": "no deformed raised hand; keep the aunt's hand natural with five fingers or partly out of frame"
+  },
+  {
+   "file": "shot_04.jpg",
+   "section": 0,
+   "para": 4,
+   "purpose": "She smiles, changes the subject and carries on.",
+   "scene": "Close-up of Maya turning away from the conversation at the family dinner, smiling softly as she reaches for a serving bowl to pass along the table, relatives blurred around her.",
+   "maya": true,
+   "wardrobe": "W2",
+   "expression": "gentle, gracious smile, eyes glancing down and to the side, composed",
+   "camera": "close-up, Maya on the left third, looking out of frame right",
+   "lens": "85mm, very shallow depth of field, warm bokeh behind",
+   "lighting": "warm side light from a pendant lamp, soft shadow on one cheek",
+   "colour": "warm amber with deep shadows",
+   "details": "the moment passes; she does not argue, she moves on",
+   "avoid": ""
+  },
+  {
+   "file": "shot_05.jpg",
+   "section": 0,
+   "para": 5,
+   "purpose": "The real question: what if she genuinely doesn't want to marry, and has chosen this life?",
+   "scene": "Later that night Maya stands alone on the family home's rooftop terrace, leaning on the parapet, looking out over a sea of city lights. Behind her, a doorway glows with the warm light of the party still going on inside.",
+   "maya": true,
+   "wardrobe": "W2",
+   "expression": "peaceful, self-assured, a quiet private smile",
+   "camera": "medium shot from behind and to the side, three-quarter rear profile, Maya on the right third",
+   "lens": "50mm, eye level, city lights as soft bokeh",
+   "lighting": "cool moonlit blue night ambience with a warm doorway glow rim-lighting her hair",
+   "colour": "deep navy and teal night tones with gold accents",
+   "details": "the noise of expectations behind her, open space in front of her",
+   "avoid": ""
+  },
+  {
+   "file": "shot_06.jpg",
+   "section": 0,
+   "para": 7,
+   "purpose": "Set up the film's question: the psychology behind choosing to remain single.",
+   "scene": "A sweeping view from a high rooftop over a modern Indian city at blue hour, thousands of lit windows, a winding river of traffic lights. Maya, still in her festive kurta from the family gathering, stands small at the rooftop edge on the left side of the frame, looking out over the city.",
+   "maya": true,
+   "wardrobe": "W2",
+   "expression": "seen from behind; upright, confident stance",
+   "camera": "extreme wide establishing shot, Maya very small in the lower-left third",
+   "lens": "24mm, deep focus, slight high angle",
+   "lighting": "blue-hour ambience with warm city lights",
+   "colour": "deep blue sky fading to a band of warm orange at the horizon",
+   "details": "one person among millions: each with their own reasons",
+   "avoid": ""
+  },
+  {
+   "file": "shot_07.jpg",
+   "section": 1,
+   "para": 0,
+   "purpose": "Marriage presented for generations as the natural milestone.",
+   "scene": "A grand Indian wedding ceremony under a canopy of marigolds and white jasmine: the bride in a red and gold lehenga and the groom in an ivory sherwani sit before a small ceremonial fire, surrounded by smiling guests throwing flower petals.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "joyful guests, the couple in a moment of ritual",
+   "camera": "wide shot from the back of the gathering, the couple centred under the canopy",
+   "lens": "35mm, moderate depth of field, petals frozen mid-air",
+   "lighting": "warm golden late-afternoon light filtering through the canopy, glowing flames",
+   "colour": "saturated but natural reds, marigold orange and gold",
+   "details": "tradition, ritual and community",
+   "avoid": ""
+  },
+  {
+   "file": "shot_08.jpg",
+   "section": 1,
+   "para": 1,
+   "purpose": "Growing up, girls hear that one day they will marry and settle down.",
+   "scene": "A girl of about seven in a festive pink lehenga stands at the edge of a wedding crowd, watching the bride with wide-eyed admiration, holding her grandmother's hand. The bride is a soft, glittering blur in the background.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "the girl is wonder-struck and dreamy",
+   "camera": "medium shot at child's eye level, the girl on the left third",
+   "lens": "85mm, shallow depth of field, focus on the girl's face",
+   "lighting": "warm golden ambient light with sparkling fairy-light bokeh",
+   "colour": "warm pinks, golds and soft reds",
+   "details": "the expectation begins early, gently and lovingly",
+   "avoid": "the child must look natural and age-appropriate; no distorted hands"
+  },
+  {
+   "file": "shot_09.jpg",
+   "section": 1,
+   "para": 2,
+   "purpose": "Expectations so familiar that people rarely question them.",
+   "scene": "Three generations of women sit together on a sofa in a warm living room looking through a thick family wedding album: a grandmother in a white cotton sari, a mother in her fifties and a teenage girl, leaning in together.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "nostalgic affection, soft smiles",
+   "camera": "medium shot, the three women framed together, album at the centre (its photos blurred)",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "soft window daylight from the left, warm and gentle",
+   "colour": "warm creams and browns, gentle and nostalgic",
+   "details": "tradition handed down, unspoken and comfortable",
+   "avoid": "no readable text or recognisable faces in the album photos"
+  },
+  {
+   "file": "shot_10.jpg",
+   "section": 1,
+   "para": 3,
+   "purpose": "When a woman reaches a certain age without a partner, others assume something is missing.",
+   "scene": "Maya sits quietly on a sofa at a family gathering while relatives talk animatedly around her, some glancing at her. She holds a small cup of chai in both hands, slightly apart from the conversation.",
+   "maya": true,
+   "wardrobe": "W2",
+   "expression": "composed, observant, slightly withdrawn; a polite neutral face",
+   "camera": "medium shot, Maya centred and in sharp focus, relatives at the frame edges softly blurred",
+   "lens": "85mm, shallow depth of field isolating her among the group",
+   "lighting": "warm tungsten interior light, a soft pool of light on Maya",
+   "colour": "warm golds with darker edges, subtle vignette",
+   "details": "among family yet alone with her thoughts: the scene from the original script",
+   "avoid": ""
+  },
+  {
+   "file": "shot_11.jpg",
+   "section": 1,
+   "para": 5,
+   "purpose": "These assumptions overlook something important.",
+   "scene": "Maya steps out of the busy gathering into a quiet, dim corridor of the family home. She pauses by a window with carved wooden shutters while warm light and blurred figures from the party glow behind her.",
+   "maya": true,
+   "wardrobe": "W2",
+   "expression": "thoughtful and calm, eyes lowered, a slow breath",
+   "camera": "medium shot, Maya in the foreground right, the bright doorway deep in the background left",
+   "lens": "35mm, moderate depth of field, strong foreground/background separation",
+   "lighting": "cool moonlight through the shutters on her face, warm spill from the party behind",
+   "colour": "contrast of cool blue foreground and warm amber background",
+   "details": "a visual pause: stepping back from other people's assumptions",
+   "avoid": ""
+  },
+  {
+   "file": "shot_12.jpg",
+   "section": 1,
+   "para": 7,
+   "purpose": "Some women find deep meaning in marriage and motherhood (left half of a split screen).",
+   "scene": "A young Indian mother in her early thirties sits by a sunny window holding her smiling baby, her husband's arm around her shoulders, all three in a bright, cosy home.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "tender, genuinely happy",
+   "camera": "medium shot, subjects centred so the image can be cropped to a vertical half for a split screen",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "soft natural morning light from the window",
+   "colour": "warm, soft, bright",
+   "details": "a fulfilling path, shown with respect",
+   "avoid": "",
+   "split_with": "shot_13.jpg",
+   "note": "Shown as the LEFT half of a split screen next to shot_13. Generate it as one normal photo with the subjects in the centre of the frame."
+  },
+  {
+   "file": "shot_13.jpg",
+   "section": 1,
+   "para": 7,
+   "purpose": "Other women find meaning in professional achievement and personal freedom (right half of a split screen).",
+   "scene": "Maya stands at a large architecture-studio table reviewing a scale model of a modern building with two colleagues blurred in the background, looking proud and engaged.",
+   "maya": true,
+   "wardrobe": "W3",
+   "expression": "confident, absorbed, quietly proud",
+   "camera": "medium shot, Maya centred so the image can be cropped to a vertical half for a split screen",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "bright soft daylight from tall studio windows",
+   "colour": "clean neutral whites and warm wood, navy accents",
+   "details": "the other fulfilling path, equally respected",
+   "avoid": "",
+   "note": "Shown as the RIGHT half of a split screen next to shot_12. Generate it as one normal photo with Maya in the centre of the frame."
+  },
+  {
+   "file": "shot_14.jpg",
+   "section": 1,
+   "para": 9,
+   "purpose": "Living by her own values rather than other people's expectations.",
+   "scene": "Back in her own apartment that night, Maya removes a gold hoop earring in front of a round mirror on her dresser. Her calm reflection is in sharp focus and the warm lamp-lit room is behind her.",
+   "maya": true,
+   "wardrobe": "W2",
+   "expression": "self-possessed, a small knowing smile at her reflection",
+   "camera": "over-the-shoulder shot into the mirror; her reflection is the subject",
+   "lens": "50mm, focus on the reflection, her shoulder soft in the foreground",
+   "lighting": "warm bedside lamp key light, deep soft shadows",
+   "colour": "warm amber and deep teal-black",
+   "details": "a mirror motif: who she is, by her own definition",
+   "avoid": "reflection must match her pose; natural hands"
+  },
+  {
+   "file": "shot_15.jpg",
+   "section": 2,
+   "para": 0,
+   "purpose": "Independence as a value: Maya at work.",
+   "scene": "Maya works at a desk in a modern glass-walled office high above the city, laptop open and notes beside her, colleagues moving as soft shapes behind the glass.",
+   "maya": true,
+   "wardrobe": "W3",
+   "expression": "focused and self-assured",
+   "camera": "medium shot, Maya on the left third, city view through the glass on the right",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "bright, soft, cool daylight with a warm desk-lamp accent",
+   "colour": "cool steel blues and whites, warm skin tones",
+   "details": "the original script visual: a woman working in a modern office",
+   "avoid": ""
+  },
+  {
+   "file": "shot_16.jpg",
+   "section": 2,
+   "para": 2,
+   "purpose": "Control over everyday decisions: choosing where to live.",
+   "scene": "Maya stands in the doorway of her newly rented, sunlit apartment holding a set of keys up, half-unpacked cardboard boxes and a potted plant on the floor behind her.",
+   "maya": true,
+   "wardrobe": "W4",
+   "expression": "delighted, proud, a bright natural smile",
+   "camera": "medium shot from inside the apartment looking towards her in the doorway",
+   "lens": "35mm, moderate depth of field",
+   "lighting": "warm afternoon sun streaming through the windows, soft bounce",
+   "colour": "warm honey tones, fresh greens",
+   "details": "a home chosen entirely by her",
+   "avoid": "hand holding keys must have five natural fingers"
+  },
+  {
+   "file": "shot_17.jpg",
+   "section": 2,
+   "para": 4,
+   "purpose": "Autonomy: a sense of choice and ownership over one's actions (visual metaphor).",
+   "scene": "Maya stands still at the centre of a busy pedestrian crossing in an Indian city at dusk while crowds stream past her in motion blur. She looks ahead, deciding her direction.",
+   "maya": true,
+   "wardrobe": "W4",
+   "expression": "calm, decisive, grounded",
+   "camera": "medium-wide shot from slightly low angle, Maya sharp at the centre",
+   "lens": "35mm, long-exposure look: moving crowd blurred, Maya perfectly still and sharp",
+   "lighting": "dusk ambience with warm shop lights and cool sky",
+   "colour": "teal and orange city tones",
+   "details": "stillness amid movement: her choice, her direction",
+   "avoid": ""
+  },
+  {
+   "file": "shot_18.jpg",
+   "section": 2,
+   "para": 5,
+   "purpose": "Organising life around her own priorities: travelling alone.",
+   "scene": "Maya stands alone on a rocky mountain viewpoint in the Himalayan foothills, backpack on, looking out over a vast misty valley with layered ridges in the late afternoon.",
+   "maya": true,
+   "wardrobe": "W4",
+   "expression": "seen in three-quarter rear profile; serene and free",
+   "camera": "wide shot, Maya small on the left third, landscape filling the frame",
+   "lens": "35mm, deep focus",
+   "lighting": "golden late-afternoon sun, atmospheric haze",
+   "colour": "warm golds and cool blue-green mountain layers",
+   "details": "the original script visual: travelling alone",
+   "avoid": ""
+  },
+  {
+   "file": "shot_19.jpg",
+   "section": 2,
+   "para": 6,
+   "purpose": "Pursuing education, building businesses, investing in personal interests.",
+   "scene": "Maya in her small, bright ceramics studio arranging handmade bowls on wooden shelves, a pottery wheel and clay-dusted tools on a workbench nearby.",
+   "maya": true,
+   "wardrobe": "W5",
+   "expression": "absorbed and content, a satisfied small smile",
+   "camera": "medium shot, Maya on the right third, shelves of ceramics on the left",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "soft daylight from a large window, gentle shadows",
+   "colour": "earthy terracotta, cream and soft greens",
+   "details": "something she built herself",
+   "avoid": "no readable signage; natural hands"
+  },
+  {
+   "file": "shot_20.jpg",
+   "section": 2,
+   "para": 7,
+   "purpose": "Relationships do not necessarily take away independence; healthy ones support growth.",
+   "scene": "A couple in their thirties cook together in a bright modern kitchen, laughing as the woman tastes from a wooden spoon the man offers, both relaxed and equal.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "genuine shared laughter, warmth and respect",
+   "camera": "medium shot, the couple framed together at the counter",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "warm natural evening light and kitchen pendant lights",
+   "colour": "warm and inviting",
+   "details": "balance: the film is not against relationships",
+   "avoid": ""
+  },
+  {
+   "file": "shot_21.jpg",
+   "section": 2,
+   "para": 9,
+   "purpose": "Independence as part of her identity, not a temporary phase.",
+   "scene": "Maya sits alone at a corner table of a quiet, sunlit café, holding a cup of coffee and gazing out of the window, an open notebook beside her.",
+   "maya": true,
+   "wardrobe": "W4",
+   "expression": "relaxed, content, quietly happy",
+   "camera": "medium shot through the café window from outside, with soft reflections on the glass",
+   "lens": "85mm, shallow depth of field",
+   "lighting": "soft morning sunlight, warm interior",
+   "colour": "warm browns, creams and soft greens",
+   "details": "the original script visual: enjoying coffee at a quiet café",
+   "avoid": ""
+  },
+  {
+   "file": "shot_22.jpg",
+   "section": 3,
+   "para": 0,
+   "purpose": "Emotional well-being: a peaceful morning.",
+   "scene": "Maya reads a paperback on a small balcony filled with potted plants, curled up in a wicker chair with a cup of tea, morning sun on her face, the city soft in the distance.",
+   "maya": true,
+   "wardrobe": "W5",
+   "expression": "deeply relaxed, absorbed in the book",
+   "camera": "medium shot, Maya on the right third, plants framing the foreground",
+   "lens": "50mm, shallow depth of field with foreground leaves blurred",
+   "lighting": "soft early-morning sun from the side, warm glow",
+   "colour": "fresh greens, warm creams and gold",
+   "details": "the original script visual: a woman reading on a balcony",
+   "avoid": ""
+  },
+  {
+   "file": "shot_23.jpg",
+   "section": 3,
+   "para": 1,
+   "purpose": "What a relationship can offer: companionship, affection, belonging.",
+   "scene": "An older Indian couple in their sixties share tea on a sunlit veranda, the husband laughing gently as the wife rests her head briefly on his shoulder.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "deep, easy affection",
+   "camera": "medium shot, the couple side by side",
+   "lens": "85mm, shallow depth of field",
+   "lighting": "warm late-afternoon sun",
+   "colour": "warm golds and soft greens",
+   "details": "love at its best, shown sincerely",
+   "avoid": ""
+  },
+  {
+   "file": "shot_24.jpg",
+   "section": 3,
+   "para": 2,
+   "purpose": "But the quality of a relationship matters: conflict and distance.",
+   "scene": "A couple in their thirties sit at opposite ends of a sofa in a dim living room at night, turned away from each other; she looks at the floor and he stares at the dark window. A wide empty space separates them.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "tense, tired, emotionally distant",
+   "camera": "wide, symmetrical shot from the front with the empty middle of the sofa as the focal point",
+   "lens": "35mm, moderate depth of field",
+   "lighting": "single cold lamp, heavy shadows",
+   "colour": "desaturated cold blue-grey",
+   "details": "the space between them tells the story",
+   "avoid": ""
+  },
+  {
+   "file": "shot_25.jpg",
+   "section": 3,
+   "para": 5,
+   "purpose": "Not a rejection of love: a preference for peace (still life).",
+   "scene": "Still life: a cup of chai steaming on a wooden windowsill beside a small brass bowl of jasmine, sheer white curtains moving slightly, soft sunrise light outside. No people.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "",
+   "camera": "close detail shot, cup on the left third",
+   "lens": "100mm macro feel, very shallow depth of field",
+   "lighting": "soft golden sunrise backlight, visible steam",
+   "colour": "warm whites, soft gold",
+   "details": "the original script visual: a peaceful morning",
+   "avoid": ""
+  },
+  {
+   "file": "shot_26.jpg",
+   "section": 3,
+   "para": 7,
+   "purpose": "Being alone is not the same as feeling lonely.",
+   "scene": "Sunlight streams into a quiet, minimalist apartment with wooden floors and dust motes floating in the beams. Maya sits on the floor in the sunlit patch with her back against the sofa, sipping tea, completely at ease.",
+   "maya": true,
+   "wardrobe": "W5",
+   "expression": "peaceful, unhurried, content",
+   "camera": "wide shot, the room's empty space emphasised, Maya small on the right",
+   "lens": "28mm, deep focus",
+   "lighting": "strong directional sunbeams through a large window",
+   "colour": "warm golden light with soft cool shadows",
+   "details": "the original script visual: sunlight entering a quiet apartment",
+   "avoid": ""
+  },
+  {
+   "file": "shot_27.jpg",
+   "section": 3,
+   "para": 9,
+   "purpose": "Close friends and community: a rich social life.",
+   "scene": "Maya laughs with two close female friends on a cosy sofa, cups of tea in hand, one friend mid-story with an animated expression.",
+   "maya": true,
+   "wardrobe": "W5",
+   "expression": "open, genuine laughter",
+   "camera": "medium shot, the three women framed together, Maya in the centre",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "warm evening lamps and soft fairy lights",
+   "colour": "warm amber and soft reds",
+   "details": "connection without a romantic partner",
+   "avoid": ""
+  },
+  {
+   "file": "shot_28.jpg",
+   "section": 3,
+   "para": 10,
+   "purpose": "Someone can be in a relationship and still feel lonely.",
+   "scene": "A woman in her thirties sits at a restaurant table beside her partner, who is absorbed in his phone; she looks away through the window, isolated in her own thoughts.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "the woman looks wistful and lonely; the man is distracted",
+   "camera": "medium shot, the woman in focus in the foreground, the partner slightly soft",
+   "lens": "85mm, shallow depth of field",
+   "lighting": "cool window light on her face, warm restaurant ambience behind",
+   "colour": "cool blue on her against warm surroundings",
+   "details": "together, yet alone",
+   "avoid": "no readable phone screen"
+  },
+  {
+   "file": "shot_29.jpg",
+   "section": 4,
+   "para": 0,
+   "purpose": "Past experiences shape how people approach relationships.",
+   "scene": "Maya sits on the floor of her living room in the evening, leaning against the sofa, looking through a wooden box of old printed photographs spread around her on the rug.",
+   "maya": true,
+   "wardrobe": "W1",
+   "expression": "nostalgic and reflective, a bittersweet look",
+   "camera": "medium-wide shot from slightly above",
+   "lens": "35mm, moderate depth of field",
+   "lighting": "warm single lamp light, soft shadows",
+   "colour": "warm amber, muted",
+   "details": "the original script visual: looking through old photographs",
+   "avoid": "no recognisable faces or text in the photos"
+  },
+  {
+   "file": "shot_30.jpg",
+   "section": 4,
+   "para": 2,
+   "purpose": "Watching people close to them struggle in unhappy marriages.",
+   "scene": "Seen through a half-open kitchen doorway: an older couple in their fifties sit at a small kitchen table in tense silence, the woman staring into her cup and the man turned away reading a newspaper.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "weary, resigned, emotionally distant",
+   "camera": "medium-wide shot framed by the dark doorway (frame within a frame)",
+   "lens": "50mm, the doorway edges soft",
+   "lighting": "flat, cool fluorescent light in the kitchen, darker hallway",
+   "colour": "desaturated, cool greens and greys",
+   "details": "an observer's view, like a child watching from the hallway",
+   "avoid": "no readable newspaper text"
+  },
+  {
+   "file": "shot_31.jpg",
+   "section": 4,
+   "para": 3,
+   "purpose": "Experience makes her more careful and clear about her boundaries.",
+   "scene": "Close-up of Maya gently placing an old photograph face-down back into the wooden box and slowly closing the lid.",
+   "maya": true,
+   "wardrobe": "W1",
+   "expression": "her face, partly visible, is calm and resolved",
+   "camera": "close-up detail shot of the box and her hands, her face soft in the upper frame",
+   "lens": "85mm, very shallow depth of field",
+   "lighting": "warm lamp light raking across the wood",
+   "colour": "warm browns and amber",
+   "details": "closing a chapter, on her own terms",
+   "avoid": "hands must be anatomically correct, five fingers each, natural nails"
+  },
+  {
+   "file": "shot_32.jpg",
+   "section": 4,
+   "para": 6,
+   "purpose": "Some decide not to pursue romantic relationships at all, and step forward.",
+   "scene": "Maya closes a book on a wooden table, picks up her coat and steps out through a glass door into a bright autumn garden, morning light flooding in.",
+   "maya": true,
+   "wardrobe": "W6",
+   "expression": "light, free, a hint of a smile",
+   "camera": "medium shot from inside, Maya in the doorway, the bright garden beyond",
+   "lens": "35mm, exposure balanced for both the interior and the bright exterior",
+   "lighting": "bright natural daylight outside, softer interior",
+   "colour": "fresh autumn golds and greens",
+   "details": "the original script visual: closing a book and walking outdoors",
+   "avoid": ""
+  },
+  {
+   "file": "shot_33.jpg",
+   "section": 4,
+   "para": 7,
+   "purpose": "Not every single woman has experienced heartbreak or trauma.",
+   "scene": "Maya walks along a forest trail covered in golden autumn leaves, sunlight filtering through the trees, seen from behind and slightly to the side.",
+   "maya": true,
+   "wardrobe": "W6",
+   "expression": "unhurried, relaxed posture",
+   "camera": "wide shot, the trail leading into the distance, Maya on the right third",
+   "lens": "35mm, deep focus",
+   "lighting": "soft morning sunbeams through the canopy",
+   "colour": "golden ambers and deep greens",
+   "details": "no drama, just her path",
+   "avoid": ""
+  },
+  {
+   "file": "shot_34.jpg",
+   "section": 4,
+   "para": 10,
+   "purpose": "Being single is not a sign of damage; sometimes it is simply a preference.",
+   "scene": "Maya sits on a park bench in autumn, turning towards the camera with a calm, warm, self-assured expression, golden leaves drifting behind her.",
+   "maya": true,
+   "wardrobe": "W6",
+   "expression": "calm, confident, gently smiling, direct eye contact",
+   "camera": "medium close-up, Maya on the left third",
+   "lens": "85mm, very shallow depth of field, creamy golden bokeh",
+   "lighting": "soft late-afternoon backlight with gentle fill on her face",
+   "colour": "warm golds and ambers",
+   "details": "the visual answer: she is fine",
+   "avoid": ""
+  },
+  {
+   "file": "shot_35.jpg",
+   "section": 5,
+   "para": 0,
+   "purpose": "Career and personal ambition as important parts of life.",
+   "scene": "Maya confidently presents to five colleagues around a glass boardroom table, standing beside a large wall screen showing an abstract chart, gesturing with an open hand.",
+   "maya": true,
+   "wardrobe": "W3",
+   "expression": "assured and engaging; colleagues attentive",
+   "camera": "medium-wide shot from the end of the table, Maya standing on the right third",
+   "lens": "35mm, moderate depth of field",
+   "lighting": "clean, soft office daylight from floor-to-ceiling windows",
+   "colour": "cool blues and neutral whites, warm skin tones",
+   "details": "the original script visual: presenting in a boardroom",
+   "avoid": "no readable text or numbers on the screen; natural gesturing hand"
+  },
+  {
+   "file": "shot_36.jpg",
+   "section": 5,
+   "para": 2,
+   "purpose": "Goals require time, energy and difficult decisions.",
+   "scene": "Late at night Maya works alone in an empty open-plan office, desk lamp on, city lights glittering through the windows, rubbing her temple thoughtfully while reviewing documents.",
+   "maya": true,
+   "wardrobe": "W3",
+   "expression": "tired but determined, deep in thought",
+   "camera": "wide shot, Maya small in a pool of light amid the dark empty office",
+   "lens": "35mm, moderate depth of field",
+   "lighting": "single warm desk lamp against a cool, dark office and city glow",
+   "colour": "deep blue-black with a warm amber island",
+   "details": "the cost of ambition, honestly shown",
+   "avoid": ""
+  },
+  {
+   "file": "shot_37.jpg",
+   "section": 5,
+   "para": 3,
+   "purpose": "Prioritising a career opportunity in another city or country.",
+   "scene": "Maya walks through a bright, modern airport terminal pulling a carry-on suitcase, large windows behind her showing an aircraft on the tarmac at sunrise.",
+   "maya": true,
+   "wardrobe": "W3",
+   "expression": "purposeful, a quiet excitement",
+   "camera": "medium-wide tracking-style shot from the front-side, Maya on the left third",
+   "lens": "50mm, shallow depth of field, terminal crowds blurred",
+   "lighting": "golden sunrise light flooding through the glass, long shadows",
+   "colour": "warm gold against cool steel",
+   "details": "the original script visual: travelling through an airport",
+   "avoid": "no readable signs or airline logos"
+  },
+  {
+   "file": "shot_38.jpg",
+   "section": 5,
+   "para": 4,
+   "purpose": "Investing in education and personal development.",
+   "scene": "Maya studies at a long wooden table in a grand old university library, tall bookshelves and arched windows behind her, a stack of books and an open notebook in front of her.",
+   "maya": true,
+   "wardrobe": "W4",
+   "expression": "engaged, curious, focused",
+   "camera": "medium shot, symmetrical library architecture framing her",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "warm green-shaded reading lamps and soft window light",
+   "colour": "rich wood browns, deep greens and warm gold",
+   "details": "growth for its own sake",
+   "avoid": "no readable book titles"
+  },
+  {
+   "file": "shot_39.jpg",
+   "section": 5,
+   "para": 5,
+   "purpose": "Relationships and ambition can coexist: many people balance both.",
+   "scene": "A married couple in their thirties work side by side at a kitchen table with laptops in the morning, the husband handing his wife a fresh cup of coffee while she smiles without looking up from her work.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "easy teamwork, mutual support",
+   "camera": "medium shot from across the table",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "fresh morning daylight from a side window",
+   "colour": "bright, warm neutrals",
+   "details": "balance is possible; priorities differ",
+   "avoid": "no readable screens"
+  },
+  {
+   "file": "shot_40.jpg",
+   "section": 5,
+   "para": 8,
+   "purpose": "There is no universal timeline (visual metaphor).",
+   "scene": "Maya stands calmly on a busy railway platform as two trains rush past in opposite directions in motion blur, people hurrying around her. She is perfectly still, holding the strap of her bag, looking ahead.",
+   "maya": true,
+   "wardrobe": "W4",
+   "expression": "calm, unhurried, certain",
+   "camera": "medium-wide shot, Maya sharp at the centre between the blurred trains",
+   "lens": "35mm, long-exposure look: trains and crowd blurred, Maya sharp",
+   "lighting": "overcast daylight with warm platform lights",
+   "colour": "cool steel greys and teal with warm accents",
+   "details": "everyone else's schedule moves around her; she keeps her own time",
+   "avoid": "no readable signs"
+  },
+  {
+   "file": "shot_41.jpg",
+   "section": 5,
+   "para": 10,
+   "purpose": "Her identity is built on many things beyond relationships: artist, entrepreneur, explorer.",
+   "scene": "Maya works on a creative design project at a large drawing table in her sunlit studio, surrounded by sketches, fabric swatches and a mood board.",
+   "maya": true,
+   "wardrobe": "W5",
+   "expression": "absorbed, inspired, quietly confident",
+   "camera": "medium shot over the drawing table, Maya on the right third",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "soft north-facing daylight",
+   "colour": "creams, terracotta and soft blues",
+   "details": "the original script visual: working on a creative project",
+   "avoid": "no readable text on sketches; natural hands holding a pencil"
+  },
+  {
+   "file": "shot_42.jpg",
+   "section": 6,
+   "para": 0,
+   "purpose": "Are single women happier than married women? (left half of a split screen: a happy couple)",
+   "scene": "A happy couple in their thirties walk hand in hand along a tree-lined park path in autumn, laughing together, golden leaves around them.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "relaxed, genuinely happy",
+   "camera": "medium-wide shot, the couple in the centre of the frame (it will be cropped to a vertical half)",
+   "lens": "85mm, shallow depth of field",
+   "lighting": "warm late-afternoon backlight",
+   "colour": "golden ambers and soft greens",
+   "details": "the original split-screen visual, left side",
+   "avoid": "",
+   "split_with": "shot_43.jpg",
+   "note": "Shown as the LEFT half of a split screen next to shot_43. Generate it as one normal photo with the couple centred."
+  },
+  {
+   "file": "shot_43.jpg",
+   "section": 6,
+   "para": 0,
+   "purpose": "Right half of the split screen: a single woman enjoying time with friends.",
+   "scene": "Maya laughs with three friends around a sunny outdoor café table with coffee cups and pastries, one friend telling a story.",
+   "maya": true,
+   "wardrobe": "W4",
+   "expression": "joyful, open laughter",
+   "camera": "medium shot, Maya in the centre of the frame (it will be cropped to a vertical half)",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "bright, warm afternoon sunlight",
+   "colour": "warm, bright, natural",
+   "details": "the original split-screen visual, right side",
+   "avoid": "",
+   "note": "Shown as the RIGHT half of a split screen next to shot_42. Generate it as one normal photo with Maya centred."
+  },
+  {
+   "file": "shot_44.jpg",
+   "section": 6,
+   "para": 3,
+   "purpose": "Research: a study of 5,941 single adults (Hoan & MacDonald).",
+   "scene": "A university psychology research office in the evening: a researcher in her forties (not a real person) reviews printed survey results and abstract bar charts spread across a desk, a laptop and a mug beside them, a bookshelf of journals behind.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "focused, analytical",
+   "camera": "medium shot over the desk, the researcher on the left third",
+   "lens": "50mm, shallow depth of field, papers in the foreground soft",
+   "lighting": "warm desk lamp with cool window dusk light",
+   "colour": "warm amber and cool blue",
+   "details": "evidence-based: we are looking at data, not opinions",
+   "avoid": "must NOT resemble any real, identifiable person; no readable text or numbers on papers or screen"
+  },
+  {
+   "file": "shot_45.jpg",
+   "section": 6,
+   "para": 5,
+   "purpose": "Findings are averages, not universal rules; other research shows the opposite pattern.",
+   "scene": "Maya sits on her sofa at night reading a research article on a tablet, legs tucked under her, brow slightly furrowed in thought, a cup of tea on the side table.",
+   "maya": true,
+   "wardrobe": "W1",
+   "expression": "thoughtful, weighing ideas",
+   "camera": "medium shot, Maya on the left third",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "tablet glow on her face plus a warm floor lamp",
+   "colour": "cool blue screen light against warm amber",
+   "details": "nuance: the answer is not simple",
+   "avoid": "no readable screen text"
+  },
+  {
+   "file": "shot_46.jpg",
+   "section": 6,
+   "para": 8,
+   "purpose": "Happiness depends on friendships, support, security and meaning.",
+   "scene": "A group of six friends of mixed genders in their thirties share a long dinner outdoors in a garden under warm string lights, passing dishes, laughing. Maya is among them, mid-laugh.",
+   "maya": true,
+   "wardrobe": "W5",
+   "expression": "warm, joyful connection",
+   "camera": "wide shot along the table at eye level",
+   "lens": "35mm, moderate depth of field",
+   "lighting": "warm string lights at dusk, candles on the table",
+   "colour": "warm golds against a deep blue dusk sky",
+   "details": "connection is what matters",
+   "avoid": ""
+  },
+  {
+   "file": "shot_47.jpg",
+   "section": 6,
+   "para": 10,
+   "purpose": "The real question: whether the life someone lives meets their emotional and psychological needs.",
+   "scene": "Maya sits cross-legged on a yoga mat by a large window at sunrise, eyes closed, hands resting on her knees, plants around her, the city soft in the distance.",
+   "maya": true,
+   "wardrobe": "W5",
+   "expression": "deeply peaceful, eyes closed, slight smile",
+   "camera": "medium-wide shot in profile, window light filling the frame",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "soft golden sunrise backlight with gentle fill",
+   "colour": "soft golds and pale blues",
+   "details": "inner well-being, whatever the relationship status",
+   "avoid": "natural hands and fingers resting on knees"
+  },
+  {
+   "file": "shot_48.jpg",
+   "section": 7,
+   "para": 0,
+   "purpose": "Not every single person made the same decision; some actively prefer it.",
+   "scene": "Maya walks confidently barefoot along the edge of the waves on a wide sandy beach at sunset, the wind lifting loose curls, the sun low on the horizon behind her.",
+   "maya": true,
+   "wardrobe": "W7",
+   "expression": "confident, free, a relaxed smile",
+   "camera": "wide shot, Maya on the left third walking towards frame right, long reflections on the wet sand",
+   "lens": "35mm, deep focus",
+   "lighting": "golden-hour backlight with a warm rim on her hair",
+   "colour": "warm orange, pink and gold with deep blue sea",
+   "details": "the original script visual: walking confidently along a beach at sunset",
+   "avoid": ""
+  },
+  {
+   "file": "shot_49.jpg",
+   "section": 7,
+   "para": 2,
+   "purpose": "Some are open to relationships but haven't met someone compatible.",
+   "scene": "Maya sits alone at a café window on a rainy afternoon, watching raindrops on the glass and people with umbrellas outside, a cup of coffee between her hands.",
+   "maya": true,
+   "wardrobe": "W4",
+   "expression": "open, hopeful, gently wistful",
+   "camera": "medium close-up through the rain-speckled glass from outside",
+   "lens": "85mm, shallow depth of field, raindrops sharp in the foreground",
+   "lighting": "soft overcast daylight, warm café light inside",
+   "colour": "cool rainy blues with a warm interior glow",
+   "details": "open to love, without needing it",
+   "avoid": ""
+  },
+  {
+   "file": "shot_50.jpg",
+   "section": 7,
+   "para": 3,
+   "purpose": "Others want companionship but face circumstances that make it difficult (for example, caregiving).",
+   "scene": "A woman in her early forties helps her elderly father, seated in an armchair, with a cup of tea in a modest, warmly lit home; she kneels beside him with a tired but loving smile.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "tender, tired, devoted",
+   "camera": "medium shot, the two of them together",
+   "lens": "50mm, shallow depth of field",
+   "lighting": "warm late-afternoon window light",
+   "colour": "soft, warm, muted",
+   "details": "practical circumstances, shown with dignity",
+   "avoid": ""
+  },
+  {
+   "file": "shot_51.jpg",
+   "section": 7,
+   "para": 5,
+   "purpose": "Choosing singlehood is different from being unable to find a relationship.",
+   "scene": "Maya sits on the sand watching the waves at golden hour, seen from behind, arms loosely around her knees, the sun low over the sea.",
+   "maya": true,
+   "wardrobe": "W7",
+   "expression": "serene; seen from behind",
+   "camera": "wide shot from behind, Maya on the right third, horizon on the upper third",
+   "lens": "35mm, deep focus",
+   "lighting": "warm golden-hour backlight, glittering sea",
+   "colour": "warm golds and soft blues",
+   "details": "a choice, made calmly",
+   "avoid": ""
+  },
+  {
+   "file": "shot_52.jpg",
+   "section": 7,
+   "para": 7,
+   "purpose": "People can change their minds: someone single today may want a relationship in the future.",
+   "scene": "Silhouette of a couple holding hands at the water's edge on a distant beach at dusk, small in the frame, a soft purple-orange sky above.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "silhouettes only",
+   "camera": "extreme wide shot, the couple small at the centre-right",
+   "lens": "50mm, deep focus",
+   "lighting": "dusk afterglow backlight",
+   "colour": "purple, rose and orange gradients",
+   "details": "possibility, not pressure",
+   "avoid": ""
+  },
+  {
+   "file": "shot_53.jpg",
+   "section": 7,
+   "para": 9,
+   "purpose": "Happily married people may also value independence and personal space.",
+   "scene": "A happily married couple in their forties in the same sunny living room, each absorbed in their own activity: the wife painting at an easel by the window, the husband reading in an armchair, sharing a brief smile across the room.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "content, comfortable, affectionate glance",
+   "camera": "wide shot showing both in the room with space between them",
+   "lens": "35mm, moderate depth of field",
+   "lighting": "soft natural daylight",
+   "colour": "warm, airy neutrals",
+   "details": "togetherness and independence can coexist",
+   "avoid": "no readable book text"
+  },
+  {
+   "file": "shot_54.jpg",
+   "section": 8,
+   "para": 0,
+   "purpose": "The most important lesson.",
+   "scene": "Maya stands on a grassy hilltop watching the sunset, seen from behind, the wind moving the grass and her loose curls, a vast glowing sky and distant hills ahead of her.",
+   "maya": true,
+   "wardrobe": "W7",
+   "expression": "seen from behind; still and peaceful",
+   "camera": "wide shot, Maya on the left third, horizon on the lower third",
+   "lens": "35mm, deep focus",
+   "lighting": "warm sunset backlight with a golden rim around her silhouette",
+   "colour": "deep orange, rose and gold sky",
+   "details": "the original script visual: watching the sunset from a hilltop",
+   "avoid": ""
+  },
+  {
+   "file": "shot_55.jpg",
+   "section": 8,
+   "para": 2,
+   "purpose": "Marriage can be beautiful. Love can be meaningful.",
+   "scene": "An elderly couple in their seventies sit close together on a wooden bench on a hillside at sunset, laughing softly, her hand resting on his arm.",
+   "maya": false,
+   "wardrobe": null,
+   "expression": "lifelong tenderness",
+   "camera": "medium-wide shot from the side, the sunset behind them",
+   "lens": "85mm, shallow depth of field",
+   "lighting": "warm sunset backlight with soft fill",
+   "colour": "warm golds and roses",
+   "details": "honouring love sincerely before the final point",
+   "avoid": "natural, aged hands"
+  },
+  {
+   "file": "shot_56.jpg",
+   "section": 8,
+   "para": 4,
+   "purpose": "Choosing to remain single can also be a fulfilling way to live.",
+   "scene": "Close-up of Maya on the hilltop in golden sunset light, a serene, contented smile, loose curls moving in the breeze.",
+   "maya": true,
+   "wardrobe": "W7",
+   "expression": "serene, fulfilled, eyes softly looking towards the horizon",
+   "camera": "close-up, Maya on the right third",
+   "lens": "85mm, very shallow depth of field, golden bokeh",
+   "lighting": "warm sunset key light with a glowing hair rim",
+   "colour": "rich gold and warm skin tones",
+   "details": "the emotional peak of the film",
+   "avoid": ""
+  },
+  {
+   "file": "shot_57.jpg",
+   "section": 8,
+   "para": 6,
+   "purpose": "A meaningful life is not defined by a timeline but by what matters to you.",
+   "scene": "Maya stands on the hilltop facing the sunset with her arms slightly open and palms relaxed, seen from behind, a wide sky of gold and rose.",
+   "maya": true,
+   "wardrobe": "W7",
+   "expression": "seen from behind; open, free posture",
+   "camera": "wide shot, Maya centred, horizon on the lower third",
+   "lens": "35mm, deep focus",
+   "lighting": "sunset backlight, gentle lens flare",
+   "colour": "gold, rose and soft violet",
+   "details": "freedom, not defiance",
+   "avoid": ""
+  },
+  {
+   "file": "shot_58.jpg",
+   "section": 8,
+   "para": 8,
+   "purpose": "The better question: is she happy with the life she has chosen?",
+   "scene": "Medium close-up of Maya on the hilltop at dusk turning towards the camera with a gentle, genuine smile, the last light glowing behind her.",
+   "maya": true,
+   "wardrobe": "W7",
+   "expression": "warm, genuinely happy, direct eye contact",
+   "camera": "medium close-up, Maya centred",
+   "lens": "85mm, very shallow depth of field",
+   "lighting": "soft dusk backlight with gentle warm fill",
+   "colour": "soft gold fading into blue dusk",
+   "details": "the answer to the film's question, in her face",
+   "avoid": ""
+  },
+  {
+   "file": "shot_59.jpg",
+   "section": 8,
+   "para": 12,
+   "purpose": "Closing shot under 'This is CS Vault…', leading into the end screen.",
+   "scene": "Maya walks down a winding hillside path at dusk towards a distant city glittering with lights, seen from behind, small in a vast landscape.",
+   "maya": true,
+   "wardrobe": "W7",
+   "expression": "seen from behind; relaxed, unhurried walk",
+   "camera": "extreme wide shot, Maya small on the lower-right third, path leading towards the city",
+   "lens": "35mm, deep focus",
+   "lighting": "blue-hour ambience with warm city lights",
+   "colour": "deep blue and teal with gold city lights (CS Vault palette)",
+   "details": "the film ends where it began: the city, her life, her choice",
+   "avoid": ""
+  }
  ]
 }
