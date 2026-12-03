@@ -113,9 +113,9 @@ Legend: `[pause 1.5s]` = hold silence / music only. `[TITLE]` = on-screen text a
 **07:26** · S081 — Sometimes it's simply the feeling of breaking a rule we were taught never to break.  
 **07:32** · S082 — For someone raised to keep the peace at any cost, protecting themselves can feel—at first—like betrayal.  `[pause 1.1s]`  
 
-## CHAPTER FIVE — A Door, Not a Wall  `07:40`
+## CHAPTER FIVE — A Gate, Not a Wall  `07:40`
 
-**07:41** · S083 — `[TITLE: Chapter Five — A Door, Not a Wall]` Chapter five. A door, not a wall. Because before anyone walks away, there's usually something they try first.  `[pause 0.6s]`  
+**07:41** · S083 — `[TITLE: Chapter Five — A Gate, Not a Wall]` Chapter five. A gate, not a wall. Because before anyone walks away, there's usually something they try first.  `[pause 0.6s]`  
 **07:49** · S084 — Boundaries are often misunderstood. They're not punishments, and they're not ultimatums meant to control someone else.  
 **07:56** · S085 — A boundary is a decision about what you will do to protect your well-being.  
 **08:02** · S086 — 'I'll leave if the shouting starts.'  
@@ -279,9 +279,9 @@ isn't always proof that we did something wrong. Sometimes it's simply the feelin
 we were taught never to break. For someone raised to keep the peace at any cost, protecting
 themselves can feel—at first—like betrayal. //
 
-### Chapter Five: A Door, Not a Wall
+### Chapter Five: A Gate, Not a Wall
 
-Chapter five. A door, not a wall. Because before anyone walks away, there's usually something they
+Chapter five. A gate, not a wall. Because before anyone walks away, there's usually something they
 try first. // Boundaries are often misunderstood. They're not punishments, and they're not
 ultimatums meant to control someone else. A boundary is a decision about what you will do to protect
 your well-being. 'I'll leave if the shouting starts.' 'I won't discuss my relationship at dinner.'

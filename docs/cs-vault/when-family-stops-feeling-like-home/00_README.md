@@ -22,9 +22,7 @@
 
 ## About the reference video
 
-The reference video (*The Psychology of People Who Cut Off Contact With Their Families*) **wasn't attached to this session**. It isn't in the repository, and no file or link was provided. So it couldn't be watched or transcribed, and nothing here is based on its narration, characters or scenes.
-
-The storytelling direction in `01_concept.md` is therefore built from your brief and from the common conventions of illustrated psychology documentaries. To get a true side-by-side analysis (pacing, chapter lengths, narration style), upload the video file or its transcript. I can then check this script against it for any accidental overlap before production.
+The reference (*The psychology of people who cut off contact with their families*, Koo Psychology, 18:27) was analysed from its chapters, description and thumbnail. YouTube blocked transcript downloads from this server. The full comparison, and the changes made to keep CS Vault visually and structurally distinct, are in **`01_concept.md` → Reference video analysis**. To get a line-by-line check against the reference narration, paste its transcript.
 
 ## How the files stay in sync
 

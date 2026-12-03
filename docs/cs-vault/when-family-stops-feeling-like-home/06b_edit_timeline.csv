@@ -22,7 +22,7 @@ S019,S019.png,The Family Everyone Thinks You Have,01:34,01:40,6.03,slow push-in 
 S020,S020.png,The Family Everyone Thinks You Have,01:40,01:46,6.03,slow pan left→right,cut,"Night crickets, a dog's tags jingling, distant traffic.","From the outside, nothing looked alarming. No police cars. No shouting the neighbours could hear."
 S021,S021.png,The Family Everyone Thinks You Have,01:46,01:51,5.25,slow push-in on Elena,cross-dissolve 0.8s,"Cafe murmur, cups clinking.",And that's exactly what makes this kind of story so hard to explain.
 S022,S022.png,The Family Everyone Thinks You Have,01:51,01:58,6.42,slow rotate + push-in,cut,"Plate smash (short, mixed low), then ringing silence.","When people picture someone cutting off their family, they often imagine something dramatic. Sometimes it is."
-S023,S023.png,The Family Everyone Thinks You Have,01:58,02:05,7.66,slow push-in past Elena,cross-dissolve 1.0s,Muffled TV audio.,"But often, the pain lives in what was quietly missing: warmth, curiosity, the feeling of being truly seen."
+S023,S023.png,The Family Everyone Thinks You Have,01:58,02:05,7.66,slow tilt down from parents to Elena,cross-dissolve 1.0s,Muffled TV audio.,"But often, the pain lives in what was quietly missing: warmth, curiosity, the feeling of being truly seen."
 S024,S024.png,The Family Everyone Thinks You Have,02:05,02:20,15.05,slow drone-style pull-out,cross-dissolve 1.0s,"Low ambient swell. ON-SCREEN TEXT (added in edit): 'More than 1 in 4 U.S. adults report estrangement from a relative' — Source: Pillemer, Fault Lines (2020), Cornell Family Reconciliation Project.","And this kind of distance is more common than you might think. In a national U.S. survey led by Cornell sociologist Karl Pillemer, more than one in four adults said they were currently estranged from a relative."
 S025,S025.png,The Family Everyone Thinks You Have,02:20,02:26,5.64,slow lateral drift,cut,"Train rumble, gentle rhythmic clatter.",Behind each of those numbers is a story that rarely gets told out loud.
 S026,S026.png,The Family Everyone Thinks You Have,02:26,02:32,5.85,fast-to-slow push-in into the photo,light-leak dissolve 1.2s into Chapter 2,"Reverse whoosh, music swells.","And to understand Elena's, we have to go back to where it started."
@@ -82,23 +82,23 @@ S079,S079.png,The Weight of Walking Away,07:13,07:22,8.39,slow push-in,cross-dis
 S080,S080.png,The Weight of Walking Away,07:22,07:26,4.07,slow push-in,cut,"Quiet room tone, a clock.","Guilt, though, isn't always proof that we did something wrong."
 S081,S081.png,The Weight of Walking Away,07:26,07:32,6.03,slow push-in,cross-dissolve 0.8s,,Sometimes it's simply the feeling of breaking a rule we were taught never to break.
 S082,S082.png,The Weight of Walking Away,07:32,07:40,8.33,ultra-slow push-in,dip to black 1.2s,Metal key slipping off ring.,"For someone raised to keep the peace at any cost, protecting themselves can feel—at first—like betrayal."
-S083,S083.png,"A Door, Not a Wall",07:40,07:49,9.01,slow push-in toward the door,fade from black 1.0s,"Meadow wind, a door creak.","Chapter five. A door, not a wall. Because before anyone walks away, there's usually something they try first."
-S084,S084.png,"A Door, Not a Wall",07:49,07:56,6.42,slow push-in through the gate,cross-dissolve 0.8s,"Birdsong, soil and leaves.","Boundaries are often misunderstood. They're not punishments, and they're not ultimatums meant to control someone else."
-S085,S085.png,"A Door, Not a Wall",07:56,08:02,6.03,slow push-in,cut,Pen on paper.,A boundary is a decision about what you will do to protect your well-being.
-S086,S086.png,"A Door, Not a Wall",08:02,08:05,2.90,slow pan,cut,"Coat rustle, keys.",'I'll leave if the shouting starts.'
-S087,S087.png,"A Door, Not a Wall",08:05,08:08,3.29,slow push-in,cut,,'I won't discuss my relationship at dinner.'
-S088,S088.png,"A Door, Not a Wall",08:08,08:12,3.68,slow tilt down to the phone,cross-dissolve 0.8s,,"'I'll call on Sundays, but not every day.'"
-S089,S089.png,"A Door, Not a Wall",08:12,08:17,5.25,slow drift,cross-dissolve 0.8s,"Garden ambience, friendly laughter.","Healthy boundaries can even make relationships stronger, replacing silent resentment with honest limits."
-S090,S090.png,"A Door, Not a Wall",08:17,08:21,4.07,slow pull-out,cut,,"Before she stopped contact, Elena tried this. She shortened visits."
-S091,S091.png,"A Door, Not a Wall",08:21,08:25,4.07,slow push-in,cut,,She asked her parents not to comment on her body.
-S092,S092.png,"A Door, Not a Wall",08:25,08:28,2.90,static with gentle drift,cut,"Phone buzz, stops.",She stopped answering calls late at night.
-S093,S093.png,"A Door, Not a Wall",08:28,08:32,3.68,slow push-in,cross-dissolve 1.0s,"Evening birds, cups.",Some of those boundaries were respected for a while.
-S094,S094.png,"A Door, Not a Wall",08:32,08:35,3.68,slow rack-focus feel (cup → Helen),cut,Porcelain crack.,"Most were tested, ignored, or treated as an attack."
-S095,S095.png,"A Door, Not a Wall",08:35,08:43,7.60,slow pull-out,cross-dissolve 0.8s,"Wind, light rain beginning.",This is where many people reach a crossroads. Boundaries work best when both sides are willing to honour them.
-S096,S096.png,"A Door, Not a Wall",08:43,08:51,7.99,slow pull-out,cut,,"When every limit becomes a new battle, some people choose to reduce contact—fewer visits, shorter calls, only certain topics."
-S097,S097.png,"A Door, Not a Wall",08:51,08:56,4.67,ultra-slow push-in,cross-dissolve 1.0s,,"Others, after trying everything else, choose no contact at all."
-S098,S098.png,"A Door, Not a Wall",08:56,09:01,5.64,slow push-in,cross-dissolve 1.0s,"Gentle lapping water, a distant foghorn.",Neither option is a magic solution. And distance is not always the right answer.
-S099,S099.png,"A Door, Not a Wall",09:01,09:09,7.92,slow push-in,dip to black 1.2s,Music fades to near silence; a single soft breath.,"But for some, it's the first time they've had enough quiet to hear their own thoughts."
+S083,S083.png,"A Gate, Not a Wall",07:40,07:49,9.01,slow push-in toward the gate,fade from black 1.0s,"Meadow wind, a gate latch.","Chapter five. A gate, not a wall. Because before anyone walks away, there's usually something they try first."
+S084,S084.png,"A Gate, Not a Wall",07:49,07:56,6.42,slow push-in through the gate,cross-dissolve 0.8s,"Birdsong, soil and leaves.","Boundaries are often misunderstood. They're not punishments, and they're not ultimatums meant to control someone else."
+S085,S085.png,"A Gate, Not a Wall",07:56,08:02,6.03,slow push-in,cut,Pen on paper.,A boundary is a decision about what you will do to protect your well-being.
+S086,S086.png,"A Gate, Not a Wall",08:02,08:05,2.90,slow pan,cut,"Coat rustle, keys.",'I'll leave if the shouting starts.'
+S087,S087.png,"A Gate, Not a Wall",08:05,08:08,3.29,slow push-in,cut,,'I won't discuss my relationship at dinner.'
+S088,S088.png,"A Gate, Not a Wall",08:08,08:12,3.68,slow tilt down to the phone,cross-dissolve 0.8s,,"'I'll call on Sundays, but not every day.'"
+S089,S089.png,"A Gate, Not a Wall",08:12,08:17,5.25,slow drift,cross-dissolve 0.8s,"Garden ambience, friendly laughter.","Healthy boundaries can even make relationships stronger, replacing silent resentment with honest limits."
+S090,S090.png,"A Gate, Not a Wall",08:17,08:21,4.07,slow pull-out,cut,,"Before she stopped contact, Elena tried this. She shortened visits."
+S091,S091.png,"A Gate, Not a Wall",08:21,08:25,4.07,slow push-in,cut,,She asked her parents not to comment on her body.
+S092,S092.png,"A Gate, Not a Wall",08:25,08:28,2.90,static with gentle drift,cut,"Phone buzz, stops.",She stopped answering calls late at night.
+S093,S093.png,"A Gate, Not a Wall",08:28,08:32,3.68,slow push-in,cross-dissolve 1.0s,"Evening birds, cups.",Some of those boundaries were respected for a while.
+S094,S094.png,"A Gate, Not a Wall",08:32,08:35,3.68,slow rack-focus feel (cup → Helen),cut,Porcelain crack.,"Most were tested, ignored, or treated as an attack."
+S095,S095.png,"A Gate, Not a Wall",08:35,08:43,7.60,slow pull-out,cross-dissolve 0.8s,"Wind, light rain beginning.",This is where many people reach a crossroads. Boundaries work best when both sides are willing to honour them.
+S096,S096.png,"A Gate, Not a Wall",08:43,08:51,7.99,slow pull-out,cut,,"When every limit becomes a new battle, some people choose to reduce contact—fewer visits, shorter calls, only certain topics."
+S097,S097.png,"A Gate, Not a Wall",08:51,08:56,4.67,ultra-slow push-in,cross-dissolve 1.0s,,"Others, after trying everything else, choose no contact at all."
+S098,S098.png,"A Gate, Not a Wall",08:56,09:01,5.64,slow push-in,cross-dissolve 1.0s,"Gentle lapping water, a distant foghorn.",Neither option is a magic solution. And distance is not always the right answer.
+S099,S099.png,"A Gate, Not a Wall",09:01,09:09,7.92,slow push-in,dip to black 1.2s,Music fades to near silence; a single soft breath.,"But for some, it's the first time they've had enough quiet to hear their own thoughts."
 S100,S100.png,The Silence After,09:09,09:17,7.44,ultra-slow push-in,fade from black 1.0s,Room tone only.,Chapter six. The silence after. Because what comes after walking away is rarely simple.
 S101,S101.png,The Silence After,09:17,09:21,4.46,slow pull-out,cross-dissolve 0.8s,"Window opening, birds, city morning.","In the first months, Elena felt something she didn't expect: relief."
 S102,S102.png,The Silence After,09:21,09:30,9.17,slow lateral pan,cut,"Market bustle, laughter.","She slept better. She stopped bracing herself every time her phone buzzed. For the first time in years, her weekends belonged to her."

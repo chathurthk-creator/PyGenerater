@@ -62,7 +62,7 @@ The transition after each scene is listed in the `transition_out` column of `06b
 
 Reuse the **same fonts, colours, positions and animation presets as the previous CS Vault documentary.** If no preset exists yet, use this:
 - **Documentary title** (over S007, before the logo): serif title (e.g. *Cormorant Garamond SemiBold*), warm off-white `#F3EBDD`, fading in over 1.5 s with a slow letter-spacing expansion.
-- **Chapter cards** (S008, S027, S046, S069, S083, S100, S115, S135): a small caps line, "CHAPTER ONE", in amber `#E8A33D` (tracking +200), with the chapter title underneath in the title serif. Place it in the negative space every card prompt leaves on the left. On screen for 3.5 s, appearing 0.3 s after the fade and disappearing before the next cut.
+- **Chapter cards** (S008, S027, S046, S069, S083, S100, S115, S135): a small caps line, "CHAPTER ONE", in copper-gold `#C8834F` (tracking +200), with the chapter title underneath in the title serif. Place it in the negative space every card prompt leaves on the left. On screen for 3.5 s, appearing 0.3 s after the fade and disappearing before the next cut.
 - **Statistic** (S024): "More than 1 in 4 U.S. adults report being estranged from a relative" with a small source line underneath: "Pillemer, *Fault Lines* (2020) · Cornell Family Reconciliation Project". On screen for 5 s.
 - **Composite-character note** (optional, 3 s at 00:47): "Elena and Marcus are composite characters created to illustrate common experiences."
 - Keep all text inside the **title-safe area** (90% of the frame).
@@ -76,7 +76,7 @@ Reuse the **same fonts, colours, positions and animation presets as the previous
 
 ## 7. Look and finishing
 
-- A light, unified grade across all images: lift the shadows towards teal, keep amber highlights, and apply a soft vignette (−10%).
+- A light, unified grade across all images: lift the shadows towards teal, keep copper-gold highlights, and apply a soft vignette (−10%).
 - Add 35mm **film grain** (4–6% intensity) over the whole film, so 149 separate images feel like one film.
 - Optional slow dust particles over the memory scenes (Ch. 2 and S073).
 
@@ -102,7 +102,7 @@ Reuse the **same fonts, colours, positions and animation presets as the previous
 | Ch 2 — The Child Who Learned to Stay Quiet | 02:32 | S027–S045 |
 | Ch 3 — A Thousand Small Goodbyes | 04:24 | S046–S068 |
 | Ch 4 — The Weight of Walking Away | 06:13 | S069–S082 |
-| Ch 5 — A Door, Not a Wall | 07:40 | S083–S099 |
+| Ch 5 — A Gate, Not a Wall | 07:40 | S083–S099 |
 | Ch 6 — The Silence After | 09:09 | S100–S114 |
 | Ch 7 — Can a Bridge Be Rebuilt? | 10:26 | S115–S134 |
 | Ch 8 — What Home Really Means | 12:25 | S135–S149 |

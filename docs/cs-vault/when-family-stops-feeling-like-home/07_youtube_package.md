@@ -32,7 +32,7 @@ Whether you're the one who left, the one who was left, or the one still trying t
 02:32 The Child Who Learned to Stay Quiet
 04:24 A Thousand Small Goodbyes
 06:13 The Weight of Walking Away
-07:40 A Door, Not a Wall
+07:40 A Gate, Not a Wall
 09:09 The Silence After
 10:26 Can a Bridge Be Rebuilt?
 12:25 What Home Really Means
@@ -75,38 +75,39 @@ family estrangement, cutting off family, no contact with family, estranged from 
 
 ## Thumbnail concept
 
-**Idea:** *The house that glows from outside, and the daughter walking away from it.* One strong emotional image, high contrast, readable at phone size.
+**Idea: *The daughter disappearing from the family photo.*** One strong symbolic image that reads at phone size.
 
-- **Left 55%:** Elena in a 3/4 close-up facing the viewer, eyes glassy, mustard cardigan, lit by warm amber light from the right.
-- **Right 45%:** the family house small in the background at night. Its porch lantern glows, and one window is dark.
-- **Text (added in editing, not by the image generator):** **"WHY SHE STOPPED GOING HOME"** in two lines, off-white `#F3EBDD` heavy serif or condensed sans, with "STOPPED" in amber `#E8A33D`. At most 5 words.
-- Small CS Vault logo bug, bottom-right corner, same position as the previous thumbnail.
-- **Alternate thumbnail for A/B testing:** the cracked teacup in the foreground, with the blurred family dinner table behind and the text **"THE LAST DROP"**.
+The layout is deliberately different from the reference video's thumbnail, which has a cartoon character on the left, a yellow-lit doorway behind them and yellow block text on the right. Ours has no doorway, no yellow, the text on the left, and a painterly semi-realistic style.
+
+- **Image (centre-right, about 60% of the frame):** a framed family portrait on a dark mantel. Helen, George and Daniel smile stiffly. Elena, standing at the right edge of the group, is **dissolving into drifting copper embers** from her shoulder outward.
+- **Text (added in editing, never by the image generator):** **"SHE STOPPED COMING HOME"** stacked on the left third, in off-white `#F3EBDD`, heavy condensed serif. "STOPPED" has a thin oxblood-red `#7A1E24` underline stroke. At most 4–5 words.
+- Small CS Vault logo bug in the bottom-right corner, in the same position as the previous thumbnail.
+- **Alternate for A/B testing:** the cracked teacup (T02) with the text **"THE LAST DROP"**.
 
 ### Thumbnail image prompts (send to ChatGPT like the scene prompts)
 
 **`T01_thumbnail_main.png`**
 ```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle film grain, high-contrast YouTube-thumbnail composition, deep teal and slate-blue shadows with strong warm amber highlights, 16:9 landscape 1920x1080.
+Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle film grain, high-contrast YouTube-thumbnail composition, deep teal and slate-blue shadows with warm copper-gold and ember highlights (never flat saturated yellow), 16:9 landscape 1920x1080.
 
-SCENE: Emotional close-up portrait for a documentary thumbnail. On the LEFT half of the frame: Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, wearing an oversized mustard-ochre chunky-knit cardigan over a cream t-shirt. She is shown from the chest up in a three-quarter view, looking directly at the viewer with glassy eyes holding back tears, lips pressed together, an expression of quiet heartbreak and resolve. Warm amber rim light on her face from the right.
+SCENE: A large framed family portrait in an ornate dark-gold frame standing on a dark wooden fireplace mantel. Inside the portrait, a formal family pose: Elena's mother, Helen, a 62-year-old woman with fair olive skin, a neat chin-length dark bob heavily streaked with silver, small pearl stud earrings and a navy-blue blouse buttoned to the top; Elena's father, George, a 65-year-old tall broad-shouldered man with olive skin, receding grey hair combed back, a heavy grey moustache, rimless glasses and a charcoal-grey cardigan over a white shirt; Elena's brother, Daniel, 35, olive skin, short dark-brown hair, a neatly trimmed short beard and a forest-green and black checked flannel shirt. All three smile stiffly. At the right edge of the group stands Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown eyes, thick dark brown wavy hair in a loose low bun, a thin scar through her LEFT eyebrow, a small silver hoop in her LEFT ear, wearing an oversized deep oxblood-red chunky-knit cardigan. She is NOT smiling, and her figure is dissolving from the shoulder outward into hundreds of drifting glowing copper embers that float out of the frame and into the dark room.
 
-On the RIGHT side, in the soft-focus background at night: a two-storey suburban house with pale blue-grey clapboard siding, white trim, a dark slate roof and a covered front porch with a single old brass porch lantern glowing warm amber; one upstairs window is dark. Deep teal night sky.
+COMPOSITION: The portrait fills the centre-right 60% of the frame, seen straight-on with a slight angle. Faces are large and readable. The left third is a clean, very dark teal wall for a bold title added later.
 
-COMPOSITION: Face large and sharp, filling the left 55% of the frame. Leave clean, darker negative space in the upper right for a bold title added later. Strong separation between subject and background, simple and readable at small sizes.
+LIGHTING: A single warm side light on the portrait; the embers glow copper-gold; the surrounding room is deep teal darkness.
 
-No text, no letters, no logos, no watermarks. No cartoon or anime style.
+No text, no letters, no logos, no watermarks. No cartoon, stick-figure or anime style.
 ```
 
 **`T02_thumbnail_alt.png`**
 ```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle film grain, high-contrast YouTube-thumbnail composition, deep teal shadows with warm amber highlights, 16:9 landscape 1920x1080.
+Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle film grain, high-contrast YouTube-thumbnail composition, deep teal shadows with warm copper-gold highlights (never flat saturated yellow), 16:9 landscape 1920x1080.
 
 SCENE: Extreme close-up of a white porcelain teacup with a thin cobalt-blue rim on a white lace tablecloth. The cup is cracked cleanly in two, and a single drop of tea is falling from the broken edge. In the soft-focus background, a family dinner table under a warm brass chandelier, with indistinct seated figures, one chair empty.
 
-COMPOSITION: Cracked cup large and sharp in the lower-left two-thirds; dark, clean negative space at the top right for a title added later.
+COMPOSITION: The cracked cup is large and sharp in the right two-thirds; dark, clean negative space on the left for a title added later.
 
-LIGHTING: A single warm amber key light on the cup; the background is a dark teal blur with warm bokeh.
+LIGHTING: A single warm copper-gold key light on the cup; the background is a dark teal blur with warm bokeh.
 
 No text, no letters, no logos, no watermarks.
 ```

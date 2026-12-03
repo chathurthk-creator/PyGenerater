@@ -5,7 +5,7 @@ scenes=149 words=1932 vo_end=14:04 total=14:24 logo=00:31 cues=209
 02:32 The Child Who Learned to Stay Quiet
 04:24 A Thousand Small Goodbyes
 06:13 The Weight of Walking Away
-07:40 A Door, Not a Wall
+07:40 A Gate, Not a Wall
 09:09 The Silence After
 10:26 Can a Bridge Be Rebuilt?
 12:25 What Home Really Means
@@ -14,7 +14,7 @@ C1 The Family Everyone Thinks You Have: 19 scenes, 106s, 252 words
 C2 The Child Who Learned to Stay Quiet: 19 scenes, 113s, 266 words
 C3 A Thousand Small Goodbyes: 23 scenes, 109s, 248 words
 C4 The Weight of Walking Away: 14 scenes, 87s, 206 words
-C5 A Door, Not a Wall: 17 scenes, 89s, 210 words
+C5 A Gate, Not a Wall: 17 scenes, 89s, 210 words
 C6 The Silence After: 15 scenes, 77s, 183 words
 C7 Can a Bridge Be Rebuilt?: 20 scenes, 118s, 272 words
 C8 What Home Really Means: 15 scenes, 99s, 229 words

@@ -103,10 +103,10 @@ def continuity_note(sc):
         for c in sc["chars"]:
             if c.startswith("ELENA") and c != "ELENA_CHILD":
                 notes.append("Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, "
-                             "silver chain bracelet on RIGHT wrist, mustard cardigan visible "
+                             "silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible "
                              "(except graduation gown / sleepwear variants).")
             elif c == "ELENA_CHILD":
-                notes.append("Young Elena: two braids with red elastics, mustard-yellow cardigan "
+                notes.append("Young Elena: two braids with red elastics, oxblood-red cardigan "
                              "(white nightgown only where the scene says so).")
             elif c in ("MOTHER", "MOTHER_YOUNG"):
                 notes.append("Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.")
@@ -121,7 +121,7 @@ def continuity_note(sc):
             elif c.startswith("WALTER"):
                 notes.append("Walter: full short white beard, camel cardigan, pale-blue shirt.")
             elif c == "JONAH":
-                notes.append("Jonah: short curly black hair, rust-orange corduroy jacket.")
+                notes.append("Jonah: short curly black hair, olive-green waxed-cotton jacket.")
             elif c == "THERAPIST":
                 notes.append("Therapist: curly grey hair, tortoiseshell glasses, sage-green blouse.")
     if sc["motif"]:
@@ -130,7 +130,7 @@ def continuity_note(sc):
     if sc["card"]:
         notes.append("Chapter card: leave clean negative space for the chapter title (added in edit).")
     if not notes:
-        notes.append("No recurring characters; match the CS Vault teal/amber palette.")
+        notes.append("No recurring characters; match the CS Vault teal/copper-gold palette.")
     # de-duplicate
     seen, out = set(), []
     for n in notes:
@@ -268,9 +268,9 @@ def build_prompts():
         L.append(f"- **{k}**: {v}.")
     L.append("\n### Palette\n")
     L.append("- Base: deep teal `#0F2A33`, slate blue `#2C3E50`, charcoal `#1B1D1F`.\n"
-             "- Accent (home, warmth, memory): amber `#E8A33D`, candle gold `#F4C77B`.\n"
-             "- Emotional arc: Chapters 1–4 are mostly cold, with amber only from windows, lamps and memories. Chapters 5–6 bring gradually more daylight and green. "
-             "Chapters 7–8 shift to warm golden-hour light. The film ends on Elena's own amber lantern.\n")
+             "- Accent (home, warmth, memory): copper-gold `#C8834F`, ember rose `#D9967A` (deliberately not yellow).\n"
+             "- Emotional arc: Chapters 1–4 are mostly cold, with copper-gold only from windows, lamps and memories. Chapters 5–6 bring gradually more daylight and green. "
+             "Chapters 7–8 shift to warm golden-hour light. The film ends on Elena's own copper-gold lantern.\n")
     L.append("---\n")
     for code, title, num, scs in by_chapter():
         L.append(f"\n## {'COLD OPEN' if code == 'C0' else num + ' — ' + title}\n")
@@ -290,13 +290,13 @@ def build_prompts():
             L.append("```\n")
     L.append("---\n## Continuity Checklist (tick for every image)\n")
     L.append("- [ ] 16:9, no text, letters or watermarks anywhere (phones, letters, signs and forms must be unreadable)\n"
-             "- [ ] Elena (adult): olive skin, dark wavy hair in a loose low bun, thin scar through **left** eyebrow, silver hoop in **left** ear only, silver chain bracelet on **right** wrist, mustard cardigan\n"
-             "- [ ] Young Elena: two braids, red elastics, mustard-yellow cardigan, navy pinafore\n"
+             "- [ ] Elena (adult): olive skin, dark wavy hair in a loose low bun, thin scar through **left** eyebrow, silver hoop in **left** ear only, silver chain bracelet on **right** wrist, oxblood-red cardigan\n"
+             "- [ ] Young Elena: two braids, red elastics, oxblood-red cardigan, navy pinafore\n"
              "- [ ] Helen: chin-length bob (dark in flashbacks, silver-streaked now), pearl studs, navy blouse buttoned to the top\n"
              "- [ ] George: heavy moustache (black in flashbacks, grey now), steel watch on **left** wrist; grey cardigan and rimless glasses in the present\n"
-             "- [ ] Daniel: short beard, green-black checked flannel · Jonah: curly hair, rust corduroy jacket\n"
+             "- [ ] Daniel: short beard, green-black checked flannel · Jonah: curly hair, olive-green waxed jacket\n"
              "- [ ] Marcus: rectangular black glasses, salt-and-pepper beard, navy peacoat or grey hoodie · Walter: white beard, flat cap outdoors, camel cardigan\n"
-             "- [ ] Porch lantern is brass with an amber glow; teacup is white with a cobalt-blue rim; the crayon drawing shows a blue-grey house, four stick figures and a yellow sun\n"
+             "- [ ] Porch lantern is brass with an copper-gold glow; teacup is white with a cobalt-blue rim; the crayon drawing shows a blue-grey house, four stick figures and a yellow sun\n"
              "- [ ] Hands have five fingers; no duplicated people; faces match their emotion notes\n"
              "- [ ] The palette matches the chapter's place in the colour arc")
     write("04_image_prompts.md", "\n".join(L) + "\n")
