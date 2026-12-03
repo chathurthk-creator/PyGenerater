@@ -1,0 +1,40 @@
+{
+  "_about": "Editorial layer on top of why_some_women_stay_single.md (the script itself is unchanged). Adds the opening hook, spoken chapter introductions, the approved conclusion wording, the end-card text and the music score. Images and their order come from the .shots.json plan and are not touched.",
+
+  "hook": [
+    "Why do some women choose to remain single, even when society expects them to marry?",
+    "Is it about independence, personal experiences, or simply finding happiness in a different way?",
+    "The answer is more interesting than you might think."
+  ],
+
+  "chapter_intros": {
+    "1": "To understand her choice, we first need to look at the world around her. Long before a woman decides anything for herself, she is often told what her life should look like.",
+    "2": "If expectations come from the outside, the next reason comes from within. For many women, independence means more than living on their own terms. It means the freedom to make decisions, and to decide what happiness looks like.",
+    "3": "Freedom is one part of the story. But a relationship is also about how it makes you feel, day after day. So what happens when peace matters more than simply being with someone?",
+    "4": "Our choices are rarely made in isolation. What we have lived through, and what we have watched others live through, can quietly shape what we are willing to accept.",
+    "5": "Not every reason looks back at the past. For some women, it looks forward, towards their work, their goals, and the person they are still becoming.",
+    "6": "We have heard the reasons. But are women who stay single actually happy? This is where research can help, and the answer is not as simple as you might expect.",
+    "7": "If happiness depends on more than relationship status, one question remains. Is being single always a choice, or can it mean different things to different people?",
+    "conclusion": "So, after everything we have explored, what does all of this really tell us?"
+  },
+
+  "replace": {
+    "Because a meaningful life is not defined by following a particular timeline.": "Because ultimately, a meaningful life is not defined by following someone else’s timeline.",
+    "It is defined by discovering what genuinely matters to you.": "It is defined by having the freedom to choose what makes your own life complete."
+  },
+
+  "end_tagline": "Subscribe for more documentaries and stories that make you think.",
+
+  "music": {
+    "_about": "Track A (leberch, Cinematic Documentary) is Content ID registered and is NOT used. Only B and C. Files live in assets/music/ (not committed).",
+    "tracks": {
+      "B": "assets/music/trackB_inspirational-documentary-cinematic-piano_132236.mp3",
+      "C": "assets/music/trackC_documentary-piano-background_191757.mp3"
+    },
+    "cues": [
+      {"anchor": "start",      "offset": 0.0,  "track": "B", "from": 0.0,  "xfade": 1.5, "note": "hook: B's opening build"},
+      {"anchor": "story",      "offset": -1.2, "track": "C", "from": 0.0,  "xfade": 2.5, "note": "introduction: soft piano"},
+      {"anchor": "title_card", "offset": -0.8, "track": "B", "from": 16.0, "xfade": 2.5, "note": "title swell, carries Chapter 1"}
+    ]
+  }
+}

@@ -59,6 +59,11 @@ PARAGRAPH_GAP = 0.78
 SECTION_GAP = 1.2
 TITLE_CARD = 5.0
 CHAPTER_CARD = 3.6
+HOOK_LEAD = 1.8                          # music breathes before the first hook line
+HOOK_GAP = 1.6                           # beat between the hook and the story
+INTRO_VO_AT = 1.3                        # chapter introduction starts this far into the card
+CARD_WITH_VO = 5.4                       # chapter card length when it carries a spoken intro
+INTRO_TO_BODY = 1.0                      # pause between the spoken intro and the chapter narration
 END_SCREEN = 18.0                        # branded end screen (subscribe + 2 video slots)
 END_VO_AT = 0.9                          # end-screen voiceover starts this far in
 XFADE = 1.0
@@ -342,6 +347,12 @@ class Timeline:
     narration: np.ndarray | None = None
     sr: int = 24000
     end_cues: list[Cue] = field(default_factory=list)
+    # editorial layer (hook, chapter intros, score)
+    anchors: dict[str, float] = field(default_factory=dict)        # named moments for music cues
+    speech: list[tuple[float, float]] = field(default_factory=list)  # every spoken line (start, end)
+    swells: list[tuple[float, float]] = field(default_factory=list)  # windows where the music rises
+    hits: list[float] = field(default_factory=list)                  # soft impacts (chapter titles)
+    whooshes: list[float] = field(default_factory=list)              # reverse swells ending here
 
 
 END_VO = ("If you enjoyed this video, subscribe to C.S. Vault for more fascinating insights "
@@ -366,37 +377,69 @@ def _cached_synth(narrator: Narrator, text: str, cache_dir: Path | None) -> np.n
 
 
 def build_timeline(doc: DocScript, narrator: Narrator, cache_dir: Path | None = None,
-                   plan: dict | None = None) -> Timeline:
+                   plan: dict | None = None, edit: dict | None = None) -> Timeline:
     tl = Timeline(sr=narrator.sr)
     sr = narrator.sr
+    edit = edit or {}
+    intros = edit.get("chapter_intros", {})
+    replace = edit.get("replace", {})
     pieces: list[tuple[float, np.ndarray]] = []
     t = LEAD_IN
+    tl.anchors["start"] = 0.0
+
+    def say(text: str, at: float) -> float:
+        """Speak one sentence at `at` (with subtitles); return its end time."""
+        audio = _cached_synth(narrator, tts_text(text, doc.channel), cache_dir)
+        dur = len(audio) / sr
+        pieces.append((at, audio))
+        tl.cues.extend(_subtitle_chunks(text.replace("C.S.", "CS"), at, at + dur))
+        tl.speech.append((at, at + dur))
+        return at + dur
     total_sentences = sum(len(split_sentences(p)) for s in doc.sections for p in s.paragraphs)
     done = 0
 
     for si, sec in enumerate(doc.sections):
         sec_start = t
-        if sec.kind == "chapter":
-            tl.cards.append(Card(t, CHAPTER_CARD, f"CHAPTER {sec.number}", sec.title))
-            tl.chapters.append((t, f"Chapter {sec.number}: {sec.title}"))
-            t += CHAPTER_CARD
-        elif sec.kind == "conclusion":
-            tl.cards.append(Card(t, CHAPTER_CARD, "CONCLUSION", "The Better Question"
-                                 if "question" in " ".join(sec.paragraphs).lower() else "Conclusion"))
-            tl.chapters.append((t, "Conclusion"))
-            t += CHAPTER_CARD
+        if sec.kind in ("chapter", "conclusion"):
+            key = str(sec.number) if sec.kind == "chapter" else "conclusion"
+            spoken = intros.get(key)
+            card_len = CARD_WITH_VO if spoken else CHAPTER_CARD
+            if sec.kind == "chapter":
+                tl.cards.append(Card(t, card_len, f"CHAPTER {sec.number}", sec.title))
+                tl.chapters.append((t, f"Chapter {sec.number}: {sec.title}"))
+                tl.anchors[f"chapter_{sec.number}"] = t
+            else:
+                tl.cards.append(Card(t, card_len, "CONCLUSION", "The Better Question"
+                                     if "question" in " ".join(sec.paragraphs).lower() else "Conclusion"))
+                tl.chapters.append((t, "Conclusion"))
+                tl.anchors["conclusion"] = t
+            tl.hits.append(t + 0.15)
+            if spoken:
+                tl.swells.append((t - SECTION_GAP, t + INTRO_VO_AT))
+                vt = t + INTRO_VO_AT
+                for sent in split_sentences(spoken):
+                    vt = say(sent, vt) + SENTENCE_GAP
+                t = max(t + card_len, vt - SENTENCE_GAP + INTRO_TO_BODY)
+            else:
+                t += card_len
         else:
             tl.chapters.append((0.0, "Introduction"))
+            if edit.get("hook"):
+                t = HOOK_LEAD
+                tl.whooshes.append(t)
+                for sent in edit["hook"]:
+                    t = say(sent, t) + SENTENCE_GAP + 0.15
+                tl.anchors["hook_end"] = t
+                tl.swells.append((t, t + HOOK_GAP))
+                t += HOOK_GAP
+            tl.anchors["story"] = t
 
         para_t: list[float] = []
         for pi, para in enumerate(sec.paragraphs):
             para_t.append(t)
             for sent in split_sentences(para):
-                audio = _cached_synth(narrator, tts_text(sent, doc.channel), cache_dir)
-                dur = len(audio) / sr
-                pieces.append((t, audio))
-                tl.cues.extend(_subtitle_chunks(sent, t, t + dur))
-                t += dur + SENTENCE_GAP
+                sent = replace.get(sent, sent)
+                t = say(sent, t) + SENTENCE_GAP
                 done += 1
                 if done % 20 == 0 or done == total_sentences:
                     log.info("TTS %d/%d sentences (%.0fs of narration)", done, total_sentences, t)
@@ -405,13 +448,20 @@ def build_timeline(doc: DocScript, narrator: Narrator, cache_dir: Path | None = 
 
         if sec.kind == "intro":
             tl.cards.append(Card(t, TITLE_CARD, doc.channel.upper(), doc.title, big=True))
+            tl.anchors["title_card"] = t
+            tl.hits.append(t + 0.2)
+            tl.swells.append((t - SECTION_GAP, t + TITLE_CARD))
             t += TITLE_CARD
         sec_end = t
         if si == len(doc.sections) - 1:
             sec_end = t
-            tl.cards.append(Card(t, END_SCREEN, "", channel_name(doc.channel), kind="endscreen"))
+            tl.cards.append(Card(t, END_SCREEN, edit.get("end_tagline", ""), channel_name(doc.channel),
+                                 kind="endscreen"))
+            tl.anchors["end_screen"] = t
+            tl.swells.append((t, t + END_SCREEN))
             vo = _cached_synth(narrator, END_VO, cache_dir)
             pieces.append((t + END_VO_AT, vo))
+            tl.speech.append((t + END_VO_AT, t + END_VO_AT + len(vo) / sr))
             tl.end_cues = _subtitle_chunks(END_VO.replace("C.S.", "CS"), t + END_VO_AT,
                                            t + END_VO_AT + len(vo) / sr)
             t += END_SCREEN
@@ -777,7 +827,10 @@ def render_watermark(opacity: float = 0.62) -> tuple[np.ndarray, int, int]:
     return arr, W - img.width - 40, H - lh - 34
 
 
-def render_end_screen() -> np.ndarray:
+DEFAULT_TAGLINE = "Explore the psychology behind everyday human behaviour"
+
+
+def render_end_screen(tagline: str = DEFAULT_TAGLINE) -> np.ndarray:
     """Opaque end screen: logo, two 'watch next' slots for YouTube end-screen
     elements, subscribe reminder. Returns float32 RGB 0..255."""
     from src.branding import LOGO_STILL, logo_cutout
@@ -808,7 +861,7 @@ def render_end_screen() -> np.ndarray:
     d.rounded_rectangle([px, py, px + pw, py + ph], 39, fill=(*ACCENT, 255))
     _tracked(d, ((W - tw) / 2, py + 19), txt, sf, NAVY, 5)
     tf = font(SANS, 30)
-    tag = "Explore the psychology behind everyday human behaviour"
+    tag = tagline
     d.text(((W - d.textlength(tag, font=tf)) / 2, 905), tag, font=tf, fill=(236, 230, 218, 230))
     return np.asarray(img.convert("RGB"), np.float32)
 
@@ -872,21 +925,32 @@ def _ease(p: float) -> float:
     return p * p * (3 - 2 * p)
 
 
+# Camera moves: (zoom from, zoom to, x from, x to, y from, y to); x/y are fractions of
+# the pan room available at that zoom (-1 = left/top edge, +1 = right/bottom edge).
+# Consecutive shots always get different moves, and the zoom never exceeds 10 %, so
+# faces are only ever scaled uniformly, never stretched.
+MOVES = [
+    (1.00, 1.10, -0.20, 0.20, 0.00, 0.00),    # push in
+    (1.04, 1.04, -0.80, 0.80, 0.10, -0.10),   # pan right
+    (1.05, 1.06, 0.00, 0.00, 0.70, -0.70),    # tilt up
+    (1.10, 1.00, 0.20, -0.10, -0.20, 0.00),   # pull out
+    (1.04, 1.05, 0.80, -0.80, -0.10, 0.10),   # pan left
+    (1.00, 1.09, -0.40, 0.30, 0.40, -0.30),   # diagonal push in
+    (1.05, 1.05, 0.10, -0.10, -0.60, 0.60),   # tilt down
+    (1.09, 1.01, -0.30, 0.30, 0.20, -0.20),   # slow pull out, drifting right
+]
+
+
 def _kenburns(plate: Image.Image, shot: Shot, t: float) -> np.ndarray:
-    rng = np.random.default_rng(shot.variant)
-    zoom_in = rng.random() < 0.6
-    z0, z1 = (1.0, 1.08) if zoom_in else (1.08, 1.0)
-    # mostly horizontal drift (slight vertical component) — a gentle camera move
-    ang = (0.0 if rng.random() < 0.5 else math.pi) + rng.uniform(-0.25, 0.25)
+    z0, z1, x0_, x1_, y0_, y1_ = MOVES[shot.variant % len(MOVES)]
     span = shot.end - shot.start + XFADE
     p = (t - shot.start) / span
-    p = 0.15 * p + 0.85 * _ease(p)            # mostly eased, never fully static
+    p = 0.2 * p + 0.8 * _ease(p)              # eased, but never fully static
     z = z0 + (z1 - z0) * p
     cw, ch = PW / (PLATE_SCALE * z), PH / (PLATE_SCALE * z)
     max_dx, max_dy = (PW - cw) / 2, (PH - ch) / 2
-    drift = (p - 0.5) * 2
-    cx = PW / 2 + math.cos(ang) * max_dx * 0.7 * drift
-    cy = PH / 2 + math.sin(ang) * max_dy * 0.7 * drift
+    cx = PW / 2 + (x0_ + (x1_ - x0_) * p) * max_dx
+    cy = PH / 2 + (y0_ + (y1_ - y0_) * p) * max_dy
     sx, sy = cw / W, ch / H
     x0, y0 = cx - cw / 2, cy - ch / 2
     frame = plate.transform((W, H), Image.AFFINE, (sx, 0, x0, 0, sy, y0), resample=Image.BILINEAR)
@@ -932,7 +996,7 @@ def render_video(tl: Timeline, plates: list[Image.Image], audio_path: Path, out_
             for ci, card in enumerate(tl.cards):
                 if card.kind == "endscreen" and t >= card.start - 1.0:
                     if end_frame is None:
-                        end_frame = render_end_screen()
+                        end_frame = render_end_screen(card.kicker or DEFAULT_TAGLINE)
                     k = _ease((t - card.start + 1.0) / 1.2)
                     frame = frame * (1 - k) + end_frame * k
                     on_card = True
@@ -1122,16 +1186,25 @@ def load_plan(script_path: Path) -> dict | None:
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 
+def load_edit(script_path: Path) -> dict | None:
+    """Optional editorial layer (<script>.edit.json): hook, chapter intros, wording
+    replacements, end-card text and the music score."""
+    p = script_path.with_suffix(".edit.json")
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
 def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engine: str = "auto",
                          voice: str = "jenny", fps: int = 24, music: bool = True,
                          burn_subs: bool = True, images_dir: Path | None = None,
                          preview: float | None = None, preview_start: float = 0.0,
                          intro: Path | None = None,
-                         allow_missing: bool = False) -> dict:
+                         allow_missing: bool = False, sample: bool = False,
+                         use_edit: bool = True) -> dict:
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg is required on PATH")
     doc = parse_script(script_path)
     plan = load_plan(script_path)
+    edit = load_edit(script_path) if use_edit else None
     slug = script_path.stem
     out_dir = out_dir or (config.GENERATED_DIR / "documentaries" / slug)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -1139,19 +1212,41 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
     log.info("Documentary: %r — %d sections, plan=%s", doc.title, len(doc.sections), bool(plan))
 
     narrator = Narrator(engine=engine, voice=voice)
-    tl = build_timeline(doc, narrator, cache_dir=out_dir / "tts_cache", plan=plan)
+    tl = build_timeline(doc, narrator, cache_dir=out_dir / "tts_cache", plan=plan, edit=edit)
     log.info("Timeline: %s total, %d shots, %d subtitle cues", _ts(tl.duration), len(tl.shots), len(tl.cues))
 
-    mix = tl.narration.copy()
-    peak = np.abs(mix).max() or 1.0
-    mix *= 0.89 / peak                                         # ≈ -1 dBFS voice peak
-    if music:
-        mix += ambient_pad(tl.duration, tl.sr, mix)
+    peak = np.abs(tl.narration).max() or 1.0
     audio_path = out_dir / "audio_mix.wav"
-    write_wav(audio_path, mix, tl.sr)
+    if edit is not None:
+        from src import doc_audio
+        concl = tl.anchors.get("conclusion")
+        raw = doc_audio.build_mix(
+            tl.narration, tl.sr, tl.speech, tl.anchors, tl.swells, tl.hits, tl.whooshes,
+            edit.get("music") if music else None, config.BASE_DIR, tl.duration,
+            crescendo=(concl, tl.anchors.get("end_screen", tl.duration)) if concl else None,
+            out_dir=out_dir)
+        doc_audio.write_wav(out_dir / "audio_premix.wav", raw)
+        m = doc_audio.loudnorm(out_dir / "audio_premix.wav", audio_path)
+        log.info("mix loudness before normalisation: %s LUFS, %s dBTP", m["input_i"], m["input_tp"])
+    else:
+        mix = tl.narration.copy()
+        mix *= 0.89 / peak                                         # ≈ -1 dBFS voice peak
+        if music:
+            mix += ambient_pad(tl.duration, tl.sr, mix)
+        write_wav(audio_path, mix, tl.sr)
     write_wav(out_dir / "narration.wav", tl.narration * 0.89 / peak, tl.sr)
+    (out_dir / "timeline.json").write_text(json.dumps({
+        "duration": round(tl.duration, 2), "anchors": {k: round(v, 2) for k, v in tl.anchors.items()},
+        "chapters": [[round(a, 2), b] for a, b in tl.chapters],
+        "cards": [[round(c.start, 2), round(c.dur, 2), c.kicker, c.title] for c in tl.cards],
+        "shots": [[round(x.start, 2), round(x.end, 2), tl.prompts[x.image_key].get("file"), x.variant % 8]
+                  for x in tl.shots]}, indent=1, ensure_ascii=False), encoding="utf-8")
 
-    intro_dur = media_duration(intro) if intro and intro.exists() and not preview else 0.0
+    if sample:                       # review sample: intro + hook + story + first chapter transition
+        c1 = tl.anchors.get("chapter_1", 90.0)
+        after = [b for a, b in tl.speech if a >= c1]
+        preview, preview_start = (after[min(2, len(after) - 1)] if after else c1 + 15) + 1.5, 0.0
+    intro_dur = media_duration(intro) if intro and intro.exists() and (sample or not preview) else 0.0
     write_srt(out_dir / "subtitles.srt", tl.cues + tl.end_cues, offset=intro_dur)
 
     shotlist = [{"file": e.get("file"), "split_with": e.get("split_with"),
@@ -1168,7 +1263,16 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
     plates = load_plates(tl, out_dir, images_dir, allow_missing)
     make_thumbnail(doc, plates[0], out_dir / "thumbnail.jpg")
 
-    if preview:
+    if sample:
+        body = render_video(tl, plates, audio_path, out_dir / "sample_body.mp4", fps=fps,
+                            burn_subs=burn_subs, limit=preview, start=0.0)
+        video_path = out_dir / "sample.mp4"
+        if intro_dur:
+            concat_with_intro(intro, body, video_path, fps)
+            body.unlink()
+        else:
+            body.replace(video_path)
+    elif preview:
         video_path = render_video(tl, plates, audio_path, out_dir / "preview.mp4", fps=fps,
                                   burn_subs=burn_subs, limit=preview, start=preview_start)
     else:
