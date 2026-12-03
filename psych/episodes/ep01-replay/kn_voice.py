@@ -47,8 +47,25 @@ SR = 24000
 CACHE = HERE / 'narration' / 'kn_anchors'
 
 class Engine(IP.IndicParlerEngine):
+    seed_offset = 0
     def _describe(self, voice, speed):
         return DESC[voice]
+    def _generate_codes(self, text, desc, seed, max_frames):
+        return super()._generate_codes(text, desc, seed + self.seed_offset, max_frames)
+
+_ASR = None
+def asr_match(a, text):
+    """English only: how well a take matches the script (0..1), by local Whisper"""
+    global _ASR
+    import difflib, os
+    os.environ.setdefault('HF_HUB_DISABLE_XET', '1')
+    if _ASR is None:
+        from faster_whisper import WhisperModel
+        _ASR = WhisperModel('small.en', device='cpu', compute_type='int8')
+    a16 = np.interp(np.arange(0, len(a), SR / 16000), np.arange(len(a)), a).astype(np.float32)
+    heard = ' '.join(x.text for x in _ASR.transcribe(a16, beam_size=3)[0])
+    norm = lambda t: re.sub(r"[^a-z0-9' ]", ' ', t.lower().replace("'s", ' is')).split()
+    return difflib.SequenceMatcher(None, norm(text), norm(heard)).ratio(), heard.strip()
 
 def say(t):
     for en, kn in TRANSLIT.items():
@@ -130,10 +147,28 @@ def render(script_lines, out_path, e):
         if v in ENGLISH:                      # English dialogue: no Kannada transliteration
             tts = IP._clean(disp.replace('"', ''))
         import hashlib
-        cf = HERE / 'narration' / 'kn_cache' / (hashlib.sha1(f'{v}|{DESC[v]}|{tts}'.encode()).hexdigest()[:16] + '.wav')
+        tag = 'asr2|' if v in ENGLISH and v not in ('Mary', 'Thoma') else ''
+        cf = HERE / 'narration' / 'kn_cache' / (hashlib.sha1(f'{tag}{v}|{DESC[v]}|{tts}'.encode()).hexdigest()[:16] + '.wav')
         cf.parent.mkdir(parents=True, exist_ok=True)
         if cf.exists():
             a, _ = sf.read(cf, dtype='float32'); info = json.loads(cf.with_suffix('.json').read_text())
+        elif tag:                                       # English narrator: script-verified take selection
+            use_anchor(v); e.temperature = 0.8
+            import os; os.environ['CSV_TTS_TRIES'] = '3'
+            best = None
+            for k, off in enumerate((0, 104729, 209459, 314159, 419431)):
+                e.seed_offset = off
+                s = e.synthesize(tts, v); a_ = soft_trim(s.audio); inf = dict(e.last_info)
+                m, heard = asr_match(a_, disp.replace('"', '').replace('*', ''))
+                score = (1 - m) * 10 + inf['voice_distance']
+                print(f'     try {k}: match {m:.2f} dist {inf["voice_distance"]:.2f} | {heard[:60]}')
+                if best is None or score < best[0]:
+                    best = (score, a_, inf, m, heard)
+                if m >= 0.97 and inf['voice_distance'] <= 1.0:
+                    break
+            e.seed_offset = 0
+            _, a, info, m, heard = best; info['asr_match'] = m; info['heard'] = heard
+            sf.write(cf, a, SR); cf.with_suffix('.json').write_text(json.dumps({k: info[k] for k in ('attempts', 'voice_distance', 'f0', 'asr_match', 'heard')}))
         else:
             use_anchor(v); e.temperature = 0.8
             s = e.synthesize(tts, v); a = soft_trim(s.audio); info = dict(e.last_info)

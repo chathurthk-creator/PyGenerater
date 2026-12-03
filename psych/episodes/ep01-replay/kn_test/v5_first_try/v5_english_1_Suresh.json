@@ -1,0 +1,110 @@
+[
+ {
+  "speaker": "SureshEN",
+  "text": "It's seven minutes past two in the morning.",
+  "start": 0.3,
+  "end": 4.938,
+  "tries": 3,
+  "voice_distance": 0.0,
+  "f0": 300.0
+ },
+ {
+  "speaker": "SureshEN",
+  "text": "Asha should be asleep.",
+  "start": 5.738,
+  "end": 7.172,
+  "tries": 2,
+  "voice_distance": 1.37,
+  "f0": 126.3
+ },
+ {
+  "speaker": "SureshEN",
+  "text": "Instead, she's in the middle of a conversation, that ended five hours ago.",
+  "start": 7.622,
+  "end": 10.573,
+  "tries": 3,
+  "voice_distance": 1.67,
+  "f0": 155.3
+ },
+ {
+  "speaker": "SureshEN",
+  "text": "The evening went well.",
+  "start": 11.873,
+  "end": 13.972,
+  "tries": 1,
+  "voice_distance": 1.8,
+  "f0": 171.4
+ },
+ {
+  "speaker": "SureshEN",
+  "text": "Dinner with an old friend, easy laughter, a long walk to the bus stop.",
+  "start": 14.422,
+  "end": 19.02,
+  "tries": 1,
+  "voice_distance": 2.03,
+  "f0": 131.9
+ },
+ {
+  "speaker": "SureshEN",
+  "text": "But one sentence keeps coming back. Her sentence.",
+  "start": 19.82,
+  "end": 23.675,
+  "tries": 2,
+  "voice_distance": 1.53,
+  "f0": 150.9
+ },
+ {
+  "speaker": "SureshEN",
+  "text": "Then Kabir mentions he's thinking of leaving his job.",
+  "start": 24.974,
+  "end": 29.235,
+  "tries": 4,
+  "voice_distance": 1.51,
+  "f0": 148.6
+ },
+ {
+  "speaker": "SureshEN",
+  "text": "And Asha, wanting to be supportive, says:",
+  "start": 29.685,
+  "end": 34.398,
+  "tries": 5,
+  "voice_distance": 1.39,
+  "f0": 167.8
+ },
+ {
+  "speaker": "Mary",
+  "text": "\"Well, you were never really happy there anyway, no?\"",
+  "start": 35.198,
+  "end": 38.715,
+  "tries": 5,
+  "voice_distance": 1.06,
+  "f0": 208.7
+ },
+ {
+  "speaker": "SureshEN",
+  "text": "Kabir pauses. Just for a second.",
+  "start": 39.515,
+  "end": 41.826,
+  "tries": 5,
+  "voice_distance": 1.3,
+  "f0": 133.3
+ },
+ {
+  "speaker": "SureshEN",
+  "text": "Then he laughs, and says,",
+  "start": 42.276,
+  "end": 43.982,
+  "tries": 5,
+  "voice_distance": 1.46,
+  "f0": 165.5
+ },
+ {
+  "speaker": "Thoma",
+  "text": "\"Hmm, yeah, that's fair.\"",
+  "start": 45.282,
+  "end": 46.873,
+  "tries": 4,
+  "voice_distance": 1.37,
+  "f0": 146.8
+ }
+]
