@@ -1,7 +1,7 @@
 # CS Vault — *When Family Stops Feeling Like Home*
 ### The Psychology of People Who Walk Away From Their Families
 
-**Revision 2 (8–9 minute cut).** **Status: PRE-PRODUCTION. Waiting for approval of the script and image plan. Don't generate images or render video until this is approved.**
+**⏸ PAUSED (on hold at the user's request; resume later from the image stage).** **Revision 2 (8–9 minute cut).** Status: PRE-PRODUCTION. Waiting for approval of the script and image plan. Don't generate images or render video until this is approved.**
 
 | # | Deliverable | File |
 |---|---|---|
@@ -32,7 +32,7 @@ Every scene (narration, visual, characters, camera, lighting, motion, transition
 
 Scene files are numbered `S01`–`S96` (two digits, so they sort correctly).
 
-## Image production workflow (approved, in progress)
+## Image production workflow (approved, PAUSED; no images generated yet)
 
 Images are generated in ChatGPT from the approved prompts. This environment has no image model, so the images can't be produced here.
 
