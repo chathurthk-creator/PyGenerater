@@ -194,3 +194,33 @@ generation that violates these is rejected and re-rolled.
 ---
 
 *Built with Gemini (free tier), edge-tts, MoviePy, Streamlit, and SQLAlchemy.*
+
+---
+
+## 🎬 Long-form documentaries (16:9)
+
+`generate_documentary.py` renders a full narrated documentary (e.g. a 10-minute
+CS Vault psychology explainer) straight from a hand-written script — no LLM step.
+
+```bash
+python generate_documentary.py documentaries/why_some_women_stay_single.md            # full video
+python generate_documentary.py documentaries/why_some_women_stay_single.md --preview 60
+python generate_documentary.py SCRIPT.md --voice lessac --no-music --no-burn-subs
+```
+
+**Script format** — channel / title / subtitle on the first lines, then sections
+headed `INTRODUCTION — 0:00–0:45`, `CHAPTER 1 — TITLE — 0:45–2:00`, `CONCLUSION — …`,
+each with an optional `[Visual: …]` shot list and narration paragraphs
+(see `documentaries/why_some_women_stay_single.md`).
+
+| Stage | How |
+|---|---|
+| Narration | **edge-tts** (`en-GB-SoniaNeural`) when reachable, otherwise offline **Piper** neural voices (`jenny`, `lessac`, `amy`, `alan`, `ryan`; auto-downloaded to `assets/voices/`) |
+| Timeline | Title card after the cold open, chapter cards, natural sentence/paragraph pauses, outro card |
+| Visuals | `documentaries/<name>_images/shot_NN.jpg` if you supply them → Gemini/Imagen 16:9 if `GEMINI_API_KEY` is set → procedural cinematic mood plates. Ken Burns motion, crossfades, colour grade, vignette, film grain |
+| Audio | Voice normalised to −1 dBFS + quiet ambient pad ducked under the voice (`--no-music` to disable) |
+| Outputs | `generated/documentaries/<name>/` → `video.mp4`, `subtitles.srt`, `narration.wav`, `thumbnail.jpg`, `youtube.json` + `description.txt` (chapters with real timestamps), `shotlist.json` (image prompts per shot) |
+
+To use real footage stills, generate an image for each prompt in `shotlist.json`
+(any tool), save them as `documentaries/<name>_images/shot_00.jpg`, `shot_01.jpg`, …
+and re-run.
