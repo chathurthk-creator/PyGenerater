@@ -250,8 +250,18 @@ def build_prompts():
         L.append(f"### `{f}`\n```text\n{body}\n```\n")
         P.append(f"===== {f} =====\n{body}\n")
     w("04_image_prompts.md", "\n".join(L))
-    w("04b_image_prompts_plain.txt", "\n".join(P))
-    build_refs()
+    refs = build_refs()
+    primer = L[L.index("## Session primer (paste once at the start of each chapter's conversation)\n```text") + 1]
+    head = ["CS VAULT - INDIA'S DELIMITATION BILL EXPLAINED - CHATGPT IMAGE PROMPTS (PLAIN TEXT)",
+            f"{len(req)} required scene images + {len(fb)} conditional fallback images + 2 character reference sheets "
+            "+ 2 thumbnail backgrounds.",
+            "Order: 1) reference sheets  2) for each chapter, a new conversation: paste the SESSION PRIMER, then each "
+            "prompt  3) thumbnails.",
+            "Save every image under the exact file name shown in its header. Maps, charts and numbers are NOT images "
+            "(vector graphics are built in the edit).", "",
+            "===== SESSION PRIMER (paste once at the start of each chapter conversation) =====", primer, ""]
+    head += [f"===== {f} (CHARACTER REFERENCE - generate first) =====\n{b}\n" for f, b in refs]
+    w("04b_image_prompts_plain.txt", "\n".join(head + P))
     build_checklist(imgs)
 
 
@@ -266,6 +276,7 @@ def build_refs():
          "2. Save the sheets as `REF_KAVITHA.png` and `REF_MANOJ.png` in `generated/images/cs-vault-delimitation/refs/`.",
          "3. Attach the sheet to every scene prompt that names the character. Never generate a character scene without it.",
          "4. Check every character image against the **consistency checklist** below before accepting it.\n"]
+    out = []
     appears = {c: [s for s in SCENES if c in s["chars"] and s["kind"] in ("IMG", "IMG+VEC")] for c in IP.REFS}
     for c, r in IP.REFS.items():
         body = "\n".join([
@@ -287,6 +298,7 @@ def build_refs():
         R.append(f"## `{r['file']}`  ({r['name']}, used in " +
                  ", ".join(f"`{s['img']}`" for s in appears[c]) + ")\n")
         R.append("```text\n" + body + "\n```\n")
+        out.append((r["file"], body))
     R += ["## Consistency checklist (tick for every character image)\n",
           "| Check | Kavitha | Manoj |", "|---|---|---|",
           "| Face matches the sheet (shape, age, skin tone) | ☐ | ☐ |",
@@ -297,6 +309,7 @@ def build_refs():
           "| Election ink | none in the queue image (before voting); left index nail afterwards | same |",
           "| No resemblance to a real public figure | ☐ | ☐ |\n"]
     w("04c_character_reference_prompts.md", "\n".join(R))
+    return out
 
 
 def build_checklist(imgs):
