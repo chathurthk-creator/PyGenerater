@@ -11,7 +11,8 @@ import os
 import re
 import textwrap
 
-from scenes import CHAPTERS, CHARS, INK, NEGATIVE, SCENES, STYLE
+import image_prompts as IP
+from scenes import CHAPTERS, SCENES
 
 OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 WPS = 2.45        # narration pace (words per second, ~147 wpm)
@@ -63,17 +64,25 @@ def assign():
         s["end"] = round(t, 2)
         k = s["kind"]
         if k in ("IMG", "IMG+VEC", "FOOT"):
-            s["file"] = f"images/{s['id']}.png"
+            s["file"] = "images/PENDING"
         elif k in ("VEC", "MAP"):
             s["file"] = f"graphics/{s['id']}_{k.lower()}"
         else:
             s["file"] = "logo/cs_vault_logo_15s.mov"
-        if k == "FOOT":
-            s["footage"] = f"footage/{s['id']}.mp4"
+    per = {}
+    for s in SCENES:
+        if s["kind"] in ("IMG", "IMG+VEC", "FOOT"):
+            c = 0 if s["ch"] == "C0" else int(s["ch"][1:])
+            per[c] = per.get(c, 0) + 1
+            s["img"] = f"CH{c:02d}_S{per[c]:02d}.png"
+            s["file"] = "images/" + s["img"]
+            if s["kind"] == "FOOT":
+                s["footage"] = f"footage/{s['img'][:-4]}.mp4"
     return t
 
 
 TOTAL = assign()
+BYID = {s["id"]: s for s in SCENES}
 
 
 def chapters():
@@ -83,19 +92,6 @@ def chapters():
         if sc:
             out.append((code, title, num, sc))
     return out
-
-
-def prompt_body(s):
-    v = s["visual"]
-    if s["kind"] == "FOOT":
-        v = v.split("FALLBACK image:")[1].strip()
-    parts = [STYLE, "", "SCENE: " + v]
-    for c in s["chars"]:
-        parts.append("CHARACTER (keep identical to the reference sheet): " + CHARS[c] + ".")
-    parts.append("")
-    parts.append("Leave calm, uncluttered space in the frame for on-screen graphics added later in editing.")
-    parts.append(NEGATIVE)
-    return "\n".join(parts)
 
 
 def w(name, text):
@@ -160,52 +156,194 @@ def build_storyboard():
 
 
 # ------------------------------------------------------------------ 04 prompts
+def chnum(code):
+    return 0 if code == "C0" else int(code[1:])
+
+
+def fill(text):
+    def ref(m):
+        s = BYID[m.group(1)]
+        return f"`{s['img']}`" + (" (if that fallback was generated)" if s["kind"] == "FOOT" else "")
+    return re.sub(r"\{(S\d{3})\}", ref, text)
+
+
+def full_prompt(s):
+    d = IP.P[s["id"]]
+    title, num = CH[s["ch"]]
+    head = (f"[IMAGE {s['img'][:-4]} | Chapter {chnum(s['ch'])}: {title} | storyboard scene {s['id']}"
+            + (" | FALLBACK for licensed footage" if s["kind"] == "FOOT" else "") + "]")
+    L = [head, "", "FORMAT: " + IP.FORMAT, "", "VISUAL STYLE (identical for every image in this series): " + IP.STYLE_BLOCK,
+         "", "SCENE AND COMPOSITION: " + fill(d["sub"]), "", "CAMERA ANGLE, FRAMING AND PERSPECTIVE: " + d["cam"],
+         "", "LIGHTING, COLOUR PALETTE AND ATMOSPHERE: " + d["light"]]
+    if d["people"]:
+        L += ["", ("CHARACTERS (appearance, clothing, expression): " if s["chars"] else "PEOPLE: ") + d["people"]]
+    L += ["", "BACKGROUND AND ENVIRONMENT: " + d["bg"]]
+    if d["overlay"]:
+        L += ["", "SPACE FOR EDITING: " + d["overlay"]]
+    if d["cont"]:
+        L += ["", "CONTINUITY: " + fill(d["cont"])]
+    L += ["", "RESTRICTIONS (negative prompt): " + " ".join(IP.NEG[n] for n in d["neg"])]
+    return "\n".join(L)
+
+
 def build_prompts():
-    img = [s for s in SCENES if s["kind"] in ("IMG", "IMG+VEC", "FOOT")]
-    L = ["# ChatGPT image prompts\n",
-         f"**{len([s for s in img if s['kind'] != 'FOOT'])} required images + {len([s for s in img if s['kind'] == 'FOOT'])} "
-         "fallback images** (fallbacks are only needed where licensed footage is not available).\n",
-         "## Rules for every image",
-         "1. Generate the two reference sheets in `04c_character_reference_prompts.md` first and attach the matching "
-         "sheet whenever Kavitha or Manoj appears.",
-         "2. One chapter per ChatGPT chat, in order. Paste the **Session primer** first, then each prompt.",
-         "3. Save each result under its exact file name (`S001.png` …) in `generated/images/cs-vault-delimitation/`.",
-         "4. Reject and regenerate any image that contains text, letters, numbers, a map, a flag with lettering, a "
-         "recognisable real person, or wrong hands. **Never** use an image as a map or a chart: those are vector graphics.",
-         "5. Landscape 16:9 (ChatGPT may return 1536×1024: crop to 16:9 in the edit, keeping the subject centred).\n",
-         "## Session primer (paste once per chat)\n```text",
-         "You will create a series of illustrations for a factual documentary about India's Parliament and elections. "
-         "Keep one consistent visual style across all images: " + STYLE + " " + NEGATIVE +
-         " When I attach a character reference sheet, keep that person's face, hair, clothing and accessories identical.",
+    imgs = [s for s in SCENES if s["kind"] in ("IMG", "IMG+VEC", "FOOT")]
+    assert set(IP.P) == {s["id"] for s in imgs}, "image_prompts.py must cover exactly the image scenes"
+    for s in imgs:
+        assert s["text"].startswith(IP.P[s["id"]]["check"]), (s["id"], s["text"])
+    req = [s for s in imgs if s["kind"] != "FOOT"]
+    fb = [s for s in imgs if s["kind"] == "FOOT"]
+    L = ["# ChatGPT image prompts (chapter by chapter)\n",
+         "**ChatGPT generates every image. These prompts are ready to paste as they are; Claude does not generate images.**\n",
+         f"**{len(req)} required scene images + {len(fb)} fallback images** (fallbacks only where licensed footage is not "
+         "available) **+ 2 character reference sheets + 2 thumbnail backgrounds**. Totals by chapter are in "
+         "[`04e_image_prompt_checklist.md`](04e_image_prompt_checklist.md).\n",
+         "**Not in this file, on purpose:** maps, statistics, charts, seat counts, vote counts, timelines and "
+         "constitutional diagrams. These are vector graphics built in the edit from "
+         "[`04d_graphics_and_maps_spec.md`](04d_graphics_and_maps_spec.md), so they stay accurate.\n",
+         "## How to use these prompts",
+         "1. **Characters first:** generate `REF_KAVITHA.png` and `REF_MANOJ.png` from "
+         "[`04c_character_reference_prompts.md`](04c_character_reference_prompts.md). Check them carefully. They "
+         "are the identity lock for the whole film.",
+         "2. **One chapter per ChatGPT conversation**, in order (CH00 → CH10). Paste the **session primer** first, then "
+         "the prompts one at a time.",
+         "3. **Attach the reference sheet** wherever a prompt says *Attach*, and say: \"Keep this person identical to "
+         "the attached reference sheet.\"",
+         "4. **Save each image under its exact file name** (for example `CH03_S01.png`) in "
+         "`generated/images/cs-vault-delimitation/`.",
+         "5. **Reject and regenerate** if an image shows any text or numbers, a map, a flag or emblem, a recognisable "
+         "real person, a changed character outfit, distorted hands, or an over-literal copy of a real building.",
+         "6. **Fallback images** (marked FALLBACK) are only needed if licensed footage for that scene can't be obtained.",
+         "7. **Regenerating:** paste the same prompt plus a one-line correction (for example \"Same image, but the saree "
+         "border must be maroon, and remove the writing on the wall\"). Don't rewrite the prompt.\n",
+         "## Session primer (paste once at the start of each chapter's conversation)\n```text",
+         "You are creating illustrations for a factual, politically neutral documentary about India's Parliament and "
+         "elections. Every image must follow this visual style exactly: " + IP.STYLE_BLOCK + " Format: " + IP.FORMAT +
+         " Global restrictions for every image: " + IP.NEG["base"] + " " + IP.NEG["people"] +
+         " When I attach a character reference sheet, keep that person's face, age, hairstyle, glasses or moustache, "
+         "clothing colours, jewellery and watch side identical. Generate one image per prompt.",
          "```\n"]
     P = []
     for code, title, num, sc in chapters():
         si = [s for s in sc if s["kind"] in ("IMG", "IMG+VEC", "FOOT")]
         if not si:
             continue
-        L.append(f"\n## {(num + ': ') if num else ''}{title}\n")
+        L.append(f"\n---\n\n## CH{chnum(code):02d}: {(num + ': ') if num else ''}{title}  ({len(si)} image"
+                 f"{'s' if len(si) > 1 else ''})\n")
         for s in si:
-            tag = {"IMG": "", "IMG+VEC": " (vector overlay added in edit)",
-                   "FOOT": " (FALLBACK — only if licensed footage is unavailable)"}[s["kind"]]
-            refs = " · attach " + ", ".join({"K": "`REF_KAVITHA.png`", "M": "`REF_MANOJ.png`"}[c] for c in s["chars"]) if s["chars"] else ""
-            L.append(f"### `{s['id']}.png`{tag}{refs}")
+            d = IP.P[s["id"]]
+            tag = {"IMG": "ChatGPT image", "IMG+VEC": "ChatGPT image (vector overlay added in edit)",
+                   "FOOT": "FALLBACK image (only if licensed footage is unavailable)"}[s["kind"]]
+            att = (" · **Attach:** " + ", ".join(f"`{IP.REFS[c]['file']}`" for c in s["chars"])) if s["chars"] else ""
+            L.append(f"### `{s['img']}` · scene {s['id']} · {ts(s['start'])} · {tag}{att}")
             L.append(f"*Narration:* “{s['text']}”\n")
-            L.append("```text\n" + prompt_body(s) + "\n```\n")
-            P.append(f"===== {s['id']}.png{tag} =====\n{prompt_body(s)}\n")
+            L.append("```text\n" + full_prompt(s) + "\n```\n")
+            P.append(f"===== {s['img']} ({s['id']}, {tag}) =====\n{full_prompt(s)}\n")
+    L.append("\n---\n\n## Thumbnail backgrounds (text and map are added in the edit)\n")
+    for f, d in IP.THUMBS.items():
+        body = "\n".join([f"[THUMBNAIL {f[:-4]}]", "", "FORMAT: 16:9 landscape, 1920x1080, high-contrast YouTube "
+                          "thumbnail composition.", "", "VISUAL STYLE: " + IP.STYLE_BLOCK, "",
+                          "SCENE AND COMPOSITION: " + d["sub"], "", "CAMERA ANGLE, FRAMING AND PERSPECTIVE: " + d["cam"], "",
+                          "LIGHTING, COLOUR PALETTE AND ATMOSPHERE: " + d["light"], "", "BACKGROUND: " + d["bg"], "",
+                          "RESTRICTIONS (negative prompt): " + " ".join(IP.NEG[n] for n in ("base",) + d["neg"]) +
+                          " No people."])
+        L.append(f"### `{f}`\n```text\n{body}\n```\n")
+        P.append(f"===== {f} =====\n{body}\n")
     w("04_image_prompts.md", "\n".join(L))
     w("04b_image_prompts_plain.txt", "\n".join(P))
+    build_refs()
+    build_checklist(imgs)
 
-    R = ["# Character reference sheets (generate first)\n",
-         "Only two recurring people appear: two ordinary voters who bookend the film. They are fictional composites. "
-         "No real politician is ever depicted.\n"]
-    for key, name in (("K", "KAVITHA"), ("M", "MANOJ")):
-        R.append(f"## `REF_{name}.png`\n```text")
-        R.append(STYLE.replace("16:9 landscape composition, 1920x1080.", "16:9 landscape character reference sheet.") +
-                 "\n\nCHARACTER REFERENCE SHEET on a plain warm-grey studio background: the same person shown three "
-                 "times side by side, full body front view, three-quarter view, and a head-and-shoulders close-up. "
-                 + CHARS[key] + f". In the close-up, {INK}. Even soft studio lighting, neutral expression.\n\n" + NEGATIVE)
-        R.append("```\n")
+
+def build_refs():
+    R = ["# Character reference sheets: generate these first\n",
+         "Kavitha (Chennai) and Manoj (Patna) are **fictional ordinary voters** who open and close the film. They are not "
+         "real people and must not resemble any public figure. Each appears **3 times**, so they get equal screen "
+         "presence and are never shown as taking a political side.\n",
+         "**Workflow:**",
+         "1. Generate each sheet in its own ChatGPT conversation. Regenerate until the face is clear and the outfit is "
+         "exactly as described.",
+         "2. Save the sheets as `REF_KAVITHA.png` and `REF_MANOJ.png` in `generated/images/cs-vault-delimitation/refs/`.",
+         "3. Attach the sheet to every scene prompt that names the character. Never generate a character scene without it.",
+         "4. Check every character image against the **consistency checklist** below before accepting it.\n"]
+    appears = {c: [s for s in SCENES if c in s["chars"] and s["kind"] in ("IMG", "IMG+VEC")] for c in IP.REFS}
+    for c, r in IP.REFS.items():
+        body = "\n".join([
+            f"[CHARACTER REFERENCE SHEET: {r['name'].upper()}]", "",
+            "FORMAT: 16:9 landscape, 1920x1080.", "",
+            "VISUAL STYLE: " + IP.STYLE_BLOCK, "",
+            "LAYOUT: a clean character reference sheet on a plain warm-grey studio background, the SAME person shown "
+            "four times in a row, evenly spaced and the same scale: (1) full body, front view; (2) full body, "
+            "three-quarter view facing left; (3) full body, side profile facing right; (4) head-and-shoulders close-up, "
+            "front view. Neutral standing pose, arms relaxed.", "",
+            "CHARACTER: " + r["desc"], "",
+            f"DETAIL: in the close-up, the left hand is raised slightly to show {IP.INK}.", "",
+            "LIGHTING: even, soft studio lighting from the front-left, gentle shadows, true-to-life skin tone and "
+            "fabric colours (no colour grade on this sheet).", "",
+            "EXPRESSION: neutral and friendly in all four views.", "",
+            "RESTRICTIONS (negative prompt): " + IP.NEG["base"] + " No labels or name text on the sheet. Do not make "
+            "the person resemble any real celebrity or politician. Same face, outfit and accessories in all four views; "
+            "no costume changes."])
+        R.append(f"## `{r['file']}`  ({r['name']}, used in " +
+                 ", ".join(f"`{s['img']}`" for s in appears[c]) + ")\n")
+        R.append("```text\n" + body + "\n```\n")
+    R += ["## Consistency checklist (tick for every character image)\n",
+          "| Check | Kavitha | Manoj |", "|---|---|---|",
+          "| Face matches the sheet (shape, age, skin tone) | ☐ | ☐ |",
+          "| Hair | long single braid, white jasmine, centre parting | short, side-parted, grey at the temples |",
+          "| Face details | thin black rectangular glasses, small maroon bindi | thin black-and-grey moustache, clean-shaven |",
+          "| Clothing | mustard saree, maroon border, maroon blouse, pallu on LEFT shoulder | sky-blue/white check half-sleeve shirt, dark-grey trousers, black belt |",
+          "| Jewellery / watch | gold studs, thin gold chain, black watch on RIGHT wrist | steel watch on LEFT wrist |",
+          "| Election ink | none in the queue image (before voting); left index nail afterwards | same |",
+          "| No resemblance to a real public figure | ☐ | ☐ |\n"]
     w("04c_character_reference_prompts.md", "\n".join(R))
+
+
+def build_checklist(imgs):
+    L = ["# Image prompt checklist\n",
+         "Tick each image when it has been generated, checked and saved under its exact name. Maps, charts, counts and "
+         "diagrams are **not** images: they're listed per chapter as vector work so nothing is missed.\n",
+         "## Totals\n", "| Chapter | Required images | Fallback images (if no licensed footage) | Vector graphics / maps (not AI) |",
+         "|---|---:|---:|---:|"]
+    tr = tf = tv = 0
+    for code, title, num, sc in chapters():
+        if code == "LOGO":
+            continue
+        r = sum(1 for s in sc if s["kind"] in ("IMG", "IMG+VEC"))
+        f = sum(1 for s in sc if s["kind"] == "FOOT")
+        v = sum(1 for s in sc if s["kind"] in ("VEC", "MAP"))
+        tr, tf, tv = tr + r, tf + f, tv + v
+        L.append(f"| CH{chnum(code):02d} {title} | {r} | {f} | {v} |")
+    L += [f"| **Total** | **{tr}** | **{tf}** | **{tv}** |", "",
+          f"Plus **2 character reference sheets** (generate first) and **2 thumbnail backgrounds**. Image prompts in total: "
+          f"**{tr + tf + 4}** ({tr + 4} if all footage is licensed).\n",
+          "## Reference sheets (generate first)\n",
+          "| ✓ | File | Notes |", "|---|---|---|",
+          "| ☐ | `refs/REF_KAVITHA.png` | 4 views; check the outfit against the description |",
+          "| ☐ | `refs/REF_MANOJ.png` | 4 views; check the outfit against the description |\n"]
+    for code, title, num, sc in chapters():
+        if code == "LOGO":
+            continue
+        si = [s for s in sc if s["kind"] in ("IMG", "IMG+VEC", "FOOT")]
+        vs = [s for s in sc if s["kind"] in ("VEC", "MAP")]
+        L.append(f"## CH{chnum(code):02d}: {title}\n")
+        if si:
+            L += ["| ✓ | File | Scene | Time | Type | Attach | Key checks |", "|---|---|---|---|---|---|---|"]
+            for s in si:
+                typ = {"IMG": "Image", "IMG+VEC": "Image + overlay space", "FOOT": "Fallback"}[s["kind"]]
+                att = ", ".join(IP.REFS[c]["file"] for c in s["chars"]) or "—"
+                neg = IP.P[s["id"]]["neg"]
+                chk = ["no text"] + (["character match"] if s["chars"] else []) + \
+                      (["no emblem/flag; not a replica"] if "official" in neg else []) + \
+                      (["anonymous people"] if "people" in neg else []) + (["no gavel"] if "court" in neg else []) + \
+                      (["period look, no real figures"] if "history" in neg else [])
+                L.append(f"| ☐ | `{s['img']}` | {s['id']} | {ts(s['start'])} | {typ} | {att} | {'; '.join(chk)} |")
+        else:
+            L.append("*(No images: all vector.)*")
+        if vs:
+            L.append(f"\n*Vector / map work in this chapter (built in the edit, see 04d):* " +
+                     ", ".join(f"{s['id']} ({'map' if s['kind'] == 'MAP' else 'vector'})" for s in vs) + "\n")
+    w("04e_image_prompt_checklist.md", "\n".join(L))
 
 
 # ------------------------------------------------------------------ 04d graphics spec

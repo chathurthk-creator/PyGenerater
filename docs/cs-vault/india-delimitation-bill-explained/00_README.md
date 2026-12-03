@@ -1,7 +1,8 @@
 # CS Vault: *India's Delimitation Bill Explained: Who Gains, Who Loses?*
 ### 850 Seats, Women's Reservation and the Battle Over Federal Representation
 
-**Status: Stage 4 production package complete, waiting for review.**
+**Status: Stage 4 production package complete, with the image prompts expanded for ChatGPT. Waiting for review.**
+- **ChatGPT generates every image.** Claude prepares the prompts only.
 - No images have been generated and no video has been rendered.
 - Image generation starts only after you approve this package.
 - This is a separate project. The paused family documentary in `../when-family-stops-feeling-like-home/` is untouched.
@@ -14,8 +15,9 @@
 | 1a | Analysis of the four reference videos (Stage 1) | [`01a_reference_analysis.md`](01a_reference_analysis.md) |
 | 2 | **Final narration script** (1,249 words, timestamps) | [`02_narration_script.md`](02_narration_script.md) |
 | 3 | **Scene-by-scene storyboard** (128 scenes: narration, duration, asset type, visual, camera, transition, sound) | [`03_storyboard.md`](03_storyboard.md) |
-| 4 | **ChatGPT image prompts** (32 required + 8 footage fallbacks) | [`04_image_prompts.md`](04_image_prompts.md) · plain text: [`04b_image_prompts_plain.txt`](04b_image_prompts_plain.txt) |
-| 5 | **Character and visual reference** (2 recurring voters) | [`04c_character_reference_prompts.md`](04c_character_reference_prompts.md) |
+| 4 | **ChatGPT image prompts**, chapter by chapter, one detailed prompt per image (`CH00_S01.png` … `CH10_S03.png`): 32 required + 8 footage fallbacks + 2 thumbnails | [`04_image_prompts.md`](04_image_prompts.md) · plain text: [`04b_image_prompts_plain.txt`](04b_image_prompts_plain.txt) |
+| 4e | **Image prompt checklist**: totals by chapter, every file to tick off | [`04e_image_prompt_checklist.md`](04e_image_prompt_checklist.md) |
+| 5 | **Character reference prompts** (Kavitha, Manoj: generate first) and a consistency checklist | [`04c_character_reference_prompts.md`](04c_character_reference_prompts.md) |
 | 6 | **Graphics, maps and seat-count specification** (design system, map rules, full state seat table, graphic list) | [`04d_graphics_and_maps_spec.md`](04d_graphics_and_maps_spec.md) |
 | 7 | Music and sound-design plan | [`05_music_and_sound.md`](05_music_and_sound.md) |
 | 8 | Video-editing instructions (setup, motion, graphics, export, QC) | [`06_editing_instructions.md`](06_editing_instructions.md) |
@@ -71,7 +73,7 @@ To change a fact, edit `scenes.py` and rebuild; every deliverable updates togeth
 ## Workflow after your approval
 
 1. **Reference sheets:** generate `REF_KAVITHA.png` and `REF_MANOJ.png` from `04c`, and save them to `generated/images/cs-vault-delimitation/refs/`.
-2. **Scene images:** one chapter per ChatGPT chat, in order. Paste the session primer, then each prompt (attaching the reference sheet where noted). Save under the exact name (`S001.png` …) in `generated/images/cs-vault-delimitation/`.
+2. **Scene images:** one chapter per ChatGPT chat, in order. Paste the session primer, then each prompt (attaching the reference sheet where noted). Save under the exact name (`CH00_S01.png` …) in `generated/images/cs-vault-delimitation/`.
 3. **Check each chapter:** `python docs/cs-vault/india-delimitation-bill-explained/_build/check_images.py --chapter C3`. It checks names, PNG, aspect, resolution and duplicates, and writes labelled contact sheets to `review/`. Reject any image with text, maps, real people or bad hands.
 4. **Footage:** request licences for the 8 FOOT slots; use the fallback image wherever a licence isn't confirmed.
 5. **Graphics and maps:** build them in the editor from `04d` on the **Survey of India** base map. Never use AI-generated maps.

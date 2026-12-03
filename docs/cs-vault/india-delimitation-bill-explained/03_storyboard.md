@@ -15,7 +15,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Characters:** Kavitha
 - **Camera:** Slow push-in · **Transition in:** fade from black
 - **Sound:** Morning birds, distant auto-rickshaw, low drone begins
-- **Asset:** `images/S001.png`
+- **Asset:** `images/CH00_S01.png`
 
 ### S002 · 🎨 ChatGPT image · 0:03–0:05 (2.6 s)
 - **Narration:** “one in Patna.”
@@ -23,14 +23,14 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Characters:** Manoj
 - **Camera:** Slow push-in (mirrors previous) · **Transition in:** cut
 - **Sound:** Warm breeze, a bicycle bell, crows
-- **Asset:** `images/S002.png`
+- **Asset:** `images/CH00_S02.png`
 
 ### S003 · 🎨 ChatGPT image · 0:05–0:10 (4.7 s)
 - **Narration:** “Each casts a single vote for a single Member of Parliament.”
 - **Visual:** Extreme close-up of a voter's left hand, a short vertical line of violet-black indelible election ink on the left index fingernail, pressing a blue button on a cream-coloured electronic ballot unit inside a cardboard voting compartment. All candidate labels are out of focus and unreadable. Single soft side light.
 - **Camera:** Macro slide left to right · **Transition in:** cut
 - **Sound:** Sharp electronic beep (EVM-style), drone swells
-- **Asset:** `images/S003.png`
+- **Asset:** `images/CH00_S03.png`
 
 ### S004 · ▦ Vector graphic · 0:10–0:17 (6.7 s)
 - **Narration:** “But an MP from Bihar speaks for far more people than an MP from Tamil Nadu.”
@@ -45,21 +45,21 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Graphics / overlay:** Overlay: a date stamp 'CENSUS 1971' in the corner (vector, typewriter font).
 - **Camera:** Slow push-in · **Transition in:** cut
 - **Sound:** Film-projector flutter under the drone
-- **Asset:** `images/S005.png`
+- **Asset:** `images/CH00_S04.png`
 
 ### S006 · 🎥 Licensed footage (fallback: ChatGPT image) · 0:22–0:28 (5.5 s)
 - **Narration:** “In December 2026, Parliament voted to change how India's political map is drawn.”
 - **Visual:** Licensed Sansad TV clip of the Lok Sabha in session during the delimitation debate (1-3 Dec 2026), wide angle, no identifiable close-ups needed. FALLBACK image: the exterior of a grand modern sandstone parliament building at dusk, seen from a broad lawn, warm lights in its windows, deep-blue sky.
 - **Camera:** Slow lateral drift · **Transition in:** cut
 - **Sound:** Room tone of a large chamber, murmur
-- **Asset:** `images/S006.png` (or licensed `footage/S006.mp4`)
+- **Asset:** `images/CH00_S05.png` (or licensed `footage/CH00_S05.mp4`)
 
 ### S007 · 🎨 ChatGPT image · 0:28–0:31 (3.5 s)
 - **Narration:** “Not everyone agrees it found the right answer.”
 - **Visual:** A roadside tea stall in an Indian town at dusk: men and women of different ages sit on benches holding steel tea tumblers and folded newspapers with unreadable blurred print, mid-discussion, one gesturing. Steam rising, warm bulb light against a navy sky.
 - **Camera:** Gentle handheld drift · **Transition in:** cut
 - **Sound:** Overlapping chatter (unintelligible), kettle hiss
-- **Asset:** `images/S007.png`
+- **Asset:** `images/CH00_S06.png`
 
 ### S008 · 🗺 Map animation · 0:31–0:34 (2.6 s)
 - **Narration:** “And the decision isn't final yet.”
@@ -109,7 +109,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** A thick hardbound book with a plain dark-blue cloth cover and a simple embossed gold border (no emblem, no lettering) rests on a dark teak desk beside a neat stack of blank census forms, lit by a brass desk lamp. Dust motes in the light.
 - **Camera:** Slow push-in · **Transition in:** cut
 - **Sound:** Page turn
-- **Asset:** `images/S013.png`
+- **Asset:** `images/CH01_S01.png`
 
 ### S014 · ▦ Vector graphic · 1:06–1:11 (4.7 s)
 - **Narration:** “Article 82 for the Lok Sabha, Article 170 for state assemblies.”
@@ -123,7 +123,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** A high-ceilinged government meeting room: three senior officials seen in three-quarter view from behind, seated at a long table covered with large hand-drawn terrain sheets and tracing paper (no legible labels). Tall windows, ceiling fans, afternoon light.
 - **Camera:** Slow lateral drift · **Transition in:** cut
 - **Sound:** Ceiling fan, paper rustle
-- **Asset:** `images/S015.png`
+- **Asset:** `images/CH01_S02.png`
 
 ### S016 · ▦ Vector graphic · 1:15–1:19 (4.3 s)
 - **Narration:** “There have been four: in 1952, 1963, 1973 and 2002.”
@@ -138,7 +138,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** A busy Indian railway platform at dawn, seen from a footbridge: families with suitcases and bundles, a long train arriving, motion blur on moving people, warm sodium lights fading into daylight.
 - **Camera:** Slow tilt down from footbridge · **Transition in:** cut
 - **Sound:** Train horn, platform crowd
-- **Asset:** `images/S017.png`
+- **Asset:** `images/CH01_S03.png`
 
 ### S018 · ▦ Vector graphic · 1:24–1:28 (4.3 s)
 - **Narration:** “so every MP represents roughly the same number of people.”
@@ -156,14 +156,14 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Graphics / overlay:** Chapter card 'Chapter 2 - The Freeze' over first 2 s.
 - **Camera:** Slow push-in · **Transition in:** dip to black
 - **Sound:** Music: theme A, pulse added; light film flutter
-- **Asset:** `images/S019.png`
+- **Asset:** `images/CH02_S01.png`
 
 ### S020 · 🎨 ChatGPT image · 1:35–1:38 (2.6 s)
 - **Narration:** “That created a dilemma.”
 - **Visual:** Close-up of an old brass weighing balance on a wooden desk, its two pans tilted unevenly, a single dramatic side light.
 - **Camera:** Very slow push-in · **Transition in:** cut
 - **Sound:** Single low piano note
-- **Asset:** `images/S020.png`
+- **Asset:** `images/CH02_S02.png`
 
 ### S021 · ▦ Vector graphic · 1:38–1:45 (7.1 s)
 - **Narration:** “If seats followed population, states that brought their growth down would lose seats to states that didn't.”
@@ -215,14 +215,14 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Graphics / overlay:** Overlay counter '543'.
 - **Camera:** Slow push-in · **Transition in:** cut
 - **Sound:** Chamber room tone
-- **Asset:** `images/S027.png` (or licensed `footage/S027.mp4`)
+- **Asset:** `images/CH02_S03.png` (or licensed `footage/CH02_S03.mp4`)
 
 ### S028 · 🎨 ChatGPT image · 2:12–2:16 (3.9 s)
 - **Narration:** “And that census, Census 2027, is already under way.”
 - **Visual:** A present-day census enumerator, a young woman in a cotton kurta with a plain lanyard ID card (blank), holding a tablet with an unreadable glowing screen, speaks with a family at the door of a city apartment; potted plants, shoes outside.
 - **Camera:** Slow push-in · **Transition in:** cut
 - **Sound:** Apartment ambience, door creak
-- **Asset:** `images/S028.png`
+- **Asset:** `images/CH02_S04.png`
 
 
 ## Chapter 3: The Southern Question  (2:16–3:08)
@@ -276,21 +276,21 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Characters:** Kavitha
 - **Camera:** Slow push-in · **Transition in:** cut
 - **Sound:** TV murmur (unintelligible)
-- **Asset:** `images/S035.png`
+- **Asset:** `images/CH03_S01.png`
 
 ### S036 · 🎥 Licensed footage (fallback: ChatGPT image) · 2:50–2:54 (3.9 s)
 - **Narration:** “In March 2025, Tamil Nadu Chief Minister M.K. Stalin”
 - **Visual:** Licensed news-agency photo/footage of the Joint Action Committee meeting in Chennai, March 2025 (credit on screen). FALLBACK image: a long conference table in a hotel hall, delegates seen from behind, small microphones, bottled water, no faces, no banners.
 - **Graphics / overlay:** Lower third: 'Joint Action Committee - Chennai, March 2025'.
 - **Camera:** Slow lateral drift · **Transition in:** cut
-- **Asset:** `images/S036.png` (or licensed `footage/S036.mp4`)
+- **Asset:** `images/CH03_S02.png` (or licensed `footage/CH03_S02.mp4`)
 
 ### S037 · 🎨 ChatGPT image · 2:54–2:59 (5.1 s)
 - **Narration:** “gathered several states in a Joint Action Committee against any such cut.”
 - **Visual:** Wide shot of the same kind of conference hall: delegates in a mix of formal Indian attire, seen from the back of the room, a speaker at a lectern far away and out of focus. No banners, no text.
 - **Camera:** Slow pull-out · **Transition in:** cut
 - **Sound:** Applause, distant
-- **Asset:** `images/S037.png`
+- **Asset:** `images/CH03_S03.png`
 
 ### S038 · 🎨 ChatGPT image · 2:59–3:02 (2.6 s)
 - **Narration:** “But there's another side.”
@@ -298,7 +298,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Characters:** Manoj
 - **Camera:** Slow push-in · **Transition in:** cut
 - **Sound:** Busy street, cycle-rickshaw bells
-- **Asset:** `images/S038.png`
+- **Asset:** `images/CH03_S04.png`
 
 ### S039 · ▦ Vector graphic · 3:02–3:05 (3.5 s)
 - **Narration:** “Citizens of the fastest-growing states are under-represented today,”
@@ -323,7 +323,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Graphics / overlay:** Chapter card 'Chapter 4 - April to November' over first 2 s.
 - **Camera:** Slow push-in · **Transition in:** dip to black
 - **Sound:** Music: theme C (ticking pulse, low synth)
-- **Asset:** `images/S041.png` (or licensed `footage/S041.mp4`)
+- **Asset:** `images/CH04_S01.png` (or licensed `footage/CH04_S01.mp4`)
 
 ### S042 · ▦ Vector graphic · 3:13–3:17 (3.5 s)
 - **Narration:** “Its amendment Bill proposed a bigger Lok Sabha,”
@@ -374,7 +374,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** Close-up of hands placing two tied cardboard file folders (blank covers, red cloth tape) into a wooden archive tray on a government office desk, late light.
 - **Camera:** Slow tilt down · **Transition in:** cut
 - **Sound:** Paper, drawer close
-- **Asset:** `images/S048.png`
+- **Asset:** `images/CH04_S02.png`
 
 ### S049 · ▦ Vector graphic · 3:42–3:45 (2.6 s)
 - **Narration:** “and introduced three new ones:”
@@ -471,7 +471,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** Close-up of a hand with a pencil working arithmetic on a lined ledger page beside an old calculator; the figures are blurred and unreadable; warm lamp light.
 - **Camera:** Slow slide right · **Transition in:** cut
 - **Sound:** Pencil scratch
-- **Asset:** `images/S061.png`
+- **Asset:** `images/CH05_S01.png`
 
 ### S062 · ▦ Vector graphic · 4:37–4:42 (5.1 s)
 - **Narration:** “take today's 543 seats and add half. That's 814 and a half.”
@@ -528,7 +528,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** A grand state legislative assembly chamber interior, empty, polished wooden benches in a horseshoe, carved wooden panelling, chandeliers, warm light; no emblems, no lettering.
 - **Graphics / overlay:** Overlay: 'State assemblies +50%  |  Maximum 500 -> 650'.
 - **Camera:** Slow push-in · **Transition in:** cut
-- **Asset:** `images/S069.png`
+- **Asset:** `images/CH05_S02.png`
 
 
 ## Chapter 6: The Women's Reservation Link  (5:13–6:09)
@@ -539,7 +539,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Graphics / overlay:** Chapter card 'Chapter 6 - The Women's Reservation Link' over first 2 s.
 - **Camera:** Slow tilt up · **Transition in:** dip to black
 - **Sound:** Music: theme D (sarangi-like melody, soft strings)
-- **Asset:** `images/S070.png`
+- **Asset:** `images/CH06_S01.png`
 
 ### S071 · ▦ Vector graphic · 5:19–5:22 (3.1 s)
 - **Narration:** “In 2023, Parliament passed the 106th Amendment,”
@@ -579,7 +579,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** Morning queue of women voters outside a rural polling station, some holding up their left hands showing a short vertical line of violet-black indelible election ink on the left index fingernail, smiling and chatting, mustard fields behind.
 - **Camera:** Slow lateral drift · **Transition in:** cut
 - **Sound:** Village morning, conversation
-- **Asset:** `images/S076.png`
+- **Asset:** `images/CH06_S02.png`
 
 ### S077 · ▦ Vector graphic · 5:45–5:48 (3.5 s)
 - **Narration:** “That's partly why it picked 2011 for boundaries:”
@@ -592,7 +592,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** A large data-processing hall: rows of operators at computer terminals with stacks of paper forms tied in bundles, fluorescent light, screens glowing with unreadable data.
 - **Camera:** Slow push-in · **Transition in:** cut
 - **Sound:** Keyboard clatter, hum
-- **Asset:** `images/S078.png`
+- **Asset:** `images/CH06_S03.png`
 
 ### S079 · ▦ Vector graphic · 5:55–5:58 (3.5 s)
 - **Narration:** “But 2029 is a goal, not a guarantee.”
@@ -624,14 +624,14 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Graphics / overlay:** Chapter card 'Chapter 7 - Lines on a Map' over first 2 s.
 - **Camera:** Slow push-in · **Transition in:** dip to black
 - **Sound:** Music: theme E (tense low strings)
-- **Asset:** `images/S082.png`
+- **Asset:** `images/CH07_S01.png`
 
 ### S083 · 🎨 ChatGPT image · 6:15–6:18 (2.6 s)
 - **Narration:** “It's where the lines go.”
 - **Visual:** Extreme close-up of a pencil tip drawing a single dark line across the tracing paper, graphite dust visible.
 - **Camera:** Macro follow of pencil · **Transition in:** cut
 - **Sound:** Pencil line, amplified
-- **Asset:** `images/S083.png`
+- **Asset:** `images/CH07_S02.png`
 
 ### S084 · ▦ Vector graphic · 6:18–6:23 (4.7 s)
 - **Narration:** “Gerrymandering means drawing boundaries to help one party or weaken another.”
@@ -672,7 +672,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** Aerial dusk view of the edge of a sprawling Indian city: new high-rise apartment towers and construction cranes rising beside old fields and a highway, lights coming on.
 - **Camera:** Slow aerial push forward · **Transition in:** cut
 - **Sound:** City hum, distant construction
-- **Asset:** `images/S089.png`
+- **Asset:** `images/CH07_S03.png`
 
 ### S090 · ▦ Vector graphic · 6:44–6:47 (3.5 s)
 - **Narration:** “And the Commission is appointed by the Centre,”
@@ -685,14 +685,14 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** A long colonnaded corridor of a grand Indian courthouse, empty, polished stone floor, light through tall arches; no signage, no lettering.
 - **Graphics / overlay:** Overlay quote: orders 'shall not be called in question in any court' (Delimitation (Second) Bill, s.11(2)).
 - **Camera:** Slow push-in · **Transition in:** cut
-- **Asset:** `images/S091.png`
+- **Asset:** `images/CH07_S04.png`
 
 ### S092 · 🎨 ChatGPT image · 6:51–6:57 (6.3 s)
 - **Narration:** “though the Supreme Court says it can step in if an order is manifestly arbitrary.”
 - **Visual:** A judge's bench in a high-ceilinged Indian courtroom: high-backed chairs, stacks of case files tied with red cloth tape, a wooden railing; no people, no gavel, no lettering.
 - **Graphics / overlay:** Lower third: 'Supreme Court, 2024 (Kishorchandra Chhanganlal Rathod)'.
 - **Camera:** Slow lateral drift · **Transition in:** cut
-- **Asset:** `images/S092.png`
+- **Asset:** `images/CH07_S05.png`
 
 ### S093 · ▦ Vector graphic · 6:57–7:00 (2.6 s)
 - **Narration:** “The government points to safeguards:”
@@ -713,7 +713,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** A public hearing in a district hall: citizens in a queue at a standing microphone, officials at a long table, a large unlabelled map sheet on an easel, ceiling fans, afternoon light.
 - **Graphics / overlay:** Overlay: '5 MPs + 5 MLAs per state - non-voting'  'Draft - objections - final order'.
 - **Camera:** Slow push-in · **Transition in:** cut
-- **Asset:** `images/S095.png`
+- **Asset:** `images/CH07_S06.png`
 
 
 ## Chapter 8: The Vote  (7:11–8:14)
@@ -724,7 +724,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Graphics / overlay:** Chapter card 'Chapter 8 - The Vote' over first 2 s. Date tag '1 December 2026'.
 - **Camera:** Slow push-in · **Transition in:** dip to black
 - **Sound:** Music: theme C reprise; chamber murmur
-- **Asset:** `images/S096.png` (or licensed `footage/S096.mp4`)
+- **Asset:** `images/CH08_S01.png` (or licensed `footage/CH08_S01.mp4`)
 
 ### S097 · ▦ Vector graphic · 7:17–7:20 (3.5 s)
 - **Narration:** “The constitutional amendment won 363 votes to 166,”
@@ -746,7 +746,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** Licensed Sansad TV footage of the Rajya Sabha, 3 Dec 2026. FALLBACK image: a semicircular upper-house chamber with maroon-red upholstered seats seen from the gallery, members anonymous, warm light.
 - **Graphics / overlay:** Overlay counters '177 for / 65 against'  date '3 December 2026'.
 - **Camera:** Slow lateral drift · **Transition in:** cut
-- **Asset:** `images/S099.png` (or licensed `footage/S099.mp4`)
+- **Asset:** `images/CH08_S02.png` (or licensed `footage/CH08_S02.mp4`)
 
 ### S100 · ▦ Vector graphic · 7:27–7:33 (5.5 s)
 - **Narration:** “Each House had to agree separately: amendments can't go to a joint sitting.”
@@ -760,7 +760,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** A single empty upholstered seat in a legislative chamber with a small desk microphone, shallow focus, the rest of the chamber dark.
 - **Camera:** Very slow push-in · **Transition in:** cut
 - **Sound:** Music thins to a single held note
-- **Asset:** `images/S101.png`
+- **Asset:** `images/CH08_S03.png`
 
 ### S102 · ▦ Vector graphic · 7:36–7:42 (5.5 s)
 - **Narration:** “Reports say nine opposition MPs voted for the Bill against their party's instructions.”
@@ -808,14 +808,14 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Visual:** Close-up of hands passing a tied cardboard file folder (blank cover) across a wooden counter in a government office.
 - **Camera:** Slow push-in · **Transition in:** cut
 - **Sound:** Paper slide, stamp
-- **Asset:** `images/S108.png`
+- **Asset:** `images/CH08_S04.png`
 
 ### S109 · 🎨+▦ ChatGPT image + vector overlay · 8:10–8:14 (3.9 s)
 - **Narration:** “the Speaker decides, and courts can review that decision.”
 - **Visual:** An empty high-backed presiding officer's chair on a raised wooden dais in a legislative chamber, lit by a single warm beam.
 - **Graphics / overlay:** Flowchart completes: 'Petition' -> 'Speaker decides (para 6)' -> 'Courts can review'.
 - **Camera:** Slow push-in · **Transition in:** cut
-- **Asset:** `images/S109.png`
+- **Asset:** `images/CH08_S05.png`
 
 
 ## Chapter 9: What Happens Next  (8:14–9:06)
@@ -826,7 +826,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Graphics / overlay:** Chapter card 'Chapter 9 - What Happens Next' over first 2 s.
 - **Camera:** Slow push forward · **Transition in:** dip to black
 - **Sound:** Music: theme F (hopeful piano, steady pulse)
-- **Asset:** `images/S110.png`
+- **Asset:** `images/CH09_S01.png`
 
 ### S111 · ▦ Vector graphic · 8:19–8:24 (5.1 s)
 - **Narration:** “Under Article 368, amendments that change how states are represented in Parliament,”
@@ -865,7 +865,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Narration:** “Then it goes to the President.”
 - **Visual:** Licensed photo/footage of Rashtrapati Bhavan (PIB). FALLBACK image: a grand domed sandstone presidential palace at dawn seen down a long ceremonial avenue, silhouetted against a pale sky, no flags with lettering.
 - **Camera:** Slow push-in · **Transition in:** cut
-- **Asset:** `images/S116.png` (or licensed `footage/S116.mp4`)
+- **Asset:** `images/CH09_S02.png` (or licensed `footage/CH09_S02.mp4`)
 
 ### S117 · ▦ Vector graphic · 8:43–8:49 (6.3 s)
 - **Narration:** “Once an amendment has cleared every step, Article 368 says the President shall give assent.”
@@ -910,7 +910,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Graphics / overlay:** Card 'What Is Fair?' over first 2 s.
 - **Camera:** Slow push-in · **Transition in:** dip to black
 - **Sound:** Music: theme A returns (full strings)
-- **Asset:** `images/S122.png` (or licensed `footage/S122.mp4`)
+- **Asset:** `images/CH10_S01.png` (or licensed `footage/CH10_S01.mp4`)
 
 ### S123 · 🗺 Map animation · 9:10–9:17 (6.7 s)
 - **Narration:** “No state loses, every state grows, and women move closer to the seats they were promised.”
@@ -938,7 +938,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Characters:** Kavitha
 - **Camera:** Slow push-in · **Transition in:** cut
 - **Sound:** Evening birds, distant traffic
-- **Asset:** `images/S126.png`
+- **Asset:** `images/CH10_S02.png`
 
 ### S127 · 🎨 ChatGPT image · 9:30–9:36 (5.9 s)
 - **Narration:** “what does fair representation look like in a country this large, and this diverse?”
@@ -946,7 +946,7 @@ All maps, numbers and on-screen text are built in the edit (see `04d_graphics_an
 - **Characters:** Manoj
 - **Camera:** Slow push-in (mirrors previous) · **Transition in:** cut
 - **Sound:** Evening birds, distant traffic, kites overhead
-- **Asset:** `images/S127.png`
+- **Asset:** `images/CH10_S03.png`
 
 ### S128 · 🗺 Map animation · 9:36–9:42 (6.8 s)
 - **Narration:** “The answer will be drawn, quite literally, on India's map.”

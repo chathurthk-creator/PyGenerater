@@ -76,7 +76,7 @@ def main():
     scenes = [s for s in SCENES if s["kind"] in IMGK and (not a.chapter or s["ch"] == a.chapter)]
     expected = {s["file"]: s for s in scenes}
     on_disk = sorted(f for f in os.listdir(d) if os.path.isfile(os.path.join(d, f)))
-    scene_like = [f for f in on_disk if re.match(r"(?i)^s\d", f)]
+    scene_like = [f for f in on_disk if re.match(r"(?i)^(ch\d|ref_|s\d)", f)]
     unexpected = [f for f in scene_like if f not in {s["file"] for s in SCENES if s["kind"] in IMGK}]
 
     rows, hashes, md5s, problems = [], {}, {}, []

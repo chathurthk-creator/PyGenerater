@@ -8,10 +8,10 @@ Works in Premiere Pro + After Effects, DaVinci Resolve (Edit + Fusion), or Final
 - **Folder structure**
   ```
   cs-vault-delimitation/
-    images/       S###.png from ChatGPT (+ refs/REF_KAVITHA.png, REF_MANOJ.png)
+    images/       CH##_S##.png from ChatGPT (+ refs/REF_KAVITHA.png, REF_MANOJ.png)
     graphics/     S###_vec / S###_map project comps and renders (ProRes 4444 with alpha)
     maps/         SoI base map (source file + vector trace), ECI constituency layer
-    footage/      licensed clips S###.mp4 + licences/
+    footage/      licensed clips CH##_S##.mp4 + licences/
     logo/         cs_vault_logo_15s.mov (unchanged CS Vault sting)
     audio/        vo/, music/, sfx/
     subs/         06c_subtitles_en.srt (re-timed)
