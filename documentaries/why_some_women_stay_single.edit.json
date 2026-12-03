@@ -26,7 +26,7 @@
   "end_tagline": "Subscribe for more documentaries and stories that make you think.",
 
   "music": {
-    "_about": "Track A (leberch, Cinematic Documentary) is Content ID registered and is NOT used. Only B and C. Files live in assets/music/ (not committed).",
+    "_about": "Track A (leberch, Cinematic Documentary) is Content ID registered and is NOT used. Only B and C. Each chapter card opens on a short phrase of C (alternating its two halves, a recurring chapter motif); B carries the chapter body, with start points chosen so the same passage never returns within ~90 s (usually 2–3 min); the conclusion ends on B's natural ending. Files live in assets/music/ (not committed).",
     "tracks": {
       "B": "assets/music/trackB_inspirational-documentary-cinematic-piano_132236.mp3",
       "C": "assets/music/trackC_documentary-piano-background_191757.mp3"
@@ -34,7 +34,21 @@
     "cues": [
       {"anchor": "intro",      "offset": 0.0,  "track": "B", "from": 0.0,  "xfade": 0.3, "note": "from the first logo frame: B's opening build, carries through the hook"},
       {"anchor": "story",      "offset": -1.2, "track": "C", "from": 0.0,  "xfade": 2.5, "note": "introduction: soft piano"},
-      {"anchor": "title_card", "offset": -0.8, "track": "B", "from": 34.0, "xfade": 2.5, "note": "title swell, carries Chapter 1 (continues where the hook left B, no repeat)"}
+      {"anchor": "title_card", "offset": -0.8, "track": "B", "from": 34.0, "xfade": 2.5, "note": "title swell, carries Chapter 1 (continues where the hook left B, no repeat)"},
+      {"anchor": "chapter_2", "offset": -1.0, "track": "C", "from": 0.0, "xfade": 2.5, "note": "162–191s: C 0–29, chapter motif"},
+      {"anchor": "chapter_2_p2", "offset": -0.6, "track": "B", "from": 20.0, "xfade": 3.0, "note": "188–254s: B 20–87, same passage last heard ≥122s apart"},
+      {"anchor": "chapter_3", "offset": -1.0, "track": "C", "from": 31.0, "xfade": 2.5, "note": "252–281s: C 31–60, chapter motif"},
+      {"anchor": "chapter_3_p3", "offset": -0.6, "track": "B", "from": 87.0, "xfade": 3.0, "note": "278–337s: B 87–146, same passage last heard ≥145s apart"},
+      {"anchor": "chapter_4", "offset": -1.0, "track": "C", "from": 0.0, "xfade": 2.5, "note": "335–363s: C 0–28, chapter motif"},
+      {"anchor": "chapter_4_p2", "offset": -0.6, "track": "B", "from": 20.0, "xfade": 3.0, "note": "360–414s: B 20–74, same passage last heard ≥172s apart"},
+      {"anchor": "chapter_5", "offset": -1.0, "track": "C", "from": 31.0, "xfade": 2.5, "note": "411–440s: C 31–60, chapter motif"},
+      {"anchor": "chapter_5_p2", "offset": -0.6, "track": "B", "from": 74.0, "xfade": 3.0, "note": "437–496s: B 74–133, same passage last heard ≥172s apart"},
+      {"anchor": "chapter_6", "offset": -1.0, "track": "C", "from": 0.0, "xfade": 2.5, "note": "493–521s: C 0–28, chapter motif"},
+      {"anchor": "chapter_6_p3", "offset": -0.6, "track": "B", "from": 20.0, "xfade": 3.0, "note": "518–589s: B 20–90, same passage last heard ≥135s apart"},
+      {"anchor": "chapter_7", "offset": -1.0, "track": "C", "from": 31.0, "xfade": 2.5, "note": "586–613s: C 31–57, chapter motif"},
+      {"anchor": "chapter_7_p3", "offset": -0.6, "track": "B", "from": 20.0, "xfade": 3.0, "note": "610–655s: B 20–65, same passage last heard ≥91s apart"},
+      {"anchor": "conclusion", "offset": -1.0, "track": "C", "from": 0.0, "xfade": 2.5, "note": "652–679s: C 0–26, chapter motif"},
+      {"anchor": "conclusion_p5", "offset": -0.6, "track": "B", "from": 112.7, "xfade": 3.0, "note": "676–729s: B 113–166, natural ending"}
     ]
   }
 }

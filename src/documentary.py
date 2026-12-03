@@ -435,8 +435,10 @@ def build_timeline(doc: DocScript, narrator: Narrator, cache_dir: Path | None = 
             tl.anchors["story"] = t
 
         para_t: list[float] = []
+        sec_key = {"chapter": f"chapter_{sec.number}", "conclusion": "conclusion"}.get(sec.kind, "story")
         for pi, para in enumerate(sec.paragraphs):
             para_t.append(t)
+            tl.anchors[f"{sec_key}_p{pi}"] = t          # paragraph starts: places for music changes
             for sent in split_sentences(para):
                 sent = replace.get(sent, sent)
                 t = say(sent, t) + SENTENCE_GAP
@@ -973,7 +975,7 @@ def render_video(tl: Timeline, plates: list[Image.Image], audio_path: Path, out_
 
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
            "-s", f"{W}x{H}", "-r", str(fps), "-i", "pipe:0", "-ss", f"{start:.3f}", "-i", str(audio_path),
-           "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-tune", "film", "-crf", "21", "-maxrate", "12M", "-bufsize", "24M",
+           "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-tune", "film", "-crf", str(BODY_CRF), "-maxrate", BODY_MAXRATE, "-bufsize", "40M",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{duration - start:.3f}",
            "-movflags", "+faststart", str(out_path)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
@@ -1175,8 +1177,11 @@ def concat_with_intro(intro: Path, body: Path, out: Path, fps: int) -> Path:
     return out
 
 
+BODY_CRF, BODY_MAXRATE = 21, "12M"      # body encode; the final master re-encodes from it
+
+
 def mux_with_intro(intro: Path, body: Path, audio: Path, out: Path, fps: int, dur: float,
-                   tail_fade: bool = False) -> Path:
+                   tail_fade: bool = False, youtube: bool = False) -> Path:
     """Intro pictures + documentary pictures, under one continuous soundtrack (audio covers
     both, so the music runs through the join)."""
     vf = (f"[0:v]fps={fps},scale={W}:{H},setsar=1,format=yuv420p[v0];"
@@ -1188,11 +1193,23 @@ def mux_with_intro(intro: Path, body: Path, audio: Path, out: Path, fps: int, du
         af += f",afade=t=out:st={dur - 2.0:.3f}:d=2.0"
     else:
         vf += ";[vc]null[v]"
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(intro), "-i", str(body), "-i", str(audio),
-                    "-filter_complex", vf, "-map", "[v]", "-map", "2:a", "-af", af, "-t", f"{dur:.3f}",
-                    "-c:v", "libx264", "-preset", "medium", "-tune", "film", "-crf", "20", "-maxrate", "12M",
-                    "-bufsize", "24M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
-                    "-movflags", "+faststart", str(out)], check=True)
+    base = ["ffmpeg", "-y", "-v", "error", "-i", str(intro), "-i", str(body), "-i", str(audio),
+            "-filter_complex", vf, "-map", "[v]", "-map", "2:a", "-af", af, "-t", f"{dur:.3f}",
+            "-c:v", "libx264", "-preset", "medium", "-tune", "film", "-pix_fmt", "yuv420p"]
+    if not youtube:
+        subprocess.run(base + ["-crf", "20", "-maxrate", "12M", "-bufsize", "24M", "-c:a", "aac", "-b:a", "192k",
+                               "-movflags", "+faststart", str(out)], check=True)
+        return out
+    # YouTube master: two-pass H.264 High@4.2, 14 Mb/s average (≤16 Mb/s peaks), closed GOP of
+    # half the frame rate, AAC-LC 320 kb/s 48 kHz stereo.
+    v = ["-profile:v", "high", "-level", "4.2", "-b:v", "14M", "-maxrate", "16M", "-bufsize", "28M",
+         "-g", str(fps // 2), "-bf", "2", "-flags", "+cgop", "-sc_threshold", "0"]
+    plog = str(out.with_suffix(".x264pass"))
+    subprocess.run(base + v + ["-pass", "1", "-passlogfile", plog, "-an", "-f", "mp4", "/dev/null"], check=True)
+    subprocess.run(base + v + ["-pass", "2", "-passlogfile", plog, "-c:a", "aac", "-b:a", "320k", "-ar", "48000",
+                               "-ac", "2", "-movflags", "+faststart", str(out)], check=True)
+    for f in out.parent.glob(out.with_suffix(".x264pass").name + "*"):
+        f.unlink()
     return out
 
 
@@ -1322,7 +1339,8 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
 
     def finish(body: Path, final: Path, tail_fade: bool = False) -> Path:
         if lead:                     # one continuous score over intro + film
-            mux_with_intro(intro, body, audio_path, final, fps, lead + media_duration(body), tail_fade)
+            mux_with_intro(intro, body, audio_path, final, fps, lead + media_duration(body), tail_fade,
+                           youtube=not tail_fade)
         elif intro_dur:
             concat_with_intro(intro, body, final, fps)
         else:
@@ -1339,6 +1357,8 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
         video_path = render_video(tl, plates, body_audio, out_dir / "preview.mp4", fps=fps,
                                   burn_subs=burn_subs, limit=preview, start=preview_start)
     else:
+        global BODY_CRF, BODY_MAXRATE
+        BODY_CRF, BODY_MAXRATE = 14, "40M"       # near-lossless intermediate for the two-pass master
         body = render_video(tl, plates, body_audio, out_dir / "body.mp4", fps=fps, burn_subs=burn_subs)
         video_path = finish(body, out_dir / "video.mp4")
     log.info("Done → %s", video_path)
