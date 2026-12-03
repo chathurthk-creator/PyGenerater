@@ -15,8 +15,8 @@
 
 ## Key numbers
 
-- **Runtime:** about 14:03 of documentary (cold open, 15 s logo, 8 chapters), plus a 20 s end screen, for **≈ 14:23** in total.
-- **Narration:** 1,966 words at ≈ 156 wpm, with deliberate pauses.
+- **Runtime:** about 14:05 of documentary (cold open, 15 s logo, 8 chapters), plus a 20 s end screen, for **≈ 14:25** in total.
+- **Narration:** 1,973 words at ≈ 156 wpm, with deliberate pauses.
 - **Images:** 149 unique illustrations, averaging 5.6 s on screen. No filler repeats.
 - **Format:** 1920×1080 · 24 fps · MP4 H.264 · AAC stereo 48 kHz · English subtitles.
 

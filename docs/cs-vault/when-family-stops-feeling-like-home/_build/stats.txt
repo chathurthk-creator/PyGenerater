@@ -1,20 +1,20 @@
-scenes=149 words=1966 vo_end=14:03 total=14:23 logo=00:31 cues=208
+scenes=149 words=1973 vo_end=14:05 total=14:25 logo=00:31 cues=208
 00:00 Cold Open
 00:31 CS Vault
 00:46 The Family Everyone Thinks You Have
-02:29 The Child Who Learned to Stay Quiet
-04:22 A Thousand Small Goodbyes
-06:15 The Weight of Walking Away
-07:41 A Gate, Not a Wall
-09:08 The Silence After
+02:34 The Child Who Learned to Stay Quiet
+04:27 A Thousand Small Goodbyes
+06:20 The Weight of Walking Away
+07:43 A Gate, Not a Wall
+09:11 The Silence After
 10:24 Can a Bridge Be Rebuilt?
-12:21 What Home Really Means
+12:20 What Home Really Means
 C0 Cold Open: 7 scenes, 31s, 68 words
-C1 The Family Everyone Thinks You Have: 19 scenes, 103s, 249 words
+C1 The Family Everyone Thinks You Have: 19 scenes, 108s, 262 words
 C2 The Child Who Learned to Stay Quiet: 19 scenes, 113s, 272 words
 C3 A Thousand Small Goodbyes: 23 scenes, 113s, 262 words
-C4 The Weight of Walking Away: 14 scenes, 86s, 208 words
+C4 The Weight of Walking Away: 14 scenes, 84s, 201 words
 C5 A Gate, Not a Wall: 17 scenes, 88s, 211 words
-C6 The Silence After: 15 scenes, 76s, 182 words
+C6 The Silence After: 15 scenes, 73s, 175 words
 C7 Can a Bridge Be Rebuilt?: 20 scenes, 117s, 272 words
-C8 What Home Really Means: 15 scenes, 102s, 242 words
+C8 What Home Really Means: 15 scenes, 105s, 250 words

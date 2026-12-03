@@ -99,14 +99,14 @@ Reuse the **same fonts, colours, positions and animation presets as the previous
 | Cold Open | 00:00 | S001–S007 |
 | CS Vault logo (15 s) | 00:31 | — |
 | Ch 1 — The Family Everyone Thinks You Have | 00:46 | S008–S026 |
-| Ch 2 — The Child Who Learned to Stay Quiet | 02:29 | S027–S045 |
-| Ch 3 — A Thousand Small Goodbyes | 04:22 | S046–S068 |
-| Ch 4 — The Weight of Walking Away | 06:15 | S069–S082 |
-| Ch 5 — A Gate, Not a Wall | 07:41 | S083–S099 |
-| Ch 6 — The Silence After | 09:08 | S100–S114 |
+| Ch 2 — The Child Who Learned to Stay Quiet | 02:34 | S027–S045 |
+| Ch 3 — A Thousand Small Goodbyes | 04:27 | S046–S068 |
+| Ch 4 — The Weight of Walking Away | 06:20 | S069–S082 |
+| Ch 5 — A Gate, Not a Wall | 07:43 | S083–S099 |
+| Ch 6 — The Silence After | 09:11 | S100–S114 |
 | Ch 7 — Can a Bridge Be Rebuilt? | 10:24 | S115–S134 |
-| Ch 8 — What Home Really Means | 12:21 | S135–S149 |
-| End screen | 14:03 | (S149 background) |
-| **Video ends** | **14:23** | |
+| Ch 8 — What Home Really Means | 12:20 | S135–S149 |
+| End screen | 14:05 | (S149 background) |
+| **Video ends** | **14:25** | |
 
 Per-image start and end times, durations, motion, transitions and sound cues are in [`06b_edit_timeline.csv`](06b_edit_timeline.csv), which opens in Excel or Google Sheets.
