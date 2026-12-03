@@ -24,6 +24,16 @@ def lead_desc(plan: dict) -> str:
     return plan["lead"].split(", ", 1)[1]
 
 
+NOT_MAYA = ("Important: this shot does not show Maya. Ignore any reference image earlier in this chat. "
+            "Every woman in this image is a different fictional person who must not resemble Maya: "
+            "a clearly different face, no dark curly pinned-up hair, no gold hoop earrings and none of Maya's outfits.")
+PEOPLE = ("woman", "women", "wife", "mother", "couple", "researcher", "friends")
+
+
+def has_other_women(e: dict) -> bool:
+    return not e["maya"] and any(w in e["scene"].lower() for w in PEOPLE)
+
+
 def full_prompt(plan: dict, e: dict) -> str:
     parts = ["Photorealistic cinematic documentary still in 16:9 widescreen landscape format."]
     if e["maya"]:
@@ -32,6 +42,8 @@ def full_prompt(plan: dict, e: dict) -> str:
     if e["maya"]:
         parts.append(f"Maya is {lead_desc(plan)}. She is wearing {plan['wardrobe'][e['wardrobe']]}. "
                      "Keep her face, hairstyle, skin tone, age and body proportions identical to the reference image.")
+    elif has_other_women(e):
+        parts.append(NOT_MAYA)
     if e.get("expression"):
         parts.append(f"Expression and body language: {e['expression']}.")
     parts.append(f"Camera: {e['camera']}; {e['lens']}.")
@@ -136,7 +148,9 @@ def main(script: Path) -> Path:
     add("## 3. Shot-by-shot prompt pack")
     add("")
     add("Each prompt below stands on its own and can be pasted straight into ChatGPT. For shots with Maya, keep "
-        "`shot_00.jpg` attached in the same chat, or re-attach it if you start a new chat.")
+        "`shot_00.jpg` attached in the same chat, or re-attach it if you start a new chat. "
+        "Generate every shot without Maya (couples, families, the researcher) in a **separate new chat with no reference "
+        "image**, otherwise ChatGPT tends to reuse Maya's face and the viewer will think she is in a relationship.")
     add("")
     cur = None
     for e in shots:
