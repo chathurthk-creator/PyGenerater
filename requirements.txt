@@ -57,3 +57,6 @@ tqdm>=4.66.4
 
 # Local scheduler (optional — run_scheduler.py falls back to a simple loop)
 apscheduler>=3.10.4
+# Optional (1080p intro upscaling): torch + spandrel. Falls back to Lanczos without them.
+# torch
+# spandrel

@@ -9,8 +9,9 @@ Examples:
 Outputs go to generated/documentaries/<script-name>/:
   video.mp4, subtitles.srt, narration.wav, thumbnail.jpg,
   youtube.json + description.txt (title, chapters with real timestamps, tags),
-  shotlist.json (image prompts — drop real images into
-  documentaries/<script-name>_images/shot_NN.jpg and re-run to use them).
+  shotlist.json (image list). Images come from documentaries/<script-name>_images/
+  (file names and prompts in documentaries/<script-name>.shots.json); the render
+  stops and lists any missing image unless --allow-missing is given.
 """
 
 from __future__ import annotations
@@ -35,15 +36,21 @@ def main() -> None:
                     help="Folder of shot_NN.jpg images (default: <script>_images next to the script)")
     ap.add_argument("--preview", type=float, default=None, metavar="SECONDS",
                     help="Render only the first N seconds (preview.mp4)")
+    ap.add_argument("--preview-start", type=float, default=0.0, metavar="SECONDS",
+                    help="With --preview: start the preview this far into the documentary")
     ap.add_argument("--no-music", action="store_true", help="Narration only, no ambient pad")
     ap.add_argument("--no-burn-subs", action="store_true", help="Don't burn subtitles in (SRT is still written)")
     ap.add_argument("--out", type=Path, default=None, help="Output folder")
+    ap.add_argument("--intro", type=Path, default=Path("generated/brand/cs_vault_intro_1080p.mp4"),
+                    help="Channel intro to prepend (build it with scripts/make_intro.py)")
+    ap.add_argument("--allow-missing", action="store_true",
+                    help="Draft only: render clearly-labelled placeholders for missing images")
     a = ap.parse_args()
 
     result = generate_documentary(
         a.script, out_dir=a.out, engine=a.tts, voice=a.voice, fps=a.fps,
         music=not a.no_music, burn_subs=not a.no_burn_subs, images_dir=a.images,
-        preview=a.preview)
+        preview=a.preview, preview_start=a.preview_start, intro=a.intro, allow_missing=a.allow_missing)
     print(json.dumps(result, indent=2))
 
 

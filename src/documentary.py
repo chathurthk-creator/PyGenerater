@@ -31,7 +31,6 @@ or a procedural "cinematic mood plate" so a render never stalls.
 
 from __future__ import annotations
 
-import io
 import json
 import math
 import re
@@ -60,9 +59,10 @@ PARAGRAPH_GAP = 0.78
 SECTION_GAP = 1.2
 TITLE_CARD = 5.0
 CHAPTER_CARD = 3.6
-OUTRO_CARD = 6.0
+END_SCREEN = 18.0                        # branded end screen (subscribe + 2 video slots)
+END_VO_AT = 0.9                          # end-screen voiceover starts this far in
 XFADE = 1.0
-MAX_SHOT = 11.0                          # longer shots are split into re-framed variants
+MAX_SHOT = 10.0                          # longer shots are split into re-framed variants
 
 VOICES_DIR = config.BASE_DIR / "assets" / "voices"
 PIPER_VOICES = {
@@ -317,6 +317,7 @@ class Card:
     kicker: str
     title: str
     big: bool = False
+    kind: str = "card"          # card | endscreen
 
 
 @dataclass
@@ -336,12 +337,35 @@ class Timeline:
     cards: list[Card] = field(default_factory=list)
     shots: list[Shot] = field(default_factory=list)
     chapters: list[tuple[float, str]] = field(default_factory=list)
-    prompts: list[tuple[str, int]] = field(default_factory=list)   # (prompt, section)
+    prompts: list[dict] = field(default_factory=list)   # {file, prompt, split_with?, section}
     narration: np.ndarray | None = None
     sr: int = 24000
+    end_cues: list[Cue] = field(default_factory=list)
 
 
-def build_timeline(doc: DocScript, narrator: Narrator) -> Timeline:
+END_VO = ("If you enjoyed this video, subscribe to C.S. Vault for more fascinating insights "
+          "into psychology and human behaviour.")
+
+
+def _cached_synth(narrator: Narrator, text: str, cache_dir: Path | None) -> np.ndarray:
+    """TTS with an on-disk cache so re-renders (e.g. after adding images) reuse the
+    exact same narration and timing."""
+    if cache_dir is None:
+        return narrator.synth(text)
+    import hashlib
+    key = hashlib.sha1(f"{narrator.engine}|{narrator.voice}|{narrator.length_scale}|{narrator.rate}|{text}"
+                       .encode()).hexdigest()[:16]
+    f = cache_dir / f"{key}.npy"
+    if f.exists():
+        return np.load(f)
+    cache_dir.mkdir(parents=True, exist_ok=True)
+    a = narrator.synth(text)
+    np.save(f, a)
+    return a
+
+
+def build_timeline(doc: DocScript, narrator: Narrator, cache_dir: Path | None = None,
+                   plan: dict | None = None) -> Timeline:
     tl = Timeline(sr=narrator.sr)
     sr = narrator.sr
     pieces: list[tuple[float, np.ndarray]] = []
@@ -365,7 +389,7 @@ def build_timeline(doc: DocScript, narrator: Narrator) -> Timeline:
 
         for pi, para in enumerate(sec.paragraphs):
             for sent in split_sentences(para):
-                audio = narrator.synth(tts_text(sent, doc.channel))
+                audio = _cached_synth(narrator, tts_text(sent, doc.channel), cache_dir)
                 dur = len(audio) / sr
                 pieces.append((t, audio))
                 tl.cues.extend(_subtitle_chunks(sent, t, t + dur))
@@ -381,11 +405,16 @@ def build_timeline(doc: DocScript, narrator: Narrator) -> Timeline:
             t += TITLE_CARD
         sec_end = t
         if si == len(doc.sections) - 1:
-            tl.cards.append(Card(t, OUTRO_CARD, "EXPLORE THE PSYCHOLOGY BEHIND EVERYDAY HUMAN BEHAVIOUR",
-                                 channel_name(doc.channel), big=True))
-            t += OUTRO_CARD
             sec_end = t
-        _place_shots(tl, sec, si, sec_start, sec_end)
+            tl.cards.append(Card(t, END_SCREEN, "", channel_name(doc.channel), kind="endscreen"))
+            vo = _cached_synth(narrator, END_VO, cache_dir)
+            pieces.append((t + END_VO_AT, vo))
+            tl.end_cues = _subtitle_chunks(END_VO.replace("C.S.", "CS"), t + END_VO_AT,
+                                           t + END_VO_AT + len(vo) / sr)
+            t += END_SCREEN
+        entries = (plan["sections"][si] if plan and si < len(plan["sections"])
+                   else [{"file": None, "prompt": p} for p in sec.shots])
+        _place_shots(tl, entries, si, sec_start, sec_end)
 
     tl.duration = t
     audio = np.zeros(int(math.ceil(t * sr)) + sr, np.float32)
@@ -396,10 +425,10 @@ def build_timeline(doc: DocScript, narrator: Narrator) -> Timeline:
     return tl
 
 
-def _place_shots(tl: Timeline, sec: Section, si: int, start: float, end: float) -> None:
+def _place_shots(tl: Timeline, entries: list[dict], si: int, start: float, end: float) -> None:
     keys = []
-    for p in sec.shots:
-        tl.prompts.append((p, si))
+    for e in entries:
+        tl.prompts.append({**e, "section": si})
         keys.append(len(tl.prompts) - 1)
     # Split the section evenly between its listed shots, then break long shots
     # into re-framed variants so the picture changes every ~6–11 s.
@@ -409,11 +438,11 @@ def _place_shots(tl: Timeline, sec: Section, si: int, start: float, end: float) 
         n = max(1, math.ceil(per / MAX_SHOT))
         sub = per / n
         for v in range(n):
-            tl.shots.append(Shot(s0 + v * sub, s0 + (v + 1) * sub, tl.prompts[key][0], key,
+            tl.shots.append(Shot(s0 + v * sub, s0 + (v + 1) * sub, tl.prompts[key]["prompt"], key,
                                  variant=key * 7 + v, section=si))
 
 
-def _subtitle_chunks(sentence: str, start: float, end: float, max_chars: int = 84) -> list[Cue]:
+def _subtitle_chunks(sentence: str, start: float, end: float, max_chars: int = 74) -> list[Cue]:
     words = sentence.split()
     chunks: list[list[str]] = [[]]
     for w in words:
@@ -578,10 +607,15 @@ def _grade(img: Image.Image) -> Image.Image:
     """Cinematic grade + vignette baked into the plate."""
     a = np.asarray(img.convert("RGB").resize((PW, PH), Image.LANCZOS)
                    if img.size != (PW, PH) else img.convert("RGB"), np.float32) / 255.0
-    a = a * 0.92 + 0.02                                        # lift blacks slightly
+    # Normalise exposure part-way so images from different generators/sessions
+    # sit together, then one shared look: lifted blacks, slight desaturation,
+    # blue-leaning shadows and warm (gold) highlights — the CS Vault palette.
+    m = float(a.mean())
+    a = np.clip(a * (1 + 0.5 * (0.40 / max(m, 0.05) - 1)), 0, 1)
+    a = a * 0.93 + 0.02
     lum = a.mean(axis=2, keepdims=True)
-    a = lum + (a - lum) * 0.88                                 # gentle desaturation
-    a = a + np.array([0.012, 0.0, -0.01]) * (1 - lum) + np.array([0.015, 0.006, -0.012]) * lum
+    a = lum + (a - lum) * 0.90
+    a = a + np.array([-0.008, 0.002, 0.018]) * (1 - lum) ** 2 + np.array([0.016, 0.007, -0.012]) * lum ** 2
     yy, xx = np.mgrid[0:PH, 0:PW].astype(np.float32)
     r = np.sqrt(((xx - PW / 2) / (PW / 2)) ** 2 + ((yy - PH / 2) / (PH / 2)) ** 2)
     a *= (1 - 0.42 * np.clip(r - 0.45, 0, 1) ** 1.5)[..., None]
@@ -596,55 +630,67 @@ def _cover(img: Image.Image, w: int, h: int) -> Image.Image:
     return img.crop((l, t, l + w, t + h))
 
 
-def _gemini_image(prompt: str) -> Image.Image | None:
-    if not config.GEMINI_API_KEY or config.IMAGE_BACKEND == "gradient":
+class MissingImagesError(RuntimeError):
+    pass
+
+
+def _find_image(images_dir: Path | None, name: str | None) -> Path | None:
+    if not images_dir or not name:
         return None
-    try:
-        from google import genai
-        from google.genai import types as gtypes
-        client = genai.Client(api_key=config.GEMINI_API_KEY)
-        res = client.models.generate_images(
-            model=config.GEMINI_IMAGE_MODEL, prompt=prompt,
-            config=gtypes.GenerateImagesConfig(number_of_images=1, aspect_ratio="16:9"))
-        if res.generated_images:
-            return Image.open(io.BytesIO(res.generated_images[0].image.image_bytes)).convert("RGB")
-    except Exception as exc:
-        log.warning("Gemini image failed: %s", exc)
+    stem = Path(name).stem
+    for ext in ("jpg", "jpeg", "png", "webp"):
+        p = images_dir / f"{stem}.{ext}"
+        if p.exists():
+            return p
     return None
 
 
-IMAGE_STYLE = ("cinematic still, photorealistic, 35mm film, shallow depth of field, soft natural light, "
-               "muted film colour grade, psychology documentary, 16:9, no text, no logos")
+def _split_screen(a: Image.Image, b: Image.Image) -> Image.Image:
+    """Edit-level split screen: two separate photos side by side with a thin gold divider."""
+    half = PW // 2
+    out = Image.new("RGB", (PW, PH), (0, 0, 0))
+    out.paste(_cover(a, half - 3, PH), (0, 0))
+    out.paste(_cover(b, PW - half - 3, PH), (half + 3, 0))
+    d = ImageDraw.Draw(out)
+    d.rectangle([half - 3, 0, half + 2, PH], fill=(10, 14, 24))
+    d.rectangle([half - 1, int(PH * 0.08), half, int(PH * 0.92)], fill=ACCENT)
+    return out
 
 
-def image_prompt(shot: str) -> str:
-    return f"{shot}. {IMAGE_STYLE}"
+def _missing_plate(entry: dict, i: int) -> Image.Image:
+    img = procedural_plate(entry["prompt"], entry["section"], seed=i)
+    d = ImageDraw.Draw(img)
+    msg = f"MISSING IMAGE: {entry.get('file') or f'shot {i}'}"
+    d.text((PW // 2 - 500, PH // 2 - 40), msg, font=font(SANS_BOLD, 64), fill=(255, 80, 80),
+           stroke_width=3, stroke_fill=(0, 0, 0))
+    return img
 
 
-def load_plates(tl: Timeline, out_dir: Path, images_dir: Path | None) -> list[Image.Image]:
+def load_plates(tl: Timeline, out_dir: Path, images_dir: Path | None,
+                allow_missing: bool = False) -> list[Image.Image]:
+    """One graded plate per planned shot. Real images are required: a missing one
+    raises (listing every missing file) unless allow_missing=True, in which case a
+    clearly-labelled placeholder is used for a draft render."""
     plates_dir = out_dir / "plates"
     plates_dir.mkdir(parents=True, exist_ok=True)
+    missing = []
+    for i, e in enumerate(tl.prompts):
+        for name in filter(None, (e.get("file"), e.get("split_with"))):
+            if _find_image(images_dir, name) is None:
+                missing.append(name)
+    if missing and not allow_missing:
+        raise MissingImagesError(f"{len(missing)} image(s) missing in {images_dir}: " + ", ".join(missing))
     plates: list[Image.Image] = []
-    for i, (prompt, sec) in enumerate(tl.prompts):
-        src = None
-        if images_dir:
-            for ext in ("jpg", "jpeg", "png", "webp"):
-                p = images_dir / f"shot_{i:02d}.{ext}"
-                if p.exists():
-                    src = _grade(_cover(Image.open(p).convert("RGB"), PW, PH))
-                    log.info("shot %02d: using %s", i, p.name)
-                    break
-        if src is None:
-            cached = plates_dir / f"gen_{i:02d}.jpg"
-            if cached.exists():
-                src = _grade(_cover(Image.open(cached).convert("RGB"), PW, PH))
-            else:
-                gen = _gemini_image(image_prompt(prompt))
-                if gen is not None:
-                    gen.save(cached, quality=95)
-                    src = _grade(_cover(gen, PW, PH))
-        if src is None:
-            src = procedural_plate(prompt, sec, seed=i)
+    for i, e in enumerate(tl.prompts):
+        p = _find_image(images_dir, e.get("file"))
+        q = _find_image(images_dir, e.get("split_with"))
+        if p and e.get("split_with") and q:
+            src = _grade(_split_screen(Image.open(p).convert("RGB"), Image.open(q).convert("RGB")))
+        elif p:
+            src = _grade(_cover(Image.open(p).convert("RGB"), PW, PH))
+        else:
+            src = _missing_plate(e, i)
+        log.info("plate %02d: %s", i, p.name if p else "MISSING")
         src.save(plates_dir / f"plate_{i:02d}.jpg", quality=90)
         plates.append(src)
     return plates
@@ -677,7 +723,68 @@ def _wrap(draw, text: str, f, max_w: int) -> list[str]:
     return lines
 
 
-ACCENT = (226, 182, 112)
+ACCENT = (226, 182, 112)      # CS Vault gold
+BLUE = (70, 160, 255)         # CS Vault energy blue
+NAVY = (4, 10, 24)
+
+
+def _premult(img: Image.Image) -> np.ndarray:
+    a = np.asarray(img.convert("RGBA"), np.float32) / 255.0
+    a[..., :3] *= a[..., 3:4]
+    return a
+
+
+def render_watermark(opacity: float = 0.62) -> tuple[np.ndarray, int, int]:
+    """Small logo + CS VAULT bottom-right. Returns (premultiplied RGBA, x, y)."""
+    from src.branding import logo_cutout
+    logo = logo_cutout()
+    lh = 58
+    logo = logo.resize((int(logo.width * lh / logo.height), lh), Image.LANCZOS)
+    f = font(SERIF, 26)
+    tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    tw = int(_tracked_width(tmp, "CS VAULT", f, 3))
+    img = Image.new("RGBA", (logo.width + 10 + tw + 8, lh), (0, 0, 0, 0))
+    img.alpha_composite(logo, (0, 0))
+    d = ImageDraw.Draw(img)
+    _tracked(d, (logo.width + 10, lh / 2 - 16), "CS VAULT", f, (*ACCENT, 255), 3)
+    arr = _premult(img) * opacity
+    return arr, W - img.width - 40, H - lh - 34
+
+
+def render_end_screen() -> np.ndarray:
+    """Opaque end screen: logo, two 'watch next' slots for YouTube end-screen
+    elements, subscribe reminder. Returns float32 RGB 0..255."""
+    from src.branding import LOGO_STILL, logo_cutout
+    bg = Image.open(LOGO_STILL).convert("RGB").resize((W, H)).filter(ImageFilter.GaussianBlur(22))
+    a = np.asarray(bg, np.float32) * 0.28 + np.array(NAVY, np.float32) * 0.6
+    img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+    logo = logo_cutout()
+    lh = 250
+    logo = logo.resize((int(logo.width * lh / logo.height), lh), Image.LANCZOS)
+    img.alpha_composite(logo, ((W - logo.width) // 2, 40))
+    d = ImageDraw.Draw(img)
+    bw, bh, gap = 640, 360, 120
+    y = 370
+    kf = font(SANS_BOLD, 24)
+    for k, x in enumerate(((W - 2 * bw - gap) // 2, (W + gap) // 2)):
+        box = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        bd = ImageDraw.Draw(box)
+        bd.rounded_rectangle([x - 6, y - 6, x + bw + 6, y + bh + 6], 18, outline=(*BLUE, 160), width=10)
+        img.alpha_composite(box.filter(ImageFilter.GaussianBlur(10)))
+        d.rounded_rectangle([x, y, x + bw, y + bh], 14, fill=(6, 12, 26, 235), outline=(*ACCENT, 255), width=3)
+        label = "WATCH NEXT" if k == 0 else "RECOMMENDED"
+        lw = _tracked_width(d, label, kf, 6)
+        _tracked(d, (x + (bw - lw) / 2, y + bh / 2 - 14), label, kf, (*ACCENT, 150), 6)
+    sf = font(SANS_BOLD, 34)
+    txt = "SUBSCRIBE"
+    tw = _tracked_width(d, txt, sf, 5)
+    px, py, pw, ph = (W - tw) / 2 - 56, 800, tw + 112, 78
+    d.rounded_rectangle([px, py, px + pw, py + ph], 39, fill=(*ACCENT, 255))
+    _tracked(d, ((W - tw) / 2, py + 19), txt, sf, NAVY, 5)
+    tf = font(SANS, 30)
+    tag = "More psychology and human behaviour every week"
+    d.text(((W - d.textlength(tag, font=tf)) / 2, 905), tag, font=tf, fill=(236, 230, 218, 230))
+    return np.asarray(img.convert("RGB"), np.float32)
 
 
 def render_card(card: Card) -> np.ndarray:
@@ -692,7 +799,10 @@ def render_card(card: Card) -> np.ndarray:
     top = (H - block) // 2 + 20
     kw = _tracked_width(d, card.kicker, kick_f, 9)
     _tracked(d, ((W - kw) / 2, top - 90), card.kicker, kick_f, (*ACCENT, 255), 9)
-    d.line([(W / 2 - 60, top - 36), (W / 2 + 60, top - 36)], fill=(*ACCENT, 230), width=2)
+    glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(glow).line([(W / 2 - 140, top - 36), (W / 2 + 140, top - 36)], fill=(*BLUE, 200), width=8)
+    img.alpha_composite(glow.filter(ImageFilter.GaussianBlur(8)))
+    d.line([(W / 2 - 70, top - 36), (W / 2 + 70, top - 36)], fill=(*ACCENT, 240), width=2)
     for i, ln in enumerate(lines):
         tw = d.textlength(ln, font=title_f)
         d.text(((W - tw) / 2, top + i * lh), ln, font=title_f, fill=(246, 240, 230, 255))
@@ -712,7 +822,7 @@ def render_subtitle(text: str) -> np.ndarray:
     img = Image.new("RGBA", (W, SUB_BAND_H), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     f = font(SANS, 46)
-    lines = _wrap(d, text, f, 1480)
+    lines = _wrap(d, text, f, 1300)
     lh = 60
     y0 = SUB_BAND_H - 40 - len(lines) * lh
     for i, ln in enumerate(lines):
@@ -739,8 +849,9 @@ def _ease(p: float) -> float:
 def _kenburns(plate: Image.Image, shot: Shot, t: float) -> np.ndarray:
     rng = np.random.default_rng(shot.variant)
     zoom_in = rng.random() < 0.6
-    z0, z1 = (1.0, 1.12) if zoom_in else (1.12, 1.0)
-    ang = rng.uniform(0, 2 * math.pi)
+    z0, z1 = (1.0, 1.08) if zoom_in else (1.08, 1.0)
+    # mostly horizontal drift (slight vertical component) — a gentle camera move
+    ang = (0.0 if rng.random() < 0.5 else math.pi) + rng.uniform(-0.25, 0.25)
     span = shot.end - shot.start + XFADE
     p = (t - shot.start) / span
     p = 0.15 * p + 0.85 * _ease(p)            # mostly eased, never fully static
@@ -757,24 +868,29 @@ def _kenburns(plate: Image.Image, shot: Shot, t: float) -> np.ndarray:
 
 
 def render_video(tl: Timeline, plates: list[Image.Image], audio_path: Path, out_path: Path,
-                 fps: int = 24, burn_subs: bool = True, limit: float | None = None) -> Path:
-    duration = min(tl.duration, limit) if limit else tl.duration
+                 fps: int = 24, burn_subs: bool = True, limit: float | None = None,
+                 start: float = 0.0) -> Path:
+    duration = min(tl.duration, start + limit) if limit else tl.duration
     n_frames = int(duration * fps)
+    first = int(start * fps)
     card_cache: dict[int, np.ndarray] = {}
     sub_cache: dict[int, np.ndarray] = {}
     grain_rng = np.random.default_rng(7)
     grain = [grain_rng.normal(0, 2.2, (H, W, 1)).astype(np.float32) for _ in range(6)]
+    wm, wm_x, wm_y = render_watermark()
+    wm_h, wm_w = wm.shape[:2]
+    end_frame = None
 
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-           "-s", f"{W}x{H}", "-r", str(fps), "-i", "pipe:0", "-i", str(audio_path),
+           "-s", f"{W}x{H}", "-r", str(fps), "-i", "pipe:0", "-ss", f"{start:.3f}", "-i", str(audio_path),
            "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-tune", "film", "-crf", "21", "-maxrate", "12M", "-bufsize", "24M",
-           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-t", f"{duration:.3f}",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{duration - start:.3f}",
            "-movflags", "+faststart", str(out_path)]
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     shots = tl.shots
     si = 0
     try:
-        for fi in range(n_frames):
+        for fi in range(first, n_frames):
             t = fi / fps
             while si + 1 < len(shots) and shots[si].end <= t:
                 si += 1
@@ -786,8 +902,17 @@ def render_video(tl: Timeline, plates: list[Image.Image], audio_path: Path, out_
                 a = _ease((t - (cur.end - XFADE)) / XFADE)
                 frame = frame * (1 - a) + _kenburns(plates[nxt.image_key], nxt, t) * a
 
+            on_card = False
             for ci, card in enumerate(tl.cards):
-                if card.start <= t < card.start + card.dur:
+                if card.kind == "endscreen" and t >= card.start - 1.0:
+                    if end_frame is None:
+                        end_frame = render_end_screen()
+                    k = _ease((t - card.start + 1.0) / 1.2)
+                    frame = frame * (1 - k) + end_frame * k
+                    on_card = True
+                    continue
+                if card.kind == "card" and card.start <= t < card.start + card.dur:
+                    on_card = True
                     k = min((t - card.start) / 0.8, (card.start + card.dur - t) / 0.8, 1.0)
                     k = _ease(k)
                     frame *= 1 - 0.45 * k                       # dim the picture under the card
@@ -795,6 +920,10 @@ def render_video(tl: Timeline, plates: list[Image.Image], audio_path: Path, out_
                     if ov is None:
                         ov = card_cache[ci] = render_card(card)
                     frame = frame * (1 - ov[..., 3:4] * k) + ov[..., :3] * 255 * k
+            if not on_card:
+                # CS Vault watermark, bottom-right (fades out under cards)
+                reg = frame[wm_y:wm_y + wm_h, wm_x:wm_x + wm_w]
+                frame[wm_y:wm_y + wm_h, wm_x:wm_x + wm_w] = reg * (1 - wm[..., 3:4]) + wm[..., :3] * 255
             if burn_subs:
                 for qi, cue in enumerate(tl.cues):
                     if cue.start - 0.05 <= t < cue.end + 0.15:
@@ -808,7 +937,7 @@ def render_video(tl: Timeline, plates: list[Image.Image], audio_path: Path, out_
                         frame[H - SUB_BAND_H:] = band * (1 - ov[..., 3:4] * k) + ov[..., :3] * 255 * k
                         break
             # global fade in/out
-            edge = min(t / 1.2, (duration - t) / 2.0, 1.0)
+            edge = min(t / 1.0, (duration - t) / 1.5, 1.0)
             if edge < 1:
                 frame *= _ease(max(edge, 0))
             frame += grain[fi % len(grain)]
@@ -871,22 +1000,30 @@ def _ts(t: float, srt: bool = False) -> str:
     return f"{int(h)}:{int(m):02d}:{int(s):02d}" if h else f"{int(m)}:{int(s):02d}"
 
 
-def write_srt(path: Path, cues: list[Cue]) -> None:
-    rows = [f"{i}\n{_ts(c.start, True)} --> {_ts(c.end + 0.15, True)}\n{c.text}\n"
-            for i, c in enumerate(cues, 1)]
+def write_srt(path: Path, cues: list[Cue], offset: float = 0.0) -> None:
+    rows = []
+    for i, c in enumerate(cues, 1):
+        nxt = cues[i].start + offset if i < len(cues) else c.end + offset + 1
+        end = min(c.end + 0.15 + offset, nxt - 0.02)        # never overlap the next cue
+        rows.append(f"{i}\n{_ts(c.start + offset, True)} --> {_ts(end, True)}\n{c.text}\n")
     path.write_text("\n".join(rows), encoding="utf-8")
 
 
-def youtube_metadata(doc: DocScript, tl: Timeline) -> dict:
+def youtube_metadata(doc: DocScript, tl: Timeline, offset: float = 0.0,
+                     references: list[str] | None = None) -> dict:
     intro = next((s for s in doc.sections if s.kind == "intro"), doc.sections[0])
     hook = next((p for p in intro.paragraphs if p.lower().startswith("today")), intro.paragraphs[-1])
-    chapters = "\n".join(f"{_ts(t)} {name}" for t, name in tl.chapters)
+    # The intro is prepended, so every chapter after the first moves by `offset`;
+    # the first chapter must stay at 0:00 for YouTube to accept the list.
+    marks = [(0.0 if i == 0 else t + offset, name) for i, (t, name) in enumerate(tl.chapters)]
+    chapters = "\n".join(f"{_ts(t)} {name}" for t, name in marks)
     sources = []
     for s in doc.sections:
         for p in s.paragraphs:
             m = re.search(r"[Rr]esearch published in (\d{4}) by ([^.]+?) examined", p)
-            if m:
+            if m and not references:
                 sources.append(f"• {m.group(2)} ({m.group(1)})")
+    sources = [f"• {r}" for r in references] if references else sources
     desc = (f"{hook}\n\n"
             f"Chapters\n{chapters}\n\n"
             + (f"Research referenced\n" + "\n".join(sources) + "\n\n" if sources else "")
@@ -900,8 +1037,8 @@ def youtube_metadata(doc: DocScript, tl: Timeline) -> dict:
                  "independence", "relationships", "marriage", "human behaviour",
                  "psychology documentary", "life satisfaction", "autonomy", doc.channel.lower()],
         "category_id": "27",          # Education
-        "duration_seconds": round(tl.duration, 1),
-        "chapters": [{"start": _ts(t), "title": n} for t, n in tl.chapters],
+        "duration_seconds": round(tl.duration + offset, 1),
+        "chapters": [{"start": _ts(t), "title": n} for t, n in marks],
     }
 
 
@@ -920,29 +1057,67 @@ def make_thumbnail(doc: DocScript, plate: Image.Image, path: Path) -> None:
         fill = ACCENT if i == len(lines) - 1 else (250, 246, 238)
         d.text((70, y + i * 110), ln, font=font(SANS_BOLD, 96), fill=fill,
                stroke_width=4, stroke_fill=(0, 0, 0))
-    _tracked(d, (72, 62), doc.channel.upper(), font(SANS_BOLD, 30), (*ACCENT, 255), 8)
+    try:
+        from src.branding import logo_cutout
+        logo = logo_cutout()
+        logo = logo.resize((int(logo.width * 96 / logo.height), 96), Image.LANCZOS)
+        img.alpha_composite(logo, (52, 30))
+    except Exception:
+        _tracked(d, (72, 62), doc.channel.upper(), font(SANS_BOLD, 30), (*ACCENT, 255), 8)
     img.convert("RGB").save(path, quality=92)
 
 
 # ═════════════════════════════════════════════════════════════════════════════
 # 7. Orchestration
 # ═════════════════════════════════════════════════════════════════════════════
+def concat_with_intro(intro: Path, body: Path, out: Path, fps: int) -> Path:
+    """Intro (fades to black) + documentary (fades up from black), re-encoded to one
+    consistent 1920×1080 / yuv420p / 48 kHz stereo stream."""
+    fc = (f"[0:v]fps={fps},scale={W}:{H},setsar=1,format=yuv420p[v0];"
+          f"[1:v]fps={fps},scale={W}:{H},setsar=1,format=yuv420p[v1];"
+          "[0:a]aresample=48000,aformat=channel_layouts=stereo[a0];"
+          "[1:a]aresample=48000,aformat=channel_layouts=stereo[a1];"
+          "[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]")
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(intro), "-i", str(body), "-filter_complex", fc,
+                    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-tune", "film",
+                    "-crf", "20", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p",
+                    "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)], check=True)
+    return out
+
+
+def media_duration(path: Path) -> float:
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                        str(path)], capture_output=True, text=True, check=True)
+    return float(r.stdout.strip())
+
+
+def load_plan(script_path: Path) -> dict | None:
+    p = script_path.with_suffix(".shots.json")
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
+
+
 def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engine: str = "auto",
                          voice: str = "jenny", fps: int = 24, music: bool = True,
                          burn_subs: bool = True, images_dir: Path | None = None,
-                         preview: float | None = None) -> dict:
+                         preview: float | None = None, preview_start: float = 0.0,
+                         intro: Path | None = None,
+                         allow_missing: bool = False) -> dict:
     if not shutil.which("ffmpeg"):
         raise RuntimeError("ffmpeg is required on PATH")
     doc = parse_script(script_path)
+    plan = load_plan(script_path)
     slug = script_path.stem
     out_dir = out_dir or (config.GENERATED_DIR / "documentaries" / slug)
     out_dir.mkdir(parents=True, exist_ok=True)
     images_dir = images_dir or (script_path.parent / f"{slug}_images")
-    log.info("Documentary: %r — %d sections", doc.title, len(doc.sections))
+    log.info("Documentary: %r — %d sections, plan=%s", doc.title, len(doc.sections), bool(plan))
 
     narrator = Narrator(engine=engine, voice=voice)
-    tl = build_timeline(doc, narrator)
+    tl = build_timeline(doc, narrator, cache_dir=out_dir / "tts_cache", plan=plan)
     log.info("Timeline: %s total, %d shots, %d subtitle cues", _ts(tl.duration), len(tl.shots), len(tl.cues))
+
+    # Fail fast on missing images, before the long render.
+    plates = load_plates(tl, out_dir, images_dir, allow_missing)
 
     mix = tl.narration.copy()
     peak = np.abs(mix).max() or 1.0
@@ -952,20 +1127,31 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
     audio_path = out_dir / "audio_mix.wav"
     write_wav(audio_path, mix, tl.sr)
     write_wav(out_dir / "narration.wav", tl.narration * 0.89 / peak, tl.sr)
-    write_srt(out_dir / "subtitles.srt", tl.cues)
 
-    shotlist = [{"file": f"shot_{i:02d}.jpg", "section": doc.sections[sec].title,
-                 "prompt": image_prompt(p)} for i, (p, sec) in enumerate(tl.prompts)]
+    intro_dur = media_duration(intro) if intro and intro.exists() and not preview else 0.0
+    write_srt(out_dir / "subtitles.srt", tl.cues + tl.end_cues, offset=intro_dur)
+
+    shotlist = [{"file": e.get("file"), "split_with": e.get("split_with"),
+                 "section": doc.sections[e["section"]].title, "prompt": e["prompt"]}
+                for e in tl.prompts]
     (out_dir / "shotlist.json").write_text(json.dumps(shotlist, indent=2, ensure_ascii=False), encoding="utf-8")
 
-    plates = load_plates(tl, out_dir, images_dir if images_dir.exists() else None)
-    meta = youtube_metadata(doc, tl)
+    meta = youtube_metadata(doc, tl, offset=intro_dur, references=(plan or {}).get("references"))
     (out_dir / "youtube.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
     (out_dir / "description.txt").write_text(meta["description"], encoding="utf-8")
     make_thumbnail(doc, plates[0], out_dir / "thumbnail.jpg")
 
-    video_path = out_dir / ("preview.mp4" if preview else "video.mp4")
-    render_video(tl, plates, audio_path, video_path, fps=fps, burn_subs=burn_subs, limit=preview)
+    if preview:
+        video_path = render_video(tl, plates, audio_path, out_dir / "preview.mp4", fps=fps,
+                                  burn_subs=burn_subs, limit=preview, start=preview_start)
+    else:
+        body = render_video(tl, plates, audio_path, out_dir / "body.mp4", fps=fps, burn_subs=burn_subs)
+        video_path = out_dir / "video.mp4"
+        if intro_dur:
+            concat_with_intro(intro, body, video_path, fps)
+            body.unlink()
+        else:
+            body.replace(video_path)
     log.info("Done → %s", video_path)
-    return {"video": str(video_path), "out_dir": str(out_dir), "duration": tl.duration,
-            "engine": narrator.engine, "chapters": meta["chapters"]}
+    return {"video": str(video_path), "out_dir": str(out_dir), "duration": media_duration(video_path),
+            "intro_seconds": intro_dur, "engine": narrator.engine, "chapters": meta["chapters"]}
