@@ -132,12 +132,13 @@ All four uploaded videos (Vajiram & Ravi "Flash News", same presenter) were **re
 
 **Errors not repeated:** the presidential "veto"; "550 → 850" as a seat count; "Article 279"; Keisham Meghachandra attributed to Maharashtra; automatic disqualification.
 
-## Originality check
+## Originality check (final script, Stage 4)
 
-The draft script was compared automatically against all four transcripts using shared word sequences (5-grams).
+The final 1,249-word script was compared automatically against all four transcripts using shared word sequences (5-grams).
 
-- **No shared 6-word or longer phrasing** occurs apart from fixed legal and constitutional terms: "two-thirds of the members present and voting", "at least half of the state legislatures", "serving or former Supreme Court judge", and the Bill's title. These are terms of art that any accurate explainer must use.
+- The **only** shared sequence of five or more words is the constitutional phrase **"at least half of the state legislatures"** (the wording of Article 368). Any accurate explainer has to use it.
 - No sentence, example or sequence is reused:
   - Our cold open uses PRS's representation-weight comparison (Chennai vs Patna), not the Malkajgiri example.
-  - Our structure is narrative (history, then the dilemma, then the two attempts, then the numbers, then the risks, then the vote, then what's next), not lesson-and-quiz.
-  - Our visuals are cinematic illustration plus map and data animation, with no on-camera presenter.
+  - Our state examples are Maharashtra, Karnataka and Gujarat zooms.
+  - Our gerrymandering demo is a fictional town with neutral colours.
+- The structure is narrative, not lecture-and-quiz, and there is no presenter, slide or headline screenshot.

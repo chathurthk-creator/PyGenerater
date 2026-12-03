@@ -1,0 +1,20 @@
+scenes=128
+words=1249
+main_runtime=9:42 (583.0s)
+with_end_screen=10:02
+IMG=28 IMG+VEC=4 FOOT(with fallback)=8 VEC=69 MAP=18 LOGO=1
+chatgpt_images_required=32 fallback_images=8 reference_sheets=2
+vector_graphics=69 map_animations=18 overlays=10
+chapter_cards=10 srt_cues=137
+  0:00  C0    Cold Open: Two Voters  (8 scenes, 75 w)
+  0:34  LOGO  CS Vault  (1 scenes, 0 w)
+  0:49  C1    Drawing the Map  (9 scenes, 87 w)
+  1:28  C2    The Freeze  (10 scenes, 105 w)
+  2:16  C3    The Southern Question  (12 scenes, 114 w)
+  3:08  C4    April to November  (16 scenes, 149 w)
+  4:16  C5    850 or 824?  (13 scenes, 125 w)
+  5:13  C6    The Women's Reservation Link  (12 scenes, 125 w)
+  6:09  C7    Lines on a Map  (14 scenes, 138 w)
+  7:11  C8    The Vote  (14 scenes, 140 w)
+  8:14  C9    What Happens Next  (12 scenes, 115 w)
+  9:06  C10   What Is Fair?  (7 scenes, 76 w)

@@ -1,0 +1,639 @@
+1
+00:00:01,000 --> 00:00:03,000
+Two voters. One in Chennai,
+
+2
+00:00:03,240 --> 00:00:05,600
+one in Patna.
+
+3
+00:00:05,840 --> 00:00:10,290
+Each casts a single vote for a single
+Member of Parliament.
+
+4
+00:00:10,530 --> 00:00:17,020
+But an MP from Bihar speaks for far more
+people than an MP from Tamil Nadu.
+
+5
+00:00:17,260 --> 00:00:22,530
+That's because Lok Sabha seats are still
+shared out using the 1971 Census.
+
+6
+00:00:22,770 --> 00:00:28,040
+In December 2026, Parliament voted to
+change how India's political map is drawn.
+
+7
+00:00:28,280 --> 00:00:31,510
+Not everyone agrees it found the right
+answer.
+
+8
+00:00:31,750 --> 00:00:34,160
+And the decision isn't final yet.
+
+9
+00:00:51,400 --> 00:00:55,440
+Every Lok Sabha seat is a piece of the
+map.
+
+10
+00:00:55,680 --> 00:00:59,720
+Delimitation decides two things: how many
+seats each state gets,
+
+11
+00:00:59,960 --> 00:01:02,370
+and where each constituency's boundary
+runs.
+
+12
+00:01:02,610 --> 00:01:06,650
+The Constitution says it should be redone
+after every census:
+
+13
+00:01:06,890 --> 00:01:11,340
+Article 82 for the Lok Sabha, Article 170
+for state assemblies.
+
+14
+00:01:11,580 --> 00:01:14,810
+The work goes to an independent
+Delimitation Commission.
+
+15
+00:01:15,050 --> 00:01:19,090
+There have been four: in 1952, 1963, 1973
+and 2002.
+
+16
+00:01:19,330 --> 00:01:24,190
+The idea: as populations grow and move,
+the map should keep up,
+
+17
+00:01:24,430 --> 00:01:28,470
+so every MP represents roughly the same
+number of people.
+
+18
+00:01:30,710 --> 00:01:35,160
+In the 1970s, India was pushing hard to
+slow population growth.
+
+19
+00:01:35,400 --> 00:01:37,760
+That created a dilemma.
+
+20
+00:01:38,000 --> 00:01:39,859
+If seats followed population,
+
+21
+00:01:39,899 --> 00:01:44,900
+states that brought their growth down
+would lose seats to states that didn't.
+
+22
+00:01:45,140 --> 00:01:51,220
+So in 1976, the 42nd Amendment froze each
+state's seat count on the 1971 Census,
+
+23
+00:01:51,460 --> 00:01:53,820
+until after the 2001 Census.
+
+24
+00:01:54,060 --> 00:01:59,330
+In 2001, the 84th Amendment extended it
+until the first census after 2026.
+
+25
+00:01:59,570 --> 00:02:02,390
+The 2002 Commission redrew boundaries
+inside states,
+
+26
+00:02:02,630 --> 00:02:06,260
+but no state gained or lost a single seat.
+
+27
+00:02:06,500 --> 00:02:12,580
+Half a century on, the Lok Sabha's 543
+seats are still shared on 1971 numbers.
+
+28
+00:02:12,820 --> 00:02:16,450
+And that census, Census 2027, is already
+under way.
+
+29
+00:02:18,690 --> 00:02:23,550
+States like Tamil Nadu and Kerala brought
+their birth rates down early.
+
+30
+00:02:23,790 --> 00:02:26,200
+Uttar Pradesh and Bihar grew faster.
+
+31
+00:02:26,440 --> 00:02:30,480
+Share seats purely by today's population,
+and the south shrinks.
+
+32
+00:02:30,720 --> 00:02:33,950
+Using projected 2027 population, PRS
+Legislative Research estimates
+
+33
+00:02:34,190 --> 00:02:38,230
+Tamil Nadu would fall from 39 seats to
+about 29,
+
+34
+00:02:38,470 --> 00:02:43,740
+and Kerala from 20 to 14, while Uttar
+Pradesh and Bihar would gain.
+
+35
+00:02:43,980 --> 00:02:50,470
+For many in the south, that felt like a
+penalty for doing what the nation asked.
+
+36
+00:02:50,710 --> 00:02:54,340
+In March 2025, Tamil Nadu Chief Minister
+M.K. Stalin
+
+37
+00:02:54,580 --> 00:02:59,440
+gathered several states in a Joint Action
+Committee against any such cut.
+
+38
+00:02:59,680 --> 00:03:02,040
+But there's another side.
+
+39
+00:03:02,280 --> 00:03:05,510
+Citizens of the fastest-growing states are
+under-represented today,
+
+40
+00:03:05,750 --> 00:03:08,160
+and the gap widens every year.
+
+41
+00:03:10,400 --> 00:03:13,630
+The government's first attempt came in
+April 2026.
+
+42
+00:03:13,870 --> 00:03:17,100
+Its amendment Bill proposed a bigger Lok
+Sabha,
+
+43
+00:03:17,340 --> 00:03:21,790
+sharing seats between states on the 2011
+Census instead of 1971.
+
+44
+00:03:22,030 --> 00:03:25,660
+On 17 April, it won 298 votes to 230.
+
+45
+00:03:25,900 --> 00:03:28,260
+A majority, but not enough.
+
+46
+00:03:28,500 --> 00:03:33,632
+Changing the Constitution needs a majority
+of the whole House and two-thirds of
+
+47
+00:03:33,672 --> 00:03:35,400
+members present and voting:
+
+48
+00:03:35,640 --> 00:03:38,460
+about 352 that day. The Bill fell.
+
+49
+00:03:38,700 --> 00:03:42,740
+On 30 November, the government withdrew
+the two linked Bills
+
+50
+00:03:42,980 --> 00:03:45,340
+and introduced three new ones:
+
+51
+00:03:45,580 --> 00:03:50,850
+a 132nd Amendment Bill, a new Delimitation
+Bill, and one for Union Territories.
+
+52
+00:03:51,090 --> 00:03:54,720
+The key change: instead of reshuffling
+seats between states,
+
+53
+00:03:54,960 --> 00:03:58,190
+every state grows by the same 50 percent,
+
+54
+00:03:58,430 --> 00:04:02,880
+and each state's share stays on the 1971
+pattern until 2051.
+
+55
+00:04:03,120 --> 00:04:06,350
+So two censuses now do two different jobs.
+
+56
+00:04:07,590 --> 00:04:10,820
+1971 decides how many seats each state
+gets.
+
+57
+00:04:11,060 --> 00:04:15,920
+The latest published census, now 2011,
+decides the boundaries inside each state.
+
+58
+00:04:18,160 --> 00:04:20,980
+You may have heard the number 850.
+
+59
+00:04:21,220 --> 00:04:24,040
+That's a ceiling, not a seat count.
+
+60
+00:04:24,280 --> 00:04:29,140
+The Bill raises the Lok Sabha's maximum
+size from 550 to 850:
+
+61
+00:04:29,380 --> 00:04:33,830
+up to 815 members from states and 35 from
+Union Territories.
+
+62
+00:04:34,070 --> 00:04:36,890
+The real number comes from a formula:
+
+63
+00:04:37,130 --> 00:04:41,990
+take today's 543 seats and add half.
+That's 814 and a half.
+
+64
+00:04:42,230 --> 00:04:46,270
+States with an odd number of seats are
+rounded up,
+
+65
+00:04:46,510 --> 00:04:49,330
+so PRS estimates about 824 in all.
+
+66
+00:04:51,070 --> 00:04:54,700
+Uttar Pradesh would go from 80 seats to
+120.
+
+67
+00:04:54,940 --> 00:04:59,390
+Tamil Nadu, from 39 to 59. Kerala, from 20
+to 30.
+
+68
+00:04:59,630 --> 00:05:03,670
+The five southern states together, from
+129 to about 195:
+
+69
+00:05:03,910 --> 00:05:06,730
+roughly the same share they hold today.
+
+70
+00:05:06,970 --> 00:05:13,050
+State assemblies also grow by half, and
+their upper limit rises from 500 to 650.
+
+71
+00:05:15,290 --> 00:05:18,920
+Why now? The government links it to
+women's representation.
+
+72
+00:05:19,160 --> 00:05:21,980
+In 2023, Parliament passed the 106th
+Amendment,
+
+73
+00:05:22,220 --> 00:05:27,490
+reserving one-third of seats in the Lok
+Sabha and state assemblies for women.
+
+74
+00:05:27,730 --> 00:05:31,360
+But it could only begin after a fresh
+delimitation.
+
+75
+00:05:31,600 --> 00:05:33,960
+The new package keeps it:
+
+76
+00:05:34,200 --> 00:05:38,347
+reservation starts after the first
+delimitation under the new law,
+
+77
+00:05:38,387 --> 00:05:39,870
+and lasts fifteen years.
+
+78
+00:05:40,110 --> 00:05:44,970
+The government aims to have it in place
+for the 2029 election.
+
+79
+00:05:45,210 --> 00:05:48,440
+That's partly why it picked 2011 for
+boundaries:
+
+80
+00:05:48,680 --> 00:05:53,452
+detailed 2027 data, including figures for
+Scheduled Castes and Tribes,
+
+81
+00:05:53,492 --> 00:05:55,170
+may not be ready in time.
+
+82
+00:05:55,410 --> 00:05:58,640
+But 2029 is a goal, not a guarantee.
+
+83
+00:05:58,880 --> 00:06:03,243
+First the states must ratify, then a
+Commission must draft,
+
+84
+00:06:03,283 --> 00:06:05,780
+consult on and finalise a new map.
+
+85
+00:06:06,020 --> 00:06:08,840
+Only then can reserved seats be fixed.
+
+86
+00:06:11,080 --> 00:06:15,530
+For many critics, the bigger worry isn't
+the number of seats.
+
+87
+00:06:15,770 --> 00:06:18,130
+It's where the lines go.
+
+88
+00:06:18,370 --> 00:06:22,820
+Gerrymandering means drawing boundaries to
+help one party or weaken another.
+
+89
+00:06:23,060 --> 00:06:27,100
+You can squeeze an opponent's supporters
+into a few seats,
+
+90
+00:06:27,340 --> 00:06:31,790
+or scatter them across many so they never
+form a majority.
+
+91
+00:06:32,030 --> 00:06:35,660
+The voters stay the same. Only the lines
+move.
+
+92
+00:06:35,900 --> 00:06:38,260
+Critics see two added risks.
+
+93
+00:06:38,500 --> 00:06:43,770
+2011 data is fifteen years old and misses
+big shifts, like fast-growing cities.
+
+94
+00:06:44,010 --> 00:06:47,240
+And the Commission is appointed by the
+Centre,
+
+95
+00:06:47,480 --> 00:06:51,110
+while its final orders cannot be
+challenged in court,
+
+96
+00:06:51,350 --> 00:06:57,430
+though the Supreme Court says it can step
+in if an order is manifestly arbitrary.
+
+97
+00:06:57,670 --> 00:07:00,030
+The government points to safeguards:
+
+98
+00:07:00,270 --> 00:07:03,441
+a Supreme Court judge, serving or retired,
+as chair;
+
+99
+00:07:03,481 --> 00:07:05,540
+election commissioners as members;
+
+100
+00:07:05,780 --> 00:07:11,050
+local MPs and MLAs as non-voting associates;
+and public hearings on draft maps.
+
+101
+00:07:13,290 --> 00:07:16,920
+On 1 December, the Lok Sabha passed the
+package.
+
+102
+00:07:17,160 --> 00:07:20,390
+The constitutional amendment won 363 votes
+to 166,
+
+103
+00:07:20,630 --> 00:07:23,450
+around ten votes above the two-thirds
+mark.
+
+104
+00:07:23,690 --> 00:07:27,730
+On 3 December, the Rajya Sabha followed,
+177 to 65.
+
+105
+00:07:27,970 --> 00:07:33,240
+Each House had to agree separately:
+amendments can't go to a joint sitting.
+
+106
+00:07:33,480 --> 00:07:36,710
+The Lok Sabha vote raised a second
+question.
+
+107
+00:07:36,950 --> 00:07:41,408
+Reports say nine opposition MPs voted for
+the Bill against their party's
+
+108
+00:07:41,448 --> 00:07:42,220
+instructions.
+
+109
+00:07:42,460 --> 00:07:44,820
+But this is disputed.
+
+110
+00:07:45,060 --> 00:07:46,689
+Some named MPs deny it,
+
+111
+00:07:46,729 --> 00:07:51,550
+and no official voting record was public
+when the reports appeared.
+
+112
+00:07:51,790 --> 00:07:54,610
+Under India's anti-defection law, the
+Tenth Schedule,
+
+113
+00:07:54,850 --> 00:08:00,930
+an MP who defies the party whip can lose
+their seat, but it isn't automatic.
+
+114
+00:08:01,170 --> 00:08:07,250
+The party can excuse the vote within fifteen
+days: for this vote, until 16 December.
+
+115
+00:08:07,490 --> 00:08:09,900
+Otherwise, a petition must be filed;
+
+116
+00:08:10,140 --> 00:08:13,770
+the Speaker decides, and courts can review
+that decision.
+
+117
+00:08:16,010 --> 00:08:18,830
+Passing Parliament is not the finish line.
+
+118
+00:08:19,070 --> 00:08:23,930
+Under Article 368, amendments that change
+how states are represented in Parliament,
+
+119
+00:08:24,170 --> 00:08:26,580
+or how the President is elected,
+
+120
+00:08:26,820 --> 00:08:31,270
+also need approval from at least half of
+the state legislatures.
+
+121
+00:08:31,510 --> 00:08:38,000
+This one does both, so at least 14 of India's
+28 state assemblies must ratify it,
+
+122
+00:08:38,240 --> 00:08:40,600
+each by a simple majority.
+
+123
+00:08:40,840 --> 00:08:43,250
+Then it goes to the President.
+
+124
+00:08:43,490 --> 00:08:46,238
+Once an amendment has cleared every step,
+
+125
+00:08:46,278 --> 00:08:49,570
+Article 368 says the President shall give
+assent.
+
+126
+00:08:49,810 --> 00:08:53,850
+After that, a new Delimitation Commission
+must do its work
+
+127
+00:08:54,090 --> 00:08:56,450
+before any new seat exists.
+
+128
+00:08:56,690 --> 00:08:59,920
+Still unclear: how quickly the states will
+act,
+
+129
+00:09:00,160 --> 00:09:05,830
+which census the final map uses, and
+whether it can be done before 2029.
+
+130
+00:09:08,070 --> 00:09:10,070
+Supporters see a fair compromise.
+
+131
+00:09:10,310 --> 00:09:12,793
+No state loses, every state grows,
+
+132
+00:09:12,833 --> 00:09:16,800
+and women move closer to the seats they
+were promised.
+
+133
+00:09:17,040 --> 00:09:23,120
+Critics see a larger House built on old
+data, the risk of politically drawn lines,
+
+134
+00:09:23,360 --> 00:09:27,400
+and a long wait before every vote carries
+equal weight.
+
+135
+00:09:27,640 --> 00:09:30,050
+Both sides ask the same question:
+
+136
+00:09:30,290 --> 00:09:35,960
+what does fair representation look like in
+a country this large, and this diverse?
+
+137
+00:09:38,200 --> 00:09:42,740
+The answer will be drawn, quite literally,
+on India's map.

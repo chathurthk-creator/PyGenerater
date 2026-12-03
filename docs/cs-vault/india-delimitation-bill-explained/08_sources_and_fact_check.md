@@ -1,4 +1,6 @@
-# Source verification: status as of 3 December 2026
+# Sources and fact-check: status as of 3 December 2026
+
+*(Stage 2 verification, extended in Stage 4 with the line-by-line check of the final script below.)*
 
 **Legend**
 - ✅ **Confirmed**: an official or primary source, or two or more credible independent reports.
@@ -128,3 +130,39 @@ Where the brief asked for Indian Express, HT or PIB, the same facts were checked
 | Indian Express: passage and state ratification | **Not readable** (fetch blocked). Same facts confirmed via Outlook, Oneindia and Sunday Guardian |
 | Hindustan Times: cross-voting | **Not readable** (fetch blocked). Same facts via India TV, The Federal, Maktoob and ThePrint |
 | Akashvani: proceedings | ✅ [News on AIR, Rajya Sabha 3 Dec](https://newsonair.gov.in/rajya-sabha-takes-up-three-key-bills-for-consideration-and-passing-pm-modi-urges-mps-to-rise-above-politics-and-unanimously-pass-bills/), [leaders' reactions](https://newsonair.gov.in/leaders-describe-passing-of-three-bills-as-a-landmark-moment-in-indias-democratic-journey/). The Lok Sabha 1 Dec report was not located on AIR |
+
+
+---
+
+# Stage 4: line-by-line check of the final script
+
+These are the claims the brief asked to be handled with particular care.
+
+| Script line (abridged) | How it is handled | Basis |
+|---|---|---|
+| "That's a ceiling, not a seat count… PRS estimates about 824 in all." | 850 is always called the **maximum**; 824 is always called **PRS's estimate**. The graphic (S064) shows the gap between them. | PRS 132nd (Annexure note); our check: 19 odd-seat states/UTs rounded up, 543 × 1.5 = 814.5 + 9.5 = **824** (792 states ≤ 815; 32 UTs ≤ 35) |
+| "1971 decides how many seats each state gets. The latest published census, now 2011, decides the boundaries inside each state." | Given its own beat, with a split-screen graphic (S054–S056). | PRS 132nd |
+| "The government aims to have it in place for the 2029 election… But 2029 is a goal, not a guarantee." | Women's reservation is presented as **conditional**. The conditions are listed on screen: ratification, the Commission, drafts, hearings, final orders. | PRS; News on AIR (the government's aim); PRS April note on timing |
+| "Reports say nine opposition MPs… But this is disputed. Some named MPs deny it, and no official voting record was public…" | Labelled **reported** and then **disputed**. No names or faces appear on screen. | See section 7 |
+| "…can lose their seat, but it isn't automatic… a petition must be filed; the Speaker decides, and courts can review" | Disqualification is explicitly **not automatic**. | Tenth Schedule para 6: the question "shall be referred for the decision of" the Speaker/Chairman. Members of Lok Sabha (Disqualification on Ground of Defection) Rules, 1985 (r.6): a reference must be made by petition in writing by a member. *Kihoto Hollohan* (1992): the Speaker's decision is open to judicial review |
+| "The party can excuse the vote within fifteen days: for this vote, until 16 December." | **Verified.** Para 2(1)(b) excludes disqualification where the voting "has not been condoned by such political party… within fifteen days from the date of such voting". Under Article 367(1), the General Clauses Act, 1897 applies to the Constitution. Its s.9 says that when a period runs "from" a date, the first day is excluded. So the 15 days are 2–16 December inclusive and the window closes at the end of **16 December 2026**. | Constitution, Tenth Schedule para 2(1)(b); Article 367(1); General Clauses Act, 1897, s.9 |
+| "at least 14 of India's 28 state assemblies must ratify it, each by a simple majority. Then it goes to the President." | **Order stated:** ratification first, then assent. | Article 368(2) proviso; Outlook / Oneindia / Sunday Guardian |
+| "Once an amendment has cleared every step, Article 368 says the President shall give assent." | Assent is **not presented as optional**. The graphic notes "no veto over a duly passed amendment". | Article 368(2), as amended by the 24th Amendment (1971): "…the President shall give his assent to the Bill and thereupon the Constitution shall stand amended" |
+| "…its final orders cannot be challenged in court, though the Supreme Court says it can step in if an order is manifestly arbitrary." | Both the Bill's text and the case law are given. | Delimitation (Second) Bill s.11(2) via LiveLaw; *Kishorchandra Chhanganlal Rathod* (2024) |
+| "an MP from Bihar speaks for far more people than an MP from Tamil Nadu" | Based on PRS's projected-2027 representation figures (TN about 32% below the national average, Bihar about 22% above, roughly 1.8×). The on-screen graphic says "projected 2027". | PRS 132nd |
+| "In March 2025, Tamil Nadu Chief Minister M.K. Stalin gathered several states…" | His title as of March 2025; no likeness is shown. | ISAS-NUS; widely reported |
+| "This one does both" (state representation, and the election of the President) | Representation of states: the Bill changes seat numbers under Article 81. Presidential election: reported amendment of Articles 54/55 for J&K. | PRS; News on AIR (Home Minister on Article 54); reference video 3 |
+
+## Re-check list for the day of voice recording (⟲ lines)
+
+1. Has the Lok Sabha Secretariat published the **division list**? If yes, replace "reported / disputed" with the official count, still naming no one on screen.
+2. Has any party **condoned** or filed **disqualification petitions**? (The window closes 16 Dec.)
+3. **State ratification:** how many of the 14 have ratified? Fill states on the S114 map **only** when confirmed by the assembly's record or two credible reports.
+4. Has **presidential assent** been given? If yes, change chapter 9's tense: "has ratified… has received assent".
+5. Any announcement on the **Commission's** appointment or census choice.
+6. Re-open the Indian Express, Hindustan Times and PIB items listed in the brief and add their URLs above.
+
+## Images and footage: rights
+
+- **FOOT scenes** (8): use Sansad TV, PIB or news-agency material **only with written permission or a clear licence** (Sansad TV and PIB terms must be checked per clip). Credit on screen. Otherwise use the ChatGPT fallback prompt.
+- **ChatGPT images:** illustrative only, never presented as real photographs of real events. The description notes "illustrations created for CS Vault".
