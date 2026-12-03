@@ -29,13 +29,13 @@ Whether you're the one who left, the one who was left, or the one still trying t
 00:00 Cold Open
 00:31 CS Vault
 00:46 The Family Everyone Thinks You Have
-02:32 The Child Who Learned to Stay Quiet
-04:24 A Thousand Small Goodbyes
-06:13 The Weight of Walking Away
-07:40 A Gate, Not a Wall
-09:09 The Silence After
-10:26 Can a Bridge Be Rebuilt?
-12:25 What Home Really Means
+02:29 The Child Who Learned to Stay Quiet
+04:22 A Thousand Small Goodbyes
+06:15 The Weight of Walking Away
+07:41 A Gate, Not a Wall
+09:08 The Silence After
+10:24 Can a Bridge Be Rebuilt?
+12:21 What Home Really Means
 
 📚 SOURCES & FURTHER READING
 • Pillemer, K. (2020). Fault Lines: Fractured Families and How to Mend Them. Avery. (Cornell Family Reconciliation Project national survey: 27% of U.S. adults reported a current estrangement from a relative.)
@@ -67,7 +67,7 @@ family estrangement, cutting off family, no contact with family, estranged from 
 
 **Category:** Education · **Language:** English · **Captions:** upload `06c_subtitles` (after re-sync) as English (CC) · **Audience:** not made for kids · **Paid promotion:** no
 
-**End screen (14:04–14:24):** a subscribe element on the left, plus "Best for viewer" and a video from the previous CS Vault documentary on the right, over the dark space in S149.
+**End screen (14:03–14:23):** a subscribe element on the left, plus "Best for viewer" and a video from the previous CS Vault documentary on the right, over the dark space in S149.
 
 **Pinned comment suggestion:** *"Which chapter felt closest to your own experience? And if you've reconnected with family after time apart, what made it possible?"*
 

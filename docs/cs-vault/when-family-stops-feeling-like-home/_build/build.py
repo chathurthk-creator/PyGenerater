@@ -13,7 +13,7 @@ from scenes import (CHAPTERS, CHARS, CHAR_LABEL, LOCS, MOTIFS, NEGATIVE, SCENES,
 
 OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
-WPS = 2.55            # narration pace: ~153 words per minute (natural documentary read)
+WPS = 2.6             # narration pace: ~156 words per minute (natural documentary read)
 BREATH = 0.15        # natural breath after each line
 CARD_LEAD = 1.2       # chapter title is on screen alone before the narrator speaks
 MIN_DUR = 2.8

@@ -30,29 +30,57 @@ Intimate, calm, cinematic. More like a novelist reading a true story aloud than 
 ## Reference video analysis
 
 **Reference:** *The psychology of people who cut off contact with their families*, Koo Psychology (youtu.be/b0h6VyBxU-E), 18:27.
+**Method:** the full video was reviewed. The narration was transcribed with speech-to-text (about 2,600 words), the visuals were sampled every 10 seconds, and our script was checked against the transcript with an automated overlap test (shared word sequences plus sentence similarity).
 
-**What this analysis is based on:** the video's title, length, its 10 published chapters, its description and its thumbnail. YouTube blocked transcript and caption downloads from this server, so the narration itself couldn't be reviewed line by line. To get a line-level check for accidental overlap, paste the transcript (on YouTube: *… → Show transcript*, then copy) and I'll run the comparison.
+### How the reference works
 
-### How the reference is built
+**Structure (10 chapters, about 1:50 each):**
+1. **Hook (0:00–2:00):** opens on "blood is thicker than water". Frames estrangement as a "silent epidemic" and a "taboo", promises to "debunk the myth of the sudden break", and ends with "Let's begin."
+2. **Erosion (2:00–3:47):** micro-trauma building up "like sediment"; the body reacting before the mind (tensing before calls, rehearsing conversations); "depletion".
+3. **The volcano effect (3:47–5:09):** a single metaphor carries the "it only looks sudden" argument.
+4. **Assigned roles (5:09–7:17):** golden child, scapegoat, invisible child, parentified child.
+5. **The empty well (7:17–8:56):** emotional neglect as "what never happened"; going back to a dry well.
+6. **Trauma bonds and the hope cycle (8:56–10:42).**
+7. **Distance as survival (10:42–12:32):** low contact, grey rock, no contact; "I can't change you, but I can protect myself."
+8. **Ambiguous loss (12:32–14:34):** grieving the living, holidays, relief alongside guilt.
+9. **Reclaiming identity (14:34–16:40):** breaking generational cycles, a family of choice.
+10. **Choosing peace (16:40–18:27):** a closing affirmation, "you're not alone", and a call to action to subscribe and comment.
 
-| Element | Reference video | What we take as *inspiration only* | How CS Vault is different |
-|---|---|---|---|
-| **Structure** | 10 chapters of about 1:50 each: *The silent epidemic → The erosion of bonds → The volcano effect → Assigned roles and trauma → The empty well → Trauma bonds and hope → Distance as survival → The grief of ambiguity → Reclaiming identity → Choosing peace* | A clear chapter progression from cause to aftermath to healing | 8 chapters plus a cold open over 14 min. The emotional arc is carried by **named characters** instead of a list of concepts. |
-| **Angle** | Firmly on the side of the person who leaves. Going no contact is framed as a "survival response". Focus on narcissistic parents, toxic dynamics and trauma bonds. | Validating the guilt and grief of the person who left | **Deliberately balanced:** the parents' perspective, the reminder that not every family is toxic, and a full reconciliation story (Marcus and Walter). We don't use labels like "narcissist" or "trauma bond". |
-| **Narration** | An essay-style explainer ("You'll learn…: why the sudden cutoff is a myth…") | A calm second-person voice that speaks directly to the viewer | Story-led narration ("Let's call her Elena"). Psychology is explained *through* scenes. Each chapter has its own spoken "Because…" intro. |
-| **Accumulation metaphor** | "The volcano effect" (pressure building to an eruption) | The idea that the break is rarely sudden | Our own metaphors: **a glass filling drop by drop** and **a thousand small goodbyes**, with glowing notes hidden in a childhood keepsake box. |
-| **Emotional neglect** | "The empty well" | — | Shown through a specific moment: the **crayon drawing** that was dismissed, then found by the father, then framed by Elena. |
-| **Visual style** | Flat, minimalist cartoon: a bald, round-headed stick figure in a **yellow** shirt; dark navy rooms lit by **saturated yellow light through doorways** | Illustrated storytelling with expressive lighting | **Semi-realistic painterly graphic-novel style**, a full recurring cast with real faces, ages and wardrobes, and a teal palette with **copper-gold** accents (never yellow). |
-| **Thumbnail** | A character on the left, a lit doorway with a family at the table behind, huge yellow block text on the right | — | A family portrait with the daughter dissolving into embers, off-white serif text on the **left**, and no doorway. |
+**Narration:** an explanatory essay in the second person ("you"), with no named characters. It relies on metaphor (sediment, volcano, well, fire) and repeated triplet lists ("It keeps you waiting. It keeps you forgiving…"). Measured pace, about 140 wpm.
 
-### Changes made to keep CS Vault distinct
-After looking at the reference, the first draft was revised so the two videos can't be confused:
-1. **Elena's signature colour** changed from a mustard-yellow cardigan to a **deep oxblood-red** one, for both the adult and child versions. The reference mascot wears yellow.
-2. **The accent colour** moved from amber-yellow to **copper-gold / ember**, and every prompt now says "never flat saturated yellow".
-3. **Doorway compositions removed:** the two shots of the child in a lit doorway with her parents (S023 and S033) were redrawn, and the door-ajar shot (S125) was replaced with Marcus at a sunrise window.
-4. **Chapter 5** was renamed from *A Door, Not a Wall* to ***A Gate, Not a Wall***. Its title card is now a garden gate in a hedge, which ties into the garden imagery in that chapter.
-5. **The thumbnail** was redesigned so its layout, colours and subject don't mirror the reference.
-6. The script's chapter titles and metaphors don't reuse any of the reference's chapter names or core metaphors (silent epidemic, volcano, empty well, trauma bonds, ambiguity, reclaiming identity, choosing peace).
+**Point of view:** entirely the person who leaves. Parents appear only as the cause ("narcissistic control", "toxic dynamics"). There is no reconciliation path, and no-contact is presented as "the only viable option" in many cases.
+
+**Visuals:** a single faceless mascot (a bald, round-headed stick figure in a yellow shirt), centred in almost every frame. Dark navy and grey environments (hallways, a rainy bus stop with a "HOPE" sign, attics, bedrooms, rooftops) with saturated yellow practical light. Symbolic set pieces (a volcano painting, a well, trophies, shadow figures, a giant keyhole), occasional on-screen quotes, and **burned-in word-by-word captions with yellow keyword highlights**. Images hold for roughly 8–12 s, with slow pushes and dissolves.
+
+### What we keep as inspiration
+- The idea that estrangement is a **gradual accumulation**, not a sudden event (also your brief's requirement).
+- Moody, atmospheric illustrated stills with slow camera movement, and symbolic images used alongside literal ones.
+- Validating the guilt, grief and relief of the person who left.
+
+### How CS Vault is different
+
+| | Reference | CS Vault |
+|---|---|---|
+| **Storytelling** | Essay with no characters | A **named, continuous story** (Elena, aged 8 to 32), plus a second story (Marcus and Walter) |
+| **Balance** | One-sided; parents are the problem | Parents' perspective (Helen with the teacup, George finding the drawing); "not every family is toxic"; a real repair story |
+| **Clinical labels** | Narcissist, golden child/scapegoat, trauma bond, grey rock | None of these. Only "emotional neglect", carefully framed, and one cited statistic. |
+| **Metaphors** | Sediment, volcano, empty well, hope cycle, fire | A glass filled drop by drop, a keepsake box of glowing notes, the crayon drawing, the cracked teacup, the porch lantern, a gate not a wall, a rebuilt bridge |
+| **Art** | Flat mascot cartoon, yellow on navy | Semi-realistic painterly cast with real faces and ages; teal with **copper-gold**, never yellow; no doorway-light compositions |
+| **Captions** | Burned-in word-by-word kinetic captions | A clean picture with closed captions (CC) uploaded separately |
+| **Length and pace** | 18:27, about 140 wpm, 10 short chapters | About 14:00, about 156 wpm, a cold open plus 8 chapters with spoken intros |
+| **Ending** | Affirmation plus a call to action | A story payoff (Elena's own lantern) and a reflection that includes every side |
+
+### Originality check (script vs. reference transcript)
+- **First draft:** one near-duplicate sentence ("From the outside, estrangement often looks sudden" vs. "…often looks abrupt"), the idiom "blood is thicker than water" (also the reference's first line), and about a dozen lines that followed the reference's specific phrasing or sentence pattern. Examples: rehearsing conversations before visits; "comfort that never came"; "the relationship you had… the one you never got"; "fewer visits, shorter calls, only certain topics"; "after trying everything… no contact"; "both can be true at once"; "you're not alone"; "smiles in every photograph"; "ungrateful"; and the parent-vs-child "one bad night / the thousandth" contrast.
+- **All of these were rewritten** with concrete, story-specific details instead. Examples: *"she'd sit in the car outside for ten minutes, just to steady herself"*, *"no one noticing she'd been crying, no one asking what she loved"*, *"three losses at once"*, *"weddings and birthdays, but no longer every Sunday"*, *"the night she finally stopped pretending"*.
+- **After the revision:** **0 shared 5- or 6-word sequences.** The only shared 4-word sequences are everyday phrases ("for the first time", "walk away from the"). No sentence pair scores above 0.63 similarity, and those are structural coincidences ("…where the hardest part begins" vs. "…where the hope cycle begins").
+
+### Visual changes made after reviewing the reference
+1. Elena's signature cardigan changed from mustard-yellow to **oxblood-red** (the reference mascot wears yellow).
+2. The accent light changed from amber-yellow to **copper-gold**, and every prompt says "never flat saturated yellow".
+3. Removed or redrawn: two **lit-doorway** compositions (S023, S033) and a door-ajar shot (S125); the **mirror** mask (S036, now at the dinner table); a **rainy crowd** walk-past (S079, now a laundromat); the **lit family windows at Christmas** (S103, now a station reunion); and the **skyline of windows** (S147, now lanterns rising over a river).
+4. Chapter 5 renamed ***A Gate, Not a Wall***, with a garden gate instead of a door.
+5. Thumbnail redesigned: a family portrait with the daughter dissolving into embers, text on the left, no yellow.
 
 ---
 

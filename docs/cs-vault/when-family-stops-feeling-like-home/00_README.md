@@ -15,14 +15,14 @@
 
 ## Key numbers
 
-- **Runtime:** about 14:04 of documentary (cold open, 15 s logo, 8 chapters), plus a 20 s end screen, for **≈ 14:24** in total.
-- **Narration:** 1,932 words at ≈ 153 wpm, with deliberate pauses.
+- **Runtime:** about 14:03 of documentary (cold open, 15 s logo, 8 chapters), plus a 20 s end screen, for **≈ 14:23** in total.
+- **Narration:** 1,966 words at ≈ 156 wpm, with deliberate pauses.
 - **Images:** 149 unique illustrations, averaging 5.6 s on screen. No filler repeats.
 - **Format:** 1920×1080 · 24 fps · MP4 H.264 · AAC stereo 48 kHz · English subtitles.
 
 ## About the reference video
 
-The reference (*The psychology of people who cut off contact with their families*, Koo Psychology, 18:27) was analysed from its chapters, description and thumbnail. YouTube blocked transcript downloads from this server. The full comparison, and the changes made to keep CS Vault visually and structurally distinct, are in **`01_concept.md` → Reference video analysis**. To get a line-by-line check against the reference narration, paste its transcript.
+The full reference video (*The psychology of people who cut off contact with their families*, Koo Psychology, 18:27) was reviewed. That included the transcribed narration, frames sampled every 10 s, and an automated overlap test against our script. After the revisions, the script shares **no 5-word or longer phrasing** with the reference. The full breakdown, and every change made to keep CS Vault distinct, is in **`01_concept.md` → Reference video analysis**.
 
 ## How the files stay in sync
 

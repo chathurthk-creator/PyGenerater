@@ -76,7 +76,7 @@ You are generating illustrations for a cinematic documentary called "When Family
 
 ### S001 · `S001.png`
 
-1. **Scene / file:** S001 → `S001.png` · 00:00 · on screen 3.7s
+1. **Scene / file:** S001 → `S001.png` · 00:00 · on screen 3.6s
 2. **Narration:** "From the outside, it looked like the perfect family."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
@@ -140,8 +140,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S003 · `S003.png`
 
-1. **Scene / file:** S003 → `S003.png` · 00:06 · on screen 4.9s
-2. **Narration:** "Matching smiles in every photograph. A porch light that was always on."
+1. **Scene / file:** S003 → `S003.png` · 00:06 · on screen 4.8s
+2. **Narration:** "Framed portraits on every wall. A porch light that was always on."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), George – father (late 30s), Daniel (age 11), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: portrait must match the Visual Bible.
 5. **Camera & composition:** Close-up, slightly off-axis so the frame edge and mantel are visible, shallow depth of field.
@@ -173,7 +173,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S004 · `S004.png`
 
-1. **Scene / file:** S004 → `S004.png` · 00:11 · on screen 3.7s
+1. **Scene / file:** S004 → `S004.png` · 00:11 · on screen 3.6s
 2. **Narration:** "So when she stopped coming home, no one understood."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: lantern must match the Visual Bible.
@@ -206,8 +206,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S005 · `S005.png`
 
-1. **Scene / file:** S005 → `S005.png` · 00:15 · on screen 2.8s
-2. **Narration:** "They called her ungrateful. Cold. Dramatic."
+1. **Scene / file:** S005 → `S005.png` · 00:14 · on screen 3.2s
+2. **Narration:** "People had words for her. Difficult. Cold. Dramatic."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** High-angle wide shot looking down on Elena, silhouettes framing the edges.
@@ -235,7 +235,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S006 · `S006.png`
 
-1. **Scene / file:** S006 → `S006.png` · 00:17 · on screen 4.1s
+1. **Scene / file:** S006 → `S006.png` · 00:18 · on screen 4.1s
 2. **Narration:** "But no one asked the one question that mattered:"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -264,7 +264,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S007 · `S007.png`
 
-1. **Scene / file:** S007 → `S007.png` · 00:21 · on screen 9.5s
+1. **Scene / file:** S007 → `S007.png` · 00:22 · on screen 9.3s
 2. **Narration:** "What does it take for someone to walk away from the people who were supposed to feel like home?"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: lantern must match the Visual Bible.
@@ -300,7 +300,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S008 · `S008.png`
 
-1. **Scene / file:** S008 → `S008.png` · 00:46 · on screen 5.1s
+1. **Scene / file:** S008 → `S008.png` · 00:46 · on screen 5.0s
 2. **Narration:** "Chapter one. The family everyone thinks you have."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible. Chapter card: leave clean negative space for the chapter title (added in edit).
@@ -364,7 +364,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S010 · `S010.png`
 
-1. **Scene / file:** S010 → `S010.png` · 00:54 · on screen 6.4s
+1. **Scene / file:** S010 → `S010.png` · 00:54 · on screen 6.3s
 2. **Narration:** "There's the one that shows up in photographs, at weddings, in the stories told to neighbours."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), George – father (late 30s), Elena (age 8), Daniel (age 11). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -395,7 +395,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S011 · `S011.png`
 
-1. **Scene / file:** S011 → `S011.png` · 01:00 · on screen 6.4s
+1. **Scene / file:** S011 → `S011.png` · 01:00 · on screen 6.3s
 2. **Narration:** "And then there's the one that exists after the guests go home and the door closes."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), George – father (late 30s), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -426,7 +426,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S012 · `S012.png`
 
-1. **Scene / file:** S012 → `S012.png` · 01:07 · on screen 2.9s
+1. **Scene / file:** S012 → `S012.png` · 01:06 · on screen 2.8s
 2. **Narration:** "Let's call her Elena. She's thirty-two."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -457,7 +457,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S013 · `S013.png`
 
-1. **Scene / file:** S013 → `S013.png` · 01:10 · on screen 6.4s
+1. **Scene / file:** S013 → `S013.png` · 01:09 · on screen 6.3s
 2. **Narration:** "To anyone looking in, she grew up with everything: a comfortable house, parents who stayed together,"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8), Helen – mother (mid-30s), George – father (late 30s). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt.
@@ -488,7 +488,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S014 · `S014.png`
 
-1. **Scene / file:** S014 → `S014.png` · 01:16 · on screen 3.3s
+1. **Scene / file:** S014 → `S014.png` · 01:15 · on screen 3.2s
 2. **Narration:** "a brother she shared a bedroom wall with."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8), Daniel (age 11). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -550,7 +550,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S016 · `S016.png`
 
-1. **Scene / file:** S016 → `S016.png` · 01:22 · on screen 3.3s
+1. **Scene / file:** S016 → `S016.png` · 01:22 · on screen 3.2s
 2. **Narration:** "Her father never missed a day of work."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** George – father (late 30s), Elena (age 8). George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: lantern must match the Visual Bible.
@@ -583,7 +583,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S017 · `S017.png`
 
-1. **Scene / file:** S017 → `S017.png` · 01:25 · on screen 4.5s
+1. **Scene / file:** S017 → `S017.png` · 01:25 · on screen 4.4s
 2. **Narration:** "But inside that house, Elena learned a different set of rules."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -614,7 +614,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S018 · `S018.png`
 
-1. **Scene / file:** S018 → `S018.png` · 01:30 · on screen 4.1s
+1. **Scene / file:** S018 → `S018.png` · 01:29 · on screen 4.0s
 2. **Narration:** "Don't bring up anything uncomfortable. Don't cry at the table."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8), Helen – mother (mid-30s). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
@@ -645,7 +645,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S019 · `S019.png`
 
-1. **Scene / file:** S019 → `S019.png` · 01:34 · on screen 6.0s
+1. **Scene / file:** S019 → `S019.png` · 01:33 · on screen 5.9s
 2. **Narration:** "If something hurts, keep it to yourself—because naming it would only make things worse."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -676,7 +676,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S020 · `S020.png`
 
-1. **Scene / file:** S020 → `S020.png` · 01:40 · on screen 6.0s
+1. **Scene / file:** S020 → `S020.png` · 01:39 · on screen 5.9s
 2. **Narration:** "From the outside, nothing looked alarming. No police cars. No shouting the neighbours could hear."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
@@ -709,7 +709,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S021 · `S021.png`
 
-1. **Scene / file:** S021 → `S021.png` · 01:46 · on screen 5.2s
+1. **Scene / file:** S021 → `S021.png` · 01:45 · on screen 5.2s
 2. **Narration:** "And that's exactly what makes this kind of story so hard to explain."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -738,8 +738,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S022 · `S022.png`
 
-1. **Scene / file:** S022 → `S022.png` · 01:51 · on screen 6.4s
-2. **Narration:** "When people picture someone cutting off their family, they often imagine something dramatic. Sometimes it is."
+1. **Scene / file:** S022 → `S022.png` · 01:50 · on screen 5.2s
+2. **Narration:** "We tend to picture a family rift as something dramatic. Sometimes it is."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Top-down overhead shot.
@@ -767,7 +767,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S023 · `S023.png`
 
-1. **Scene / file:** S023 → `S023.png` · 01:58 · on screen 7.7s
+1. **Scene / file:** S023 → `S023.png` · 01:55 · on screen 7.5s
 2. **Narration:** "But often, the pain lives in what was quietly missing: warmth, curiosity, the feeling of being truly seen."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8), Helen – mother (mid-30s), George – father (late 30s). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt.
@@ -798,7 +798,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S024 · `S024.png`
 
-1. **Scene / file:** S024 → `S024.png` · 02:05 · on screen 15.1s
+1. **Scene / file:** S024 → `S024.png` · 02:03 · on screen 14.8s
 2. **Narration:** "And this kind of distance is more common than you might think. In a national U.S. survey led by Cornell sociologist Karl Pillemer, more than one in four adults said they were currently estranged from a relative."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -827,7 +827,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S025 · `S025.png`
 
-1. **Scene / file:** S025 → `S025.png` · 02:20 · on screen 5.6s
+1. **Scene / file:** S025 → `S025.png` · 02:18 · on screen 5.5s
 2. **Narration:** "Behind each of those numbers is a story that rarely gets told out loud."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -856,7 +856,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S026 · `S026.png`
 
-1. **Scene / file:** S026 → `S026.png` · 02:26 · on screen 5.8s
+1. **Scene / file:** S026 → `S026.png` · 02:23 · on screen 5.8s
 2. **Narration:** "And to understand Elena's, we have to go back to where it started."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Elena (age 8). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -890,7 +890,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S027 · `S027.png`
 
-1. **Scene / file:** S027 → `S027.png` · 02:32 · on screen 11.8s
+1. **Scene / file:** S027 → `S027.png` · 02:29 · on screen 11.6s
 2. **Narration:** "Chapter two. The child who learned to stay quiet. Because the adults we become are often shaped by the children we once had to be."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Elena (age 8). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Chapter card: leave clean negative space for the chapter title (added in edit).
@@ -921,7 +921,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S028 · `S028.png`
 
-1. **Scene / file:** S028 → `S028.png` · 02:44 · on screen 5.2s
+1. **Scene / file:** S028 → `S028.png` · 02:40 · on screen 5.2s
 2. **Narration:** "When Elena was eight, she brought home a drawing she was proud of."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: drawing must match the Visual Bible.
@@ -954,7 +954,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S029 · `S029.png`
 
-1. **Scene / file:** S029 → `S029.png` · 02:49 · on screen 7.6s
+1. **Scene / file:** S029 → `S029.png` · 02:46 · on screen 7.5s
 2. **Narration:** "Her father glanced at it, said, 'Is this what they teach you?', and went back to his newspaper."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** George – father (late 30s), Elena (age 8). George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: drawing must match the Visual Bible.
@@ -987,7 +987,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S030 · `S030.png`
 
-1. **Scene / file:** S030 → `S030.png` · 02:56 · on screen 2.8s
+1. **Scene / file:** S030 → `S030.png` · 02:53 · on screen 2.8s
 2. **Narration:** "Her mother said nothing."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Motif continuity: teacup must match the Visual Bible.
@@ -1020,7 +1020,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S031 · `S031.png`
 
-1. **Scene / file:** S031 → `S031.png` · 02:59 · on screen 4.5s
+1. **Scene / file:** S031 → `S031.png` · 02:56 · on screen 4.4s
 2. **Narration:** "It was a small moment. He probably forgot it by dinner."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: drawing must match the Visual Bible.
@@ -1053,7 +1053,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S032 · `S032.png`
 
-1. **Scene / file:** S032 → `S032.png` · 03:04 · on screen 2.8s
+1. **Scene / file:** S032 → `S032.png` · 03:00 · on screen 2.8s
 2. **Narration:** "Elena didn't."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: drawing must match the Visual Bible.
@@ -1086,7 +1086,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S033 · `S033.png`
 
-1. **Scene / file:** S033 → `S033.png` · 03:06 · on screen 6.4s
+1. **Scene / file:** S033 → `S033.png` · 03:03 · on screen 6.3s
 2. **Narration:** "Children are constantly trying to work out one thing: am I safe, and am I loved?"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8), Helen – mother (mid-30s), George – father (late 30s). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt.
@@ -1117,7 +1117,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S034 · `S034.png`
 
-1. **Scene / file:** S034 → `S034.png` · 03:13 · on screen 5.6s
+1. **Scene / file:** S034 → `S034.png` · 03:09 · on screen 5.5s
 2. **Narration:** "When their feelings are met with warmth, they learn that emotions can be shared."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -1146,7 +1146,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S035 · `S035.png`
 
-1. **Scene / file:** S035 → `S035.png` · 03:19 · on screen 5.6s
+1. **Scene / file:** S035 → `S035.png` · 03:15 · on screen 5.5s
 2. **Narration:** "When their feelings are dismissed or ignored again and again, many learn something else—"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -1177,7 +1177,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S036 · `S036.png`
 
-1. **Scene / file:** S036 → `S036.png` · 03:24 · on screen 4.9s
+1. **Scene / file:** S036 → `S036.png` · 03:20 · on screen 4.8s
 2. **Narration:** "to hide, to perform, to anticipate other people's moods before their own."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -1208,8 +1208,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S037 · `S037.png`
 
-1. **Scene / file:** S037 → `S037.png` · 03:29 · on screen 2.9s
-2. **Narration:** "Psychologists sometimes describe this as emotional neglect."
+1. **Scene / file:** S037 → `S037.png` · 03:25 · on screen 4.0s
+2. **Narration:** "There's a name for this kind of childhood: emotional neglect."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Low-angle close-up at floor level.
@@ -1237,8 +1237,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S038 · `S038.png`
 
-1. **Scene / file:** S038 → `S038.png` · 03:32 · on screen 8.8s
-2. **Narration:** "It's not always about what parents did. It's often about what didn't happen: comfort that never came, questions that were never asked."
+1. **Scene / file:** S038 → `S038.png` · 03:29 · on screen 9.8s
+2. **Narration:** "It's often less about what parents did, and more about what was absent: no one noticing she'd been crying, no one asking what she loved."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
 5. **Camera & composition:** Wide shot through her open bedroom door, the parents' closed door in the background.
@@ -1268,7 +1268,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S039 · `S039.png`
 
-1. **Scene / file:** S039 → `S039.png` · 03:41 · on screen 6.0s
+1. **Scene / file:** S039 → `S039.png` · 03:39 · on screen 5.9s
 2. **Narration:** "And because nothing visibly 'happened', it can take years for someone to even recognise it."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: portrait must match the Visual Bible.
@@ -1301,7 +1301,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S040 · `S040.png`
 
-1. **Scene / file:** S040 → `S040.png` · 03:47 · on screen 7.2s
+1. **Scene / file:** S040 → `S040.png` · 03:45 · on screen 7.1s
 2. **Narration:** "Elena grew up to be the friend everyone relied on. Calm. Capable. The one who never needed anything."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -1330,7 +1330,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S041 · `S041.png`
 
-1. **Scene / file:** S041 → `S041.png` · 03:54 · on screen 4.1s
+1. **Scene / file:** S041 → `S041.png` · 03:52 · on screen 4.0s
 2. **Narration:** "But in her relationships, she struggled to ask for help."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
@@ -1361,7 +1361,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S042 · `S042.png`
 
-1. **Scene / file:** S042 → `S042.png` · 03:58 · on screen 6.8s
+1. **Scene / file:** S042 → `S042.png` · 03:56 · on screen 6.7s
 2. **Narration:** "She apologised for things that weren't her fault. She felt anxious whenever someone was upset with her."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -1390,7 +1390,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S043 · `S043.png`
 
-1. **Scene / file:** S043 → `S043.png` · 04:05 · on screen 7.2s
+1. **Scene / file:** S043 → `S043.png` · 04:03 · on screen 7.1s
 2. **Narration:** "To be clear, childhood doesn't decide our whole future, and not every struggle traces back to our parents."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -1419,7 +1419,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S044 · `S044.png`
 
-1. **Scene / file:** S044 → `S044.png` · 04:12 · on screen 3.7s
+1. **Scene / file:** S044 → `S044.png` · 04:10 · on screen 3.6s
 2. **Narration:** "But early experiences can shape the patterns we carry—"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -1450,7 +1450,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S045 · `S045.png`
 
-1. **Scene / file:** S045 → `S045.png` · 04:16 · on screen 8.7s
+1. **Scene / file:** S045 → `S045.png` · 04:13 · on screen 8.6s
 2. **Narration:** "and many people only begin to notice those patterns as adults, when they finally have the distance to see them."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: lantern must match the Visual Bible.
@@ -1486,7 +1486,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S046 · `S046.png`
 
-1. **Scene / file:** S046 → `S046.png` · 04:24 · on screen 9.0s
+1. **Scene / file:** S046 → `S046.png` · 04:22 · on screen 8.9s
 2. **Narration:** "Chapter three. A thousand small goodbyes. Because the moment someone leaves is rarely the moment they decided to."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Chapter card: leave clean negative space for the chapter title (added in edit).
@@ -1517,8 +1517,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S047 · `S047.png`
 
-1. **Scene / file:** S047 → `S047.png` · 04:33 · on screen 5.6s
-2. **Narration:** "From the outside, estrangement often looks sudden. One day they're at every holiday dinner;"
+1. **Scene / file:** S047 → `S047.png` · 04:31 · on screen 6.3s
+2. **Narration:** "To relatives, it can seem to happen overnight. One day she's passing the potatoes at Christmas;"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (62), George – father (65), Daniel – brother (35). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Daniel: short beard, green-black checked flannel.
 5. **Camera & composition:** Wide festive shot from the corner of the room.
@@ -1548,8 +1548,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S048 · `S048.png`
 
-1. **Scene / file:** S048 → `S048.png` · 04:39 · on screen 2.9s
-2. **Narration:** "the next, they've stopped answering the phone."
+1. **Scene / file:** S048 → `S048.png` · 04:37 · on screen 2.8s
+2. **Narration:** "the next, her phone goes unanswered."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Top-down close-up, hand entering from the right with silver bracelet visible.
@@ -1579,7 +1579,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S049 · `S049.png`
 
-1. **Scene / file:** S049 → `S049.png` · 04:42 · on screen 5.2s
+1. **Scene / file:** S049 → `S049.png` · 04:40 · on screen 5.2s
 2. **Narration:** "Relatives point to a single argument and say, 'All this over that?'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (62), Daniel – brother (35). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Daniel: short beard, green-black checked flannel.
@@ -1610,8 +1610,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S050 · `S050.png`
 
-1. **Scene / file:** S050 → `S050.png` · 04:47 · on screen 8.8s
-2. **Narration:** "But for many people, the final incident isn't the reason. It's the last drop in a glass that's been filling for years."
+1. **Scene / file:** S050 → `S050.png` · 04:45 · on screen 10.9s
+2. **Narration:** "But the argument everyone remembers is usually just the moment it spilled over. A glass filled one drop at a time only overflows once, but every drop counted."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Macro side view at table level.
@@ -1641,7 +1641,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S051 · `S051.png`
 
-1. **Scene / file:** S051 → `S051.png` · 04:56 · on screen 5.6s
+1. **Scene / file:** S051 → `S051.png` · 04:56 · on screen 5.5s
 2. **Narration:** "For Elena, the drops were small. A comment about her weight at her graduation."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (24, graduation), Helen – mother (62). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
@@ -1670,7 +1670,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S052 · `S052.png`
 
-1. **Scene / file:** S052 → `S052.png` · 05:02 · on screen 2.9s
+1. **Scene / file:** S052 → `S052.png` · 05:01 · on screen 2.8s
 2. **Narration:** "Her career choices treated as a phase."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), George – father (65). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan.
@@ -1701,7 +1701,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S053 · `S053.png`
 
-1. **Scene / file:** S053 → `S053.png` · 05:05 · on screen 2.8s
+1. **Scene / file:** S053 → `S053.png` · 05:04 · on screen 2.8s
 2. **Narration:** "Her partner never quite welcomed."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Jonah – Elena's partner, Helen – mother (62), Elena (adult, coat). Jonah: short curly black hair, olive-green waxed-cotton jacket. Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -1732,7 +1732,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S054 · `S054.png`
 
-1. **Scene / file:** S054 → `S054.png` · 05:07 · on screen 6.0s
+1. **Scene / file:** S054 → `S054.png` · 05:07 · on screen 5.9s
 2. **Narration:** "Each time she tried to explain how something felt, the conversation turned into a trial—"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (62), George – father (65), Daniel – brother (35). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Daniel: short beard, green-black checked flannel.
@@ -1763,7 +1763,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S055 · `S055.png`
 
-1. **Scene / file:** S055 → `S055.png` · 05:13 · on screen 3.3s
+1. **Scene / file:** S055 → `S055.png` · 05:13 · on screen 3.2s
 2. **Narration:** "and somehow, she always ended up the defendant."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -1792,7 +1792,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S056 · `S056.png`
 
-1. **Scene / file:** S056 → `S056.png` · 05:17 · on screen 3.3s
+1. **Scene / file:** S056 → `S056.png` · 05:16 · on screen 3.2s
 2. **Narration:** "'You're too sensitive.' 'That never happened.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (62). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
@@ -1823,7 +1823,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S057 · `S057.png`
 
-1. **Scene / file:** S057 → `S057.png` · 05:20 · on screen 3.3s
+1. **Scene / file:** S057 → `S057.png` · 05:19 · on screen 3.2s
 2. **Narration:** "'After everything we've done for you.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** George – father (65). George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan.
@@ -1854,8 +1854,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S058 · `S058.png`
 
-1. **Scene / file:** S058 → `S058.png` · 05:23 · on screen 4.9s
-2. **Narration:** "Over time, she noticed something. She was rehearsing conversations before every visit."
+1. **Scene / file:** S058 → `S058.png` · 05:23 · on screen 6.3s
+2. **Narration:** "Before every visit, she'd sit in the car outside for ten minutes, just to steady herself."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium shot through the driver's window from outside, house reflected in the glass.
@@ -1885,8 +1885,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S059 · `S059.png`
 
-1. **Scene / file:** S059 → `S059.png` · 05:28 · on screen 4.5s
-2. **Narration:** "Her chest tightened when her mother's name lit up her phone."
+1. **Scene / file:** S059 → `S059.png` · 05:29 · on screen 4.4s
+2. **Narration:** "A single message from her mother could colour her whole day."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium close-up, phone glow in the foreground.
@@ -1916,7 +1916,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S060 · `S060.png`
 
-1. **Scene / file:** S060 → `S060.png` · 05:33 · on screen 5.3s
+1. **Scene / file:** S060 → `S060.png` · 05:33 · on screen 5.2s
 2. **Narration:** "After every family gathering, she needed days to feel like herself again."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
@@ -1947,7 +1947,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S061 · `S061.png`
 
-1. **Scene / file:** S061 → `S061.png` · 05:38 · on screen 5.2s
+1. **Scene / file:** S061 → `S061.png` · 05:39 · on screen 5.2s
 2. **Narration:** "And then came the moment that tipped it. At her brother's engagement dinner,"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Daniel – brother (35), Leah – Daniel's fiancée, Helen – mother (62), George – father (65), Elena (adult, dinner dress), Jonah – Elena's partner. Daniel: short beard, green-black checked flannel. Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
@@ -1978,7 +1978,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S062 · `S062.png`
 
-1. **Scene / file:** S062 → `S062.png` · 05:43 · on screen 5.6s
+1. **Scene / file:** S062 → `S062.png` · 05:44 · on screen 5.5s
 2. **Narration:** "she finally spoke up—calmly, carefully—about something that had hurt her for years."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, dinner dress). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2040,7 +2040,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S064 · `S064.png`
 
-1. **Scene / file:** S064 → `S064.png` · 05:52 · on screen 6.8s
+1. **Scene / file:** S064 → `S064.png` · 05:52 · on screen 6.7s
 2. **Narration:** "Her father stood up and said, 'If that's how you feel, maybe you shouldn't be here.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** George – father (65). George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan.
@@ -2071,7 +2071,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S065 · `S065.png`
 
-1. **Scene / file:** S065 → `S065.png` · 05:58 · on screen 2.8s
+1. **Scene / file:** S065 → `S065.png` · 05:59 · on screen 2.8s
 2. **Narration:** "So she left."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, dinner dress), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
@@ -2102,7 +2102,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S066 · `S066.png`
 
-1. **Scene / file:** S066 → `S066.png` · 06:01 · on screen 3.6s
+1. **Scene / file:** S066 → `S066.png` · 06:02 · on screen 3.6s
 2. **Narration:** "And this time, she didn't come back."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, dinner dress), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
@@ -2131,8 +2131,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S067 · `S067.png`
 
-1. **Scene / file:** S067 → `S067.png` · 06:05 · on screen 4.5s
-2. **Narration:** "To everyone at that table, it looked like one bad night."
+1. **Scene / file:** S067 → `S067.png` · 06:05 · on screen 4.0s
+2. **Narration:** "Her family would later call it the night she overreacted."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (62), George – father (65), Daniel – brother (35), Leah – Daniel's fiancée. Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Daniel: short beard, green-black checked flannel.
 5. **Camera & composition:** Medium-wide shot centred on the empty chair.
@@ -2162,8 +2162,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S068 · `S068.png`
 
-1. **Scene / file:** S068 → `S068.png` · 06:09 · on screen 4.0s
-2. **Narration:** "To Elena, it was the thousandth."
+1. **Scene / file:** S068 → `S068.png` · 06:09 · on screen 5.5s
+2. **Narration:** "Elena would call it the night she finally stopped pretending."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
 5. **Camera & composition:** Wide low-angle shot, house at the bottom, the swirl of notes filling the sky.
@@ -2198,7 +2198,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S069 · `S069.png`
 
-1. **Scene / file:** S069 → `S069.png` · 06:13 · on screen 9.8s
+1. **Scene / file:** S069 → `S069.png` · 06:15 · on screen 9.6s
 2. **Narration:** "Chapter four. The weight of walking away. Because leaving doesn't end the story. Often, it's where the hardest part begins."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Chapter card: leave clean negative space for the chapter title (added in edit).
@@ -2227,7 +2227,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S070 · `S070.png`
 
-1. **Scene / file:** S070 → `S070.png` · 06:23 · on screen 7.6s
+1. **Scene / file:** S070 → `S070.png` · 06:24 · on screen 7.5s
 2. **Narration:** "People sometimes assume that someone who cuts off their family feels nothing. That they're cold, or simply moved on."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2256,7 +2256,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S071 · `S071.png`
 
-1. **Scene / file:** S071 → `S071.png` · 06:31 · on screen 2.9s
+1. **Scene / file:** S071 → `S071.png` · 06:32 · on screen 2.8s
 2. **Narration:** "For most, the reality is the opposite."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2285,7 +2285,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S072 · `S072.png`
 
-1. **Scene / file:** S072 → `S072.png` · 06:34 · on screen 5.2s
+1. **Scene / file:** S072 → `S072.png` · 06:35 · on screen 5.2s
 2. **Narration:** "Elena felt guilty almost immediately. She replayed every conversation, wondering if she'd overreacted."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, sleepwear). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2314,7 +2314,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S073 · `S073.png`
 
-1. **Scene / file:** S073 → `S073.png` · 06:39 · on screen 2.8s
+1. **Scene / file:** S073 → `S073.png` · 06:40 · on screen 2.8s
 2. **Narration:** "She missed her mother's laugh."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -2343,7 +2343,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S074 · `S074.png`
 
-1. **Scene / file:** S074 → `S074.png` · 06:42 · on screen 6.0s
+1. **Scene / file:** S074 → `S074.png` · 06:43 · on screen 5.9s
 2. **Narration:** "She missed the version of her family that she kept hoping would one day appear."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: portrait must match the Visual Bible.
@@ -2376,8 +2376,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S075 · `S075.png`
 
-1. **Scene / file:** S075 → `S075.png` · 06:48 · on screen 6.8s
-2. **Narration:** "That's one of the quiet complications of family distance: you can grieve someone who is still alive."
+1. **Scene / file:** S075 → `S075.png` · 06:48 · on screen 7.8s
+2. **Narration:** "That's one of the quiet complications of family distance: you can miss someone who is only a phone call away."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium shot, Elena in focus in the foreground, the stranger blurred in the crowd.
@@ -2405,8 +2405,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S076 · `S076.png`
 
-1. **Scene / file:** S076 → `S076.png` · 06:55 · on screen 10.0s
-2. **Narration:** "Some describe it as mourning not just the relationship you had, but the one you never got—and the one you'll now never have."
+1. **Scene / file:** S076 → `S076.png` · 06:56 · on screen 9.8s
+2. **Narration:** "Some describe it as three losses at once: the family they had, the family they needed, and the future they'd been quietly waiting for."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Wide, centred, symmetrical shot.
@@ -2434,7 +2434,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S077 · `S077.png`
 
-1. **Scene / file:** S077 → `S077.png` · 07:05 · on screen 6.0s
+1. **Scene / file:** S077 → `S077.png` · 07:06 · on screen 5.9s
 2. **Narration:** "And then there's the pressure from outside. 'Life is short.' 'They're your parents.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2463,7 +2463,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S078 · `S078.png`
 
-1. **Scene / file:** S078 → `S078.png` · 07:11 · on screen 2.9s
+1. **Scene / file:** S078 → `S078.png` · 07:12 · on screen 2.8s
 2. **Narration:** "'You'll regret it when they're gone.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, sleepwear). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2492,7 +2492,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S079 · `S079.png`
 
-1. **Scene / file:** S079 → `S079.png` · 07:13 · on screen 8.4s
+1. **Scene / file:** S079 → `S079.png` · 07:15 · on screen 8.2s
 2. **Narration:** "These words are usually meant kindly. But for someone who already feels like they're failing, they can land like a verdict."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2521,7 +2521,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S080 · `S080.png`
 
-1. **Scene / file:** S080 → `S080.png` · 07:22 · on screen 4.1s
+1. **Scene / file:** S080 → `S080.png` · 07:23 · on screen 4.0s
 2. **Narration:** "Guilt, though, isn't always proof that we did something wrong."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Therapist. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Therapist: curly grey hair, tortoiseshell glasses, sage-green blouse.
@@ -2552,7 +2552,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S081 · `S081.png`
 
-1. **Scene / file:** S081 → `S081.png` · 07:26 · on screen 6.0s
+1. **Scene / file:** S081 → `S081.png` · 07:27 · on screen 5.9s
 2. **Narration:** "Sometimes it's simply the feeling of breaking a rule we were taught never to break."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -2583,8 +2583,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S082 · `S082.png`
 
-1. **Scene / file:** S082 → `S082.png` · 07:32 · on screen 8.3s
-2. **Narration:** "For someone raised to keep the peace at any cost, protecting themselves can feel—at first—like betrayal."
+1. **Scene / file:** S082 → `S082.png` · 07:33 · on screen 7.8s
+2. **Narration:** "For someone raised to avoid conflict at any cost, protecting themselves can feel—at first—like betrayal."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Extreme close-up on hands and key.
@@ -2617,7 +2617,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S083 · `S083.png`
 
-1. **Scene / file:** S083 → `S083.png` · 07:40 · on screen 9.0s
+1. **Scene / file:** S083 → `S083.png` · 07:41 · on screen 8.9s
 2. **Narration:** "Chapter five. A gate, not a wall. Because before anyone walks away, there's usually something they try first."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Chapter card: leave clean negative space for the chapter title (added in edit).
@@ -2646,7 +2646,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S084 · `S084.png`
 
-1. **Scene / file:** S084 → `S084.png` · 07:49 · on screen 6.4s
+1. **Scene / file:** S084 → `S084.png` · 07:50 · on screen 6.3s
 2. **Narration:** "Boundaries are often misunderstood. They're not punishments, and they're not ultimatums meant to control someone else."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2675,7 +2675,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S085 · `S085.png`
 
-1. **Scene / file:** S085 → `S085.png` · 07:56 · on screen 6.0s
+1. **Scene / file:** S085 → `S085.png` · 07:56 · on screen 5.9s
 2. **Narration:** "A boundary is a decision about what you will do to protect your well-being."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2706,7 +2706,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S086 · `S086.png`
 
-1. **Scene / file:** S086 → `S086.png` · 08:02 · on screen 2.9s
+1. **Scene / file:** S086 → `S086.png` · 08:02 · on screen 2.8s
 2. **Narration:** "'I'll leave if the shouting starts.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2737,7 +2737,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S087 · `S087.png`
 
-1. **Scene / file:** S087 → `S087.png` · 08:05 · on screen 3.3s
+1. **Scene / file:** S087 → `S087.png` · 08:05 · on screen 3.2s
 2. **Narration:** "'I won't discuss my relationship at dinner.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (62). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
@@ -2768,7 +2768,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S088 · `S088.png`
 
-1. **Scene / file:** S088 → `S088.png` · 08:08 · on screen 3.7s
+1. **Scene / file:** S088 → `S088.png` · 08:08 · on screen 3.6s
 2. **Narration:** "'I'll call on Sundays, but not every day.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -2828,8 +2828,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S090 · `S090.png`
 
-1. **Scene / file:** S090 → `S090.png` · 08:17 · on screen 4.1s
-2. **Narration:** "Before she stopped contact, Elena tried this. She shortened visits."
+1. **Scene / file:** S090 → `S090.png` · 08:17 · on screen 4.8s
+2. **Narration:** "Before she stopped contact, Elena tried this. She started leaving before dessert."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat), Helen – mother (62), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Jonah: short curly black hair, olive-green waxed-cotton jacket.
 5. **Camera & composition:** Medium shot from the porch, the car in the background.
@@ -2859,7 +2859,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S091 · `S091.png`
 
-1. **Scene / file:** S091 → `S091.png` · 08:21 · on screen 4.1s
+1. **Scene / file:** S091 → `S091.png` · 08:22 · on screen 4.0s
 2. **Narration:** "She asked her parents not to comment on her body."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (62). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
@@ -2890,7 +2890,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S092 · `S092.png`
 
-1. **Scene / file:** S092 → `S092.png` · 08:25 · on screen 2.9s
+1. **Scene / file:** S092 → `S092.png` · 08:26 · on screen 2.8s
 2. **Narration:** "She stopped answering calls late at night."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, sleepwear). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -2919,7 +2919,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S093 · `S093.png`
 
-1. **Scene / file:** S093 → `S093.png` · 08:28 · on screen 3.7s
+1. **Scene / file:** S093 → `S093.png` · 08:28 · on screen 3.6s
 2. **Narration:** "Some of those boundaries were respected for a while."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), George – father (65). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Motif continuity: lantern must match the Visual Bible.
@@ -2952,7 +2952,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S094 · `S094.png`
 
-1. **Scene / file:** S094 → `S094.png` · 08:32 · on screen 3.7s
+1. **Scene / file:** S094 → `S094.png` · 08:32 · on screen 3.6s
 2. **Narration:** "Most were tested, ignored, or treated as an attack."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (62). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Motif continuity: teacup must match the Visual Bible.
@@ -2985,7 +2985,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S095 · `S095.png`
 
-1. **Scene / file:** S095 → `S095.png` · 08:35 · on screen 7.6s
+1. **Scene / file:** S095 → `S095.png` · 08:36 · on screen 7.5s
 2. **Narration:** "This is where many people reach a crossroads. Boundaries work best when both sides are willing to honour them."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3014,8 +3014,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S096 · `S096.png`
 
-1. **Scene / file:** S096 → `S096.png` · 08:43 · on screen 8.0s
-2. **Narration:** "When every limit becomes a new battle, some people choose to reduce contact—fewer visits, shorter calls, only certain topics."
+1. **Scene / file:** S096 → `S096.png` · 08:43 · on screen 8.2s
+2. **Narration:** "When every limit becomes a new battle, some people choose a middle path: weddings and birthdays, but no longer every Sunday."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: lantern must match the Visual Bible.
 5. **Camera & composition:** Long telephoto wide shot down the street.
@@ -3047,8 +3047,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S097 · `S097.png`
 
-1. **Scene / file:** S097 → `S097.png` · 08:51 · on screen 4.7s
-2. **Narration:** "Others, after trying everything else, choose no contact at all."
+1. **Scene / file:** S097 → `S097.png` · 08:51 · on screen 4.6s
+2. **Narration:** "And some, when nothing else has worked, step away completely."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Close-up from above on her hands, key and envelope.
@@ -3078,7 +3078,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S098 · `S098.png`
 
-1. **Scene / file:** S098 → `S098.png` · 08:56 · on screen 5.6s
+1. **Scene / file:** S098 → `S098.png` · 08:56 · on screen 5.5s
 2. **Narration:** "Neither option is a magic solution. And distance is not always the right answer."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3107,8 +3107,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S099 · `S099.png`
 
-1. **Scene / file:** S099 → `S099.png` · 09:01 · on screen 7.9s
-2. **Narration:** "But for some, it's the first time they've had enough quiet to hear their own thoughts."
+1. **Scene / file:** S099 → `S099.png` · 09:01 · on screen 7.0s
+2. **Narration:** "But some people say distance gave them something they hadn't felt in years: quiet."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium shot in profile against the window.
@@ -3141,7 +3141,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S100 · `S100.png`
 
-1. **Scene / file:** S100 → `S100.png` · 09:09 · on screen 7.4s
+1. **Scene / file:** S100 → `S100.png` · 09:08 · on screen 7.3s
 2. **Narration:** "Chapter six. The silence after. Because what comes after walking away is rarely simple."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Chapter card: leave clean negative space for the chapter title (added in edit).
@@ -3170,7 +3170,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S101 · `S101.png`
 
-1. **Scene / file:** S101 → `S101.png` · 09:17 · on screen 4.5s
+1. **Scene / file:** S101 → `S101.png` · 09:16 · on screen 4.4s
 2. **Narration:** "In the first months, Elena felt something she didn't expect: relief."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3201,7 +3201,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S102 · `S102.png`
 
-1. **Scene / file:** S102 → `S102.png` · 09:21 · on screen 9.2s
+1. **Scene / file:** S102 → `S102.png` · 09:20 · on screen 9.0s
 2. **Narration:** "She slept better. She stopped bracing herself every time her phone buzzed. For the first time in years, her weekends belonged to her."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
@@ -3230,7 +3230,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S103 · `S103.png`
 
-1. **Scene / file:** S103 → `S103.png` · 09:30 · on screen 3.7s
+1. **Scene / file:** S103 → `S103.png` · 09:29 · on screen 3.6s
 2. **Narration:** "But relief doesn't cancel grief. Holidays were the hardest."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3261,7 +3261,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S104 · `S104.png`
 
-1. **Scene / file:** S104 → `S104.png` · 09:34 · on screen 4.5s
+1. **Scene / file:** S104 → `S104.png` · 09:33 · on screen 4.4s
 2. **Narration:** "Seeing other families together in shops, in films, on social media."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3290,7 +3290,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S105 · `S105.png`
 
-1. **Scene / file:** S105 → `S105.png` · 09:38 · on screen 4.1s
+1. **Scene / file:** S105 → `S105.png` · 09:37 · on screen 4.0s
 2. **Narration:** "Filling out a medical form and pausing at 'emergency contact'."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3319,7 +3319,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S106 · `S106.png`
 
-1. **Scene / file:** S106 → `S106.png` · 09:42 · on screen 3.3s
+1. **Scene / file:** S106 → `S106.png` · 09:41 · on screen 3.2s
 2. **Narration:** "Hearing a song her mother used to hum."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (mid-30s). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
@@ -3348,8 +3348,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S107 · `S107.png`
 
-1. **Scene / file:** S107 → `S107.png` · 09:46 · on screen 7.3s
-2. **Narration:** "Many people describe feeling lighter and lonelier at the same time. Both can be true at once."
+1. **Scene / file:** S107 → `S107.png` · 09:44 · on screen 6.8s
+2. **Narration:** "Many people describe feeling lighter and lonelier in the same breath. Neither feeling cancels the other."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Frontal close-up, centred.
@@ -3377,7 +3377,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S108 · `S108.png`
 
-1. **Scene / file:** S108 → `S108.png` · 09:53 · on screen 3.3s
+1. **Scene / file:** S108 → `S108.png` · 09:51 · on screen 3.2s
 2. **Narration:** "And healing rarely moves in a straight line."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3406,7 +3406,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S109 · `S109.png`
 
-1. **Scene / file:** S109 → `S109.png` · 09:56 · on screen 8.4s
+1. **Scene / file:** S109 → `S109.png` · 09:54 · on screen 8.2s
 2. **Narration:** "What helped Elena wasn't pretending she didn't care. It was building support: a therapist who helped her untangle guilt from responsibility,"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Therapist. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Therapist: curly grey hair, tortoiseshell glasses, sage-green blouse.
@@ -3437,7 +3437,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S110 · `S110.png`
 
-1. **Scene / file:** S110 → `S110.png` · 10:05 · on screen 3.3s
+1. **Scene / file:** S110 → `S110.png` · 10:03 · on screen 3.2s
 2. **Narration:** "friends who became a kind of chosen family,"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
@@ -3466,7 +3466,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S111 · `S111.png`
 
-1. **Scene / file:** S111 → `S111.png` · 10:08 · on screen 2.9s
+1. **Scene / file:** S111 → `S111.png` · 10:06 · on screen 2.8s
 2. **Narration:** "small rituals for the days that hurt."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3497,7 +3497,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S112 · `S112.png`
 
-1. **Scene / file:** S112 → `S112.png` · 10:11 · on screen 8.4s
+1. **Scene / file:** S112 → `S112.png` · 10:09 · on screen 8.2s
 2. **Narration:** "Some people find support groups, too, because one of the heaviest parts of estrangement is feeling like no one else understands."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3526,7 +3526,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S113 · `S113.png`
 
-1. **Scene / file:** S113 → `S113.png` · 10:19 · on screen 3.7s
+1. **Scene / file:** S113 → `S113.png` · 10:17 · on screen 3.6s
 2. **Narration:** "Distance gave her space. But space alone doesn't heal."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3557,7 +3557,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S114 · `S114.png`
 
-1. **Scene / file:** S114 → `S114.png` · 10:23 · on screen 3.6s
+1. **Scene / file:** S114 → `S114.png` · 10:20 · on screen 3.6s
 2. **Narration:** "What you build inside it does."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3589,7 +3589,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S115 · `S115.png`
 
-1. **Scene / file:** S115 → `S115.png` · 10:26 · on screen 8.6s
+1. **Scene / file:** S115 → `S115.png` · 10:24 · on screen 8.5s
 2. **Narration:** "Chapter seven. Can a bridge be rebuilt? Because every story of distance has more than one side."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Chapter card: leave clean negative space for the chapter title (added in edit).
@@ -3618,7 +3618,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S116 · `S116.png`
 
-1. **Scene / file:** S116 → `S116.png` · 10:35 · on screen 7.6s
+1. **Scene / file:** S116 → `S116.png` · 10:33 · on screen 7.5s
 2. **Narration:** "Researchers who study estrangement often find that parents and adult children describe the same rift in very different ways."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (62). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Motif continuity: teacup must match the Visual Bible.
@@ -3651,7 +3651,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S117 · `S117.png`
 
-1. **Scene / file:** S117 → `S117.png` · 10:43 · on screen 8.4s
+1. **Scene / file:** S117 → `S117.png` · 10:40 · on screen 8.3s
 2. **Narration:** "Many parents say they truly don't understand what went wrong. Some are hurting, confused, and longing for a second chance."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** George – father (65). George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Motif continuity: drawing must match the Visual Bible.
@@ -3684,7 +3684,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S118 · `S118.png`
 
-1. **Scene / file:** S118 → `S118.png` · 10:51 · on screen 8.8s
+1. **Scene / file:** S118 → `S118.png` · 10:48 · on screen 8.6s
 2. **Narration:** "And not every rift comes from abuse or neglect. Some grow from misunderstandings that better communication, on both sides, might have healed."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -3713,7 +3713,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S119 · `S119.png`
 
-1. **Scene / file:** S119 → `S119.png` · 11:00 · on screen 5.6s
+1. **Scene / file:** S119 → `S119.png` · 10:57 · on screen 5.5s
 2. **Narration:** "Not every family is toxic. And not everyone who leaves is automatically right."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -3742,7 +3742,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S120 · `S120.png`
 
-1. **Scene / file:** S120 → `S120.png` · 11:06 · on screen 2.8s
+1. **Scene / file:** S120 → `S120.png` · 11:02 · on screen 2.8s
 2. **Narration:** "Consider Marcus."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44, indoors). Marcus: rectangular black glasses, salt-and-pepper beard.
@@ -3771,7 +3771,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S121 · `S121.png`
 
-1. **Scene / file:** S121 → `S121.png` · 11:08 · on screen 8.4s
+1. **Scene / file:** S121 → `S121.png` · 11:05 · on screen 8.3s
 2. **Narration:** "He went silent with his father for six years after his parents' divorce, a divorce Marcus blamed on his dad."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (38, flashback), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard (no grey in flashback). Walter: full short white beard, camel cardigan, pale-blue shirt.
@@ -3800,7 +3800,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S122 · `S122.png`
 
-1. **Scene / file:** S122 → `S122.png` · 11:17 · on screen 5.2s
+1. **Scene / file:** S122 → `S122.png` · 11:14 · on screen 5.2s
 2. **Narration:** "When his father reached out, he didn't send excuses. He sent a letter."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Walter (72, indoors). Walter: full short white beard, camel cardigan, pale-blue shirt.
@@ -3829,7 +3829,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S123 · `S123.png`
 
-1. **Scene / file:** S123 → `S123.png` · 11:22 · on screen 6.0s
+1. **Scene / file:** S123 → `S123.png` · 11:19 · on screen 5.9s
 2. **Narration:** "In it, he named specific things he'd done. He didn't ask Marcus to forgive him."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44, indoors). Marcus: rectangular black glasses, salt-and-pepper beard.
@@ -3858,7 +3858,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S124 · `S124.png`
 
-1. **Scene / file:** S124 → `S124.png` · 11:28 · on screen 9.4s
+1. **Scene / file:** S124 → `S124.png` · 11:25 · on screen 9.2s
 2. **Narration:** "He simply said, 'I understand now how that affected you, and I'm sorry. If you ever want to talk, I'll listen.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44, indoors). Marcus: rectangular black glasses, salt-and-pepper beard.
@@ -3887,7 +3887,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S125 · `S125.png`
 
-1. **Scene / file:** S125 → `S125.png` · 11:37 · on screen 4.1s
+1. **Scene / file:** S125 → `S125.png` · 11:34 · on screen 4.0s
 2. **Narration:** "That letter didn't fix everything. But it opened a door."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -3916,7 +3916,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S126 · `S126.png`
 
-1. **Scene / file:** S126 → `S126.png` · 11:42 · on screen 7.2s
+1. **Scene / file:** S126 → `S126.png` · 11:38 · on screen 7.1s
 2. **Narration:** "Repair, when it happens, tends to require a few things. Acknowledging the hurt instead of defending against it."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard. Walter: full short white beard, camel cardigan, pale-blue shirt.
@@ -3947,7 +3947,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S127 · `S127.png`
 
-1. **Scene / file:** S127 → `S127.png` · 11:49 · on screen 2.8s
+1. **Scene / file:** S127 → `S127.png` · 11:45 · on screen 2.8s
 2. **Narration:** "Changing behaviour, not just apologising."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard. Walter: full short white beard, camel cardigan, pale-blue shirt.
@@ -3976,7 +3976,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S128 · `S128.png`
 
-1. **Scene / file:** S128 → `S128.png` · 11:52 · on screen 2.8s
+1. **Scene / file:** S128 → `S128.png` · 11:48 · on screen 2.8s
 2. **Narration:** "Patience, because trust rebuilds slowly."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -4005,7 +4005,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S129 · `S129.png`
 
-1. **Scene / file:** S129 → `S129.png` · 11:54 · on screen 6.4s
+1. **Scene / file:** S129 → `S129.png` · 11:50 · on screen 6.3s
 2. **Narration:** "And it requires that both people genuinely want it, and that it's safe to try."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -4036,7 +4036,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S130 · `S130.png`
 
-1. **Scene / file:** S130 → `S130.png` · 12:01 · on screen 4.1s
+1. **Scene / file:** S130 → `S130.png` · 11:57 · on screen 4.0s
 2. **Narration:** "Marcus and his father started with coffee once a month."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard. Walter: full short white beard, camel cardigan, pale-blue shirt.
@@ -4067,7 +4067,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S131 · `S131.png`
 
-1. **Scene / file:** S131 → `S131.png` · 12:05 · on screen 3.3s
+1. **Scene / file:** S131 → `S131.png` · 12:01 · on screen 3.2s
 2. **Narration:** "Some conversations were awkward. Some were painful."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard. Walter: full short white beard, camel cardigan, pale-blue shirt.
@@ -4098,7 +4098,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S132 · `S132.png`
 
-1. **Scene / file:** S132 → `S132.png` · 12:08 · on screen 6.4s
+1. **Scene / file:** S132 → `S132.png` · 12:04 · on screen 6.3s
 2. **Narration:** "But slowly, something new grew—not the relationship they had before, but a more honest one."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard. Walter: full short white beard, camel cardigan, pale-blue shirt.
@@ -4127,7 +4127,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S133 · `S133.png`
 
-1. **Scene / file:** S133 → `S133.png` · 12:15 · on screen 4.9s
+1. **Scene / file:** S133 → `S133.png` · 12:10 · on screen 4.8s
 2. **Narration:** "For Elena, reconciliation hasn't happened. Maybe it will someday. Maybe it won't."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -4158,7 +4158,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S134 · `S134.png`
 
-1. **Scene / file:** S134 → `S134.png` · 12:19 · on screen 5.6s
+1. **Scene / file:** S134 → `S134.png` · 12:15 · on screen 5.5s
 2. **Narration:** "Both outcomes can be part of a life that's still whole."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -4192,7 +4192,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S135 · `S135.png`
 
-1. **Scene / file:** S135 → `S135.png` · 12:25 · on screen 4.5s
+1. **Scene / file:** S135 → `S135.png` · 12:21 · on screen 4.4s
 2. **Narration:** "Chapter eight. What home really means."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible. Chapter card: leave clean negative space for the chapter title (added in edit).
@@ -4225,8 +4225,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S136 · `S136.png`
 
-1. **Scene / file:** S136 → `S136.png` · 12:29 · on screen 8.8s
-2. **Narration:** "We're often told that family is forever—that blood is thicker than water, and that no matter what happens, you go home."
+1. **Scene / file:** S136 → `S136.png` · 12:25 · on screen 9.4s
+2. **Narration:** "We grow up hearing that family is forever, that you only get one, and that no matter what happens, you can always go home."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: portrait must match the Visual Bible.
 5. **Camera & composition:** High-angle close-up.
@@ -4256,7 +4256,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S137 · `S137.png`
 
-1. **Scene / file:** S137 → `S137.png` · 12:38 · on screen 8.8s
+1. **Scene / file:** S137 → `S137.png` · 12:34 · on screen 8.6s
 2. **Narration:** "But home was never meant to be just an address, or a last name, or a set of people in old photographs."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -4285,7 +4285,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S138 · `S138.png`
 
-1. **Scene / file:** S138 → `S138.png` · 12:47 · on screen 8.0s
+1. **Scene / file:** S138 → `S138.png` · 12:43 · on screen 7.8s
 2. **Narration:** "At its best, home is a place where you're allowed to be yourself without fear. Where your feelings are welcome."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
@@ -4316,7 +4316,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S139 · `S139.png`
 
-1. **Scene / file:** S139 → `S139.png` · 12:55 · on screen 5.1s
+1. **Scene / file:** S139 → `S139.png` · 12:51 · on screen 5.0s
 2. **Narration:** "Where love doesn't come with conditions you have to keep earning."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: drawing must match the Visual Bible.
@@ -4349,7 +4349,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S140 · `S140.png`
 
-1. **Scene / file:** S140 → `S140.png` · 13:00 · on screen 4.9s
+1. **Scene / file:** S140 → `S140.png` · 12:56 · on screen 4.8s
 2. **Narration:** "Some people find that home with the family they were born into."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -4378,7 +4378,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S141 · `S141.png`
 
-1. **Scene / file:** S141 → `S141.png` · 13:05 · on screen 4.9s
+1. **Scene / file:** S141 → `S141.png` · 13:01 · on screen 4.8s
 2. **Narration:** "Some rebuild it after years of hard, honest work on both sides."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Walter – Marcus's father (72), Marcus (44), Marcus's son (7). Walter: full short white beard, camel cardigan, pale-blue shirt. Marcus: rectangular black glasses, salt-and-pepper beard.
@@ -4407,8 +4407,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S142 · `S142.png`
 
-1. **Scene / file:** S142 → `S142.png` · 13:10 · on screen 7.2s
-2. **Narration:** "And some have to create it somewhere else entirely—with friends, with partners, with communities, and with themselves."
+1. **Scene / file:** S142 → `S142.png` · 13:05 · on screen 8.2s
+2. **Narration:** "And some have to build it somewhere else: around a table of friends, in a partner's kitchen, and slowly, within themselves."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
 5. **Camera & composition:** Medium-wide shot from the balcony corner.
@@ -4438,7 +4438,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S143 · `S143.png`
 
-1. **Scene / file:** S143 → `S143.png` · 13:17 · on screen 6.4s
+1. **Scene / file:** S143 → `S143.png` · 13:14 · on screen 6.3s
 2. **Narration:** "None of these paths is easy. None of them should be judged from the outside."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
@@ -4467,7 +4467,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S144 · `S144.png`
 
-1. **Scene / file:** S144 → `S144.png` · 13:23 · on screen 8.4s
+1. **Scene / file:** S144 → `S144.png` · 13:20 · on screen 8.2s
 2. **Narration:** "So the next time you hear that someone has stopped speaking to their family, maybe pause before deciding who's to blame."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
@@ -4500,7 +4500,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S145 · `S145.png`
 
-1. **Scene / file:** S145 → `S145.png` · 13:32 · on screen 6.6s
+1. **Scene / file:** S145 → `S145.png` · 13:28 · on screen 6.5s
 2. **Narration:** "You only ever see the photographs. You don't see what happened after the door closed."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), George – father (late 30s), Daniel (age 11), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: portrait must match the Visual Bible.
@@ -4533,7 +4533,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S146 · `S146.png`
 
-1. **Scene / file:** S146 → `S146.png` · 13:38 · on screen 11.1s
+1. **Scene / file:** S146 → `S146.png` · 13:35 · on screen 10.9s
 2. **Narration:** "And if you're living some version of this story yourself—whether you're the one who left, the one who was left, or the one still trying to decide—"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (62), Daniel – brother (35). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Daniel: short beard, green-black checked flannel. Motif continuity: teacup must match the Visual Bible.
@@ -4564,8 +4564,8 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S147 · `S147.png`
 
-1. **Scene / file:** S147 → `S147.png` · 13:50 · on screen 3.7s
-2. **Narration:** "know that your feelings make sense. You're not alone."
+1. **Scene / file:** S147 → `S147.png` · 13:46 · on screen 6.7s
+2. **Narration:** "know that your feelings make sense, and that far more people share them than you might think."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Wide shot from the riverbank, lanterns filling the upper two-thirds of the frame.
@@ -4593,7 +4593,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S148 · `S148.png`
 
-1. **Scene / file:** S148 → `S148.png` · 13:53 · on screen 6.4s
+1. **Scene / file:** S148 → `S148.png` · 13:52 · on screen 6.3s
 2. **Narration:** "And it's never too late to build somewhere that finally feels like home."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: lantern must match the Visual Bible.
@@ -4626,7 +4626,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ### S149 · `S149.png`
 
-1. **Scene / file:** S149 → `S149.png` · 14:00 · on screen 4.4s
+1. **Scene / file:** S149 → `S149.png` · 13:58 · on screen 4.3s
 2. **Narration:** "This has been CS Vault."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
