@@ -13,9 +13,9 @@ from scenes import (CHAPTERS, CHARS, CHAR_LABEL, LOCS, MOTIFS, NEGATIVE, SCENES,
 
 OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 
-WPS = 2.6             # narration pace: ~156 words per minute (natural documentary read)
+WPS = 2.55            # narration pace: ~153 words per minute (unhurried documentary read)
 BREATH = 0.15        # natural breath after each line
-CARD_LEAD = 1.2       # chapter title is on screen alone before the narrator speaks
+CARD_LEAD = 1.0       # chapter title is on screen alone before the narrator speaks
 MIN_DUR = 2.8
 LOGO = 15.0           # CS Vault logo intro, exactly 15 s
 END_SCREEN = 20.0     # YouTube end screen after final line
@@ -160,7 +160,8 @@ def build_script():
     L.append("**When Family Stops Feeling Like Home** · *The Psychology of People Who Walk Away From Their Families*  \n"
              "CS Vault Original Documentary\n")
     L.append(f"- Narration length: **{total_words:,} words**, paced at ~{round(WPS*60)} words per minute with written pauses")
-    L.append(f"- Narration ends at **{ts(VO_END)}**; with the 20-second end screen the video runs **{ts(TOTAL)}**")
+    L.append(f"- **Main documentary runtime: {ts(VO_END)}** (cold open + 15 s logo + 8 chapters). The **20-second end screen is extra** and is not counted, so the uploaded file runs **{ts(TOTAL)}**")
+    L.append(f"- Images: **{len(SCENES)}** unique illustrations (S01–S{len(SCENES):02d})")
     L.append(f"- CS Vault logo intro: **{ts(logo_start)} – {ts(logo_start + LOGO)}** (exactly 15 s, straight after the cold-open hook)")
     L.append("- Timestamps are estimates. Re-time everything from the recorded voiceover (see Deliverable 6).\n")
     L.append("**Delivery notes for the narrator / TTS voice:** warm, close, unhurried. Speak like you're telling a friend something true and difficult, not like a lecturer. "
@@ -215,7 +216,7 @@ def build_storyboard():
     L = ["# Deliverable 3 — Scene-by-Scene Storyboard\n",
          f"{len(SCENES)} illustrated scenes plus the 15-second logo intro. Average on-screen time: "
          f"{sum(s['dur'] for s in SCENES)/len(SCENES):.1f}s per image. No image is reused, except deliberate visual callbacks "
-         "(the portrait in S003 and its echo in S145, the porch lantern, the cracked teacup and the crayon drawing), which are drawn as new compositions.\n",
+         "(the family portrait in " + " and ".join(s["id"] for s in SCENES if "portrait" in s["motif"] and s["loc"] == "LIVING") + ", the porch lantern, the cracked teacup and the crayon drawing), which are drawn as new compositions.\n",
          "Motion key: *push-in* = slow Ken Burns zoom 100%→108%; *pull-out* = 108%→100%; *pan* = 6–8% lateral move with a 106% scale; *drift* = 2–3% float.\n"]
     for code, title, num, scs in by_chapter():
         L.append(f"\n## {'COLD OPEN' if code == 'C0' else num + ' — ' + title}  ·  starts {ts(chapter_start[code])}\n")
@@ -236,7 +237,7 @@ def build_prompts():
          f"**{len(SCENES)} prompts, {SCENES[0]['file']} → {SCENES[-1]['file']}.** Each prompt stands on its own. Character and location descriptions are repeated in full every time, "
          "so ChatGPT doesn't need to remember earlier images.\n",
          "## How to use\n",
-         "1. Start a **fresh ChatGPT image chat for each chapter** (about 10–25 images each). Long chats drift in style.",
+         "1. Start a **fresh ChatGPT image chat for each chapter** (about 7–14 images each). Long chats drift in style.",
          "2. **Before the first image of each chat**, paste the *Session Primer* below once. Then paste the prompts one at a time, using the text inside each code block.",
          "3. Ask for **one image per prompt, landscape 16:9**. If ChatGPT offers 1536×1024, accept it and crop or extend to 1920×1080 in the edit (all compositions leave safe margins).",
          "4. **Continuity:** after the first good image of Elena, Helen, George, Marcus and Walter, save it as a reference. When a later image drifts, re-run the prompt and attach the reference with: *\"Keep this character's face, hair, clothing and accessories identical to the attached reference.\"*",

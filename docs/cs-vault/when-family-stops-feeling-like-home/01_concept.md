@@ -67,20 +67,58 @@ Intimate, calm, cinematic. More like a novelist reading a true story aloud than 
 | **Metaphors** | Sediment, volcano, empty well, hope cycle, fire | A glass filled drop by drop, a keepsake box of glowing notes, the crayon drawing, the cracked teacup, the porch lantern, a gate not a wall, a rebuilt bridge |
 | **Art** | Flat mascot cartoon, yellow on navy | Semi-realistic painterly cast with real faces and ages; teal with **copper-gold**, never yellow; no doorway-light compositions |
 | **Captions** | Burned-in word-by-word kinetic captions | A clean picture with closed captions (CC) uploaded separately |
-| **Length and pace** | 18:27, about 140 wpm, 10 short chapters | About 14:00, about 156 wpm, a cold open plus 8 chapters with spoken intros |
+| **Length and pace** | 18:27, about 140 wpm, 10 short chapters | **8:59 main runtime** (end screen not counted), about 153 wpm, a cold open plus 8 chapters, each with a spoken intro |
 | **Ending** | Affirmation plus a call to action | A story payoff (Elena's own lantern) and a reflection that includes every side |
 
 ### Originality check (script vs. reference transcript)
 - **First draft:** one near-duplicate sentence ("From the outside, estrangement often looks sudden" vs. "…often looks abrupt"), the idiom "blood is thicker than water" (also the reference's first line), and about a dozen lines that followed the reference's specific phrasing or sentence pattern. Examples: rehearsing conversations before visits; "comfort that never came"; "the relationship you had… the one you never got"; "fewer visits, shorter calls, only certain topics"; "after trying everything… no contact"; "both can be true at once"; "you're not alone"; "smiles in every photograph"; "ungrateful"; and the parent-vs-child "one bad night / the thousandth" contrast.
-- **All of these were rewritten** with concrete, story-specific details instead. Examples: *"she'd sit in the car outside for ten minutes, just to steady herself"*, *"no one noticing she'd been crying, no one asking what she loved"*, *"three losses at once"*, *"weddings and birthdays, but no longer every Sunday"*, *"the night she finally stopped pretending"*.
-- **After the revision:** **0 shared 5- or 6-word sequences.** The only shared 4-word sequences are everyday phrases ("for the first time", "walk away from the"). No sentence pair scores above 0.63 similarity, and those are structural coincidences ("…where the hardest part begins" vs. "…where the hope cycle begins").
+- **All of these were rewritten** with concrete, story-specific details instead. Examples, as they read in the current script: *"she sat in the car for ten minutes, just to steady herself"*, *"no one noticing she'd cried, no one asking what she loved"*, *"three losses at once"*, *"holidays, but not every Sunday"*, *"the night she stopped pretending"*.
+- **Current 8:59 script, re-checked:** **0 shared 5- or 6-word sequences.** The only shared 4-word sequence is the everyday phrase "walk away from the". No sentence pair scores above 0.59 similarity, and those are structural coincidences ("…where the hardest part begins" vs. "…where the hope cycle begins").
 
 ### Visual changes made after reviewing the reference
 1. Elena's signature cardigan changed from mustard-yellow to **oxblood-red** (the reference mascot wears yellow).
 2. The accent light changed from amber-yellow to **copper-gold**, and every prompt says "never flat saturated yellow".
-3. Removed or redrawn: two **lit-doorway** compositions (S023, S033) and a door-ajar shot (S125); the **mirror** mask (S036, now at the dinner table); a **rainy crowd** walk-past (S079, now a laundromat); the **lit family windows at Christmas** (S103, now a station reunion); and the **skyline of windows** (S147, now lanterns rising over a river).
+3. Removed or redrawn: two **lit-doorway** compositions, now Elena on the rug beneath the TV-lit armchairs (S15) and Elena looking up across the dinner table (S23); the **mirror** mask, now at the dinner table (S25); the **lit family windows at Christmas**, now a station reunion (S66). A door-ajar shot, a rainy-crowd shot and a skyline of windows were also redrawn, and those scenes were later dropped in the 8:59 cut.
 4. Chapter 5 renamed ***A Gate, Not a Wall***, with a garden gate instead of a door.
 5. Thumbnail redesigned: a family portrait with the daughter dissolving into embers, text on the left, no yellow.
+
+---
+
+## Revision 2: the 8–9 minute cut
+
+The brief now asks for an 8–9 minute main documentary (9:30 at most), plus a separate 20-second end screen.
+
+| | Previous cut | **Current cut** |
+|---|---|---|
+| Main documentary (cold open + 15 s logo + 8 chapters) | 14:05 | **8:59** |
+| End screen (not counted) | +0:20 | +0:20 |
+| Narration | 1,973 words | **1,211 words** (~153 wpm, unhurried) |
+| Unique images | 149 | **96** (S01–S96) |
+| Spoken chapter intros | 8 / 8 | **8 / 8** |
+
+**Chapter lengths:** Cold open 0:30 · Logo 0:15 · Ch 1 0:54 · Ch 2 1:06 · Ch 3 1:16 · Ch 4 0:57 · Ch 5 0:56 · Ch 6 0:48 · Ch 7 1:15 · Ch 8 1:02.
+
+**What was kept** (every story beat and every balance safeguard):
+- The perfect-family façade.
+- The drawing that was dismissed, later found by George and framed by Elena.
+- The keepsake box of hidden feelings, and the notes released at the climax.
+- The rules at the dinner table, and emotional neglect, carefully framed.
+- The drops that fill the glass, and the engagement-dinner rupture.
+- Guilt, outside pressure, and the "three losses".
+- Boundaries, low contact vs. no contact, and "distance isn't always right".
+- Relief and grief together; therapy, chosen family and a support group.
+- The parents' perspective (Helen with the cracked teacup, George with the drawing).
+- "Not every family is toxic."
+- Marcus and Walter's letter, the conditions for repair, and the monthly coffee.
+- Elena's open ending, and her own lantern.
+- The single cited statistic.
+
+**What was cut:**
+- **Repeated examples:** the bedroom-wall, birthday and pre-dawn commute scenes; three of the boundary examples; the extra pressure and phone moments.
+- **Lines that restated a point already made:** for example "Nothing looked alarming / no police cars", "dramatic rifts", and "early experiences… later".
+- **Some secondary scenes:** the courtroom, the laundromat, the three-paths aerial, the river of lanterns, and the counselling session.
+
+All remaining images were renumbered S01–S96 and re-timed. Every image has its own narration line.
 
 ---
 

@@ -1,977 +1,606 @@
 1
-00:00:00,000 --> 00:00:03,572
+00:00:00,000 --> 00:00:03,639
 From the outside, it looked like the
 perfect family.
 
 2
-00:00:03,612 --> 00:00:04,491
+00:00:03,679 --> 00:00:04,574
 Sunday dinners.
 
 3
-00:00:06,412 --> 00:00:11,137
-Framed portraits on every wall. A porch
-light that was always on.
+00:00:06,479 --> 00:00:10,903
+Portraits on the mantel. A porch light
+that was always on.
 
 4
-00:00:11,177 --> 00:00:14,748
+00:00:10,943 --> 00:00:14,583
 So when she stopped coming home, no one
 understood.
 
 5
-00:00:14,788 --> 00:00:17,975
+00:00:14,623 --> 00:00:17,870
 People had words for her. Difficult. Cold.
 Dramatic.
 
 6
-00:00:18,015 --> 00:00:21,587
-But no one asked the one question that
+00:00:17,910 --> 00:00:21,157
+But no one asked the question that
 mattered:
 
 7
-00:00:22,077 --> 00:00:28,701
-What does it take for someone to walk away
-from the people who were supposed to feel
+00:00:21,647 --> 00:00:28,424
+What does it take to walk away from the people
+who were supposed to feel like home?
 
 8
-00:00:28,741 --> 00:00:29,495
-like home?
-
-9
-00:00:47,615 --> 00:00:50,800
+00:00:46,344 --> 00:00:49,485
 Chapter one. The family everyone thinks
 you have.
 
+9
+00:00:49,525 --> 00:00:53,120
+Because stories like this rarely begin
+where you'd look.
+
 10
-00:00:50,840 --> 00:00:55,802
-Because stories like this one rarely begin
-where anyone would think to look.
+00:00:53,760 --> 00:00:57,792
+Every family has two versions: the one in
+the photographs,
 
 11
-00:00:56,442 --> 00:00:58,475
-Every family has two versions.
+00:00:57,832 --> 00:01:01,864
+and the one that exists after the guests
+go home.
 
 12
-00:00:59,242 --> 00:01:03,176
-There's the one that shows up in
-photographs, at weddings,
-
-13
-00:01:03,216 --> 00:01:05,505
-in the stories told to neighbours.
-
-14
-00:01:05,545 --> 00:01:11,809
-And then there's the one that exists after
-the guests go home and the door closes.
-
-15
-00:01:11,849 --> 00:01:14,652
+00:01:01,904 --> 00:01:04,759
 Let's call her Elena. She's thirty-two.
 
+13
+00:01:04,799 --> 00:01:08,804
+To anyone looking in, she had it all: a
+comfortable home,
+
+14
+00:01:08,844 --> 00:01:10,791
+parents who stayed together.
+
+15
+00:01:10,831 --> 00:01:15,660
+But inside, the rules were clear. Don't
+bring up anything uncomfortable.
+
 16
-00:01:14,692 --> 00:01:19,172
-To anyone looking in, she grew up with
-everything: a comfortable house,
-
-17
-00:01:19,212 --> 00:01:20,955
-parents who stayed together,
-
-18
-00:01:20,995 --> 00:01:24,182
-a brother she shared a bedroom wall with.
-
-19
-00:01:24,222 --> 00:01:26,255
-Her mother organised every birthday.
-
-20
-00:01:27,022 --> 00:01:30,209
-Her father never missed a day of work.
-
-21
-00:01:30,249 --> 00:01:34,590
-But inside that house, Elena learned a
-different set of rules.
-
-22
-00:01:34,630 --> 00:01:38,586
-Don't bring up anything uncomfortable.
+00:01:15,700 --> 00:01:17,215
 Don't cry at the table.
 
-23
-00:01:38,626 --> 00:01:41,308
-If something hurts, keep it to yourself—
+17
+00:01:17,255 --> 00:01:20,111
+If something hurts, keep it to yourself.
 
-24
-00:01:41,348 --> 00:01:44,505
-because naming it would only make things
-worse.
+18
+00:01:20,151 --> 00:01:24,966
+The pain lived in what was missing:
+warmth, curiosity, being truly seen.
 
-25
-00:01:44,545 --> 00:01:48,082
-From the outside, nothing looked alarming.
-No police cars.
+19
+00:01:25,456 --> 00:01:30,284
+In a national U.S. survey led by Cornell
+sociologist Karl Pillemer,
 
-26
-00:01:48,122 --> 00:01:50,425
-No shouting the neighbours could hear.
-
-27
-00:01:50,465 --> 00:01:55,575
-And that's exactly what makes this kind of
-story so hard to explain.
-
-28
-00:01:55,615 --> 00:02:00,725
-We tend to picture a family rift as
-something dramatic. Sometimes it is.
-
-29
-00:02:00,765 --> 00:02:05,642
-But often, the pain lives in what was
-quietly missing: warmth, curiosity,
-
-30
-00:02:05,682 --> 00:02:07,798
-the feeling of being truly seen.
-
-31
-00:02:08,288 --> 00:02:13,970
-And this kind of distance is more common
-than you might think. In a national U.S.
-
-32
-00:02:14,010 --> 00:02:17,361
-survey led by Cornell sociologist Karl
-Pillemer,
-
-33
-00:02:17,401 --> 00:02:23,013
+20
+00:01:30,324 --> 00:01:35,370
 more than one in four adults said they
-were currently estranged from a relative.
+were estranged from a relative.
 
-34
-00:02:23,053 --> 00:02:28,548
-Behind each of those numbers is a story
-that rarely gets told out loud.
+21
+00:01:35,410 --> 00:01:39,050
+To understand Elena's story, we have to go
+back.
 
-35
-00:02:28,588 --> 00:02:33,698
-And to understand Elena's, we have to go
-back to where it started.
-
-36
-00:02:35,538 --> 00:02:39,207
+22
+00:01:40,690 --> 00:01:44,526
 Chapter two. The child who learned to stay
 quiet.
 
-37
-00:02:39,247 --> 00:02:45,263
-Because the adults we become are often
-shaped by the children we once had to be.
+23
+00:01:44,566 --> 00:01:49,035
+Because who we become often starts with
+who we had to be.
 
-38
-00:02:45,903 --> 00:02:51,013
-When Elena was eight, she brought home a
-drawing she was proud of.
+24
+00:01:49,675 --> 00:01:54,099
+At eight, Elena brought home a drawing she
+was proud of.
 
-39
-00:02:51,053 --> 00:02:56,011
-Her father glanced at it, said, 'Is this
-what they teach you?',
+25
+00:01:54,139 --> 00:02:00,915
+Her father glanced at it. 'Is this what they
+teach you?' Then back to his newspaper.
 
-40
-00:02:56,051 --> 00:02:58,471
-and went back to his newspaper.
-
-41
-00:02:58,511 --> 00:03:00,159
+26
+00:02:00,955 --> 00:02:02,634
 Her mother said nothing.
 
-42
-00:03:01,311 --> 00:03:05,652
-It was a small moment. He probably forgot
-it by dinner.
+27
+00:02:03,755 --> 00:02:06,611
+A small moment. Elena never forgot it.
 
-43
-00:03:05,692 --> 00:03:06,571
-Elena didn't.
+28
+00:02:07,771 --> 00:02:12,586
+Every child is quietly asking: am I safe,
+and am I loved?
 
-44
-00:03:08,492 --> 00:03:14,755
-Children are constantly trying to work out
-one thing: am I safe, and am I loved?
+29
+00:02:12,626 --> 00:02:17,442
+When feelings are met with warmth, they
+learn emotions can be shared.
 
-45
-00:03:14,795 --> 00:03:20,290
-When their feelings are met with warmth,
-they learn that emotions can be shared.
+30
+00:02:17,482 --> 00:02:21,870
+When they're brushed aside again and
+again, many learn to hide,
 
-46
-00:03:20,330 --> 00:03:24,171
-When their feelings are dismissed or
-ignored again and again,
+31
+00:02:21,910 --> 00:02:24,259
+and to read everyone's mood first.
 
-47
-00:03:24,211 --> 00:03:25,825
-many learn something else—
+32
+00:02:24,299 --> 00:02:28,897
+There's a name for this: emotional
+neglect. Not what parents did,
 
-48
-00:03:25,865 --> 00:03:30,590
-to hide, to perform, to anticipate other
-people's moods before their own.
+33
+00:02:28,937 --> 00:02:34,605
+but what was missing: no one noticing
+she'd cried, no one asking what she loved.
 
-49
-00:03:30,630 --> 00:03:34,586
-There's a name for this kind of childhood:
-emotional neglect.
+34
+00:02:34,645 --> 00:02:39,853
+Elena became the friend everyone relied
+on. Calm, capable, never asking for help.
 
-50
-00:03:34,626 --> 00:03:39,722
-It's often less about what parents did,
-and more about what was absent:
+35
+00:02:39,893 --> 00:02:42,349
+Childhood doesn't decide our future.
 
-51
-00:03:39,762 --> 00:03:44,352
-no one noticing she'd been crying, no one
-asking what she loved.
+36
+00:02:42,389 --> 00:02:45,885
+But it can shape patterns we only notice
+as adults.
 
-52
-00:03:44,392 --> 00:03:46,917
-And because nothing visibly 'happened',
-
-53
-00:03:46,957 --> 00:03:50,271
-it can take years for someone to even
-recognise it.
-
-54
-00:03:50,311 --> 00:03:54,915
-Elena grew up to be the friend everyone
-relied on. Calm. Capable.
-
-55
-00:03:54,955 --> 00:03:57,344
-The one who never needed anything.
-
-56
-00:03:57,384 --> 00:04:01,340
-But in her relationships, she struggled to
-ask for help.
-
-57
-00:04:01,380 --> 00:04:04,553
-She apologised for things that weren't her
-fault.
-
-58
-00:04:04,593 --> 00:04:08,028
-She felt anxious whenever someone was
-upset with her.
-
-59
-00:04:08,068 --> 00:04:11,733
-To be clear, childhood doesn't decide our
-whole future,
-
-60
-00:04:11,773 --> 00:04:15,102
-and not every struggle traces back to our
-parents.
-
-61
-00:04:15,142 --> 00:04:18,713
-But early experiences can shape the
-patterns we carry—
-
-62
-00:04:18,753 --> 00:04:23,133
-and many people only begin to notice those
-patterns as adults,
-
-63
-00:04:23,173 --> 00:04:26,555
-when they finally have the distance to see
-them.
-
-64
-00:04:28,545 --> 00:04:31,095
+37
+00:02:46,925 --> 00:02:49,524
 Chapter three. A thousand small goodbyes.
 
-65
-00:04:31,135 --> 00:04:35,578
+38
+00:02:49,564 --> 00:02:54,094
 Because the moment someone leaves is
 rarely the moment they decided to.
 
-66
-00:04:36,218 --> 00:04:39,263
-To relatives, it can seem to happen
-overnight.
+39
+00:02:54,734 --> 00:02:59,379
+To relatives, it seemed sudden. One
+Christmas she was there; the next,
 
-67
-00:04:39,303 --> 00:04:42,482
-One day she's passing the potatoes at
-Christmas;
+40
+00:02:59,419 --> 00:03:01,119
+her phone went unanswered.
 
-68
-00:04:42,522 --> 00:04:44,940
-the next, her phone goes unanswered.
+41
+00:03:01,159 --> 00:03:06,813
+'All this over one argument?' But that
+argument was only the moment the glass
 
-69
-00:04:45,322 --> 00:04:50,432
-Relatives point to a single argument and
-say, 'All this over that?'
+42
+00:03:06,853 --> 00:03:07,626
+overflowed,
 
-70
-00:04:50,472 --> 00:04:55,927
-But the argument everyone remembers is
-usually just the moment it spilled over.
+43
+00:03:07,666 --> 00:03:10,288
+after years of filling drop by drop.
 
-71
-00:04:55,967 --> 00:05:01,352
-A glass filled one drop at a time only
-overflows once, but every drop counted.
+44
+00:03:10,328 --> 00:03:14,752
+The drops were small. A comment about her
+weight at graduation.
 
-72
-00:05:01,392 --> 00:05:06,886
-For Elena, the drops were small. A comment
-about her weight at her graduation.
+45
+00:03:14,792 --> 00:03:19,216
+Her career treated as a phase. Her partner
+never quite welcomed.
 
-73
-00:05:06,926 --> 00:05:09,728
-Her career choices treated as a phase.
+46
+00:03:19,256 --> 00:03:23,141
+Whenever she explained how she felt, it
+became a trial.
 
-74
-00:05:09,768 --> 00:05:11,802
-Her partner never quite welcomed.
-
-75
-00:05:12,568 --> 00:05:15,930
-Each time she tried to explain how
-something felt,
-
-76
-00:05:15,970 --> 00:05:18,448
-the conversation turned into a trial—
-
-77
-00:05:18,488 --> 00:05:21,675
-and somehow, she always ended up the
-defendant.
-
-78
-00:05:21,715 --> 00:05:24,902
+47
+00:03:23,181 --> 00:03:26,425
 'You're too sensitive.' 'That never
 happened.'
 
-79
-00:05:24,942 --> 00:05:27,744
-'After everything we've done for you.'
+48
+00:03:26,465 --> 00:03:32,457
+Before every visit, she sat in the car for
+ten minutes, just to steady herself.
 
-80
-00:05:28,164 --> 00:05:32,780
-Before every visit, she'd sit in the car
-outside for ten minutes,
+49
+00:03:32,497 --> 00:03:34,960
+Then came her brother's engagement dinner.
 
-81
-00:05:32,820 --> 00:05:34,428
-just to steady herself.
+50
+00:03:35,297 --> 00:03:40,113
+She finally spoke up, calmly, about
+something that had hurt for years.
 
-82
-00:05:34,468 --> 00:05:38,808
-A single message from her mother could
-colour her whole day.
-
-83
-00:05:38,848 --> 00:05:43,574
-After every family gathering, she needed
-days to feel like herself again.
-
-84
-00:05:44,064 --> 00:05:49,174
-And then came the moment that tipped it.
-At her brother's engagement dinner,
-
-85
-00:05:49,214 --> 00:05:54,708
-she finally spoke up—calmly, carefully—about
-something that had hurt her for years.
-
-86
-00:05:54,748 --> 00:05:56,397
+51
+00:03:40,153 --> 00:03:41,832
 The table went silent.
 
-87
-00:05:57,557 --> 00:06:04,205
-Her father stood up and said, 'If that's how you
-feel, maybe you shouldn't be here.'
+52
+00:03:42,992 --> 00:03:48,592
+Her father stood. 'If that's how you feel,
+maybe you shouldn't be here.'
 
-88
-00:06:04,245 --> 00:06:05,509
-So she left.
+53
+00:03:48,632 --> 00:03:52,663
+So she left. And this time, she didn't
+come back.
 
-89
-00:06:07,045 --> 00:06:09,848
-And this time, she didn't come back.
+54
+00:03:52,703 --> 00:03:56,343
+Her family would call it the night she
+overreacted.
 
-90
-00:06:10,638 --> 00:06:14,594
-Her family would later call it the night
-she overreacted.
+55
+00:03:56,383 --> 00:04:00,022
+Elena would call it the night she stopped
+pretending.
 
-91
-00:06:14,634 --> 00:06:18,590
-Elena would call it the night she finally
-stopped pretending.
-
-92
-00:06:21,330 --> 00:06:26,432
+56
+00:04:02,562 --> 00:04:05,266
 Chapter four. The weight of walking away.
-Because leaving doesn't end the story.
 
-93
-00:06:26,472 --> 00:06:29,132
-Often, it's where the hardest part begins.
+57
+00:04:05,306 --> 00:04:08,947
+Because leaving is often where the hardest
+part begins.
 
-94
-00:06:29,772 --> 00:06:34,498
-People often assume that someone who cuts
-off their family feels nothing.
+58
+00:04:09,587 --> 00:04:14,010
+People assume whoever walks away feels
+nothing. Usually, it's the opposite.
 
-95
-00:06:34,538 --> 00:06:37,340
-For most, the reality is the opposite.
+59
+00:04:14,050 --> 00:04:17,690
+Elena felt guilty almost at once,
+replaying every conversation.
 
-96
-00:06:37,380 --> 00:06:40,909
-Elena felt guilty almost immediately. She
-replayed every conversation,
-
-97
-00:06:40,949 --> 00:06:42,490
-wondering if she'd overreacted.
-
-98
-00:06:42,530 --> 00:06:44,563
+60
+00:04:17,730 --> 00:04:19,801
 She missed her mother's laugh.
 
-99
-00:06:45,330 --> 00:06:51,209
-She missed the version of her family that
-she kept hoping would one day appear.
-
-100
-00:06:51,249 --> 00:06:55,348
-That's one of the quiet complications of
-family distance:
-
-101
-00:06:55,388 --> 00:06:59,052
-you can miss someone who is only a phone
+61
+00:04:20,530 --> 00:04:24,954
+You can miss someone who is only a phone
 call away.
 
-102
-00:06:59,092 --> 00:07:03,425
-Some describe it as three losses at once:
-the family they had,
+62
+00:04:24,994 --> 00:04:30,663
+Some describe three losses at once: the
+family they had, the family they needed,
 
-103
-00:07:03,465 --> 00:07:08,432
-the family they needed, and the future
-they'd been quietly waiting for.
+63
+00:04:30,703 --> 00:04:32,947
+and the future they'd hoped for.
 
-104
-00:07:08,922 --> 00:07:14,802
-And then there's the pressure from outside. 'Life
-is short.' 'They're your parents.'
+64
+00:04:33,437 --> 00:04:35,850
+Then come the well-meant words:
 
-105
-00:07:14,842 --> 00:07:17,644
-'You'll regret it when they're gone.'
+65
+00:04:35,890 --> 00:04:41,390
+'Life is short.' 'They're your parents.'
+They can land like a verdict.
 
-106
-00:07:17,684 --> 00:07:20,160
-These words are usually meant kindly.
+66
+00:04:41,430 --> 00:04:45,461
+But guilt isn't always proof that we did
+something wrong.
 
-107
-00:07:20,200 --> 00:07:23,899
-But for someone who already feels like
-they're failing,
-
-108
-00:07:23,939 --> 00:07:25,871
-they can land like a verdict.
-
-109
-00:07:25,911 --> 00:07:29,867
-Guilt, though, isn't always proof that we
-did something wrong.
-
-110
-00:07:29,907 --> 00:07:35,786
-Sometimes it's simply the feeling of breaking a
+67
+00:04:45,501 --> 00:04:51,494
+Sometimes it's just the feeling of breaking a
 rule we were taught never to break.
 
-111
-00:07:35,826 --> 00:07:40,995
-For someone raised to avoid conflict at
-any cost, protecting themselves can feel—
+68
+00:04:51,534 --> 00:04:56,266
+For someone raised to avoid conflict,
+protecting yourself can feel, at first,
 
-112
-00:07:41,035 --> 00:07:42,475
-at first—like betrayal.
+69
+00:04:56,306 --> 00:04:57,134
+like betrayal.
 
-113
-00:07:44,835 --> 00:07:49,183
+70
+00:04:59,294 --> 00:05:03,854
 Chapter five. A gate, not a wall. Because
 before anyone walks away,
 
-114
-00:07:49,223 --> 00:07:51,868
-there's usually something they try first.
+71
+00:05:03,894 --> 00:05:06,463
+they usually try something else first.
 
-115
-00:07:52,508 --> 00:07:55,700
-Boundaries are often misunderstood.
-They're not punishments,
+72
+00:05:07,103 --> 00:05:12,703
+A boundary isn't a punishment. It's a
+decision to protect your own well-being.
 
-116
-00:07:55,740 --> 00:07:58,772
-and they're not ultimatums meant to
-control someone else.
+73
+00:05:12,743 --> 00:05:18,735
+'I'll leave if the shouting starts.' 'I'll
+call on Sundays, not every day.'
 
-117
-00:07:58,812 --> 00:08:04,691
-A boundary is a decision about what you
-will do to protect your well-being.
+74
+00:05:18,775 --> 00:05:22,415
+Done well, boundaries replace silent
+resentment with honest limits.
 
-118
-00:08:04,731 --> 00:08:07,533
-'I'll leave if the shouting starts.'
+75
+00:05:22,455 --> 00:05:25,788
+Elena tried. She started leaving before
+dessert.
 
-119
-00:08:07,573 --> 00:08:10,760
-'I won't discuss my relationship at
-dinner.'
-
-120
-00:08:10,800 --> 00:08:14,372
-'I'll call on Sundays, but not every day.'
-
-121
-00:08:14,412 --> 00:08:17,172
-Healthy boundaries can even make
-relationships stronger,
-
-122
-00:08:17,212 --> 00:08:19,522
-replacing silent resentment with honest
-limits.
-
-123
-00:08:19,562 --> 00:08:24,287
-Before she stopped contact, Elena tried
-this. She started leaving before dessert.
-
-124
-00:08:24,327 --> 00:08:28,283
+76
+00:05:25,828 --> 00:05:29,231
 She asked her parents not to comment on
 her body.
 
-125
-00:08:28,323 --> 00:08:31,125
-She stopped answering calls late at night.
+77
+00:05:29,271 --> 00:05:35,264
+Some limits held for a while. Most were
+tested, ignored, or treated as an attack.
 
-126
-00:08:31,165 --> 00:08:34,737
-Some of those boundaries were respected
-for a while.
+78
+00:05:35,304 --> 00:05:40,222
+When every limit becomes a battle, some
+choose a middle path: holidays,
 
-127
-00:08:34,777 --> 00:08:38,348
-Most were tested, ignored, or treated as
-an attack.
+79
+00:05:40,262 --> 00:05:41,688
+but not every Sunday.
 
-128
-00:08:38,388 --> 00:08:41,427
-This is where many people reach a
-crossroads.
+80
+00:05:41,728 --> 00:05:45,368
+Others, when nothing else has worked, step
+away completely.
 
-129
-00:08:41,467 --> 00:08:45,806
-Boundaries work best when both sides are
-willing to honour them.
+81
+00:05:46,008 --> 00:05:49,647
+Neither is a magic solution. Distance
+isn't always right.
 
-130
-00:08:45,846 --> 00:08:50,622
-When every limit becomes a new battle,
-some people choose a middle path:
+82
+00:05:49,687 --> 00:05:53,326
+But some say it gave them something rare:
+quiet.
 
-131
-00:08:50,662 --> 00:08:54,033
-weddings and birthdays, but no longer
-every Sunday.
+83
+00:05:55,866 --> 00:06:01,075
+Chapter six. The silence after. Because what
+follows walking away is rarely simple.
 
-132
-00:08:54,073 --> 00:08:58,029
-And some, when nothing else has worked,
-step away completely.
-
-133
-00:08:58,669 --> 00:09:04,164
-Neither option is a magic solution. And
-distance is not always the right answer.
-
-134
-00:09:04,204 --> 00:09:09,698
-But some people say distance gave them something
-they hadn't felt in years: quiet.
-
-135
-00:09:12,438 --> 00:09:14,393
-Chapter six. The silence after.
-
-136
-00:09:14,433 --> 00:09:17,933
-Because what comes after walking away is
-rarely simple.
-
-137
-00:09:18,573 --> 00:09:22,914
+84
+00:06:01,715 --> 00:06:05,354
 In the first months, Elena felt something
-she didn't expect: relief.
+unexpected: relief.
 
-138
-00:09:22,954 --> 00:09:27,957
-She slept better. She stopped bracing
-herself every time her phone buzzed.
+85
+00:06:05,394 --> 00:06:08,641
+She slept better. Her weekends were hers
+again.
 
-139
-00:09:27,997 --> 00:09:31,910
-For the first time in years, her weekends
-belonged to her.
-
-140
-00:09:31,950 --> 00:09:35,522
+86
+00:06:08,681 --> 00:06:12,321
 But relief doesn't cancel grief. Holidays
 were the hardest.
 
-141
-00:09:35,562 --> 00:09:39,902
-Seeing other families together in shops,
-in films, on social media.
+87
+00:06:12,361 --> 00:06:16,938
+And the small moments: a blank line marked
+'emergency contact',
 
-142
-00:09:39,942 --> 00:09:43,898
-Filling out a medical form and pausing at
-'emergency contact'.
+88
+00:06:16,978 --> 00:06:19,137
+a song her mother used to hum.
 
-143
-00:09:43,938 --> 00:09:47,125
-Hearing a song her mother used to hum.
+89
+00:06:19,177 --> 00:06:22,032
+Lighter and lonelier, in the same breath.
 
-144
-00:09:47,165 --> 00:09:51,348
-Many people describe feeling lighter and
-lonelier in the same breath.
+90
+00:06:22,522 --> 00:06:23,947
+What helped was support:
 
-145
-00:09:51,388 --> 00:09:53,429
-Neither feeling cancels the other.
-
-146
-00:09:53,919 --> 00:09:57,106
-And healing rarely moves in a straight
-line.
-
-147
-00:09:57,146 --> 00:10:01,664
-What helped Elena wasn't pretending she
-didn't care. It was building support:
-
-148
-00:10:01,704 --> 00:10:05,333
-a therapist who helped her untangle guilt
+91
+00:06:23,987 --> 00:06:27,730
+a therapist who helped her separate guilt
 from responsibility,
 
-149
-00:10:05,373 --> 00:10:08,560
+92
+00:06:27,770 --> 00:06:31,018
 friends who became a kind of chosen
 family,
 
-150
-00:10:08,600 --> 00:10:11,402
-small rituals for the days that hurt.
+93
+00:06:31,058 --> 00:06:35,089
+and a support group where, for once,
+people simply understood.
 
-151
-00:10:11,442 --> 00:10:15,009
-Some find support groups, where, often for
-the first time,
-
-152
-00:10:15,049 --> 00:10:16,937
-other people simply understand.
-
-153
-00:10:16,977 --> 00:10:20,548
+94
+00:06:35,129 --> 00:06:38,967
 Distance gave her space. But space alone
 doesn't heal.
 
-154
-00:10:20,588 --> 00:10:23,006
+95
+00:06:39,007 --> 00:06:41,122
 What you build inside it does.
 
-155
-00:10:25,366 --> 00:10:28,101
+96
+00:06:43,282 --> 00:06:46,070
 Chapter seven. Can a bridge be rebuilt?
 
-156
-00:10:28,141 --> 00:10:32,015
+97
+00:06:46,110 --> 00:06:50,058
 Because every story of distance has more
 than one side.
 
-157
-00:10:32,655 --> 00:10:37,283
-Researchers who study estrangement often
-find that parents and adult children
+98
+00:06:50,698 --> 00:06:55,174
+Researchers find parents and adult
+children often tell the same story very
 
-158
-00:10:37,323 --> 00:10:40,072
-describe the same rift in very different
-ways.
+99
+00:06:55,214 --> 00:06:55,906
+differently.
 
-159
-00:10:40,112 --> 00:10:45,192
-Many parents say they truly don't understand
-what went wrong. Some are hurting,
+100
+00:06:55,946 --> 00:06:59,194
+Many parents truly don't understand what
+went wrong.
 
-160
-00:10:45,232 --> 00:10:47,915
-confused, and longing for a second chance.
+101
+00:06:59,684 --> 00:07:04,499
+Not every family is toxic, and not
+everyone who leaves is right.
 
-161
-00:10:48,405 --> 00:10:51,276
-And not every rift comes from abuse or
-neglect.
+102
+00:07:04,919 --> 00:07:09,283
+Consider Marcus. He didn't speak to his
+father for six years,
 
-162
-00:10:51,316 --> 00:10:55,861
-Some grow from misunderstandings that
-better communication, on both sides,
+103
+00:07:09,323 --> 00:07:11,304
+blaming him for the divorce.
 
-163
-00:10:55,901 --> 00:10:56,976
-might have healed.
+104
+00:07:11,794 --> 00:07:15,041
+Then his father sent a letter. Not
+excuses.
 
-164
-00:10:57,016 --> 00:11:02,126
-Not every family is toxic. And not everyone
-who leaves is automatically right.
+105
+00:07:15,081 --> 00:07:19,505
+He named specific things he'd done, and
+didn't ask for forgiveness.
 
-165
-00:11:02,546 --> 00:11:03,425
-Consider Marcus.
-
-166
-00:11:05,346 --> 00:11:10,583
-He went silent with his father for six
-years after his parents' divorce,
-
-167
-00:11:10,623 --> 00:11:13,148
-a divorce Marcus blamed on his dad.
-
-168
-00:11:13,638 --> 00:11:18,748
-When his father reached out, he didn't
-send excuses. He sent a letter.
-
-169
-00:11:18,788 --> 00:11:24,668
-In it, he named specific things he'd done.
-He didn't ask Marcus to forgive him.
-
-170
-00:11:24,708 --> 00:11:30,226
-He simply said, 'I understand now how that
+106
+00:07:19,545 --> 00:07:24,746
+He wrote, 'I understand now how that
 affected you, and I'm sorry.
 
-171
-00:11:30,266 --> 00:11:33,279
+107
+00:07:24,786 --> 00:07:27,890
 If you ever want to talk, I'll listen.'
 
-172
-00:11:33,919 --> 00:11:37,875
-That letter didn't fix everything. But it
-opened a door.
+108
+00:07:28,530 --> 00:07:33,279
+Repair usually needs real acknowledgement
+of the hurt, and changed behaviour,
 
-173
-00:11:37,915 --> 00:11:41,412
-Repair, when it happens, tends to require
-a few things.
+109
+00:07:33,319 --> 00:07:34,523
+not just an apology.
 
-174
-00:11:41,452 --> 00:11:44,948
-Acknowledging the hurt instead of
-defending against it.
+110
+00:07:34,563 --> 00:07:39,771
+Patience. And it has to be wanted by both,
+and safe to try.
 
-175
-00:11:44,988 --> 00:11:47,022
-Changing behaviour, not just apologising.
+111
+00:07:39,811 --> 00:07:44,578
+Marcus and his father started with monthly
+coffee. Some talks were awkward,
 
-176
-00:11:47,788 --> 00:11:49,822
-Patience, because trust rebuilds slowly.
+112
+00:07:44,618 --> 00:07:45,411
+some painful.
 
-177
-00:11:50,588 --> 00:11:56,468
-And it requires that both people genuinely
-want it, and that it's safe to try.
+113
+00:07:45,451 --> 00:07:50,659
+But slowly, something grew: not the old
+relationship, but a more honest one.
 
-178
-00:11:56,888 --> 00:12:00,844
-Marcus and his father started with coffee
-once a month.
-
-179
-00:12:00,884 --> 00:12:03,686
-Some conversations were awkward. Some were
-painful.
-
-180
-00:12:04,106 --> 00:12:08,829
-But slowly, something new grew—not the
-relationship they had before,
-
-181
-00:12:08,869 --> 00:12:10,370
-but a more honest one.
-
-182
-00:12:10,410 --> 00:12:15,135
+114
+00:07:50,699 --> 00:07:55,229
 For Elena, reconciliation hasn't happened.
-Maybe it will someday. Maybe it won't.
+Maybe it will. Either way,
 
-183
-00:12:15,175 --> 00:12:19,516
-Both outcomes can be part of a life that's
-still whole.
+115
+00:07:55,269 --> 00:07:57,083
+her life can still be whole.
 
-184
-00:12:21,876 --> 00:12:25,451
+116
+00:07:58,123 --> 00:08:01,805
 Chapter eight. What home really means.
 Because after everything,
 
-185
-00:12:25,491 --> 00:12:27,371
-that's the question left standing.
+117
+00:08:01,845 --> 00:08:03,724
+that's the question that remains.
 
-186
-00:12:28,161 --> 00:12:33,160
-We grow up hearing that family is forever,
-that you only get one,
+118
+00:08:04,514 --> 00:08:10,898
+We're told family is forever. But home was
+never just an address, or a last name.
 
-187
-00:12:33,200 --> 00:12:37,502
-and that no matter what happens, you can
-always go home.
+119
+00:08:10,938 --> 00:08:15,754
+At its best, home is where you can be
+yourself without fear,
 
-188
-00:12:37,542 --> 00:12:42,873
-But home was never meant to be just an
-address, or a last name,
+120
+00:08:15,794 --> 00:08:18,649
+where love doesn't have to be earned.
 
-189
-00:12:42,913 --> 00:12:46,113
-or a set of people in old photographs.
+121
+00:08:19,289 --> 00:08:24,266
+Some find it with the family they were
+born into. Some rebuild it,
 
-190
-00:12:46,153 --> 00:12:51,674
-At its best, home is a place where you're
-allowed to be yourself without fear.
+122
+00:08:24,306 --> 00:08:26,850
+through honest work on both sides.
 
-191
-00:12:51,714 --> 00:12:53,955
-Where your feelings are welcome.
+123
+00:08:26,890 --> 00:08:31,314
+And some build it elsewhere: with friends,
+and slowly, within themselves.
 
-192
-00:12:53,995 --> 00:12:58,336
-Where love doesn't come with conditions
-you have to keep earning.
+124
+00:08:31,354 --> 00:08:36,562
+So when you hear someone stopped speaking
+to their family, pause before judging.
 
-193
-00:12:58,976 --> 00:13:03,702
-Some people find that home with the family
-they were born into.
+125
+00:08:36,602 --> 00:08:41,418
+You only see the photographs, not what
+happened after the door closed.
 
-194
-00:13:03,742 --> 00:13:08,467
-Some rebuild it after years of hard,
-honest work on both sides.
+126
+00:08:42,058 --> 00:08:47,875
+And if you're living this story, whether you
+left, were left, or are still deciding,
 
-195
-00:13:08,507 --> 00:13:13,052
-And some have to build it somewhere else:
-around a table of friends,
+127
+00:08:47,915 --> 00:08:49,619
+your feelings make sense.
 
-196
-00:13:13,092 --> 00:13:16,694
-in a partner's kitchen, and slowly, within
-themselves.
-
-197
-00:13:16,734 --> 00:13:22,613
-None of these paths is easy. None of them
-should be judged from the outside.
-
-198
-00:13:23,033 --> 00:13:28,247
-So the next time you hear that someone has
-stopped speaking to their family,
-
-199
-00:13:28,287 --> 00:13:31,220
-maybe pause before deciding who's to
-blame.
-
-200
-00:13:31,260 --> 00:13:33,616
-You only ever see the photographs.
-
-201
-00:13:33,656 --> 00:13:37,139
-You don't see what happened after the door
-closed.
-
-202
-00:13:37,779 --> 00:13:42,032
-And if you're living some version of this
-story yourself—
-
-203
-00:13:42,072 --> 00:13:46,098
-whether you're the one who left, the one
-who was left,
-
-204
-00:13:46,138 --> 00:13:48,658
-or the one still trying to decide—
-
-205
-00:13:48,698 --> 00:13:51,203
-know that your feelings make sense,
-
-206
-00:13:51,243 --> 00:13:55,347
-and that far more people share them than
-you might think.
-
-207
-00:13:55,387 --> 00:14:00,497
-And it's never too late to build somewhere
+128
+00:08:49,659 --> 00:08:54,475
+It's never too late to build somewhere
 that finally feels like home.
 
-208
-00:14:01,657 --> 00:14:03,690
+129
+00:08:55,635 --> 00:08:57,705
 This has been CS Vault.

@@ -1,152 +1,99 @@
 scene,file,chapter,start,end,duration_s,camera_motion,transition_out,sound,narration
-S001,S001.png,Cold Open,00:00,00:03,3.61,very slow push-in toward the porch,fade from black 1.5s,"Soft evening crickets, a distant wind chime.","From the outside, it looked like the perfect family."
-S002,S002.png,Cold Open,00:03,00:06,2.80,slow lateral pan left→right along the table,cut,"Faint cutlery clinks, muffled polite laughter.",Sunday dinners.
-S003,S003.png,Cold Open,00:06,00:11,4.77,slow push-in on young Elena's face in the portrait,cross-dissolve 0.8s,Quiet ticking mantel clock.,Framed portraits on every wall. A porch light that was always on.
-S004,S004.png,Cold Open,00:11,00:14,3.61,slow push-in on Elena's profile,cross-dissolve 0.8s,"Rain on the car roof, a slow indicator-free silence.","So when she stopped coming home, no one understood."
-S005,S005.png,Cold Open,00:14,00:18,3.23,slow pull-out (108%→100%),cut,"Low whispered murmurs, reversed and distorted, fading out.",People had words for her. Difficult. Cold. Dramatic.
-S006,S006.png,Cold Open,00:18,00:22,4.06,ultra-slow push-in,cut,Music drops to a single sustained piano note.,But no one asked the one question that mattered:
-S007,S007.png,Cold Open,00:22,00:31,9.34,slow pull-out,dip to black 1.5s → CS VAULT LOGO INTRO (15s),"Footsteps on wet pavement, a deep cinematic boom on the title.",What does it take for someone to walk away from the people who were supposed to feel like home?
-LOGO,cs_vault_logo_intro.mp4,Brand,00:31,00:46,15.00,—,dip from black 0.5s,brand sting,
-S008,S008.png,The Family Everyone Thinks You Have,00:46,00:56,10.03,slow push-in,fade from black 1.0s,"Soft music-box chime, then room tone.",Chapter one. The family everyone thinks you have. Because stories like this one rarely begin where anyone would think to look.
-S009,S009.png,The Family Everyone Thinks You Have,00:56,00:59,2.80,static with gentle drift right,cross-dissolve 0.8s,,Every family has two versions.
-S010,S010.png,The Family Everyone Thinks You Have,00:59,01:05,6.30,slow pan right→left,cut,"Birdsong, distant laughter, a lawnmower far away.","There's the one that shows up in photographs, at weddings, in the stories told to neighbours."
-S011,S011.png,The Family Everyone Thinks You Have,01:05,01:11,6.30,slow tilt down,cross-dissolve 0.8s,"Heavy door closing, a lock clicking.",And then there's the one that exists after the guests go home and the door closes.
-S012,S012.png,The Family Everyone Thinks You Have,01:11,01:14,2.84,slow push-in,cross-dissolve 1.0s,Gentle rain on glass.,Let's call her Elena. She's thirty-two.
-S013,S013.png,The Family Everyone Thinks You Have,01:14,01:20,6.30,slow pan left→right,cut,,"To anyone looking in, she grew up with everything: a comfortable house, parents who stayed together,"
-S014,S014.png,The Family Everyone Thinks You Have,01:20,01:24,3.23,static with gentle drift,cross-dissolve 0.8s,Three soft knocks on a wall.,a brother she shared a bedroom wall with.
-S015,S015.png,The Family Everyone Thinks You Have,01:24,01:27,2.80,slow push-in on candles,cut,"Candle flicker, faint party noise.",Her mother organised every birthday.
-S016,S016.png,The Family Everyone Thinks You Have,01:27,01:30,3.23,slow tilt up to the window,cross-dissolve 0.8s,"Car door, engine starting.",Her father never missed a day of work.
-S017,S017.png,The Family Everyone Thinks You Have,01:30,01:34,4.38,slow push-in,cut,"Cutlery scraping, a clock ticking loudly.","But inside that house, Elena learned a different set of rules."
-S018,S018.png,The Family Everyone Thinks You Have,01:34,01:38,4.00,ultra-slow push-in,cut,,Don't bring up anything uncomfortable. Don't cry at the table.
-S019,S019.png,The Family Everyone Thinks You Have,01:38,01:44,5.92,slow push-in on the box,cross-dissolve 1.0s,Wooden lid closing softly.,"If something hurts, keep it to yourself—because naming it would only make things worse."
-S020,S020.png,The Family Everyone Thinks You Have,01:44,01:50,5.92,slow pan left→right,cut,"Night crickets, a dog's tags jingling, distant traffic.","From the outside, nothing looked alarming. No police cars. No shouting the neighbours could hear."
-S021,S021.png,The Family Everyone Thinks You Have,01:50,01:55,5.15,slow push-in on Elena,cross-dissolve 0.8s,"Cafe murmur, cups clinking.",And that's exactly what makes this kind of story so hard to explain.
-S022,S022.png,The Family Everyone Thinks You Have,01:55,02:00,5.15,slow rotate + push-in,cut,"Plate smash (short, mixed low), then ringing silence.",We tend to picture a family rift as something dramatic. Sometimes it is.
-S023,S023.png,The Family Everyone Thinks You Have,02:00,02:08,7.52,slow tilt down from parents to Elena,cross-dissolve 1.0s,Muffled TV audio.,"But often, the pain lives in what was quietly missing: warmth, curiosity, the feeling of being truly seen."
-S024,S024.png,The Family Everyone Thinks You Have,02:08,02:23,14.77,slow drone-style pull-out,cross-dissolve 1.0s,"Low ambient swell. ON-SCREEN TEXT (added in edit): 'More than 1 in 4 U.S. adults report estrangement from a relative' — Source: Pillemer, Fault Lines (2020), Cornell Family Reconciliation Project.","And this kind of distance is more common than you might think. In a national U.S. survey led by Cornell sociologist Karl Pillemer, more than one in four adults said they were currently estranged from a relative."
-S025,S025.png,The Family Everyone Thinks You Have,02:23,02:28,5.53,slow lateral drift,cut,"Train rumble, gentle rhythmic clatter.",Behind each of those numbers is a story that rarely gets told out loud.
-S026,S026.png,The Family Everyone Thinks You Have,02:28,02:34,5.75,fast-to-slow push-in into the photo,light-leak dissolve 1.2s into Chapter 2,"Reverse whoosh, music swells.","And to understand Elena's, we have to go back to where it started."
-S027,S027.png,The Child Who Learned to Stay Quiet,02:34,02:45,11.57,slow push-in,fade from black 1.0s,"Dust-like shimmer, soft piano motif.",Chapter two. The child who learned to stay quiet. Because the adults we become are often shaped by the children we once had to be.
-S028,S028.png,The Child Who Learned to Stay Quiet,02:45,02:51,5.15,slow push-in,cut,"Quick small footsteps, a screen door creak.","When Elena was eight, she brought home a drawing she was proud of."
-S029,S029.png,The Child Who Learned to Stay Quiet,02:51,02:58,7.46,slow push-in on his eyes,cut,Newspaper rustle.,"Her father glanced at it, said, 'Is this what they teach you?', and went back to his newspaper."
-S030,S030.png,The Child Who Learned to Stay Quiet,02:58,03:01,2.80,static with gentle drift,cut,Cloth on porcelain.,Her mother said nothing.
-S031,S031.png,The Child Who Learned to Stay Quiet,03:01,03:05,4.38,slow push-in,cross-dissolve 0.8s,,It was a small moment. He probably forgot it by dinner.
-S032,S032.png,The Child Who Learned to Stay Quiet,03:05,03:08,2.80,very slow push-in,cross-dissolve 1.0s,Music pauses — silence.,Elena didn't.
-S033,S033.png,The Child Who Learned to Stay Quiet,03:08,03:14,6.30,slow tilt up,cut,,"Children are constantly trying to work out one thing: am I safe, and am I loved?"
-S034,S034.png,The Child Who Learned to Stay Quiet,03:14,03:20,5.53,slow push-in,cross-dissolve 0.8s,Music warms briefly.,"When their feelings are met with warmth, they learn that emotions can be shared."
-S035,S035.png,The Child Who Learned to Stay Quiet,03:20,03:25,5.53,slow push-in,cut,Muffled adult voices behind a door.,"When their feelings are dismissed or ignored again and again, many learn something else—"
-S036,S036.png,The Child Who Learned to Stay Quiet,03:25,03:30,4.77,slow push-in on the mask,cross-dissolve 0.8s,,"to hide, to perform, to anticipate other people's moods before their own."
-S037,S037.png,The Child Who Learned to Stay Quiet,03:30,03:34,4.00,slow push-in,cross-dissolve 1.0s,,There's a name for this kind of childhood: emotional neglect.
-S038,S038.png,The Child Who Learned to Stay Quiet,03:34,03:44,9.77,slow push-in,cut,"Wind outside, a creaking house.","It's often less about what parents did, and more about what was absent: no one noticing she'd been crying, no one asking what she loved."
-S039,S039.png,The Child Who Learned to Stay Quiet,03:44,03:50,5.92,slow push-in,cross-dissolve 0.8s,Page turning.,"And because nothing visibly 'happened', it can take years for someone to even recognise it."
-S040,S040.png,The Child Who Learned to Stay Quiet,03:50,03:57,7.07,slow pan left→right,cut,Soft background chatter.,Elena grew up to be the friend everyone relied on. Calm. Capable. The one who never needed anything.
-S041,S041.png,The Child Who Learned to Stay Quiet,03:57,04:01,4.00,slow push-in,cross-dissolve 0.8s,,"But in her relationships, she struggled to ask for help."
-S042,S042.png,The Child Who Learned to Stay Quiet,04:01,04:08,6.69,slow rack-focus feel (push-in on Elena),cut,"Keyboard clicks, an office hum.",She apologised for things that weren't her fault. She felt anxious whenever someone was upset with her.
-S043,S043.png,The Child Who Learned to Stay Quiet,04:08,04:15,7.07,slow push-in,cross-dissolve 1.0s,"Birds at dawn, soft wind.","To be clear, childhood doesn't decide our whole future, and not every struggle traces back to our parents."
-S044,S044.png,The Child Who Learned to Stay Quiet,04:15,04:18,3.61,slow pull-out,cut,,But early experiences can shape the patterns we carry—
-S045,S045.png,The Child Who Learned to Stay Quiet,04:18,04:27,8.59,slow pull-out,dip to black 1.0s,"Wind over grass, music resolves.","and many people only begin to notice those patterns as adults, when they finally have the distance to see them."
-S046,S046.png,A Thousand Small Goodbyes,04:27,04:36,8.87,ultra-slow push-in,fade from black 1.0s,A single water drip echo.,Chapter three. A thousand small goodbyes. Because the moment someone leaves is rarely the moment they decided to.
-S047,S047.png,A Thousand Small Goodbyes,04:36,04:42,6.30,slow pan right→left,cut,"Holiday chatter, cutlery, soft carol-like music in the background (original).","To relatives, it can seem to happen overnight. One day she's passing the potatoes at Christmas;"
-S048,S048.png,A Thousand Small Goodbyes,04:42,04:45,2.80,static with gentle drift,cut,"Phone vibrating against wood, then stops.","the next, her phone goes unanswered."
-S049,S049.png,A Thousand Small Goodbyes,04:45,04:50,5.15,slow push-in on Helen,cross-dissolve 0.8s,Muffled sighs and murmurs.,"Relatives point to a single argument and say, 'All this over that?'"
-S050,S050.png,A Thousand Small Goodbyes,04:50,05:01,10.92,ultra-slow push-in,cut,"Amplified drip, slow-motion splash.","But the argument everyone remembers is usually just the moment it spilled over. A glass filled one drop at a time only overflows once, but every drop counted."
-S051,S051.png,A Thousand Small Goodbyes,05:01,05:06,5.53,slow push-in on Elena,cut,Distant applause.,"For Elena, the drops were small. A comment about her weight at her graduation."
-S052,S052.png,A Thousand Small Goodbyes,05:06,05:09,2.84,slow push-in,cut,,Her career choices treated as a phase.
-S053,S053.png,A Thousand Small Goodbyes,05:09,05:12,2.80,slow push-in,cross-dissolve 0.8s,,Her partner never quite welcomed.
-S054,S054.png,A Thousand Small Goodbyes,05:12,05:18,5.92,slow push-in,cut,,"Each time she tried to explain how something felt, the conversation turned into a trial—"
-S055,S055.png,A Thousand Small Goodbyes,05:18,05:21,3.23,slow push-in,cut,Gavel echo (subtle).,"and somehow, she always ended up the defendant."
-S056,S056.png,A Thousand Small Goodbyes,05:21,05:24,3.23,quick subtle push-in,cut,,'You're too sensitive.' 'That never happened.'
-S057,S057.png,A Thousand Small Goodbyes,05:24,05:28,3.22,quick subtle push-in,cut,,'After everything we've done for you.'
-S058,S058.png,A Thousand Small Goodbyes,05:28,05:34,6.30,slow push-in,cross-dissolve 0.8s,"Muffled rehearsing murmur, car interior ticking.","Before every visit, she'd sit in the car outside for ten minutes, just to steady herself."
-S059,S059.png,A Thousand Small Goodbyes,05:34,05:38,4.38,slow push-in,cut,"Phone buzz, a sharp intake of breath.",A single message from her mother could colour her whole day.
-S060,S060.png,A Thousand Small Goodbyes,05:38,05:44,5.22,slow pull-out,dip to black 0.8s,,"After every family gathering, she needed days to feel like herself again."
-S061,S061.png,A Thousand Small Goodbyes,05:44,05:49,5.15,slow push-in,cut,"Glasses clinking, applause, cheerful chatter.","And then came the moment that tipped it. At her brother's engagement dinner,"
-S062,S062.png,A Thousand Small Goodbyes,05:49,05:54,5.53,ultra-slow push-in,cut,Chatter fading out.,"she finally spoke up—calmly, carefully—about something that had hurt her for years."
-S063,S063.png,A Thousand Small Goodbyes,05:54,05:57,2.81,static (no movement — hold),cut,Total silence except rain on glass.,The table went silent.
-S064,S064.png,A Thousand Small Goodbyes,05:57,06:04,6.69,slow tilt up,cut,Chair scraping loudly.,"Her father stood up and said, 'If that's how you feel, maybe you shouldn't be here.'"
-S065,S065.png,A Thousand Small Goodbyes,06:04,06:07,2.80,slow push-in toward the doors,cut,"Door opening, rain rushing in.",So she left.
-S066,S066.png,A Thousand Small Goodbyes,06:07,06:10,3.59,slow push-in,cross-dissolve 1.0s,"Rain, windscreen wipers, engine hum.","And this time, she didn't come back."
-S067,S067.png,A Thousand Small Goodbyes,06:10,06:14,4.00,slow push-in on the empty chair,cut,,Her family would later call it the night she overreacted.
-S068,S068.png,A Thousand Small Goodbyes,06:14,06:20,5.50,slow tilt up,dip to black 1.5s,"Rising shimmer, music swell, then silence.",Elena would call it the night she finally stopped pretending.
-S069,S069.png,The Weight of Walking Away,06:20,06:29,9.64,slow push-in,fade from black 1.0s,"Footsteps on gravel, morning wind.","Chapter four. The weight of walking away. Because leaving doesn't end the story. Often, it's where the hardest part begins."
-S070,S070.png,The Weight of Walking Away,06:29,06:34,4.77,slow lateral drift,cross-dissolve 0.8s,Muffled meeting voices.,People often assume that someone who cuts off their family feels nothing.
-S071,S071.png,The Weight of Walking Away,06:34,06:37,2.84,slow push-in,cut,A dripping tap.,"For most, the reality is the opposite."
-S072,S072.png,The Weight of Walking Away,06:37,06:42,5.15,slow rotate + push-in,cross-dissolve 1.0s,"Echoing fragments of voices, reversed.","Elena felt guilty almost immediately. She replayed every conversation, wondering if she'd overreacted."
-S073,S073.png,The Weight of Walking Away,06:42,06:45,2.80,slow drift,light-leak dissolve 1.0s,"Distant laughter, wind in sheets, birds.",She missed her mother's laugh.
-S074,S074.png,The Weight of Walking Away,06:45,06:51,5.92,slow push-in,cut,,She missed the version of her family that she kept hoping would one day appear.
-S075,S075.png,The Weight of Walking Away,06:51,06:59,7.84,slow push-in,cross-dissolve 0.8s,"City crowd, a sudden muffling of sound.",That's one of the quiet complications of family distance: you can miss someone who is only a phone call away.
-S076,S076.png,The Weight of Walking Away,06:59,07:08,9.83,slow pull-out,cross-dissolve 1.0s,,"Some describe it as three losses at once: the family they had, the family they needed, and the future they'd been quietly waiting for."
-S077,S077.png,The Weight of Walking Away,07:08,07:14,5.92,slow push-in on Elena,cut,Dinner chatter.,And then there's the pressure from outside. 'Life is short.' 'They're your parents.'
-S078,S078.png,The Weight of Walking Away,07:14,07:17,2.84,ultra-slow push-in,cut,Repeated soft notification pings.,'You'll regret it when they're gone.'
-S079,S079.png,The Weight of Walking Away,07:17,07:25,8.23,slow push-in,cross-dissolve 0.8s,"Washing-machine hum, fluorescent buzz.","These words are usually meant kindly. But for someone who already feels like they're failing, they can land like a verdict."
-S080,S080.png,The Weight of Walking Away,07:25,07:29,4.00,slow push-in,cut,"Quiet room tone, a clock.","Guilt, though, isn't always proof that we did something wrong."
-S081,S081.png,The Weight of Walking Away,07:29,07:35,5.92,slow push-in,cross-dissolve 0.8s,,Sometimes it's simply the feeling of breaking a rule we were taught never to break.
-S082,S082.png,The Weight of Walking Away,07:35,07:43,7.81,ultra-slow push-in,dip to black 1.2s,Metal key slipping off ring.,"For someone raised to avoid conflict at any cost, protecting themselves can feel—at first—like betrayal."
-S083,S083.png,"A Gate, Not a Wall",07:43,07:52,8.87,slow push-in toward the gate,fade from black 1.0s,"Meadow wind, a gate latch.","Chapter five. A gate, not a wall. Because before anyone walks away, there's usually something they try first."
-S084,S084.png,"A Gate, Not a Wall",07:52,07:58,6.30,slow push-in through the gate,cross-dissolve 0.8s,"Birdsong, soil and leaves.","Boundaries are often misunderstood. They're not punishments, and they're not ultimatums meant to control someone else."
-S085,S085.png,"A Gate, Not a Wall",07:58,08:04,5.92,slow push-in,cut,Pen on paper.,A boundary is a decision about what you will do to protect your well-being.
-S086,S086.png,"A Gate, Not a Wall",08:04,08:07,2.84,slow pan,cut,"Coat rustle, keys.",'I'll leave if the shouting starts.'
-S087,S087.png,"A Gate, Not a Wall",08:07,08:10,3.23,slow push-in,cut,,'I won't discuss my relationship at dinner.'
-S088,S088.png,"A Gate, Not a Wall",08:10,08:14,3.61,slow tilt down to the phone,cross-dissolve 0.8s,,"'I'll call on Sundays, but not every day.'"
-S089,S089.png,"A Gate, Not a Wall",08:14,08:19,5.15,slow drift,cross-dissolve 0.8s,"Garden ambience, friendly laughter.","Healthy boundaries can even make relationships stronger, replacing silent resentment with honest limits."
-S090,S090.png,"A Gate, Not a Wall",08:19,08:24,4.77,slow pull-out,cut,,"Before she stopped contact, Elena tried this. She started leaving before dessert."
-S091,S091.png,"A Gate, Not a Wall",08:24,08:28,4.00,slow push-in,cut,,She asked her parents not to comment on her body.
-S092,S092.png,"A Gate, Not a Wall",08:28,08:31,2.84,static with gentle drift,cut,"Phone buzz, stops.",She stopped answering calls late at night.
-S093,S093.png,"A Gate, Not a Wall",08:31,08:34,3.61,slow push-in,cross-dissolve 1.0s,"Evening birds, cups.",Some of those boundaries were respected for a while.
-S094,S094.png,"A Gate, Not a Wall",08:34,08:38,3.61,slow rack-focus feel (cup → Helen),cut,Porcelain crack.,"Most were tested, ignored, or treated as an attack."
-S095,S095.png,"A Gate, Not a Wall",08:38,08:45,7.46,slow pull-out,cross-dissolve 0.8s,"Wind, light rain beginning.",This is where many people reach a crossroads. Boundaries work best when both sides are willing to honour them.
-S096,S096.png,"A Gate, Not a Wall",08:45,08:54,8.23,slow pull-out,cut,,"When every limit becomes a new battle, some people choose a middle path: weddings and birthdays, but no longer every Sunday."
-S097,S097.png,"A Gate, Not a Wall",08:54,08:58,4.60,ultra-slow push-in,cross-dissolve 1.0s,,"And some, when nothing else has worked, step away completely."
-S098,S098.png,"A Gate, Not a Wall",08:58,09:04,5.53,slow push-in,cross-dissolve 1.0s,"Gentle lapping water, a distant foghorn.",Neither option is a magic solution. And distance is not always the right answer.
-S099,S099.png,"A Gate, Not a Wall",09:04,09:11,7.03,slow push-in,dip to black 1.2s,Music fades to near silence; a single soft breath.,But some people say distance gave them something they hadn't felt in years: quiet.
-S100,S100.png,The Silence After,09:11,09:18,7.33,ultra-slow push-in,fade from black 1.0s,Room tone only.,Chapter six. The silence after. Because what comes after walking away is rarely simple.
-S101,S101.png,The Silence After,09:18,09:22,4.38,slow pull-out,cross-dissolve 0.8s,"Window opening, birds, city morning.","In the first months, Elena felt something she didn't expect: relief."
-S102,S102.png,The Silence After,09:22,09:31,9.00,slow lateral pan,cut,"Market bustle, laughter.","She slept better. She stopped bracing herself every time her phone buzzed. For the first time in years, her weekends belonged to her."
-S103,S103.png,The Silence After,09:31,09:35,3.61,slow push-in past Elena,cross-dissolve 1.0s,"Station announcements, laughter, the bustle muffling as we push in.",But relief doesn't cancel grief. Holidays were the hardest.
-S104,S104.png,The Silence After,09:35,09:39,4.38,slow rack-focus feel,cut,"Store ambience, a till beep.","Seeing other families together in shops, in films, on social media."
-S105,S105.png,The Silence After,09:39,09:43,4.00,static with gentle drift,cut,"Waiting room hush, a clock.",Filling out a medical form and pausing at 'emergency contact'.
-S106,S106.png,The Silence After,09:43,09:47,3.23,slow push-in,cross-dissolve 1.0s,A gentle hummed melody (original) bleeding in from a radio.,Hearing a song her mother used to hum.
-S107,S107.png,The Silence After,09:47,09:53,6.75,ultra-slow push-in,cut,,Many people describe feeling lighter and lonelier in the same breath. Neither feeling cancels the other.
-S108,S108.png,The Silence After,09:53,09:57,3.23,slow rotate,cross-dissolve 0.8s,,And healing rarely moves in a straight line.
-S109,S109.png,The Silence After,09:57,10:05,8.23,slow push-in,cut,,"What helped Elena wasn't pretending she didn't care. It was building support: a therapist who helped her untangle guilt from responsibility,"
-S110,S110.png,The Silence After,10:05,10:08,3.23,slow push-in,cross-dissolve 0.8s,"Laughter, clinking glasses, city hum.","friends who became a kind of chosen family,"
-S111,S111.png,The Silence After,10:08,10:11,2.84,ultra-slow push-in,cut,"Match striking, a candle flame.",small rituals for the days that hurt.
-S112,S112.png,The Silence After,10:11,10:16,5.53,slow pan around the circle,cross-dissolve 0.8s,Quiet hall ambience.,"Some find support groups, where, often for the first time, other people simply understand."
-S113,S113.png,The Silence After,10:16,10:20,3.61,slow drift,cut,Paint roller.,Distance gave her space. But space alone doesn't heal.
-S114,S114.png,The Silence After,10:20,10:24,3.58,slow push-in,dip to black 1.0s,Birdsong; music resolves warmly.,What you build inside it does.
-S115,S115.png,Can a Bridge Be Rebuilt?,10:24,10:32,8.49,slow push-in,fade from black 1.0s,"River flow, a single bird.",Chapter seven. Can a bridge be rebuilt? Because every story of distance has more than one side.
-S116,S116.png,Can a Bridge Be Rebuilt?,10:32,10:40,7.46,slow push-in,cross-dissolve 1.0s,"Clock ticking, silence.",Researchers who study estrangement often find that parents and adult children describe the same rift in very different ways.
-S117,S117.png,Can a Bridge Be Rebuilt?,10:40,10:48,8.29,ultra-slow push-in,cut,Paper unfolding.,"Many parents say they truly don't understand what went wrong. Some are hurting, confused, and longing for a second chance."
-S118,S118.png,Can a Bridge Be Rebuilt?,10:48,10:57,8.61,slow pull-out,cross-dissolve 0.8s,"Distant muffled calls, water.","And not every rift comes from abuse or neglect. Some grow from misunderstandings that better communication, on both sides, might have healed."
-S119,S119.png,Can a Bridge Be Rebuilt?,10:57,11:02,5.53,slow push-in,cut,,Not every family is toxic. And not everyone who leaves is automatically right.
-S120,S120.png,Can a Bridge Be Rebuilt?,11:02,11:05,2.80,slow push-in,cross-dissolve 1.0s,City ambience.,Consider Marcus.
-S121,S121.png,Can a Bridge Be Rebuilt?,11:05,11:13,8.29,slow push-in,cut,"Snow crunch, a door.","He went silent with his father for six years after his parents' divorce, a divorce Marcus blamed on his dad."
-S122,S122.png,Can a Bridge Be Rebuilt?,11:13,11:18,5.15,slow push-in,cut,"Pen scratching, paper crumpling.","When his father reached out, he didn't send excuses. He sent a letter."
-S123,S123.png,Can a Bridge Be Rebuilt?,11:18,11:24,5.92,ultra-slow push-in,cut,,"In it, he named specific things he'd done. He didn't ask Marcus to forgive him."
-S124,S124.png,Can a Bridge Be Rebuilt?,11:24,11:33,9.21,static with gentle drift,cross-dissolve 1.0s,Music: a warm piano phrase enters.,"He simply said, 'I understand now how that affected you, and I'm sorry. If you ever want to talk, I'll listen.'"
-S125,S125.png,Can a Bridge Be Rebuilt?,11:33,11:37,4.00,slow push-in toward the gap,cut,Soft door creak.,That letter didn't fix everything. But it opened a door.
-S126,S126.png,Can a Bridge Be Rebuilt?,11:37,11:44,7.07,slow push-in on Walter,cut,Cafe murmur.,"Repair, when it happens, tends to require a few things. Acknowledging the hurt instead of defending against it."
-S127,S127.png,Can a Bridge Be Rebuilt?,11:44,11:47,2.80,slow drift,cut,,"Changing behaviour, not just apologising."
-S128,S128.png,Can a Bridge Be Rebuilt?,11:47,11:50,2.80,slow push-in,cross-dissolve 0.8s,Wood knock.,"Patience, because trust rebuilds slowly."
-S129,S129.png,Can a Bridge Be Rebuilt?,11:50,11:56,6.30,ultra-slow push-in,cut,,"And it requires that both people genuinely want it, and that it's safe to try."
-S130,S130.png,Can a Bridge Be Rebuilt?,11:56,12:00,4.00,slow push-in,cross-dissolve 0.8s,"Rain, distant traffic.",Marcus and his father started with coffee once a month.
-S131,S131.png,Can a Bridge Be Rebuilt?,12:00,12:04,3.22,static with gentle drift,cut,"Cups, silence.",Some conversations were awkward. Some were painful.
-S132,S132.png,Can a Bridge Be Rebuilt?,12:04,12:10,6.30,slow push-in,cross-dissolve 1.0s,"Leaves, birds, laughter.","But slowly, something new grew—not the relationship they had before, but a more honest one."
-S133,S133.png,Can a Bridge Be Rebuilt?,12:10,12:15,4.77,slow push-in,cut,,"For Elena, reconciliation hasn't happened. Maybe it will someday. Maybe it won't."
-S134,S134.png,Can a Bridge Be Rebuilt?,12:15,12:20,5.50,slow pull-out,dip to black 1.2s,,Both outcomes can be part of a life that's still whole.
-S135,S135.png,What Home Really Means,12:20,12:28,7.48,slow push-in,fade from black 1.2s,"Morning birds, a soft piano theme returns.","Chapter eight. What home really means. Because after everything, that's the question left standing."
-S136,S136.png,What Home Really Means,12:28,12:37,9.38,slow pan across the pages,cross-dissolve 0.8s,,"We grow up hearing that family is forever, that you only get one, and that no matter what happens, you can always go home."
-S137,S137.png,What Home Really Means,12:37,12:46,8.61,slow push-in,cut,,"But home was never meant to be just an address, or a last name, or a set of people in old photographs."
-S138,S138.png,What Home Really Means,12:46,12:53,7.84,slow push-in,cross-dissolve 0.8s,"Laughter, chatter.","At its best, home is a place where you're allowed to be yourself without fear. Where your feelings are welcome."
-S139,S139.png,What Home Really Means,12:53,12:58,4.98,slow push-in,cut,Music swells gently.,Where love doesn't come with conditions you have to keep earning.
-S140,S140.png,What Home Really Means,12:58,13:03,4.77,slow drift,cross-dissolve 0.8s,Family laughter.,Some people find that home with the family they were born into.
-S141,S141.png,What Home Really Means,13:03,13:08,4.77,slow push-in,cross-dissolve 1.0s,"Lapping water, gulls.","Some rebuild it after years of hard, honest work on both sides."
-S142,S142.png,What Home Really Means,13:08,13:16,8.23,slow pull-out,cross-dissolve 0.8s,,"And some have to build it somewhere else: around a table of friends, in a partner's kitchen, and slowly, within themselves."
-S143,S143.png,What Home Really Means,13:16,13:23,6.30,slow drone-style push,cut,,None of these paths is easy. None of them should be judged from the outside.
-S144,S144.png,What Home Really Means,13:23,13:31,8.23,slow pan,cut,,"So the next time you hear that someone has stopped speaking to their family, maybe pause before deciding who's to blame."
-S145,S145.png,What Home Really Means,13:31,13:37,6.52,slow push-in,cross-dissolve 1.0s,Mantel clock ticking (callback to S003).,You only ever see the photographs. You don't see what happened after the door closed.
-S146,S146.png,What Home Really Means,13:37,13:48,10.92,slow push-in,cut,,"And if you're living some version of this story yourself—whether you're the one who left, the one who was left, or the one still trying to decide—"
-S147,S147.png,What Home Really Means,13:48,13:55,6.69,slow pull-out,cross-dissolve 1.0s,"Soft city hum, music swelling.","know that your feelings make sense, and that far more people share them than you might think."
-S148,S148.png,What Home Really Means,13:55,14:01,6.27,slow push-in,cross-dissolve 1.5s,Music reaches its emotional peak and resolves.,And it's never too late to build somewhere that finally feels like home.
-S149,S149.png,What Home Really Means,14:01,14:05,4.32,static with very slow push-in,fade to black 2.0s,Final piano note decays; 20s end-screen music bed (see Deliverable 5).,This has been CS Vault.
-END,S149.png,End screen,14:05,14:25,20.00,static,fade to black 2s,end-screen music bed,
+S01,S01.png,Cold Open,00:00,00:03,3.68,very slow push-in toward the porch,fade from black 1.5s,"Soft evening crickets, a distant wind chime.","From the outside, it looked like the perfect family."
+S02,S02.png,Cold Open,00:03,00:06,2.80,slow lateral pan left→right along the table,cut,"Faint cutlery clinks, muffled polite laughter.",Sunday dinners.
+S03,S03.png,Cold Open,00:06,00:10,4.46,slow push-in on young Elena's face in the portrait,cross-dissolve 0.8s,Quiet ticking mantel clock.,Portraits on the mantel. A porch light that was always on.
+S04,S04.png,Cold Open,00:10,00:14,3.68,slow push-in on Elena's profile,cross-dissolve 0.8s,"Rain on the car roof, a slow indicator-free silence.","So when she stopped coming home, no one understood."
+S05,S05.png,Cold Open,00:14,00:17,3.29,slow pull-out (108%→100%),cut,"Low whispered murmurs, reversed and distorted, fading out.",People had words for her. Difficult. Cold. Dramatic.
+S06,S06.png,Cold Open,00:17,00:21,3.74,ultra-slow push-in,cut,Music drops to a single sustained piano note.,But no one asked the question that mattered:
+S07,S07.png,Cold Open,00:21,00:30,8.70,slow pull-out,dip to black 1.5s → CS VAULT LOGO INTRO (15s),"Footsteps on wet pavement, a deep cinematic boom on the title.",What does it take to walk away from the people who were supposed to feel like home?
+LOGO,cs_vault_logo_intro.mp4,Brand,00:30,00:45,15.00,—,dip from black 0.5s,brand sting,
+S08,S08.png,The Family Everyone Thinks You Have,00:45,00:53,8.42,slow push-in,fade from black 1.0s,"Soft music-box chime, then room tone.",Chapter one. The family everyone thinks you have. Because stories like this rarely begin where you'd look.
+S09,S09.png,The Family Everyone Thinks You Have,00:53,00:57,4.07,slow pan right→left,cut,"Birdsong, distant laughter, a lawnmower far away.","Every family has two versions: the one in the photographs,"
+S10,S10.png,The Family Everyone Thinks You Have,00:57,01:01,4.07,slow tilt down,cross-dissolve 0.8s,"Heavy door closing, a lock clicking.",and the one that exists after the guests go home.
+S11,S11.png,The Family Everyone Thinks You Have,01:01,01:04,2.90,slow push-in,cross-dissolve 1.0s,Gentle rain on glass.,Let's call her Elena. She's thirty-two.
+S12,S12.png,The Family Everyone Thinks You Have,01:04,01:10,6.03,slow pan left→right,cut,,"To anyone looking in, she had it all: a comfortable home, parents who stayed together."
+S13,S13.png,The Family Everyone Thinks You Have,01:10,01:17,6.42,ultra-slow push-in,cut,,"But inside, the rules were clear. Don't bring up anything uncomfortable. Don't cry at the table."
+S14,S14.png,The Family Everyone Thinks You Have,01:17,01:20,2.90,slow push-in on the box,cross-dissolve 1.0s,Wooden lid closing softly.,"If something hurts, keep it to yourself."
+S15,S15.png,The Family Everyone Thinks You Have,01:20,01:25,5.31,slow tilt down from parents to Elena,cross-dissolve 1.0s,Muffled TV audio.,"The pain lived in what was missing: warmth, curiosity, being truly seen."
+S16,S16.png,The Family Everyone Thinks You Have,01:25,01:35,9.95,slow drone-style pull-out,cross-dissolve 1.0s,"Low ambient swell. ON-SCREEN TEXT (added in edit): 'More than 1 in 4 U.S. adults report estrangement from a relative' — Source: Pillemer, Fault Lines (2020), Cornell Family Reconciliation Project.","In a national U.S. survey led by Cornell sociologist Karl Pillemer, more than one in four adults said they were estranged from a relative."
+S17,S17.png,The Family Everyone Thinks You Have,01:35,01:39,4.28,fast-to-slow push-in into the photo,light-leak dissolve 1.2s into Chapter 2,"Reverse whoosh, music swells.","To understand Elena's story, we have to go back."
+S18,S18.png,The Child Who Learned to Stay Quiet,01:39,01:49,9.99,slow push-in,fade from black 1.0s,"Dust-like shimmer, soft piano motif.",Chapter two. The child who learned to stay quiet. Because who we become often starts with who we had to be.
+S19,S19.png,The Child Who Learned to Stay Quiet,01:49,01:54,4.46,slow push-in,cut,"Quick small footsteps, a screen door creak.","At eight, Elena brought home a drawing she was proud of."
+S20,S20.png,The Child Who Learned to Stay Quiet,01:54,02:00,6.82,slow push-in on his eyes,cut,Newspaper rustle.,Her father glanced at it. 'Is this what they teach you?' Then back to his newspaper.
+S21,S21.png,The Child Who Learned to Stay Quiet,02:00,02:03,2.80,static with gentle drift,cut,Cloth on porcelain.,Her mother said nothing.
+S22,S22.png,The Child Who Learned to Stay Quiet,02:03,02:07,4.02,very slow push-in,cross-dissolve 1.0s,Music pauses — silence.,A small moment. Elena never forgot it.
+S23,S23.png,The Child Who Learned to Stay Quiet,02:07,02:12,4.86,slow tilt up,cut,,"Every child is quietly asking: am I safe, and am I loved?"
+S24,S24.png,The Child Who Learned to Stay Quiet,02:12,02:17,4.86,slow push-in,cross-dissolve 0.8s,Music warms briefly.,"When feelings are met with warmth, they learn emotions can be shared."
+S25,S25.png,The Child Who Learned to Stay Quiet,02:17,02:24,6.82,slow push-in on the mask,cross-dissolve 0.8s,,"When they're brushed aside again and again, many learn to hide, and to read everyone's mood first."
+S26,S26.png,The Child Who Learned to Stay Quiet,02:24,02:34,10.35,slow push-in,cut,"Wind outside, a creaking house.","There's a name for this: emotional neglect. Not what parents did, but what was missing: no one noticing she'd cried, no one asking what she loved."
+S27,S27.png,The Child Who Learned to Stay Quiet,02:34,02:39,5.25,slow pan left→right,cut,Soft background chatter.,"Elena became the friend everyone relied on. Calm, capable, never asking for help."
+S28,S28.png,The Child Who Learned to Stay Quiet,02:39,02:45,6.03,slow pull-out,cut,,Childhood doesn't decide our future. But it can shape patterns we only notice as adults.
+S29,S29.png,A Thousand Small Goodbyes,02:45,02:54,8.81,ultra-slow push-in,fade from black 1.0s,A single water drip echo.,Chapter three. A thousand small goodbyes. Because the moment someone leaves is rarely the moment they decided to.
+S30,S30.png,A Thousand Small Goodbyes,02:54,03:01,6.42,slow pan right→left,cut,"Holiday chatter, cutlery, soft carol-like music in the background (original).","To relatives, it seemed sudden. One Christmas she was there; the next, her phone went unanswered."
+S31,S31.png,A Thousand Small Goodbyes,03:01,03:10,9.17,ultra-slow push-in,cut,"Amplified drip, slow-motion splash.","'All this over one argument?' But that argument was only the moment the glass overflowed, after years of filling drop by drop."
+S32,S32.png,A Thousand Small Goodbyes,03:10,03:14,4.46,slow push-in on Elena,cut,Distant applause.,The drops were small. A comment about her weight at graduation.
+S33,S33.png,A Thousand Small Goodbyes,03:14,03:19,4.46,slow push-in,cross-dissolve 0.8s,,Her career treated as a phase. Her partner never quite welcomed.
+S34,S34.png,A Thousand Small Goodbyes,03:19,03:26,7.21,slow push-in,cut,,"Whenever she explained how she felt, it became a trial. 'You're too sensitive.' 'That never happened.'"
+S35,S35.png,A Thousand Small Goodbyes,03:26,03:32,6.03,slow push-in,cross-dissolve 0.8s,"Muffled rehearsing murmur, car interior ticking.","Before every visit, she sat in the car for ten minutes, just to steady herself."
+S36,S36.png,A Thousand Small Goodbyes,03:32,03:35,2.80,slow push-in,cut,"Glasses clinking, applause, cheerful chatter.",Then came her brother's engagement dinner.
+S37,S37.png,A Thousand Small Goodbyes,03:35,03:40,4.86,ultra-slow push-in,cut,Chatter fading out.,"She finally spoke up, calmly, about something that had hurt for years."
+S38,S38.png,A Thousand Small Goodbyes,03:40,03:42,2.84,static (no movement — hold),cut,Total silence except rain on glass.,The table went silent.
+S39,S39.png,A Thousand Small Goodbyes,03:42,03:48,5.64,slow tilt up,cut,Chair scraping loudly.,"Her father stood. 'If that's how you feel, maybe you shouldn't be here.'"
+S40,S40.png,A Thousand Small Goodbyes,03:48,03:52,4.07,slow push-in toward the doors,cut,"Door opening, rain rushing in.","So she left. And this time, she didn't come back."
+S41,S41.png,A Thousand Small Goodbyes,03:52,03:56,3.68,slow push-in on the empty chair,cut,,Her family would call it the night she overreacted.
+S42,S42.png,A Thousand Small Goodbyes,03:56,04:01,5.18,slow tilt up,dip to black 1.5s,"Rising shimmer, music swell, then silence.",Elena would call it the night she stopped pretending.
+S43,S43.png,The Weight of Walking Away,04:01,04:09,8.02,slow push-in,fade from black 1.0s,"Footsteps on gravel, morning wind.",Chapter four. The weight of walking away. Because leaving is often where the hardest part begins.
+S44,S44.png,The Weight of Walking Away,04:09,04:14,4.46,slow lateral drift,cross-dissolve 0.8s,Muffled meeting voices.,"People assume whoever walks away feels nothing. Usually, it's the opposite."
+S45,S45.png,The Weight of Walking Away,04:14,04:17,3.68,slow rotate + push-in,cross-dissolve 1.0s,"Echoing fragments of voices, reversed.","Elena felt guilty almost at once, replaying every conversation."
+S46,S46.png,The Weight of Walking Away,04:17,04:20,2.80,slow drift,light-leak dissolve 1.0s,"Distant laughter, wind in sheets, birds.",She missed her mother's laugh.
+S47,S47.png,The Weight of Walking Away,04:20,04:24,4.46,slow push-in,cross-dissolve 0.8s,"City crowd, a sudden muffling of sound.",You can miss someone who is only a phone call away.
+S48,S48.png,The Weight of Walking Away,04:24,04:33,8.44,slow pull-out,cross-dissolve 1.0s,,"Some describe three losses at once: the family they had, the family they needed, and the future they'd hoped for."
+S49,S49.png,The Weight of Walking Away,04:33,04:41,7.99,slow push-in on Elena,cut,Dinner chatter.,Then come the well-meant words: 'Life is short.' 'They're your parents.' They can land like a verdict.
+S50,S50.png,The Weight of Walking Away,04:41,04:45,4.07,slow push-in,cut,"Quiet room tone, a clock.",But guilt isn't always proof that we did something wrong.
+S51,S51.png,The Weight of Walking Away,04:45,04:51,6.03,slow push-in,cross-dissolve 0.8s,,Sometimes it's just the feeling of breaking a rule we were taught never to break.
+S52,S52.png,The Weight of Walking Away,04:51,04:58,6.76,ultra-slow push-in,dip to black 1.2s,Metal key slipping off ring.,"For someone raised to avoid conflict, protecting yourself can feel, at first, like betrayal."
+S53,S53.png,"A Gate, Not a Wall",04:58,05:07,8.81,slow push-in toward the gate,fade from black 1.0s,"Meadow wind, a gate latch.","Chapter five. A gate, not a wall. Because before anyone walks away, they usually try something else first."
+S54,S54.png,"A Gate, Not a Wall",05:07,05:12,5.64,slow push-in through the gate,cross-dissolve 0.8s,"Birdsong, soil and leaves.",A boundary isn't a punishment. It's a decision to protect your own well-being.
+S55,S55.png,"A Gate, Not a Wall",05:12,05:18,6.03,slow pan,cut,"Coat rustle, keys.","'I'll leave if the shouting starts.' 'I'll call on Sundays, not every day.'"
+S56,S56.png,"A Gate, Not a Wall",05:18,05:22,3.68,slow drift,cross-dissolve 0.8s,"Garden ambience, friendly laughter.","Done well, boundaries replace silent resentment with honest limits."
+S57,S57.png,"A Gate, Not a Wall",05:22,05:29,6.82,slow pull-out,cut,,Elena tried. She started leaving before dessert. She asked her parents not to comment on her body.
+S58,S58.png,"A Gate, Not a Wall",05:29,05:35,6.03,slow rack-focus feel (cup → Helen),cut,Porcelain crack.,"Some limits held for a while. Most were tested, ignored, or treated as an attack."
+S59,S59.png,"A Gate, Not a Wall",05:35,05:41,6.42,slow pull-out,cut,,"When every limit becomes a battle, some choose a middle path: holidays, but not every Sunday."
+S60,S60.png,"A Gate, Not a Wall",05:41,05:46,4.28,ultra-slow push-in,cross-dissolve 1.0s,,"Others, when nothing else has worked, step away completely."
+S61,S61.png,"A Gate, Not a Wall",05:46,05:49,3.68,slow push-in,cross-dissolve 1.0s,"Gentle lapping water, a distant foghorn.",Neither is a magic solution. Distance isn't always right.
+S62,S62.png,"A Gate, Not a Wall",05:49,05:54,5.18,slow push-in,dip to black 1.2s,Music fades to near silence; a single soft breath.,But some say it gave them something rare: quiet.
+S63,S63.png,The Silence After,05:54,06:01,6.85,ultra-slow push-in,fade from black 1.0s,Room tone only.,Chapter six. The silence after. Because what follows walking away is rarely simple.
+S64,S64.png,The Silence After,06:01,06:05,3.68,slow pull-out,cross-dissolve 0.8s,"Window opening, birds, city morning.","In the first months, Elena felt something unexpected: relief."
+S65,S65.png,The Silence After,06:05,06:08,3.29,slow lateral pan,cut,"Market bustle, laughter.",She slept better. Her weekends were hers again.
+S66,S66.png,The Silence After,06:08,06:12,3.68,slow push-in past Elena,cross-dissolve 1.0s,"Station announcements, laughter, the bustle muffling as we push in.",But relief doesn't cancel grief. Holidays were the hardest.
+S67,S67.png,The Silence After,06:12,06:19,6.82,slow push-in,cross-dissolve 1.0s,A gentle hummed melody (original) bleeding in from a radio.,"And the small moments: a blank line marked 'emergency contact', a song her mother used to hum."
+S68,S68.png,The Silence After,06:19,06:22,3.35,ultra-slow push-in,cut,,"Lighter and lonelier, in the same breath."
+S69,S69.png,The Silence After,06:22,06:27,5.25,slow push-in,cut,,"What helped was support: a therapist who helped her separate guilt from responsibility,"
+S70,S70.png,The Silence After,06:27,06:31,3.29,slow push-in,cross-dissolve 0.8s,"Laughter, clinking glasses, city hum.","friends who became a kind of chosen family,"
+S71,S71.png,The Silence After,06:31,06:35,4.07,slow pan around the circle,cross-dissolve 0.8s,Quiet hall ambience.,"and a support group where, for once, people simply understood."
+S72,S72.png,The Silence After,06:35,06:42,7.15,slow push-in,dip to black 1.0s,Birdsong; music resolves warmly.,Distance gave her space. But space alone doesn't heal. What you build inside it does.
+S73,S73.png,Can a Bridge Be Rebuilt?,06:42,06:50,8.42,slow push-in,fade from black 1.0s,"River flow, a single bird.",Chapter seven. Can a bridge be rebuilt? Because every story of distance has more than one side.
+S74,S74.png,Can a Bridge Be Rebuilt?,06:50,06:55,5.25,slow push-in,cross-dissolve 1.0s,"Clock ticking, silence.",Researchers find parents and adult children often tell the same story very differently.
+S75,S75.png,Can a Bridge Be Rebuilt?,06:55,06:59,3.74,ultra-slow push-in,cut,Paper unfolding.,Many parents truly don't understand what went wrong.
+S76,S76.png,Can a Bridge Be Rebuilt?,06:59,07:04,5.24,slow push-in,cut,,"Not every family is toxic, and not everyone who leaves is right."
+S77,S77.png,Can a Bridge Be Rebuilt?,07:04,07:11,6.87,slow push-in,cut,"Snow crunch, a door.","Consider Marcus. He didn't speak to his father for six years, blaming him for the divorce."
+S78,S78.png,Can a Bridge Be Rebuilt?,07:11,07:15,3.29,slow push-in,cut,"Pen scratching, paper crumpling.",Then his father sent a letter. Not excuses.
+S79,S79.png,Can a Bridge Be Rebuilt?,07:15,07:19,4.46,ultra-slow push-in,cut,,"He named specific things he'd done, and didn't ask for forgiveness."
+S80,S80.png,Can a Bridge Be Rebuilt?,07:19,07:28,8.99,static with gentle drift,cross-dissolve 1.0s,Music: a warm piano phrase enters.,"He wrote, 'I understand now how that affected you, and I'm sorry. If you ever want to talk, I'll listen.'"
+S81,S81.png,Can a Bridge Be Rebuilt?,07:28,07:34,6.03,slow push-in on Walter,cut,Cafe murmur.,"Repair usually needs real acknowledgement of the hurt, and changed behaviour, not just an apology."
+S82,S82.png,Can a Bridge Be Rebuilt?,07:34,07:39,5.25,slow push-in,cross-dissolve 0.8s,Wood knock.,"Patience. And it has to be wanted by both, and safe to try."
+S83,S83.png,Can a Bridge Be Rebuilt?,07:39,07:45,5.64,slow push-in,cross-dissolve 0.8s,"Rain, distant traffic.","Marcus and his father started with monthly coffee. Some talks were awkward, some painful."
+S84,S84.png,Can a Bridge Be Rebuilt?,07:45,07:50,5.25,slow push-in,cross-dissolve 1.0s,"Leaves, birds, laughter.","But slowly, something grew: not the old relationship, but a more honest one."
+S85,S85.png,Can a Bridge Be Rebuilt?,07:50,07:57,6.42,slow push-in,cut,,"For Elena, reconciliation hasn't happened. Maybe it will. Either way, her life can still be whole."
+S86,S86.png,What Home Really Means,07:57,08:04,7.39,slow push-in,fade from black 1.2s,"Morning birds, a soft piano theme returns.","Chapter eight. What home really means. Because after everything, that's the question that remains."
+S87,S87.png,What Home Really Means,08:04,08:10,6.42,slow pan across the pages,cross-dissolve 0.8s,,"We're told family is forever. But home was never just an address, or a last name."
+S88,S88.png,What Home Really Means,08:10,08:15,4.86,slow push-in,cross-dissolve 0.8s,"Laughter, chatter.","At its best, home is where you can be yourself without fear,"
+S89,S89.png,What Home Really Means,08:15,08:19,3.50,slow push-in,cut,Music swells gently.,where love doesn't have to be earned.
+S90,S90.png,What Home Really Means,08:19,08:26,7.60,slow push-in,cross-dissolve 1.0s,"Lapping water, gulls.","Some find it with the family they were born into. Some rebuild it, through honest work on both sides."
+S91,S91.png,What Home Really Means,08:26,08:31,4.46,slow pull-out,cross-dissolve 0.8s,,"And some build it elsewhere: with friends, and slowly, within themselves."
+S92,S92.png,What Home Really Means,08:31,08:36,5.25,slow pan,cut,,"So when you hear someone stopped speaking to their family, pause before judging."
+S93,S93.png,What Home Really Means,08:36,08:42,5.46,slow push-in,cross-dissolve 1.0s,Mantel clock ticking (callback to S03).,"You only see the photographs, not what happened after the door closed."
+S94,S94.png,What Home Really Means,08:42,08:49,7.60,slow push-in,cut,,"And if you're living this story, whether you left, were left, or are still deciding, your feelings make sense."
+S95,S95.png,What Home Really Means,08:49,08:55,5.98,slow push-in,cross-dissolve 1.5s,Music reaches its emotional peak and resolves.,It's never too late to build somewhere that finally feels like home.
+S96,S96.png,What Home Really Means,08:55,08:59,4.36,static with very slow push-in,fade to black 2.0s,Final piano note decays; 20s end-screen music bed (see Deliverable 5).,This has been CS Vault.
+END,S96.png,End screen,08:59,09:19,20.00,static,fade to black 2s,end-screen music bed,

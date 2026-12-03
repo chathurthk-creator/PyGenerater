@@ -1,10 +1,10 @@
 # Deliverable 4 — Image-Generation Prompts (for ChatGPT)
 
-**149 prompts, S001.png → S149.png.** Each prompt stands on its own. Character and location descriptions are repeated in full every time, so ChatGPT doesn't need to remember earlier images.
+**96 prompts, S01.png → S96.png.** Each prompt stands on its own. Character and location descriptions are repeated in full every time, so ChatGPT doesn't need to remember earlier images.
 
 ## How to use
 
-1. Start a **fresh ChatGPT image chat for each chapter** (about 10–25 images each). Long chats drift in style.
+1. Start a **fresh ChatGPT image chat for each chapter** (about 7–14 images each). Long chats drift in style.
 2. **Before the first image of each chat**, paste the *Session Primer* below once. Then paste the prompts one at a time, using the text inside each code block.
 3. Ask for **one image per prompt, landscape 16:9**. If ChatGPT offers 1536×1024, accept it and crop or extend to 1920×1080 in the edit (all compositions leave safe margins).
 4. **Continuity:** after the first good image of Elena, Helen, George, Marcus and Walter, save it as a reference. When a later image drifts, re-run the prompt and attach the reference with: *"Keep this character's face, hair, clothing and accessories identical to the attached reference."*
@@ -21,26 +21,26 @@ You are generating illustrations for a cinematic documentary called "When Family
 
 ### Recurring characters
 
-- **Elena (adult)** (51 scenes): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-- **Helen – mother (62)** (16 scenes): Elena's mother, Helen, a 62-year-old woman with fair olive skin, a neat chin-length dark bob heavily streaked with silver, thin arched eyebrows, small pearl stud earrings, a thin gold wedding band, wearing a crisp navy-blue blouse buttoned to the top; upright, composed posture.
-- **George – father (65)** (11 scenes): Elena's father, George, a 65-year-old man with olive skin, tall and broad-shouldered, receding grey hair combed straight back, thick grey eyebrows, a heavy grey moustache, deep frown lines, rimless reading glasses, wearing a charcoal-grey V-neck cardigan over a white collared shirt and a steel wristwatch on his left wrist.
-- **Daniel – brother (35)** (8 scenes): Daniel, Elena's 35-year-old older brother, olive skin, short dark-brown hair, a neatly trimmed short dark beard, dark brown eyes, wearing a forest-green and black checked flannel shirt over a grey t-shirt.
-- **Helen – mother (mid-30s)** (13 scenes): Elena's mother, Helen, in her mid-thirties (flashback), fair olive skin, a neat glossy chin-length dark-brown bob, thin arched eyebrows, small pearl stud earrings, a thin gold wedding band, wearing a navy-blue blouse buttoned to the top; upright, composed posture.
-- **George – father (late 30s)** (9 scenes): Elena's father, George, in his late thirties (flashback), olive skin, tall and broad-shouldered, thick black hair combed straight back, a heavy black moustache, wearing a white collared shirt with sleeves rolled to the elbows, a loosened dark tie and a steel wristwatch on his left wrist.
-- **Daniel (age 11)** (4 scenes): young Daniel as an 11-year-old boy (flashback), olive skin, short dark-brown hair, dark brown eyes, wearing a green-and-white horizontally striped t-shirt.
-- **Elena (age 8)** (23 scenes): young Elena as an 8-year-old girl with warm olive skin, big dark brown almond-shaped eyes, dark brown wavy hair in two loose braids tied with small red elastic bands, wearing a small oxblood-red knitted cardigan over a white collared school blouse, a navy-blue pinafore skirt and white knee socks.
-- **Elena (adult, coat)** (16 scenes): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a long charcoal-grey wool coat open over her signature oversized deep oxblood-red chunky-knit cardigan and a cream t-shirt, dark indigo jeans.
-- **Jonah – Elena's partner** (12 scenes): Jonah, Elena's 34-year-old partner, tall, light-brown skin, short curly black hair, light stubble, gentle eyes, wearing an olive-green waxed-cotton jacket over a white t-shirt.
+- **Elena (adult)** (32 scenes): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
+- **Helen – mother (62)** (12 scenes): Elena's mother, Helen, a 62-year-old woman with fair olive skin, a neat chin-length dark bob heavily streaked with silver, thin arched eyebrows, small pearl stud earrings, a thin gold wedding band, wearing a crisp navy-blue blouse buttoned to the top; upright, composed posture.
+- **George – father (65)** (8 scenes): Elena's father, George, a 65-year-old man with olive skin, tall and broad-shouldered, receding grey hair combed straight back, thick grey eyebrows, a heavy grey moustache, deep frown lines, rimless reading glasses, wearing a charcoal-grey V-neck cardigan over a white collared shirt and a steel wristwatch on his left wrist.
+- **Daniel – brother (35)** (7 scenes): Daniel, Elena's 35-year-old older brother, olive skin, short dark-brown hair, a neatly trimmed short dark beard, dark brown eyes, wearing a forest-green and black checked flannel shirt over a grey t-shirt.
+- **Helen – mother (mid-30s)** (12 scenes): Elena's mother, Helen, in her mid-thirties (flashback), fair olive skin, a neat glossy chin-length dark-brown bob, thin arched eyebrows, small pearl stud earrings, a thin gold wedding band, wearing a navy-blue blouse buttoned to the top; upright, composed posture.
+- **George – father (late 30s)** (8 scenes): Elena's father, George, in his late thirties (flashback), olive skin, tall and broad-shouldered, thick black hair combed straight back, a heavy black moustache, wearing a white collared shirt with sleeves rolled to the elbows, a loosened dark tie and a steel wristwatch on his left wrist.
+- **Daniel (age 11)** (3 scenes): young Daniel as an 11-year-old boy (flashback), olive skin, short dark-brown hair, dark brown eyes, wearing a green-and-white horizontally striped t-shirt.
+- **Elena (age 8)** (18 scenes): young Elena as an 8-year-old girl with warm olive skin, big dark brown almond-shaped eyes, dark brown wavy hair in two loose braids tied with small red elastic bands, wearing a small oxblood-red knitted cardigan over a white collared school blouse, a navy-blue pinafore skirt and white knee socks.
+- **Elena (adult, coat)** (9 scenes): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a long charcoal-grey wool coat open over her signature oversized deep oxblood-red chunky-knit cardigan and a cream t-shirt, dark indigo jeans.
 - **Elena (24, graduation)** (1 scenes): Elena, a 24-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair worn loose past her shoulders, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a black graduation gown and black mortarboard cap.
+- **Jonah – Elena's partner** (9 scenes): Jonah, Elena's 34-year-old partner, tall, light-brown skin, short curly black hair, light stubble, gentle eyes, wearing an olive-green waxed-cotton jacket over a white t-shirt.
 - **Leah – Daniel's fiancée** (3 scenes): Leah, Daniel's 33-year-old fiancée, light-brown skin, long straight black hair, wearing an emerald-green satin dress.
-- **Elena (adult, dinner dress)** (5 scenes): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; dressed up for a celebration in a simple midnight-blue long-sleeved wrap dress with her signature oversized deep oxblood-red chunky-knit cardigan draped over her shoulders.
-- **Elena (adult, sleepwear)** (3 scenes): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair loose and tangled on the pillow, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a faded grey long-sleeved sleep shirt.
+- **Elena (adult, dinner dress)** (4 scenes): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; dressed up for a celebration in a simple midnight-blue long-sleeved wrap dress with her signature oversized deep oxblood-red chunky-knit cardigan draped over her shoulders.
+- **Elena (adult, sleepwear)** (1 scenes): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair loose and tangled on the pillow, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a faded grey long-sleeved sleep shirt.
 - **Therapist** (2 scenes): Elena's therapist, a woman in her late fifties with light skin, short curly grey hair, round tortoiseshell glasses, wearing a sage-green blouse and a long beaded necklace.
-- **Marcus (44, indoors)** (3 scenes): Marcus, a 44-year-old Black man with deep brown skin, close-cropped black hair greying at the temples, a short salt-and-pepper beard, rectangular black-framed glasses, wearing a light-grey hooded sweatshirt.
 - **Marcus (38, flashback)** (1 scenes): Marcus six years younger (flashback, age 38), a Black man with deep brown skin, close-cropped black hair with no grey, a short black beard, rectangular black-framed glasses, wearing a navy-blue wool peacoat.
-- **Walter – Marcus's father (72)** (7 scenes): Marcus's father, Walter, a 72-year-old Black man with deep brown skin, a full short white beard, kind tired eyes, wearing a brown tweed flat cap, a camel-coloured cardigan over a pale-blue collared shirt, and holding a dark wooden walking cane.
+- **Walter – Marcus's father (72)** (5 scenes): Marcus's father, Walter, a 72-year-old Black man with deep brown skin, a full short white beard, kind tired eyes, wearing a brown tweed flat cap, a camel-coloured cardigan over a pale-blue collared shirt, and holding a dark wooden walking cane.
 - **Walter (72, indoors)** (1 scenes): Marcus's father, Walter, a 72-year-old Black man with deep brown skin, a full short white beard, kind tired eyes, no hat, short white hair, wearing a camel-coloured cardigan over a pale-blue collared shirt and thin gold-rimmed reading glasses.
-- **Marcus (44)** (6 scenes): Marcus, a 44-year-old Black man with deep brown skin, close-cropped black hair greying at the temples, a short salt-and-pepper beard, rectangular black-framed glasses, wearing a navy-blue wool peacoat over a light-grey hooded sweatshirt.
+- **Marcus (44, indoors)** (2 scenes): Marcus, a 44-year-old Black man with deep brown skin, close-cropped black hair greying at the temples, a short salt-and-pepper beard, rectangular black-framed glasses, wearing a light-grey hooded sweatshirt.
+- **Marcus (44)** (4 scenes): Marcus, a 44-year-old Black man with deep brown skin, close-cropped black hair greying at the temples, a short salt-and-pepper beard, rectangular black-framed glasses, wearing a navy-blue wool peacoat over a light-grey hooded sweatshirt.
 - **Marcus's son (7)** (1 scenes): Marcus's 7-year-old son, deep brown skin, short black curly hair, wearing a bright-yellow raincoat.
 
 ### Recurring locations
@@ -74,9 +74,9 @@ You are generating illustrations for a cinematic documentary called "When Family
 
 ## COLD OPEN
 
-### S001 · `S001.png`
+### S01 · `S01.png`
 
-1. **Scene / file:** S001 → `S001.png` · 00:00 · on screen 3.6s
+1. **Scene / file:** S01 → `S01.png` · 00:00 · on screen 3.7s
 2. **Narration:** "From the outside, it looked like the perfect family."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
@@ -107,9 +107,9 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S002 · `S002.png`
+### S02 · `S02.png`
 
-1. **Scene / file:** S002 → `S002.png` · 00:03 · on screen 2.8s
+1. **Scene / file:** S02 → `S02.png` · 00:03 · on screen 2.8s
 2. **Narration:** "Sunday dinners."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (62), George – father (65), Daniel – brother (35). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Daniel: short beard, green-black checked flannel.
@@ -138,10 +138,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S003 · `S003.png`
+### S03 · `S03.png`
 
-1. **Scene / file:** S003 → `S003.png` · 00:06 · on screen 4.8s
-2. **Narration:** "Framed portraits on every wall. A porch light that was always on."
+1. **Scene / file:** S03 → `S03.png` · 00:06 · on screen 4.5s
+2. **Narration:** "Portraits on the mantel. A porch light that was always on."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), George – father (late 30s), Daniel (age 11), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: portrait must match the Visual Bible.
 5. **Camera & composition:** Close-up, slightly off-axis so the frame edge and mantel are visible, shallow depth of field.
@@ -171,9 +171,9 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S004 · `S004.png`
+### S04 · `S04.png`
 
-1. **Scene / file:** S004 → `S004.png` · 00:11 · on screen 3.6s
+1. **Scene / file:** S04 → `S04.png` · 00:10 · on screen 3.7s
 2. **Narration:** "So when she stopped coming home, no one understood."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: lantern must match the Visual Bible.
@@ -204,9 +204,9 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S005 · `S005.png`
+### S05 · `S05.png`
 
-1. **Scene / file:** S005 → `S005.png` · 00:14 · on screen 3.2s
+1. **Scene / file:** S05 → `S05.png` · 00:14 · on screen 3.3s
 2. **Narration:** "People had words for her. Difficult. Cold. Dramatic."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -233,10 +233,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S006 · `S006.png`
+### S06 · `S06.png`
 
-1. **Scene / file:** S006 → `S006.png` · 00:18 · on screen 4.1s
-2. **Narration:** "But no one asked the one question that mattered:"
+1. **Scene / file:** S06 → `S06.png` · 00:17 · on screen 3.7s
+2. **Narration:** "But no one asked the question that mattered:"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Extreme close-up across both eyes and the scar through her left eyebrow.
@@ -262,10 +262,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S007 · `S007.png`
+### S07 · `S07.png`
 
-1. **Scene / file:** S007 → `S007.png` · 00:22 · on screen 9.3s
-2. **Narration:** "What does it take for someone to walk away from the people who were supposed to feel like home?"
+1. **Scene / file:** S07 → `S07.png` · 00:21 · on screen 8.7s
+2. **Narration:** "What does it take to walk away from the people who were supposed to feel like home?"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: lantern must match the Visual Bible.
 5. **Camera & composition:** Wide, low angle from street level, one-point perspective, Elena small in the lower centre, generous negative space above.
@@ -298,10 +298,10 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ## Chapter One — The Family Everyone Thinks You Have
 
-### S008 · `S008.png`
+### S08 · `S08.png`
 
-1. **Scene / file:** S008 → `S008.png` · 00:46 · on screen 10.0s
-2. **Narration:** "Chapter one. The family everyone thinks you have. Because stories like this one rarely begin where anyone would think to look."
+1. **Scene / file:** S08 → `S08.png` · 00:45 · on screen 8.4s
+2. **Narration:** "Chapter one. The family everyone thinks you have. Because stories like this rarely begin where you'd look."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible. Chapter card: leave clean negative space for the chapter title (added in edit).
 5. **Camera & composition:** Medium shot, straight-on, dollhouse centred, empty dark space on the left third for the chapter title.
@@ -329,43 +329,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S009 · `S009.png`
+### S09 · `S09.png`
 
-1. **Scene / file:** S009 → `S009.png` · 00:56 · on screen 2.8s
-2. **Narration:** "Every family has two versions."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
-5. **Camera & composition:** Wide frontal shot, perfectly centred, a seamless vertical split down the middle of the house.
-6. **Lighting, atmosphere & palette:** Left: warm golden daylight. Right: cold deep-teal night with one copper-gold window.
-7. **Emotion & body language:** Duality, concealment.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Split composition of the same family house: the left half in bright cheerful daylight with flowers and a sunny lawn; the right half at night, dark, with only one small upstairs window lit.
-
-SETTING: THE FAMILY HOUSE (recurring location, keep identical): a two-storey suburban house with pale blue-grey wooden clapboard siding, crisp white window trim, a dark slate roof, a covered front porch with two white columns and a single old brass porch lantern that glows warm copper-gold, a neatly trimmed boxwood hedge and a small white picket gate.
-
-CHARACTERS: no recurring characters in this shot.
-
-RECURRING OBJECTS (keep consistent): the old brass porch lantern glowing warm copper-gold (recurring symbol of 'home').
-
-CAMERA & COMPOSITION: Wide frontal shot, perfectly centred, a seamless vertical split down the middle of the house. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Left: warm golden daylight. Right: cold deep-teal night with one copper-gold window.
-
-EMOTION & BODY LANGUAGE: Duality, concealment.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S010 · `S010.png`
-
-1. **Scene / file:** S010 → `S010.png` · 00:59 · on screen 6.3s
-2. **Narration:** "There's the one that shows up in photographs, at weddings, in the stories told to neighbours."
+1. **Scene / file:** S09 → `S09.png` · 00:53 · on screen 4.1s
+2. **Narration:** "Every family has two versions: the one in the photographs,"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), George – father (late 30s), Elena (age 8), Daniel (age 11). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
 5. **Camera & composition:** Medium-wide shot from across the fence, eye level.
@@ -393,10 +360,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S011 · `S011.png`
+### S10 · `S10.png`
 
-1. **Scene / file:** S011 → `S011.png` · 01:05 · on screen 6.3s
-2. **Narration:** "And then there's the one that exists after the guests go home and the door closes."
+1. **Scene / file:** S10 → `S10.png` · 00:57 · on screen 4.1s
+2. **Narration:** "and the one that exists after the guests go home."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), George – father (late 30s), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
 5. **Camera & composition:** Medium shot from the top of the stairs looking down, banister rails in the foreground framing Elena.
@@ -424,9 +391,9 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S012 · `S012.png`
+### S11 · `S11.png`
 
-1. **Scene / file:** S012 → `S012.png` · 01:11 · on screen 2.8s
+1. **Scene / file:** S11 → `S11.png` · 01:01 · on screen 2.9s
 2. **Narration:** "Let's call her Elena. She's thirty-two."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -455,10 +422,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S013 · `S013.png`
+### S12 · `S12.png`
 
-1. **Scene / file:** S013 → `S013.png` · 01:14 · on screen 6.3s
-2. **Narration:** "To anyone looking in, she grew up with everything: a comfortable house, parents who stayed together,"
+1. **Scene / file:** S12 → `S12.png` · 01:04 · on screen 6.0s
+2. **Narration:** "To anyone looking in, she had it all: a comfortable home, parents who stayed together."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8), Helen – mother (mid-30s), George – father (late 30s). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt.
 5. **Camera & composition:** Wide shot from the street, the house filling the background.
@@ -486,136 +453,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S014 · `S014.png`
+### S13 · `S13.png`
 
-1. **Scene / file:** S014 → `S014.png` · 01:20 · on screen 3.2s
-2. **Narration:** "a brother she shared a bedroom wall with."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (age 8), Daniel (age 11). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
-5. **Camera & composition:** Straight-on 'dollhouse' cross-section, the shared wall dividing the frame vertically.
-6. **Lighting, atmosphere & palette:** Night-light glow: soft copper-gold on both sides, teal darkness around.
-7. **Emotion & body language:** Tender sibling connection, a small private comfort.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Cutaway view of two neighbouring children's bedrooms sharing one wall. On each side, 8-year-old Elena and 11-year-old Daniel sit on their beds, each with a hand pressed to the wall, as if knocking a secret code to each other.
-
-SETTING: ELENA'S CHILDHOOD BEDROOM (recurring location): small room with faded lavender wallpaper, a narrow white single bed with a patchwork quilt, a small wooden desk, a window with thin white curtains, glow-in-the-dark stars on the ceiling.
-
-CHARACTERS (draw exactly as described): young Elena as an 8-year-old girl with warm olive skin, big dark brown almond-shaped eyes, dark brown wavy hair in two loose braids tied with small red elastic bands, wearing a small oxblood-red knitted cardigan over a white collared school blouse, a navy-blue pinafore skirt and white knee socks | young Daniel as an 11-year-old boy (flashback), olive skin, short dark-brown hair, dark brown eyes, wearing a green-and-white horizontally striped t-shirt.
-
-CAMERA & COMPOSITION: Straight-on 'dollhouse' cross-section, the shared wall dividing the frame vertically. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Night-light glow: soft copper-gold on both sides, teal darkness around.
-
-EMOTION & BODY LANGUAGE: Tender sibling connection, a small private comfort.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S015 · `S015.png`
-
-1. **Scene / file:** S015 → `S015.png` · 01:24 · on screen 2.8s
-2. **Narration:** "Her mother organised every birthday."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Helen – mother (mid-30s), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
-5. **Camera & composition:** Medium shot from a low child's-eye angle.
-6. **Lighting, atmosphere & palette:** Warm candlelight on faces, the room otherwise dim.
-7. **Emotion & body language:** Helen focused on perfection; Elena hopeful.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Elena's 8th birthday: young Helen carries a perfectly decorated cake with lit candles into the dining room; balloons, streamers, perfect place settings. Young Elena in a paper party hat looks up at her.
-
-SETTING: THE FAMILY DINING ROOM (recurring location): a long dark walnut table with a white lace tablecloth, a brass chandelier, cream wallpaper with a faded floral pattern, framed family portraits on the walls, and a glass-fronted china cabinet holding white porcelain teacups with a thin cobalt-blue rim.
-
-CHARACTERS (draw exactly as described): Elena's mother, Helen, in her mid-thirties (flashback), fair olive skin, a neat glossy chin-length dark-brown bob, thin arched eyebrows, small pearl stud earrings, a thin gold wedding band, wearing a navy-blue blouse buttoned to the top; upright, composed posture | young Elena as an 8-year-old girl with warm olive skin, big dark brown almond-shaped eyes, dark brown wavy hair in two loose braids tied with small red elastic bands, wearing a small oxblood-red knitted cardigan over a white collared school blouse, a navy-blue pinafore skirt and white knee socks.
-
-CAMERA & COMPOSITION: Medium shot from a low child's-eye angle. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Warm candlelight on faces, the room otherwise dim.
-
-EMOTION & BODY LANGUAGE: Helen focused on perfection; Elena hopeful.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S016 · `S016.png`
-
-1. **Scene / file:** S016 → `S016.png` · 01:27 · on screen 3.2s
-2. **Narration:** "Her father never missed a day of work."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** George – father (late 30s), Elena (age 8). George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: lantern must match the Visual Bible.
-5. **Camera & composition:** Wide shot from the lawn, George in the foreground, Elena small in the upper window.
-6. **Lighting, atmosphere & palette:** Cold blue pre-dawn light, the porch lantern still glowing.
-7. **Emotion & body language:** Dutiful but absent father; a child longing to be noticed.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Pre-dawn: young George walks down the porch steps with a leather briefcase toward his car. Upstairs, 8-year-old Elena watches him from her bedroom window, palm on the glass.
-
-SETTING: THE FAMILY HOUSE (recurring location, keep identical): a two-storey suburban house with pale blue-grey wooden clapboard siding, crisp white window trim, a dark slate roof, a covered front porch with two white columns and a single old brass porch lantern that glows warm copper-gold, a neatly trimmed boxwood hedge and a small white picket gate.
-
-CHARACTERS (draw exactly as described): Elena's father, George, in his late thirties (flashback), olive skin, tall and broad-shouldered, thick black hair combed straight back, a heavy black moustache, wearing a white collared shirt with sleeves rolled to the elbows, a loosened dark tie and a steel wristwatch on his left wrist | young Elena as an 8-year-old girl with warm olive skin, big dark brown almond-shaped eyes, dark brown wavy hair in two loose braids tied with small red elastic bands, wearing a small oxblood-red knitted cardigan over a white collared school blouse, a navy-blue pinafore skirt and white knee socks.
-
-RECURRING OBJECTS (keep consistent): the old brass porch lantern glowing warm copper-gold (recurring symbol of 'home').
-
-CAMERA & COMPOSITION: Wide shot from the lawn, George in the foreground, Elena small in the upper window. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Cold blue pre-dawn light, the porch lantern still glowing.
-
-EMOTION & BODY LANGUAGE: Dutiful but absent father; a child longing to be noticed.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S017 · `S017.png`
-
-1. **Scene / file:** S017 → `S017.png` · 01:30 · on screen 4.4s
-2. **Narration:** "But inside that house, Elena learned a different set of rules."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
-5. **Camera & composition:** Child's-eye level shot, Elena centred, adults cropped by the top of the frame.
-6. **Lighting, atmosphere & palette:** Harsh overhead chandelier light, deep shadows.
-7. **Emotion & body language:** Stiff, careful, trying not to be noticed.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: 8-year-old Elena sits very upright at the dining table. The adults on either side are cropped at the shoulders: we see only their hands, cutlery and plates, towering over her.
-
-SETTING: THE FAMILY DINING ROOM (recurring location): a long dark walnut table with a white lace tablecloth, a brass chandelier, cream wallpaper with a faded floral pattern, framed family portraits on the walls, and a glass-fronted china cabinet holding white porcelain teacups with a thin cobalt-blue rim.
-
-CHARACTERS (draw exactly as described): young Elena as an 8-year-old girl with warm olive skin, big dark brown almond-shaped eyes, dark brown wavy hair in two loose braids tied with small red elastic bands, wearing a small oxblood-red knitted cardigan over a white collared school blouse, a navy-blue pinafore skirt and white knee socks.
-
-CAMERA & COMPOSITION: Child's-eye level shot, Elena centred, adults cropped by the top of the frame. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Harsh overhead chandelier light, deep shadows.
-
-EMOTION & BODY LANGUAGE: Stiff, careful, trying not to be noticed.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S018 · `S018.png`
-
-1. **Scene / file:** S018 → `S018.png` · 01:34 · on screen 4.0s
-2. **Narration:** "Don't bring up anything uncomfortable. Don't cry at the table."
+1. **Scene / file:** S13 → `S13.png` · 01:10 · on screen 6.4s
+2. **Narration:** "But inside, the rules were clear. Don't bring up anything uncomfortable. Don't cry at the table."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8), Helen – mother (mid-30s). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
 5. **Camera & composition:** Close-up on Elena's face, the mother's hand in the foreground.
@@ -643,10 +484,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S019 · `S019.png`
+### S14 · `S14.png`
 
-1. **Scene / file:** S019 → `S019.png` · 01:38 · on screen 5.9s
-2. **Narration:** "If something hurts, keep it to yourself—because naming it would only make things worse."
+1. **Scene / file:** S14 → `S14.png` · 01:17 · on screen 2.9s
+2. **Narration:** "If something hurts, keep it to yourself."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
 5. **Camera & composition:** Medium close-up from floor level, the glowing box in the foreground.
@@ -674,101 +515,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S020 · `S020.png`
+### S15 · `S15.png`
 
-1. **Scene / file:** S020 → `S020.png` · 01:44 · on screen 5.9s
-2. **Narration:** "From the outside, nothing looked alarming. No police cars. No shouting the neighbours could hear."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
-5. **Camera & composition:** Wide shot from across the street, the dog-walker small in the foreground.
-6. **Lighting, atmosphere & palette:** Calm night, copper-gold streetlights, a soft teal sky.
-7. **Emotion & body language:** Ordinary stillness hiding something.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Quiet suburban street at night. A neighbour walks a dog past the family house, which looks peaceful; one upstairs window is softly lit. Nothing seems wrong.
-
-SETTING: THE FAMILY HOUSE (recurring location, keep identical): a two-storey suburban house with pale blue-grey wooden clapboard siding, crisp white window trim, a dark slate roof, a covered front porch with two white columns and a single old brass porch lantern that glows warm copper-gold, a neatly trimmed boxwood hedge and a small white picket gate.
-
-CHARACTERS: no recurring characters in this shot.
-
-RECURRING OBJECTS (keep consistent): the old brass porch lantern glowing warm copper-gold (recurring symbol of 'home').
-
-CAMERA & COMPOSITION: Wide shot from across the street, the dog-walker small in the foreground. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Calm night, copper-gold streetlights, a soft teal sky.
-
-EMOTION & BODY LANGUAGE: Ordinary stillness hiding something.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S021 · `S021.png`
-
-1. **Scene / file:** S021 → `S021.png` · 01:50 · on screen 5.2s
-2. **Narration:** "And that's exactly what makes this kind of story so hard to explain."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Over-the-shoulder from behind the friend, Elena's face in focus.
-6. **Lighting, atmosphere & palette:** Soft daylight through a cafe window, warm wood tones.
-7. **Emotion & body language:** Frustration at not being understood.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Adult Elena at a cafe table trying to explain something to a friend (a woman in her thirties with short auburn hair and a denim jacket). Elena's hands are open mid-gesture; the friend looks sympathetic but puzzled.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: Over-the-shoulder from behind the friend, Elena's face in focus. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Soft daylight through a cafe window, warm wood tones.
-
-EMOTION & BODY LANGUAGE: Frustration at not being understood.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S022 · `S022.png`
-
-1. **Scene / file:** S022 → `S022.png` · 01:55 · on screen 5.2s
-2. **Narration:** "We tend to picture a family rift as something dramatic. Sometimes it is."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
-5. **Camera & composition:** Top-down overhead shot.
-6. **Lighting, atmosphere & palette:** Harsh cold white light, deep shadows.
-7. **Emotion & body language:** Sudden violence of a big rupture.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Symbolic: a shattered dinner plate on a dark kitchen tiled floor, shards scattered, a harsh cold light from above. No people.
-
-CHARACTERS: no recurring characters in this shot.
-
-CAMERA & COMPOSITION: Top-down overhead shot. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Harsh cold white light, deep shadows.
-
-EMOTION & BODY LANGUAGE: Sudden violence of a big rupture.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S023 · `S023.png`
-
-1. **Scene / file:** S023 → `S023.png` · 02:00 · on screen 7.5s
-2. **Narration:** "But often, the pain lives in what was quietly missing: warmth, curiosity, the feeling of being truly seen."
+1. **Scene / file:** S15 → `S15.png` · 01:20 · on screen 5.3s
+2. **Narration:** "The pain lived in what was missing: warmth, curiosity, being truly seen."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8), Helen – mother (mid-30s), George – father (late 30s). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt.
 5. **Camera & composition:** Low-angle medium-wide shot from beside the television, facing the armchairs: parents' faces lit blue, Elena small on the rug below them with her book raised.
@@ -796,10 +546,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S024 · `S024.png`
+### S16 · `S16.png`
 
-1. **Scene / file:** S024 → `S024.png` · 02:08 · on screen 14.8s
-2. **Narration:** "And this kind of distance is more common than you might think. In a national U.S. survey led by Cornell sociologist Karl Pillemer, more than one in four adults said they were currently estranged from a relative."
+1. **Scene / file:** S16 → `S16.png` · 01:25 · on screen 10.0s
+2. **Narration:** "In a national U.S. survey led by Cornell sociologist Karl Pillemer, more than one in four adults said they were estranged from a relative."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** High aerial wide shot, slightly oblique.
@@ -825,39 +575,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S025 · `S025.png`
+### S17 · `S17.png`
 
-1. **Scene / file:** S025 → `S025.png` · 02:23 · on screen 5.5s
-2. **Narration:** "Behind each of those numbers is a story that rarely gets told out loud."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Medium-wide shot down the length of the carriage, Elena on the right third.
-6. **Lighting, atmosphere & palette:** Cool fluorescent train light, city lights streaking past outside.
-7. **Emotion & body language:** Shared private loneliness.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: A late-night city train carriage. Several strangers of different ages sit apart, each lost in private thought, faces reflected in dark windows. Adult Elena sits among them, looking at her reflection.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a long charcoal-grey wool coat open over her signature oversized deep oxblood-red chunky-knit cardigan and a cream t-shirt, dark indigo jeans.
-
-CAMERA & COMPOSITION: Medium-wide shot down the length of the carriage, Elena on the right third. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Cool fluorescent train light, city lights streaking past outside.
-
-EMOTION & BODY LANGUAGE: Shared private loneliness.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S026 · `S026.png`
-
-1. **Scene / file:** S026 → `S026.png` · 02:28 · on screen 5.8s
-2. **Narration:** "And to understand Elena's, we have to go back to where it started."
+1. **Scene / file:** S17 → `S17.png` · 01:35 · on screen 4.3s
+2. **Narration:** "To understand Elena's story, we have to go back."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Elena (age 8). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
 5. **Camera & composition:** Close-up insert of the photograph in her fingers, silver bracelet visible on her right wrist.
@@ -888,10 +609,10 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ## Chapter Two — The Child Who Learned to Stay Quiet
 
-### S027 · `S027.png`
+### S18 · `S18.png`
 
-1. **Scene / file:** S027 → `S027.png` · 02:34 · on screen 11.6s
-2. **Narration:** "Chapter two. The child who learned to stay quiet. Because the adults we become are often shaped by the children we once had to be."
+1. **Scene / file:** S18 → `S18.png` · 01:39 · on screen 10.0s
+2. **Narration:** "Chapter two. The child who learned to stay quiet. Because who we become often starts with who we had to be."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Elena (age 8). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Chapter card: leave clean negative space for the chapter title (added in edit).
 5. **Camera & composition:** Wide side-on shot of the staircase, both figures visible, empty space on the left for the chapter title.
@@ -919,10 +640,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S028 · `S028.png`
+### S19 · `S19.png`
 
-1. **Scene / file:** S028 → `S028.png` · 02:45 · on screen 5.2s
-2. **Narration:** "When Elena was eight, she brought home a drawing she was proud of."
+1. **Scene / file:** S19 → `S19.png` · 01:49 · on screen 4.5s
+2. **Narration:** "At eight, Elena brought home a drawing she was proud of."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: drawing must match the Visual Bible.
 5. **Camera & composition:** Medium shot, slightly low angle, Elena running toward the camera.
@@ -952,10 +673,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S029 · `S029.png`
+### S20 · `S20.png`
 
-1. **Scene / file:** S029 → `S029.png` · 02:51 · on screen 7.5s
-2. **Narration:** "Her father glanced at it, said, 'Is this what they teach you?', and went back to his newspaper."
+1. **Scene / file:** S20 → `S20.png` · 01:54 · on screen 6.8s
+2. **Narration:** "Her father glanced at it. 'Is this what they teach you?' Then back to his newspaper."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** George – father (late 30s), Elena (age 8). George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: drawing must match the Visual Bible.
 5. **Camera & composition:** Over-the-shoulder from behind Elena at child height, George's eyes above the newspaper in focus.
@@ -985,9 +706,9 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S030 · `S030.png`
+### S21 · `S21.png`
 
-1. **Scene / file:** S030 → `S030.png` · 02:58 · on screen 2.8s
+1. **Scene / file:** S21 → `S21.png` · 02:00 · on screen 2.8s
 2. **Narration:** "Her mother said nothing."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Motif continuity: teacup must match the Visual Bible.
@@ -1018,43 +739,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S031 · `S031.png`
+### S22 · `S22.png`
 
-1. **Scene / file:** S031 → `S031.png` · 03:01 · on screen 4.4s
-2. **Narration:** "It was a small moment. He probably forgot it by dinner."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). Motif continuity: drawing must match the Visual Bible.
-5. **Camera & composition:** Close-up still life at counter level.
-6. **Lighting, atmosphere & palette:** Long golden late-afternoon light fading.
-7. **Emotion & body language:** Quiet dismissal.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: The crayon drawing lies forgotten on the kitchen counter beside the folded newspaper and a set of car keys, late afternoon light sliding across it.
-
-SETTING: THE FAMILY KITCHEN (recurring location): pale sage-green cabinets, a white enamel sink beneath a window with lace half-curtains, a small round wooden table, a wall clock, white porcelain teacups with a thin cobalt-blue rim on the drying rack.
-
-CHARACTERS: no recurring characters in this shot.
-
-RECURRING OBJECTS (keep consistent): a child's crayon drawing of a blue-grey house with four stick-figure family members holding hands under a big yellow sun (recurring object; no readable text).
-
-CAMERA & COMPOSITION: Close-up still life at counter level. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Long golden late-afternoon light fading.
-
-EMOTION & BODY LANGUAGE: Quiet dismissal.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S032 · `S032.png`
-
-1. **Scene / file:** S032 → `S032.png` · 03:05 · on screen 2.8s
-2. **Narration:** "Elena didn't."
+1. **Scene / file:** S22 → `S22.png` · 02:03 · on screen 4.0s
+2. **Narration:** "A small moment. Elena never forgot it."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: drawing must match the Visual Bible.
 5. **Camera & composition:** Wide shot from the doorway, Elena small in the frame.
@@ -1084,10 +772,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S033 · `S033.png`
+### S23 · `S23.png`
 
-1. **Scene / file:** S033 → `S033.png` · 03:08 · on screen 6.3s
-2. **Narration:** "Children are constantly trying to work out one thing: am I safe, and am I loved?"
+1. **Scene / file:** S23 → `S23.png` · 02:07 · on screen 4.9s
+2. **Narration:** "Every child is quietly asking: am I safe, and am I loved?"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8), Helen – mother (mid-30s), George – father (late 30s). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt.
 5. **Camera & composition:** Low child's-eye angle over Elena's shoulder, the parents looming large across the table.
@@ -1115,10 +803,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S034 · `S034.png`
+### S24 · `S24.png`
 
-1. **Scene / file:** S034 → `S034.png` · 03:14 · on screen 5.5s
-2. **Narration:** "When their feelings are met with warmth, they learn that emotions can be shared."
+1. **Scene / file:** S24 → `S24.png` · 02:12 · on screen 4.9s
+2. **Narration:** "When feelings are met with warmth, they learn emotions can be shared."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Medium shot at child height.
@@ -1144,41 +832,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S035 · `S035.png`
+### S25 · `S25.png`
 
-1. **Scene / file:** S035 → `S035.png` · 03:20 · on screen 5.5s
-2. **Narration:** "When their feelings are dismissed or ignored again and again, many learn something else—"
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
-5. **Camera & composition:** Medium shot in profile, the line of light under the door in the foreground.
-6. **Lighting, atmosphere & palette:** Very dark teal hallway, a sharp line of copper-gold under the door.
-7. **Emotion & body language:** Hyper-alert, listening for mood.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: 8-year-old Elena stands in the dark upstairs hallway with her ear near a closed bedroom door; a thin line of light shows under it.
-
-SETTING: THE FAMILY HOUSE HALLWAY (recurring location): dark wooden staircase with a carved banister, a front door with a small arched frosted-glass window, framed family photos lining the wall, a narrow console table with a bowl for keys.
-
-CHARACTERS (draw exactly as described): young Elena as an 8-year-old girl with warm olive skin, big dark brown almond-shaped eyes, dark brown wavy hair in two loose braids tied with small red elastic bands, wearing a small oxblood-red knitted cardigan over a white collared school blouse, a navy-blue pinafore skirt and white knee socks.
-
-CAMERA & COMPOSITION: Medium shot in profile, the line of light under the door in the foreground. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Very dark teal hallway, a sharp line of copper-gold under the door.
-
-EMOTION & BODY LANGUAGE: Hyper-alert, listening for mood.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S036 · `S036.png`
-
-1. **Scene / file:** S036 → `S036.png` · 03:25 · on screen 4.8s
-2. **Narration:** "to hide, to perform, to anticipate other people's moods before their own."
+1. **Scene / file:** S25 → `S25.png` · 02:17 · on screen 6.8s
+2. **Narration:** "When they're brushed aside again and again, many learn to hide, and to read everyone's mood first."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
 5. **Camera & composition:** Medium close-up at child height, straight-on, the mask centred, adults cropped by the frame edges.
@@ -1206,39 +863,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S037 · `S037.png`
+### S26 · `S26.png`
 
-1. **Scene / file:** S037 → `S037.png` · 03:30 · on screen 4.0s
-2. **Narration:** "There's a name for this kind of childhood: emotional neglect."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
-5. **Camera & composition:** Low-angle close-up at floor level.
-6. **Lighting, atmosphere & palette:** Near darkness, one thin strip of warm light.
-7. **Emotion & body language:** Growth without nourishment.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Symbolic: a small pale seedling grows in a cracked pot on the floor of a dark empty room, bending toward a thin strip of light under a closed door.
-
-CHARACTERS: no recurring characters in this shot.
-
-CAMERA & COMPOSITION: Low-angle close-up at floor level. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Near darkness, one thin strip of warm light.
-
-EMOTION & BODY LANGUAGE: Growth without nourishment.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S038 · `S038.png`
-
-1. **Scene / file:** S038 → `S038.png` · 03:34 · on screen 9.8s
-2. **Narration:** "It's often less about what parents did, and more about what was absent: no one noticing she'd been crying, no one asking what she loved."
+1. **Scene / file:** S26 → `S26.png` · 02:24 · on screen 10.3s
+2. **Narration:** "There's a name for this: emotional neglect. Not what parents did, but what was missing: no one noticing she'd cried, no one asking what she loved."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (age 8). Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
 5. **Camera & composition:** Wide shot through her open bedroom door, the parents' closed door in the background.
@@ -1266,43 +894,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S039 · `S039.png`
+### S27 · `S27.png`
 
-1. **Scene / file:** S039 → `S039.png` · 03:44 · on screen 5.9s
-2. **Narration:** "And because nothing visibly 'happened', it can take years for someone to even recognise it."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: portrait must match the Visual Bible.
-5. **Camera & composition:** Medium close-up from slightly above.
-6. **Lighting, atmosphere & palette:** Warm brass-lamp glow, rainy blue window light behind.
-7. **Emotion & body language:** Dawning recognition, a little shaken.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Adult Elena sits cross-legged on her apartment floor with an old family photo album open on her lap, frozen on one page, a slow realisation on her face.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-RECURRING OBJECTS (keep consistent): the framed family portrait: young parents seated, 11-year-old Daniel and 8-year-old Elena standing in front, all smiling stiffly, in a gilded frame.
-
-CAMERA & COMPOSITION: Medium close-up from slightly above. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Warm brass-lamp glow, rainy blue window light behind.
-
-EMOTION & BODY LANGUAGE: Dawning recognition, a little shaken.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S040 · `S040.png`
-
-1. **Scene / file:** S040 → `S040.png` · 03:50 · on screen 7.1s
-2. **Narration:** "Elena grew up to be the friend everyone relied on. Calm. Capable. The one who never needed anything."
+1. **Scene / file:** S27 → `S27.png` · 02:34 · on screen 5.2s
+2. **Narration:** "Elena became the friend everyone relied on. Calm, capable, never asking for help."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium-wide shot, Elena at the centre of the group.
@@ -1328,99 +923,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S041 · `S041.png`
+### S28 · `S28.png`
 
-1. **Scene / file:** S041 → `S041.png` · 03:57 · on screen 4.0s
-2. **Narration:** "But in her relationships, she struggled to ask for help."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
-5. **Camera & composition:** Medium two-shot, Jonah's outstretched hand in the foreground.
-6. **Lighting, atmosphere & palette:** Afternoon daylight, warm tones.
-7. **Emotion & body language:** Self-reliance as armour; Jonah gently concerned.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: In Elena's apartment, she struggles to lift a heavy cardboard moving box onto a high shelf. Jonah reaches out to help; Elena turns slightly away with a tight 'I'm fine' smile.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans | Jonah, Elena's 34-year-old partner, tall, light-brown skin, short curly black hair, light stubble, gentle eyes, wearing an olive-green waxed-cotton jacket over a white t-shirt.
-
-CAMERA & COMPOSITION: Medium two-shot, Jonah's outstretched hand in the foreground. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Afternoon daylight, warm tones.
-
-EMOTION & BODY LANGUAGE: Self-reliance as armour; Jonah gently concerned.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S042 · `S042.png`
-
-1. **Scene / file:** S042 → `S042.png` · 04:01 · on screen 6.7s
-2. **Narration:** "She apologised for things that weren't her fault. She felt anxious whenever someone was upset with her."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Close-up of Elena in the foreground, colleague out of focus behind.
-6. **Lighting, atmosphere & palette:** Cool office fluorescent light, a grey window.
-7. **Emotion & body language:** Anxious, people-pleasing, over-reading the room.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Open-plan office. In the background a colleague frowns at a computer screen about something unrelated; in the foreground adult Elena watches anxiously, twisting the silver bracelet on her right wrist.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: Close-up of Elena in the foreground, colleague out of focus behind. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Cool office fluorescent light, a grey window.
-
-EMOTION & BODY LANGUAGE: Anxious, people-pleasing, over-reading the room.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S043 · `S043.png`
-
-1. **Scene / file:** S043 → `S043.png` · 04:08 · on screen 7.1s
-2. **Narration:** "To be clear, childhood doesn't decide our whole future, and not every struggle traces back to our parents."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Wide shot from behind, Elena small at the junction.
-6. **Lighting, atmosphere & palette:** Soft pale dawn mist, cool teal with a hint of gold ahead.
-7. **Emotion & body language:** Nuance, choice, possibility.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Symbolic: adult Elena stands at a fork in a misty forest path at dawn, two paths diverging into the fog.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a long charcoal-grey wool coat open over her signature oversized deep oxblood-red chunky-knit cardigan and a cream t-shirt, dark indigo jeans.
-
-CAMERA & COMPOSITION: Wide shot from behind, Elena small at the junction. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Soft pale dawn mist, cool teal with a hint of gold ahead.
-
-EMOTION & BODY LANGUAGE: Nuance, choice, possibility.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S044 · `S044.png`
-
-1. **Scene / file:** S044 → `S044.png` · 04:15 · on screen 3.6s
-2. **Narration:** "But early experiences can shape the patterns we carry—"
+1. **Scene / file:** S28 → `S28.png` · 02:39 · on screen 6.0s
+2. **Narration:** "Childhood doesn't decide our future. But it can shape patterns we only notice as adults."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium-wide side shot, Elena and her shadow both clearly visible.
@@ -1448,45 +954,12 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S045 · `S045.png`
-
-1. **Scene / file:** S045 → `S045.png` · 04:18 · on screen 8.6s
-2. **Narration:** "and many people only begin to notice those patterns as adults, when they finally have the distance to see them."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: lantern must match the Visual Bible.
-5. **Camera & composition:** Wide shot from behind Elena, the town spread out below.
-6. **Lighting, atmosphere & palette:** Dusk: copper-gold horizon, teal sky, tiny warm window lights.
-7. **Emotion & body language:** Perspective, quiet clarity.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Adult Elena stands on a grassy hill at dusk overlooking the town below. Far away, the family house is a tiny shape with its porch lantern glowing.
-
-SETTING: THE FAMILY HOUSE (recurring location, keep identical): a two-storey suburban house with pale blue-grey wooden clapboard siding, crisp white window trim, a dark slate roof, a covered front porch with two white columns and a single old brass porch lantern that glows warm copper-gold, a neatly trimmed boxwood hedge and a small white picket gate.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a long charcoal-grey wool coat open over her signature oversized deep oxblood-red chunky-knit cardigan and a cream t-shirt, dark indigo jeans.
-
-RECURRING OBJECTS (keep consistent): the old brass porch lantern glowing warm copper-gold (recurring symbol of 'home').
-
-CAMERA & COMPOSITION: Wide shot from behind Elena, the town spread out below. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Dusk: copper-gold horizon, teal sky, tiny warm window lights.
-
-EMOTION & BODY LANGUAGE: Perspective, quiet clarity.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
 
 ## Chapter Three — A Thousand Small Goodbyes
 
-### S046 · `S046.png`
+### S29 · `S29.png`
 
-1. **Scene / file:** S046 → `S046.png` · 04:27 · on screen 8.9s
+1. **Scene / file:** S29 → `S29.png` · 02:45 · on screen 8.8s
 2. **Narration:** "Chapter three. A thousand small goodbyes. Because the moment someone leaves is rarely the moment they decided to."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Chapter card: leave clean negative space for the chapter title (added in edit).
@@ -1515,10 +988,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S047 · `S047.png`
+### S30 · `S30.png`
 
-1. **Scene / file:** S047 → `S047.png` · 04:36 · on screen 6.3s
-2. **Narration:** "To relatives, it can seem to happen overnight. One day she's passing the potatoes at Christmas;"
+1. **Scene / file:** S30 → `S30.png` · 02:54 · on screen 6.4s
+2. **Narration:** "To relatives, it seemed sudden. One Christmas she was there; the next, her phone went unanswered."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (62), George – father (65), Daniel – brother (35). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Daniel: short beard, green-black checked flannel.
 5. **Camera & composition:** Wide festive shot from the corner of the room.
@@ -1546,72 +1019,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S048 · `S048.png`
+### S31 · `S31.png`
 
-1. **Scene / file:** S048 → `S048.png` · 04:42 · on screen 2.8s
-2. **Narration:** "the next, her phone goes unanswered."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Top-down close-up, hand entering from the right with silver bracelet visible.
-6. **Lighting, atmosphere & palette:** Phone screen glow in a dark room.
-7. **Emotion & body language:** Hesitation, avoidance.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Close-up of a smartphone vibrating on a wooden table. The screen shows an incoming call with a small blurred photo of Helen. Adult Elena's hand hovers just above it, not answering.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: Top-down close-up, hand entering from the right with silver bracelet visible. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Phone screen glow in a dark room.
-
-EMOTION & BODY LANGUAGE: Hesitation, avoidance.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S049 · `S049.png`
-
-1. **Scene / file:** S049 → `S049.png` · 04:45 · on screen 5.2s
-2. **Narration:** "Relatives point to a single argument and say, 'All this over that?'"
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Helen – mother (62), Daniel – brother (35). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Daniel: short beard, green-black checked flannel.
-5. **Camera & composition:** Medium-wide shot, Helen at the centre.
-6. **Lighting, atmosphere & palette:** Warm overhead kitchen light, grey window.
-7. **Emotion & body language:** Gossip, bewilderment, the family's version of the story.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: In the family kitchen, Helen sits dabbing her eyes with a tissue while two aunts in their sixties (one with a grey perm and cardigan, one with dyed red hair and a floral dress) shake their heads sympathetically. Daniel leans on the counter, uncomfortable.
-
-SETTING: THE FAMILY KITCHEN (recurring location): pale sage-green cabinets, a white enamel sink beneath a window with lace half-curtains, a small round wooden table, a wall clock, white porcelain teacups with a thin cobalt-blue rim on the drying rack.
-
-CHARACTERS (draw exactly as described): Elena's mother, Helen, a 62-year-old woman with fair olive skin, a neat chin-length dark bob heavily streaked with silver, thin arched eyebrows, small pearl stud earrings, a thin gold wedding band, wearing a crisp navy-blue blouse buttoned to the top; upright, composed posture | Daniel, Elena's 35-year-old older brother, olive skin, short dark-brown hair, a neatly trimmed short dark beard, dark brown eyes, wearing a forest-green and black checked flannel shirt over a grey t-shirt.
-
-CAMERA & COMPOSITION: Medium-wide shot, Helen at the centre. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Warm overhead kitchen light, grey window.
-
-EMOTION & BODY LANGUAGE: Gossip, bewilderment, the family's version of the story.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S050 · `S050.png`
-
-1. **Scene / file:** S050 → `S050.png` · 04:50 · on screen 10.9s
-2. **Narration:** "But the argument everyone remembers is usually just the moment it spilled over. A glass filled one drop at a time only overflows once, but every drop counted."
+1. **Scene / file:** S31 → `S31.png` · 03:01 · on screen 9.2s
+2. **Narration:** "'All this over one argument?' But that argument was only the moment the glass overflowed, after years of filling drop by drop."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Macro side view at table level.
@@ -1639,10 +1050,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S051 · `S051.png`
+### S32 · `S32.png`
 
-1. **Scene / file:** S051 → `S051.png` · 05:01 · on screen 5.5s
-2. **Narration:** "For Elena, the drops were small. A comment about her weight at her graduation."
+1. **Scene / file:** S32 → `S32.png` · 03:10 · on screen 4.5s
+2. **Narration:** "The drops were small. A comment about her weight at graduation."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (24, graduation), Helen – mother (62). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
 5. **Camera & composition:** Medium two-shot, other graduates blurred behind.
@@ -1668,41 +1079,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S052 · `S052.png`
+### S33 · `S33.png`
 
-1. **Scene / file:** S052 → `S052.png` · 05:06 · on screen 2.8s
-2. **Narration:** "Her career choices treated as a phase."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult), George – father (65). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan.
-5. **Camera & composition:** Medium two-shot, slightly from Elena's side.
-6. **Lighting, atmosphere & palette:** Lamp light, heavy green curtains.
-7. **Emotion & body language:** Elena hopeful then deflated; George dismissive.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Adult Elena sits beside George on the living-room sofa, showing him her illustration portfolio on a laptop. George waves a hand dismissively without looking at the screen.
-
-SETTING: THE FAMILY LIVING ROOM (recurring location): two high-backed burgundy leather armchairs, a fireplace with a wooden mantel holding a large framed family portrait, heavy dark-green curtains, a brass standing lamp.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans | Elena's father, George, a 65-year-old man with olive skin, tall and broad-shouldered, receding grey hair combed straight back, thick grey eyebrows, a heavy grey moustache, deep frown lines, rimless reading glasses, wearing a charcoal-grey V-neck cardigan over a white collared shirt and a steel wristwatch on his left wrist.
-
-CAMERA & COMPOSITION: Medium two-shot, slightly from Elena's side. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Lamp light, heavy green curtains.
-
-EMOTION & BODY LANGUAGE: Elena hopeful then deflated; George dismissive.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S053 · `S053.png`
-
-1. **Scene / file:** S053 → `S053.png` · 05:09 · on screen 2.8s
-2. **Narration:** "Her partner never quite welcomed."
+1. **Scene / file:** S33 → `S33.png` · 03:14 · on screen 4.5s
+2. **Narration:** "Her career treated as a phase. Her partner never quite welcomed."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Jonah – Elena's partner, Helen – mother (62), Elena (adult, coat). Jonah: short curly black hair, olive-green waxed-cotton jacket. Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium shot from inside the doorway, Helen's shoulder in the foreground.
@@ -1730,10 +1110,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S054 · `S054.png`
+### S34 · `S34.png`
 
-1. **Scene / file:** S054 → `S054.png` · 05:12 · on screen 5.9s
-2. **Narration:** "Each time she tried to explain how something felt, the conversation turned into a trial—"
+1. **Scene / file:** S34 → `S34.png` · 03:19 · on screen 7.2s
+2. **Narration:** "Whenever she explained how she felt, it became a trial. 'You're too sensitive.' 'That never happened.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (62), George – father (65), Daniel – brother (35). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Daniel: short beard, green-black checked flannel.
 5. **Camera & composition:** Wide shot, symmetrical, parents high on either side, Elena low in the centre.
@@ -1761,101 +1141,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S055 · `S055.png`
+### S35 · `S35.png`
 
-1. **Scene / file:** S055 → `S055.png` · 05:18 · on screen 3.2s
-2. **Narration:** "and somehow, she always ended up the defendant."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Low-angle wide shot from the gallery.
-6. **Lighting, atmosphere & palette:** One hard spotlight, everything else in teal-black darkness.
-7. **Emotion & body language:** Accused, exposed, alone.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Symbolic: an empty dark courtroom. Adult Elena stands alone in the wooden witness dock under a single spotlight; the judge's bench above is empty and in shadow.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: Low-angle wide shot from the gallery. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: One hard spotlight, everything else in teal-black darkness.
-
-EMOTION & BODY LANGUAGE: Accused, exposed, alone.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S056 · `S056.png`
-
-1. **Scene / file:** S056 → `S056.png` · 05:21 · on screen 3.2s
-2. **Narration:** "'You're too sensitive.' 'That never happened.'"
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Helen – mother (62). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
-5. **Camera & composition:** Tight close-up, slightly low angle.
-6. **Lighting, atmosphere & palette:** Hard side light, half her face in shadow.
-7. **Emotion & body language:** Defensive, dismissive.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Close-up of Helen mid-sentence, finger raised, eyes sharp, pearl earrings catching the light.
-
-SETTING: THE FAMILY LIVING ROOM (recurring location): two high-backed burgundy leather armchairs, a fireplace with a wooden mantel holding a large framed family portrait, heavy dark-green curtains, a brass standing lamp.
-
-CHARACTERS (draw exactly as described): Elena's mother, Helen, a 62-year-old woman with fair olive skin, a neat chin-length dark bob heavily streaked with silver, thin arched eyebrows, small pearl stud earrings, a thin gold wedding band, wearing a crisp navy-blue blouse buttoned to the top; upright, composed posture.
-
-CAMERA & COMPOSITION: Tight close-up, slightly low angle. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Hard side light, half her face in shadow.
-
-EMOTION & BODY LANGUAGE: Defensive, dismissive.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S057 · `S057.png`
-
-1. **Scene / file:** S057 → `S057.png` · 05:24 · on screen 3.2s
-2. **Narration:** "'After everything we've done for you.'"
-3. **Prompt:** see code block below
-4. **Characters & continuity:** George – father (65). George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan.
-5. **Camera & composition:** Tight close-up, low angle.
-6. **Lighting, atmosphere & palette:** Hard light, deep shadows in his frown lines.
-7. **Emotion & body language:** Wounded pride turned to anger.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Close-up of George, glasses pushed up, jaw tight, pointing a finger toward the camera.
-
-SETTING: THE FAMILY LIVING ROOM (recurring location): two high-backed burgundy leather armchairs, a fireplace with a wooden mantel holding a large framed family portrait, heavy dark-green curtains, a brass standing lamp.
-
-CHARACTERS (draw exactly as described): Elena's father, George, a 65-year-old man with olive skin, tall and broad-shouldered, receding grey hair combed straight back, thick grey eyebrows, a heavy grey moustache, deep frown lines, rimless reading glasses, wearing a charcoal-grey V-neck cardigan over a white collared shirt and a steel wristwatch on his left wrist.
-
-CAMERA & COMPOSITION: Tight close-up, low angle. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Hard light, deep shadows in his frown lines.
-
-EMOTION & BODY LANGUAGE: Wounded pride turned to anger.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S058 · `S058.png`
-
-1. **Scene / file:** S058 → `S058.png` · 05:28 · on screen 6.3s
-2. **Narration:** "Before every visit, she'd sit in the car outside for ten minutes, just to steady herself."
+1. **Scene / file:** S35 → `S35.png` · 03:26 · on screen 6.0s
+2. **Narration:** "Before every visit, she sat in the car for ten minutes, just to steady herself."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium shot through the driver's window from outside, house reflected in the glass.
@@ -1883,72 +1172,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S059 · `S059.png`
+### S36 · `S36.png`
 
-1. **Scene / file:** S059 → `S059.png` · 05:34 · on screen 4.4s
-2. **Narration:** "A single message from her mother could colour her whole day."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Medium close-up, phone glow in the foreground.
-6. **Lighting, atmosphere & palette:** Warm kitchen light, blue phone glow on her face.
-7. **Emotion & body language:** Physical anxiety response, held breath.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Elena's apartment kitchen counter. Elena freezes while chopping vegetables, knife held still, her other hand pressed to her chest, staring at a phone lighting up beside the cutting board.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: Medium close-up, phone glow in the foreground. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Warm kitchen light, blue phone glow on her face.
-
-EMOTION & BODY LANGUAGE: Physical anxiety response, held breath.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S060 · `S060.png`
-
-1. **Scene / file:** S060 → `S060.png` · 05:38 · on screen 5.2s
-2. **Narration:** "After every family gathering, she needed days to feel like herself again."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
-5. **Camera & composition:** Wide shot from across the room.
-6. **Lighting, atmosphere & palette:** Dim, cool light with a thin warm slit from the curtains.
-7. **Emotion & body language:** Drained, recovering; Jonah gentle and caring.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Elena lies curled on the sofa under a knitted blanket, curtains drawn, afternoon light leaking through. Jonah quietly sets a mug of tea on the table beside her.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans | Jonah, Elena's 34-year-old partner, tall, light-brown skin, short curly black hair, light stubble, gentle eyes, wearing an olive-green waxed-cotton jacket over a white t-shirt.
-
-CAMERA & COMPOSITION: Wide shot from across the room. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Dim, cool light with a thin warm slit from the curtains.
-
-EMOTION & BODY LANGUAGE: Drained, recovering; Jonah gentle and caring.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S061 · `S061.png`
-
-1. **Scene / file:** S061 → `S061.png` · 05:44 · on screen 5.2s
-2. **Narration:** "And then came the moment that tipped it. At her brother's engagement dinner,"
+1. **Scene / file:** S36 → `S36.png` · 03:32 · on screen 2.8s
+2. **Narration:** "Then came her brother's engagement dinner."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Daniel – brother (35), Leah – Daniel's fiancée, Helen – mother (62), George – father (65), Elena (adult, dinner dress), Jonah – Elena's partner. Daniel: short beard, green-black checked flannel. Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
 5. **Camera & composition:** Wide shot down the length of the table.
@@ -1976,10 +1203,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S062 · `S062.png`
+### S37 · `S37.png`
 
-1. **Scene / file:** S062 → `S062.png` · 05:49 · on screen 5.5s
-2. **Narration:** "she finally spoke up—calmly, carefully—about something that had hurt her for years."
+1. **Scene / file:** S37 → `S37.png` · 03:35 · on screen 4.9s
+2. **Narration:** "She finally spoke up, calmly, about something that had hurt for years."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, dinner dress). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium close-up, candles in the soft-focus foreground.
@@ -2007,9 +1234,9 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S063 · `S063.png`
+### S38 · `S38.png`
 
-1. **Scene / file:** S063 → `S063.png` · 05:54 · on screen 2.8s
+1. **Scene / file:** S38 → `S38.png` · 03:40 · on screen 2.8s
 2. **Narration:** "The table went silent."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Daniel – brother (35), Leah – Daniel's fiancée, Helen – mother (62), George – father (65), Elena (adult, dinner dress), Jonah – Elena's partner. Daniel: short beard, green-black checked flannel. Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
@@ -2038,10 +1265,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S064 · `S064.png`
+### S39 · `S39.png`
 
-1. **Scene / file:** S064 → `S064.png` · 05:57 · on screen 6.7s
-2. **Narration:** "Her father stood up and said, 'If that's how you feel, maybe you shouldn't be here.'"
+1. **Scene / file:** S39 → `S39.png` · 03:42 · on screen 5.6s
+2. **Narration:** "Her father stood. 'If that's how you feel, maybe you shouldn't be here.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** George – father (65). George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan.
 5. **Camera & composition:** Low-angle medium shot from the table's level, George towering.
@@ -2069,10 +1296,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S065 · `S065.png`
+### S40 · `S40.png`
 
-1. **Scene / file:** S065 → `S065.png` · 06:04 · on screen 2.8s
-2. **Narration:** "So she left."
+1. **Scene / file:** S40 → `S40.png` · 03:48 · on screen 4.1s
+2. **Narration:** "So she left. And this time, she didn't come back."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, dinner dress), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
 5. **Camera & composition:** Wide shot from inside the restaurant, doors framing them.
@@ -2100,39 +1327,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S066 · `S066.png`
+### S41 · `S41.png`
 
-1. **Scene / file:** S066 → `S066.png` · 06:07 · on screen 3.6s
-2. **Narration:** "And this time, she didn't come back."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult, dinner dress), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
-5. **Camera & composition:** Close-up of Elena through the side window, rain droplets in focus.
-6. **Lighting, atmosphere & palette:** Passing copper-gold streetlights sweeping over blue darkness.
-7. **Emotion & body language:** Grief and resolve together.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Night, inside a car in the rain. Adult Elena sits in the passenger seat, tears on her cheeks but her jaw set, streetlights sliding across her face. Jonah drives, glancing at her.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; dressed up for a celebration in a simple midnight-blue long-sleeved wrap dress with her signature oversized deep oxblood-red chunky-knit cardigan draped over her shoulders | Jonah, Elena's 34-year-old partner, tall, light-brown skin, short curly black hair, light stubble, gentle eyes, wearing an olive-green waxed-cotton jacket over a white t-shirt.
-
-CAMERA & COMPOSITION: Close-up of Elena through the side window, rain droplets in focus. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Passing copper-gold streetlights sweeping over blue darkness.
-
-EMOTION & BODY LANGUAGE: Grief and resolve together.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S067 · `S067.png`
-
-1. **Scene / file:** S067 → `S067.png` · 06:10 · on screen 4.0s
-2. **Narration:** "Her family would later call it the night she overreacted."
+1. **Scene / file:** S41 → `S41.png` · 03:52 · on screen 3.7s
+2. **Narration:** "Her family would call it the night she overreacted."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (62), George – father (65), Daniel – brother (35), Leah – Daniel's fiancée. Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Daniel: short beard, green-black checked flannel.
 5. **Camera & composition:** Medium-wide shot centred on the empty chair.
@@ -2160,10 +1358,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S068 · `S068.png`
+### S42 · `S42.png`
 
-1. **Scene / file:** S068 → `S068.png` · 06:14 · on screen 5.5s
-2. **Narration:** "Elena would call it the night she finally stopped pretending."
+1. **Scene / file:** S42 → `S42.png` · 03:56 · on screen 5.2s
+2. **Narration:** "Elena would call it the night she stopped pretending."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
 5. **Camera & composition:** Wide low-angle shot, house at the bottom, the swirl of notes filling the sky.
@@ -2196,10 +1394,10 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ## Chapter Four — The Weight of Walking Away
 
-### S069 · `S069.png`
+### S43 · `S43.png`
 
-1. **Scene / file:** S069 → `S069.png` · 06:20 · on screen 9.6s
-2. **Narration:** "Chapter four. The weight of walking away. Because leaving doesn't end the story. Often, it's where the hardest part begins."
+1. **Scene / file:** S43 → `S43.png` · 04:01 · on screen 8.0s
+2. **Narration:** "Chapter four. The weight of walking away. Because leaving is often where the hardest part begins."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Chapter card: leave clean negative space for the chapter title (added in edit).
 5. **Camera & composition:** Wide shot from behind and to the side, road leading to the horizon, open sky on the left for the title.
@@ -2225,10 +1423,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S070 · `S070.png`
+### S44 · `S44.png`
 
-1. **Scene / file:** S070 → `S070.png` · 06:29 · on screen 4.8s
-2. **Narration:** "People often assume that someone who cuts off their family feels nothing."
+1. **Scene / file:** S44 → `S44.png` · 04:09 · on screen 4.5s
+2. **Narration:** "People assume whoever walks away feels nothing. Usually, it's the opposite."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium shot, Elena on the left, her reflection on the right.
@@ -2254,39 +1452,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S071 · `S071.png`
+### S45 · `S45.png`
 
-1. **Scene / file:** S071 → `S071.png` · 06:34 · on screen 2.8s
-2. **Narration:** "For most, the reality is the opposite."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** High-angle shot from the doorway.
-6. **Lighting, atmosphere & palette:** Cold tiled light, a warm strip from the hallway.
-7. **Emotion & body language:** Raw sadness.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Adult Elena sits on her bathroom floor at night, back against the bathtub, knees pulled to her chest, face in her hands.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: High-angle shot from the doorway. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Cold tiled light, a warm strip from the hallway.
-
-EMOTION & BODY LANGUAGE: Raw sadness.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S072 · `S072.png`
-
-1. **Scene / file:** S072 → `S072.png` · 06:37 · on screen 5.2s
-2. **Narration:** "Elena felt guilty almost immediately. She replayed every conversation, wondering if she'd overreacted."
+1. **Scene / file:** S45 → `S45.png` · 04:14 · on screen 3.7s
+2. **Narration:** "Elena felt guilty almost at once, replaying every conversation."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, sleepwear). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Top-down shot from the ceiling looking down at Elena, ghost images layered.
@@ -2312,9 +1481,9 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S073 · `S073.png`
+### S46 · `S46.png`
 
-1. **Scene / file:** S073 → `S073.png` · 06:42 · on screen 2.8s
+1. **Scene / file:** S46 → `S46.png` · 04:17 · on screen 2.8s
 2. **Narration:** "She missed her mother's laugh."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
@@ -2341,43 +1510,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S074 · `S074.png`
+### S47 · `S47.png`
 
-1. **Scene / file:** S074 → `S074.png` · 06:45 · on screen 5.9s
-2. **Narration:** "She missed the version of her family that she kept hoping would one day appear."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: portrait must match the Visual Bible.
-5. **Camera & composition:** Close-up on her hands and the portrait, her face softly visible above.
-6. **Lighting, atmosphere & palette:** Warm lamp light, blue window.
-7. **Emotion & body language:** Longing for what never quite existed.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Adult Elena sits in her teal armchair holding the framed family portrait in her lap, her thumb gently resting over the faces.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-RECURRING OBJECTS (keep consistent): the framed family portrait: young parents seated, 11-year-old Daniel and 8-year-old Elena standing in front, all smiling stiffly, in a gilded frame.
-
-CAMERA & COMPOSITION: Close-up on her hands and the portrait, her face softly visible above. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Warm lamp light, blue window.
-
-EMOTION & BODY LANGUAGE: Longing for what never quite existed.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S075 · `S075.png`
-
-1. **Scene / file:** S075 → `S075.png` · 06:51 · on screen 7.8s
-2. **Narration:** "That's one of the quiet complications of family distance: you can miss someone who is only a phone call away."
+1. **Scene / file:** S47 → `S47.png` · 04:20 · on screen 4.5s
+2. **Narration:** "You can miss someone who is only a phone call away."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium shot, Elena in focus in the foreground, the stranger blurred in the crowd.
@@ -2403,10 +1539,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S076 · `S076.png`
+### S48 · `S48.png`
 
-1. **Scene / file:** S076 → `S076.png` · 06:59 · on screen 9.8s
-2. **Narration:** "Some describe it as three losses at once: the family they had, the family they needed, and the future they'd been quietly waiting for."
+1. **Scene / file:** S48 → `S48.png` · 04:24 · on screen 8.4s
+2. **Narration:** "Some describe three losses at once: the family they had, the family they needed, and the future they'd hoped for."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Wide, centred, symmetrical shot.
@@ -2432,10 +1568,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S077 · `S077.png`
+### S49 · `S49.png`
 
-1. **Scene / file:** S077 → `S077.png` · 07:08 · on screen 5.9s
-2. **Narration:** "And then there's the pressure from outside. 'Life is short.' 'They're your parents.'"
+1. **Scene / file:** S49 → `S49.png` · 04:33 · on screen 8.0s
+2. **Narration:** "Then come the well-meant words: 'Life is short.' 'They're your parents.' They can land like a verdict."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium two-shot across the dinner table.
@@ -2461,68 +1597,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S078 · `S078.png`
+### S50 · `S50.png`
 
-1. **Scene / file:** S078 → `S078.png` · 07:14 · on screen 2.8s
-2. **Narration:** "'You'll regret it when they're gone.'"
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult, sleepwear). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Close-up, phone glow lighting her face from below.
-6. **Lighting, atmosphere & palette:** Blue phone light, everything else dark.
-7. **Emotion & body language:** Stung, worn down.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Night. Adult Elena sits on her bed scrolling through her phone; the screen light on her face shows a long stream of message bubbles (unreadable).
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair loose and tangled on the pillow, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a faded grey long-sleeved sleep shirt.
-
-CAMERA & COMPOSITION: Close-up, phone glow lighting her face from below. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Blue phone light, everything else dark.
-
-EMOTION & BODY LANGUAGE: Stung, worn down.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S079 · `S079.png`
-
-1. **Scene / file:** S079 → `S079.png` · 07:17 · on screen 8.2s
-2. **Narration:** "These words are usually meant kindly. But for someone who already feels like they're failing, they can land like a verdict."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Wide shot from the end of the row of machines, Elena small on the right third.
-6. **Lighting, atmosphere & palette:** Flat cold fluorescent light, the dark street visible through the front window, a warm glow from one dryer window.
-7. **Emotion & body language:** Heavy, worn down, alone with her thoughts.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Late night in an empty neighbourhood laundromat. Adult Elena sits alone on a plastic chair facing a row of spinning washing machines, her phone face-down on her knee, shoulders slumped, staring at the turning drum.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a long charcoal-grey wool coat open over her signature oversized deep oxblood-red chunky-knit cardigan and a cream t-shirt, dark indigo jeans.
-
-CAMERA & COMPOSITION: Wide shot from the end of the row of machines, Elena small on the right third. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Flat cold fluorescent light, the dark street visible through the front window, a warm glow from one dryer window.
-
-EMOTION & BODY LANGUAGE: Heavy, worn down, alone with her thoughts.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S080 · `S080.png`
-
-1. **Scene / file:** S080 → `S080.png` · 07:25 · on screen 4.0s
-2. **Narration:** "Guilt, though, isn't always proof that we did something wrong."
+1. **Scene / file:** S50 → `S50.png` · 04:41 · on screen 4.1s
+2. **Narration:** "But guilt isn't always proof that we did something wrong."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Therapist. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Therapist: curly grey hair, tortoiseshell glasses, sage-green blouse.
 5. **Camera & composition:** Medium two-shot, slightly favouring Elena.
@@ -2550,10 +1628,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S081 · `S081.png`
+### S51 · `S51.png`
 
-1. **Scene / file:** S081 → `S081.png` · 07:29 · on screen 5.9s
-2. **Narration:** "Sometimes it's simply the feeling of breaking a rule we were taught never to break."
+1. **Scene / file:** S51 → `S51.png` · 04:45 · on screen 6.0s
+2. **Narration:** "Sometimes it's just the feeling of breaking a rule we were taught never to break."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so).
 5. **Camera & composition:** Medium close-up two-shot.
@@ -2581,10 +1659,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S082 · `S082.png`
+### S52 · `S52.png`
 
-1. **Scene / file:** S082 → `S082.png` · 07:35 · on screen 7.8s
-2. **Narration:** "For someone raised to avoid conflict at any cost, protecting themselves can feel—at first—like betrayal."
+1. **Scene / file:** S52 → `S52.png` · 04:51 · on screen 6.8s
+2. **Narration:** "For someone raised to avoid conflict, protecting yourself can feel, at first, like betrayal."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Extreme close-up on hands and key.
@@ -2615,10 +1693,10 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ## Chapter Five — A Gate, Not a Wall
 
-### S083 · `S083.png`
+### S53 · `S53.png`
 
-1. **Scene / file:** S083 → `S083.png` · 07:43 · on screen 8.9s
-2. **Narration:** "Chapter five. A gate, not a wall. Because before anyone walks away, there's usually something they try first."
+1. **Scene / file:** S53 → `S53.png` · 04:58 · on screen 8.8s
+2. **Narration:** "Chapter five. A gate, not a wall. Because before anyone walks away, they usually try something else first."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Chapter card: leave clean negative space for the chapter title (added in edit).
 5. **Camera & composition:** Wide shot, the open gate on the right third, empty misty sky on the left for the chapter title.
@@ -2644,10 +1722,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S084 · `S084.png`
+### S54 · `S54.png`
 
-1. **Scene / file:** S084 → `S084.png` · 07:52 · on screen 6.3s
-2. **Narration:** "Boundaries are often misunderstood. They're not punishments, and they're not ultimatums meant to control someone else."
+1. **Scene / file:** S54 → `S54.png` · 05:07 · on screen 5.6s
+2. **Narration:** "A boundary isn't a punishment. It's a decision to protect your own well-being."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Wide shot from outside the fence, the open gate in the foreground.
@@ -2673,41 +1751,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S085 · `S085.png`
+### S55 · `S55.png`
 
-1. **Scene / file:** S085 → `S085.png` · 07:58 · on screen 5.9s
-2. **Narration:** "A boundary is a decision about what you will do to protect your well-being."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Medium close-up, three-quarter angle.
-6. **Lighting, atmosphere & palette:** Warm morning light through the window.
-7. **Emotion & body language:** Calm resolve.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Morning. Adult Elena sits at her small kitchen table writing in a leather journal with a cup of coffee beside her, a calm, resolved expression.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: Medium close-up, three-quarter angle. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Warm morning light through the window.
-
-EMOTION & BODY LANGUAGE: Calm resolve.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S086 · `S086.png`
-
-1. **Scene / file:** S086 → `S086.png` · 08:04 · on screen 2.8s
-2. **Narration:** "'I'll leave if the shouting starts.'"
+1. **Scene / file:** S55 → `S55.png` · 05:12 · on screen 6.0s
+2. **Narration:** "'I'll leave if the shouting starts.' 'I'll call on Sundays, not every day.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium shot, Elena by the front door.
@@ -2735,72 +1782,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S087 · `S087.png`
+### S56 · `S56.png`
 
-1. **Scene / file:** S087 → `S087.png` · 08:07 · on screen 3.2s
-2. **Narration:** "'I won't discuss my relationship at dinner.'"
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult), Helen – mother (62). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
-5. **Camera & composition:** Medium two-shot across the table.
-6. **Lighting, atmosphere & palette:** Warm chandelier light.
-7. **Emotion & body language:** Respectful firmness; Helen surprised.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: At the family dining table, adult Elena gently raises one palm, polite but firm, while Helen pauses mid-question.
-
-SETTING: THE FAMILY DINING ROOM (recurring location): a long dark walnut table with a white lace tablecloth, a brass chandelier, cream wallpaper with a faded floral pattern, framed family portraits on the walls, and a glass-fronted china cabinet holding white porcelain teacups with a thin cobalt-blue rim.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans | Elena's mother, Helen, a 62-year-old woman with fair olive skin, a neat chin-length dark bob heavily streaked with silver, thin arched eyebrows, small pearl stud earrings, a thin gold wedding band, wearing a crisp navy-blue blouse buttoned to the top; upright, composed posture.
-
-CAMERA & COMPOSITION: Medium two-shot across the table. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Warm chandelier light.
-
-EMOTION & BODY LANGUAGE: Respectful firmness; Helen surprised.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S088 · `S088.png`
-
-1. **Scene / file:** S088 → `S088.png` · 08:10 · on screen 3.6s
-2. **Narration:** "'I'll call on Sundays, but not every day.'"
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
-5. **Camera & composition:** Close-up insert.
-6. **Lighting, atmosphere & palette:** Soft daylight.
-7. **Emotion & body language:** Structure, gentle planning.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Close-up of a paper wall calendar on Elena's fridge with every Sunday circled in red marker (no readable text), her phone resting on the counter below.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS: no recurring characters in this shot.
-
-CAMERA & COMPOSITION: Close-up insert. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Soft daylight.
-
-EMOTION & BODY LANGUAGE: Structure, gentle planning.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S089 · `S089.png`
-
-1. **Scene / file:** S089 → `S089.png` · 08:14 · on screen 5.2s
-2. **Narration:** "Healthy boundaries can even make relationships stronger, replacing silent resentment with honest limits."
+1. **Scene / file:** S56 → `S56.png` · 05:18 · on screen 3.7s
+2. **Narration:** "Done well, boundaries replace silent resentment with honest limits."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Medium-wide shot, the fence running horizontally through the frame.
@@ -2826,10 +1811,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S090 · `S090.png`
+### S57 · `S57.png`
 
-1. **Scene / file:** S090 → `S090.png` · 08:19 · on screen 4.8s
-2. **Narration:** "Before she stopped contact, Elena tried this. She started leaving before dessert."
+1. **Scene / file:** S57 → `S57.png` · 05:22 · on screen 6.8s
+2. **Narration:** "Elena tried. She started leaving before dessert. She asked her parents not to comment on her body."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat), Helen – mother (62), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Jonah: short curly black hair, olive-green waxed-cotton jacket.
 5. **Camera & composition:** Medium shot from the porch, the car in the background.
@@ -2857,103 +1842,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S091 · `S091.png`
+### S58 · `S58.png`
 
-1. **Scene / file:** S091 → `S091.png` · 08:24 · on screen 4.0s
-2. **Narration:** "She asked her parents not to comment on her body."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult), Helen – mother (62). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
-5. **Camera & composition:** Medium two-shot, profiles facing each other.
-6. **Lighting, atmosphere & palette:** Flat kitchen light, cool window.
-7. **Emotion & body language:** Vulnerable request met with resistance.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: In the family kitchen, adult Elena speaks earnestly to Helen. Helen stands with arms crossed and lips pressed tight.
-
-SETTING: THE FAMILY KITCHEN (recurring location): pale sage-green cabinets, a white enamel sink beneath a window with lace half-curtains, a small round wooden table, a wall clock, white porcelain teacups with a thin cobalt-blue rim on the drying rack.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans | Elena's mother, Helen, a 62-year-old woman with fair olive skin, a neat chin-length dark bob heavily streaked with silver, thin arched eyebrows, small pearl stud earrings, a thin gold wedding band, wearing a crisp navy-blue blouse buttoned to the top; upright, composed posture.
-
-CAMERA & COMPOSITION: Medium two-shot, profiles facing each other. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Flat kitchen light, cool window.
-
-EMOTION & BODY LANGUAGE: Vulnerable request met with resistance.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S092 · `S092.png`
-
-1. **Scene / file:** S092 → `S092.png` · 08:28 · on screen 2.8s
-2. **Narration:** "She stopped answering calls late at night."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult, sleepwear). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Medium shot from the far side of the bed, phone in the foreground.
-6. **Lighting, atmosphere & palette:** Dark blue room, a thin glow around the phone.
-7. **Emotion & body language:** Holding a line, uneasy.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Night. A phone lies face-down on a bedside table, vibrating, its edge glowing. Adult Elena lies turned away from it, eyes open.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair loose and tangled on the pillow, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a faded grey long-sleeved sleep shirt.
-
-CAMERA & COMPOSITION: Medium shot from the far side of the bed, phone in the foreground. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Dark blue room, a thin glow around the phone.
-
-EMOTION & BODY LANGUAGE: Holding a line, uneasy.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S093 · `S093.png`
-
-1. **Scene / file:** S093 → `S093.png` · 08:31 · on screen 3.6s
-2. **Narration:** "Some of those boundaries were respected for a while."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult), George – father (65). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Motif continuity: lantern must match the Visual Bible.
-5. **Camera & composition:** Wide side shot of the porch steps.
-6. **Lighting, atmosphere & palette:** Gentle golden evening light, the lantern just switched on.
-7. **Emotion & body language:** Tentative peace, hope.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: A calmer visit: adult Elena and George sit on the family porch steps holding mugs of tea, a careful quiet moment, both looking out at the yard. A slight softening on George's face.
-
-SETTING: THE FAMILY HOUSE (recurring location, keep identical): a two-storey suburban house with pale blue-grey wooden clapboard siding, crisp white window trim, a dark slate roof, a covered front porch with two white columns and a single old brass porch lantern that glows warm copper-gold, a neatly trimmed boxwood hedge and a small white picket gate.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans | Elena's father, George, a 65-year-old man with olive skin, tall and broad-shouldered, receding grey hair combed straight back, thick grey eyebrows, a heavy grey moustache, deep frown lines, rimless reading glasses, wearing a charcoal-grey V-neck cardigan over a white collared shirt and a steel wristwatch on his left wrist.
-
-RECURRING OBJECTS (keep consistent): the old brass porch lantern glowing warm copper-gold (recurring symbol of 'home').
-
-CAMERA & COMPOSITION: Wide side shot of the porch steps. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Gentle golden evening light, the lantern just switched on.
-
-EMOTION & BODY LANGUAGE: Tentative peace, hope.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S094 · `S094.png`
-
-1. **Scene / file:** S094 → `S094.png` · 08:34 · on screen 3.6s
-2. **Narration:** "Most were tested, ignored, or treated as an attack."
+1. **Scene / file:** S58 → `S58.png` · 05:29 · on screen 6.0s
+2. **Narration:** "Some limits held for a while. Most were tested, ignored, or treated as an attack."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (62). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Motif continuity: teacup must match the Visual Bible.
 5. **Camera & composition:** Medium shot, the cracked teacup in the sharp foreground.
@@ -2983,39 +1875,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S095 · `S095.png`
+### S59 · `S59.png`
 
-1. **Scene / file:** S095 → `S095.png` · 08:38 · on screen 7.5s
-2. **Narration:** "This is where many people reach a crossroads. Boundaries work best when both sides are willing to honour them."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Wide shot, Elena centred at the intersection.
-6. **Lighting, atmosphere & palette:** Dusk with a teal sky, a faint copper-gold horizon.
-7. **Emotion & body language:** Uncertainty, decision weighing.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Adult Elena stands at a literal rural crossroads at dusk under a blank wooden signpost (no text), rain beginning to fall.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a long charcoal-grey wool coat open over her signature oversized deep oxblood-red chunky-knit cardigan and a cream t-shirt, dark indigo jeans.
-
-CAMERA & COMPOSITION: Wide shot, Elena centred at the intersection. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Dusk with a teal sky, a faint copper-gold horizon.
-
-EMOTION & BODY LANGUAGE: Uncertainty, decision weighing.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S096 · `S096.png`
-
-1. **Scene / file:** S096 → `S096.png` · 08:45 · on screen 8.2s
-2. **Narration:** "When every limit becomes a new battle, some people choose a middle path: weddings and birthdays, but no longer every Sunday."
+1. **Scene / file:** S59 → `S59.png` · 05:35 · on screen 6.4s
+2. **Narration:** "When every limit becomes a battle, some choose a middle path: holidays, but not every Sunday."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: lantern must match the Visual Bible.
 5. **Camera & composition:** Long telephoto wide shot down the street.
@@ -3045,10 +1908,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S097 · `S097.png`
+### S60 · `S60.png`
 
-1. **Scene / file:** S097 → `S097.png` · 08:54 · on screen 4.6s
-2. **Narration:** "And some, when nothing else has worked, step away completely."
+1. **Scene / file:** S60 → `S60.png` · 05:41 · on screen 4.3s
+2. **Narration:** "Others, when nothing else has worked, step away completely."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Close-up from above on her hands, key and envelope.
@@ -3076,10 +1939,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S098 · `S098.png`
+### S61 · `S61.png`
 
-1. **Scene / file:** S098 → `S098.png` · 08:58 · on screen 5.5s
-2. **Narration:** "Neither option is a magic solution. And distance is not always the right answer."
+1. **Scene / file:** S61 → `S61.png` · 05:46 · on screen 3.7s
+2. **Narration:** "Neither is a magic solution. Distance isn't always right."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Wide shot from behind, symmetrical.
@@ -3105,10 +1968,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S099 · `S099.png`
+### S62 · `S62.png`
 
-1. **Scene / file:** S099 → `S099.png` · 09:04 · on screen 7.0s
-2. **Narration:** "But some people say distance gave them something they hadn't felt in years: quiet."
+1. **Scene / file:** S62 → `S62.png` · 05:49 · on screen 5.2s
+2. **Narration:** "But some say it gave them something rare: quiet."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium shot in profile against the window.
@@ -3139,10 +2002,10 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ## Chapter Six — The Silence After
 
-### S100 · `S100.png`
+### S63 · `S63.png`
 
-1. **Scene / file:** S100 → `S100.png` · 09:11 · on screen 7.3s
-2. **Narration:** "Chapter six. The silence after. Because what comes after walking away is rarely simple."
+1. **Scene / file:** S63 → `S63.png` · 05:54 · on screen 6.8s
+2. **Narration:** "Chapter six. The silence after. Because what follows walking away is rarely simple."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Chapter card: leave clean negative space for the chapter title (added in edit).
 5. **Camera & composition:** Wide, low floor-level shot, sunbeam diagonal, empty space on the left for the chapter title.
@@ -3168,10 +2031,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S101 · `S101.png`
+### S64 · `S64.png`
 
-1. **Scene / file:** S101 → `S101.png` · 09:18 · on screen 4.4s
-2. **Narration:** "In the first months, Elena felt something she didn't expect: relief."
+1. **Scene / file:** S64 → `S64.png` · 06:01 · on screen 3.7s
+2. **Narration:** "In the first months, Elena felt something unexpected: relief."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium shot from outside the window looking in.
@@ -3199,10 +2062,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S102 · `S102.png`
+### S65 · `S65.png`
 
-1. **Scene / file:** S102 → `S102.png` · 09:22 · on screen 9.0s
-2. **Narration:** "She slept better. She stopped bracing herself every time her phone buzzed. For the first time in years, her weekends belonged to her."
+1. **Scene / file:** S65 → `S65.png` · 06:05 · on screen 3.3s
+2. **Narration:** "She slept better. Her weekends were hers again."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
 5. **Camera & composition:** Medium-wide tracking-style shot.
@@ -3228,9 +2091,9 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S103 · `S103.png`
+### S66 · `S66.png`
 
-1. **Scene / file:** S103 → `S103.png` · 09:31 · on screen 3.6s
+1. **Scene / file:** S66 → `S66.png` · 06:08 · on screen 3.7s
 2. **Narration:** "But relief doesn't cancel grief. Holidays were the hardest."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
@@ -3259,97 +2122,39 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S104 · `S104.png`
+### S67 · `S67.png`
 
-1. **Scene / file:** S104 → `S104.png` · 09:35 · on screen 4.4s
-2. **Narration:** "Seeing other families together in shops, in films, on social media."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Medium shot, Elena in the foreground in soft focus, the mother and daughter in focus behind.
-6. **Lighting, atmosphere & palette:** Cool fluorescent store light.
-7. **Emotion & body language:** Quiet ache, a wistful smile.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Supermarket aisle. Adult Elena pauses with a basket, watching a mother in her sixties and her adult daughter laughing together as they choose groceries.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a long charcoal-grey wool coat open over her signature oversized deep oxblood-red chunky-knit cardigan and a cream t-shirt, dark indigo jeans.
-
-CAMERA & COMPOSITION: Medium shot, Elena in the foreground in soft focus, the mother and daughter in focus behind. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Cool fluorescent store light.
-
-EMOTION & BODY LANGUAGE: Quiet ache, a wistful smile.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S105 · `S105.png`
-
-1. **Scene / file:** S105 → `S105.png` · 09:39 · on screen 4.0s
-2. **Narration:** "Filling out a medical form and pausing at 'emergency contact'."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Close-up insert from over her shoulder.
-6. **Lighting, atmosphere & palette:** Clinical cool light.
-7. **Emotion & body language:** A small, sharp reminder.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Close-up in a clinic waiting room: Elena's hand holds a pen hovering over a form on a clipboard (lines and boxes only, no readable text). Her silver bracelet is visible.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: Close-up insert from over her shoulder. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Clinical cool light.
-
-EMOTION & BODY LANGUAGE: A small, sharp reminder.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S106 · `S106.png`
-
-1. **Scene / file:** S106 → `S106.png` · 09:43 · on screen 3.2s
-2. **Narration:** "Hearing a song her mother used to hum."
+1. **Scene / file:** S67 → `S67.png` · 06:12 · on screen 6.8s
+2. **Narration:** "And the small moments: a blank line marked 'emergency contact', a song her mother used to hum."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (mid-30s). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top.
-5. **Camera & composition:** Medium close-up, the ghost image to one side.
-6. **Lighting, atmosphere & palette:** Warm cafe light, the ghost in pale copper-gold.
-7. **Emotion & body language:** Ambushed by memory.
+5. **Camera & composition:** Medium close-up, the clipboard in the lower frame, the memory-image to one side.
+6. **Lighting, atmosphere & palette:** Cool clinical light on Elena, the memory-image in pale copper-gold.
+7. **Emotion & body language:** Ambushed by small reminders; a still, aching pause.
 8. **Aspect ratio:** 16:9 (1920×1080)
 
 ```text
 Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
 
-SCENE: In a cafe, adult Elena freezes with a cup halfway to her lips, listening. A faint translucent memory-image of young Helen humming while drying dishes is overlaid softly in the air beside her.
+SCENE: In a quiet clinic waiting room, adult Elena sits with a clipboard form on her knee (lines and boxes only, no readable text), her pen paused. She has looked up, listening, as a faint translucent memory-image of young Helen humming while drying dishes drifts softly in the air beside her.
 
 CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans | Elena's mother, Helen, in her mid-thirties (flashback), fair olive skin, a neat glossy chin-length dark-brown bob, thin arched eyebrows, small pearl stud earrings, a thin gold wedding band, wearing a navy-blue blouse buttoned to the top; upright, composed posture.
 
-CAMERA & COMPOSITION: Medium close-up, the ghost image to one side. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
+CAMERA & COMPOSITION: Medium close-up, the clipboard in the lower frame, the memory-image to one side. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
 
-LIGHTING, ATMOSPHERE & PALETTE: Warm cafe light, the ghost in pale copper-gold.
+LIGHTING, ATMOSPHERE & PALETTE: Cool clinical light on Elena, the memory-image in pale copper-gold.
 
-EMOTION & BODY LANGUAGE: Ambushed by memory.
+EMOTION & BODY LANGUAGE: Ambushed by small reminders; a still, aching pause.
 
 ASPECT RATIO: 16:9 landscape, 1920x1080.
 
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S107 · `S107.png`
+### S68 · `S68.png`
 
-1. **Scene / file:** S107 → `S107.png` · 09:47 · on screen 6.8s
-2. **Narration:** "Many people describe feeling lighter and lonelier in the same breath. Neither feeling cancels the other."
+1. **Scene / file:** S68 → `S68.png` · 06:19 · on screen 3.3s
+2. **Narration:** "Lighter and lonelier, in the same breath."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Frontal close-up, centred.
@@ -3375,39 +2180,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S108 · `S108.png`
+### S69 · `S69.png`
 
-1. **Scene / file:** S108 → `S108.png` · 09:53 · on screen 3.2s
-2. **Narration:** "And healing rarely moves in a straight line."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult, coat). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Top-down aerial shot.
-6. **Lighting, atmosphere & palette:** Soft overcast light, green hedges, grey stone.
-7. **Emotion & body language:** Patience, the winding journey.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Overhead view of a garden labyrinth with a winding stone path; adult Elena is a small figure walking partway through it.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing a long charcoal-grey wool coat open over her signature oversized deep oxblood-red chunky-knit cardigan and a cream t-shirt, dark indigo jeans.
-
-CAMERA & COMPOSITION: Top-down aerial shot. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Soft overcast light, green hedges, grey stone.
-
-EMOTION & BODY LANGUAGE: Patience, the winding journey.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S109 · `S109.png`
-
-1. **Scene / file:** S109 → `S109.png` · 09:57 · on screen 8.2s
-2. **Narration:** "What helped Elena wasn't pretending she didn't care. It was building support: a therapist who helped her untangle guilt from responsibility,"
+1. **Scene / file:** S69 → `S69.png` · 06:22 · on screen 5.2s
+2. **Narration:** "What helped was support: a therapist who helped her separate guilt from responsibility,"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Therapist. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Therapist: curly grey hair, tortoiseshell glasses, sage-green blouse.
 5. **Camera & composition:** Medium two-shot, the red thread a focal point.
@@ -3435,9 +2211,9 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S110 · `S110.png`
+### S70 · `S70.png`
 
-1. **Scene / file:** S110 → `S110.png` · 10:05 · on screen 3.2s
+1. **Scene / file:** S70 → `S70.png` · 06:27 · on screen 3.3s
 2. **Narration:** "friends who became a kind of chosen family,"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
@@ -3464,41 +2240,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S111 · `S111.png`
+### S71 · `S71.png`
 
-1. **Scene / file:** S111 → `S111.png` · 10:08 · on screen 2.8s
-2. **Narration:** "small rituals for the days that hurt."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Close-up profile lit by the candle.
-6. **Lighting, atmosphere & palette:** Single candle glow, frost on the window, blue night outside.
-7. **Emotion & body language:** Gentle self-care.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Winter evening. Adult Elena lights a small candle on her windowsill and writes a letter in her journal that she does not intend to send.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: Close-up profile lit by the candle. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Single candle glow, frost on the window, blue night outside.
-
-EMOTION & BODY LANGUAGE: Gentle self-care.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S112 · `S112.png`
-
-1. **Scene / file:** S112 → `S112.png` · 10:11 · on screen 5.5s
-2. **Narration:** "Some find support groups, where, often for the first time, other people simply understand."
+1. **Scene / file:** S71 → `S71.png` · 06:31 · on screen 4.1s
+2. **Narration:** "and a support group where, for once, people simply understood."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Wide shot from outside the circle, Elena in the middle ground.
@@ -3524,41 +2269,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S113 · `S113.png`
+### S72 · `S72.png`
 
-1. **Scene / file:** S113 → `S113.png` · 10:16 · on screen 3.6s
-2. **Narration:** "Distance gave her space. But space alone doesn't heal."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Medium-wide shot.
-6. **Lighting, atmosphere & palette:** Afternoon light, the fresh warm wall glowing.
-7. **Emotion & body language:** Active rebuilding.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Adult Elena stands in her apartment rolling fresh warm terracotta paint onto a white wall, half-finished, sleeves pushed up.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: Medium-wide shot. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Afternoon light, the fresh warm wall glowing.
-
-EMOTION & BODY LANGUAGE: Active rebuilding.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S114 · `S114.png`
-
-1. **Scene / file:** S114 → `S114.png` · 10:20 · on screen 3.6s
-2. **Narration:** "What you build inside it does."
+1. **Scene / file:** S72 → `S72.png` · 06:35 · on screen 7.2s
+2. **Narration:** "Distance gave her space. But space alone doesn't heal. What you build inside it does."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Low-angle medium shot, seedlings in the foreground.
@@ -3587,9 +2301,9 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 
 ## Chapter Seven — Can a Bridge Be Rebuilt?
 
-### S115 · `S115.png`
+### S73 · `S73.png`
 
-1. **Scene / file:** S115 → `S115.png` · 10:24 · on screen 8.5s
+1. **Scene / file:** S73 → `S73.png` · 06:42 · on screen 8.4s
 2. **Narration:** "Chapter seven. Can a bridge be rebuilt? Because every story of distance has more than one side."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Chapter card: leave clean negative space for the chapter title (added in edit).
@@ -3616,10 +2330,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S116 · `S116.png`
+### S74 · `S74.png`
 
-1. **Scene / file:** S116 → `S116.png` · 10:32 · on screen 7.5s
-2. **Narration:** "Researchers who study estrangement often find that parents and adult children describe the same rift in very different ways."
+1. **Scene / file:** S74 → `S74.png` · 06:50 · on screen 5.2s
+2. **Narration:** "Researchers find parents and adult children often tell the same story very differently."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (62). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Motif continuity: teacup must match the Visual Bible.
 5. **Camera & composition:** Wide shot from the far end, the empty chair in the foreground.
@@ -3649,10 +2363,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S117 · `S117.png`
+### S75 · `S75.png`
 
-1. **Scene / file:** S117 → `S117.png` · 10:40 · on screen 8.3s
-2. **Narration:** "Many parents say they truly don't understand what went wrong. Some are hurting, confused, and longing for a second chance."
+1. **Scene / file:** S75 → `S75.png` · 06:55 · on screen 3.7s
+2. **Narration:** "Many parents truly don't understand what went wrong."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** George – father (65). George: moustache, steel watch on LEFT wrist, rimless glasses, grey cardigan. Motif continuity: drawing must match the Visual Bible.
 5. **Camera & composition:** Medium shot from the doorway.
@@ -3682,39 +2396,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S118 · `S118.png`
+### S76 · `S76.png`
 
-1. **Scene / file:** S118 → `S118.png` · 10:48 · on screen 8.6s
-2. **Narration:** "And not every rift comes from abuse or neglect. Some grow from misunderstandings that better communication, on both sides, might have healed."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
-5. **Camera & composition:** Wide, symmetrical shot, river in the centre.
-6. **Lighting, atmosphere & palette:** Overcast grey-teal, mist on the water.
-7. **Emotion & body language:** Miscommunication, mutual longing.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Symbolic: two anonymous figures stand on opposite banks of a wide river, each calling out with hands cupped around their mouths; their words become drifting fog over the water.
-
-CHARACTERS: no recurring characters in this shot (any people shown are anonymous background figures).
-
-CAMERA & COMPOSITION: Wide, symmetrical shot, river in the centre. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Overcast grey-teal, mist on the water.
-
-EMOTION & BODY LANGUAGE: Miscommunication, mutual longing.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S119 · `S119.png`
-
-1. **Scene / file:** S119 → `S119.png` · 10:57 · on screen 5.5s
-2. **Narration:** "Not every family is toxic. And not everyone who leaves is automatically right."
+1. **Scene / file:** S76 → `S76.png` · 06:59 · on screen 5.2s
+2. **Narration:** "Not every family is toxic, and not everyone who leaves is right."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Medium shot, centred, shallow depth of field.
@@ -3740,39 +2425,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S120 · `S120.png`
+### S77 · `S77.png`
 
-1. **Scene / file:** S120 → `S120.png` · 11:02 · on screen 2.8s
-2. **Narration:** "Consider Marcus."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Marcus (44, indoors). Marcus: rectangular black glasses, salt-and-pepper beard.
-5. **Camera & composition:** Medium close-up, three-quarter angle, window light.
-6. **Lighting, atmosphere & palette:** Cool morning daylight, warm interior.
-7. **Emotion & body language:** Guarded, reflective.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Introduce Marcus: he stands at the window of his city apartment holding a cup of coffee, looking out at grey rooftops, thoughtful.
-
-CHARACTERS (draw exactly as described): Marcus, a 44-year-old Black man with deep brown skin, close-cropped black hair greying at the temples, a short salt-and-pepper beard, rectangular black-framed glasses, wearing a light-grey hooded sweatshirt.
-
-CAMERA & COMPOSITION: Medium close-up, three-quarter angle, window light. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Cool morning daylight, warm interior.
-
-EMOTION & BODY LANGUAGE: Guarded, reflective.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S121 · `S121.png`
-
-1. **Scene / file:** S121 → `S121.png` · 11:05 · on screen 8.3s
-2. **Narration:** "He went silent with his father for six years after his parents' divorce, a divorce Marcus blamed on his dad."
+1. **Scene / file:** S77 → `S77.png` · 07:04 · on screen 6.9s
+2. **Narration:** "Consider Marcus. He didn't speak to his father for six years, blaming him for the divorce."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (38, flashback), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard (no grey in flashback). Walter: full short white beard, camel cardigan, pale-blue shirt.
 5. **Camera & composition:** Wide shot from the street, Marcus in the foreground walking toward camera, Walter in the doorway behind.
@@ -3783,7 +2439,7 @@ No text, no letters, no words, no captions, no subtitles, no logos, no watermark
 ```text
 Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
 
-SCENE: Flashback six years earlier: on a snowy front step of a brick house, Marcus turns away and walks down the path while Walter stands in the doorway reaching out a hand, calling after him.
+SCENE: Flashback six years earlier: on a snowy front step of a brick house, Marcus turns away and walks down the path toward camera, jaw set, while his father Walter stands in the doorway behind him reaching out a hand, calling after him.
 
 CHARACTERS (draw exactly as described): Marcus six years younger (flashback, age 38), a Black man with deep brown skin, close-cropped black hair with no grey, a short black beard, rectangular black-framed glasses, wearing a navy-blue wool peacoat | Marcus's father, Walter, a 72-year-old Black man with deep brown skin, a full short white beard, kind tired eyes, wearing a brown tweed flat cap, a camel-coloured cardigan over a pale-blue collared shirt, and holding a dark wooden walking cane.
 
@@ -3798,10 +2454,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S122 · `S122.png`
+### S78 · `S78.png`
 
-1. **Scene / file:** S122 → `S122.png` · 11:13 · on screen 5.2s
-2. **Narration:** "When his father reached out, he didn't send excuses. He sent a letter."
+1. **Scene / file:** S78 → `S78.png` · 07:11 · on screen 3.3s
+2. **Narration:** "Then his father sent a letter. Not excuses."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Walter (72, indoors). Walter: full short white beard, camel cardigan, pale-blue shirt.
 5. **Camera & composition:** Medium close-up, lamp-lit.
@@ -3827,10 +2483,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S123 · `S123.png`
+### S79 · `S79.png`
 
-1. **Scene / file:** S123 → `S123.png` · 11:18 · on screen 5.9s
-2. **Narration:** "In it, he named specific things he'd done. He didn't ask Marcus to forgive him."
+1. **Scene / file:** S79 → `S79.png` · 07:15 · on screen 4.5s
+2. **Narration:** "He named specific things he'd done, and didn't ask for forgiveness."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44, indoors). Marcus: rectangular black glasses, salt-and-pepper beard.
 5. **Camera & composition:** Medium close-up.
@@ -3856,10 +2512,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S124 · `S124.png`
+### S80 · `S80.png`
 
-1. **Scene / file:** S124 → `S124.png` · 11:24 · on screen 9.2s
-2. **Narration:** "He simply said, 'I understand now how that affected you, and I'm sorry. If you ever want to talk, I'll listen.'"
+1. **Scene / file:** S80 → `S80.png` · 07:19 · on screen 9.0s
+2. **Narration:** "He wrote, 'I understand now how that affected you, and I'm sorry. If you ever want to talk, I'll listen.'"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44, indoors). Marcus: rectangular black glasses, salt-and-pepper beard.
 5. **Camera & composition:** Extreme close-up insert.
@@ -3885,39 +2541,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S125 · `S125.png`
+### S81 · `S81.png`
 
-1. **Scene / file:** S125 → `S125.png` · 11:33 · on screen 4.0s
-2. **Narration:** "That letter didn't fix everything. But it opened a door."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
-5. **Camera & composition:** Medium shot down the hallway.
-6. **Lighting, atmosphere & palette:** Deep teal darkness, a warm wedge of light.
-7. **Emotion & body language:** Possibility.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: First light. Marcus stands at his apartment window holding the folded letter against his chest as the dark city outside slowly turns copper-gold with sunrise.
-
-CHARACTERS: no recurring characters in this shot.
-
-CAMERA & COMPOSITION: Medium shot down the hallway. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Deep teal darkness, a warm wedge of light.
-
-EMOTION & BODY LANGUAGE: Possibility.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S126 · `S126.png`
-
-1. **Scene / file:** S126 → `S126.png` · 11:37 · on screen 7.1s
-2. **Narration:** "Repair, when it happens, tends to require a few things. Acknowledging the hurt instead of defending against it."
+1. **Scene / file:** S81 → `S81.png` · 07:28 · on screen 6.0s
+2. **Narration:** "Repair usually needs real acknowledgement of the hurt, and changed behaviour, not just an apology."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard. Walter: full short white beard, camel cardigan, pale-blue shirt.
 5. **Camera & composition:** Over-the-shoulder from behind Marcus, Walter's listening face in focus.
@@ -3945,39 +2572,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S127 · `S127.png`
+### S82 · `S82.png`
 
-1. **Scene / file:** S127 → `S127.png` · 11:44 · on screen 2.8s
-2. **Narration:** "Changing behaviour, not just apologising."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Marcus (44), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard. Walter: full short white beard, camel cardigan, pale-blue shirt.
-5. **Camera & composition:** Medium-wide shot from behind the counsellor's shoulder.
-6. **Lighting, atmosphere & palette:** Soft natural daylight.
-7. **Emotion & body language:** Commitment, effort.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: In a family counselling room, Walter and Marcus sit side by side on a sofa facing a counsellor (seen from behind); Walter takes notes in a small notebook, engaged.
-
-CHARACTERS (draw exactly as described): Marcus, a 44-year-old Black man with deep brown skin, close-cropped black hair greying at the temples, a short salt-and-pepper beard, rectangular black-framed glasses, wearing a navy-blue wool peacoat over a light-grey hooded sweatshirt | Marcus's father, Walter, a 72-year-old Black man with deep brown skin, a full short white beard, kind tired eyes, wearing a brown tweed flat cap, a camel-coloured cardigan over a pale-blue collared shirt, and holding a dark wooden walking cane.
-
-CAMERA & COMPOSITION: Medium-wide shot from behind the counsellor's shoulder. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Soft natural daylight.
-
-EMOTION & BODY LANGUAGE: Commitment, effort.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S128 · `S128.png`
-
-1. **Scene / file:** S128 → `S128.png` · 11:47 · on screen 2.8s
-2. **Narration:** "Patience, because trust rebuilds slowly."
+1. **Scene / file:** S82 → `S82.png` · 07:34 · on screen 5.2s
+2. **Narration:** "Patience. And it has to be wanted by both, and safe to try."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
 5. **Camera & composition:** Close-up of hands and plank.
@@ -4003,41 +2601,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S129 · `S129.png`
+### S83 · `S83.png`
 
-1. **Scene / file:** S129 → `S129.png` · 11:50 · on screen 6.3s
-2. **Narration:** "And it requires that both people genuinely want it, and that it's safe to try."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
-5. **Camera & composition:** Close-up at table level.
-6. **Lighting, atmosphere & palette:** Warm pendant light, soft bokeh.
-7. **Emotion & body language:** Mutual willingness, caution.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Two hands reaching toward each other across a cafe marble table, not quite touching, coffee cups on either side.
-
-SETTING: A SMALL NEIGHBOURHOOD CAFE (recurring location for Marcus and Walter): dark wood panelling, a large front window with rain droplets, small round marble tables, warm pendant lights, ceramic coffee cups.
-
-CHARACTERS: no recurring characters in this shot.
-
-CAMERA & COMPOSITION: Close-up at table level. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Warm pendant light, soft bokeh.
-
-EMOTION & BODY LANGUAGE: Mutual willingness, caution.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S130 · `S130.png`
-
-1. **Scene / file:** S130 → `S130.png` · 11:56 · on screen 4.0s
-2. **Narration:** "Marcus and his father started with coffee once a month."
+1. **Scene / file:** S83 → `S83.png` · 07:39 · on screen 5.6s
+2. **Narration:** "Marcus and his father started with monthly coffee. Some talks were awkward, some painful."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard. Walter: full short white beard, camel cardigan, pale-blue shirt.
 5. **Camera & composition:** Wide shot from across the street, rain in the foreground.
@@ -4065,41 +2632,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S131 · `S131.png`
+### S84 · `S84.png`
 
-1. **Scene / file:** S131 → `S131.png` · 12:00 · on screen 3.2s
-2. **Narration:** "Some conversations were awkward. Some were painful."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Marcus (44), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard. Walter: full short white beard, camel cardigan, pale-blue shirt.
-5. **Camera & composition:** Medium two-shot, side angle.
-6. **Lighting, atmosphere & palette:** Muted warm light.
-7. **Emotion & body language:** Discomfort, staying anyway.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Inside the cafe, Marcus and Walter sit in awkward silence, both looking down into their cups.
-
-SETTING: A SMALL NEIGHBOURHOOD CAFE (recurring location for Marcus and Walter): dark wood panelling, a large front window with rain droplets, small round marble tables, warm pendant lights, ceramic coffee cups.
-
-CHARACTERS (draw exactly as described): Marcus, a 44-year-old Black man with deep brown skin, close-cropped black hair greying at the temples, a short salt-and-pepper beard, rectangular black-framed glasses, wearing a navy-blue wool peacoat over a light-grey hooded sweatshirt | Marcus's father, Walter, a 72-year-old Black man with deep brown skin, a full short white beard, kind tired eyes, wearing a brown tweed flat cap, a camel-coloured cardigan over a pale-blue collared shirt, and holding a dark wooden walking cane.
-
-CAMERA & COMPOSITION: Medium two-shot, side angle. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Muted warm light.
-
-EMOTION & BODY LANGUAGE: Discomfort, staying anyway.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S132 · `S132.png`
-
-1. **Scene / file:** S132 → `S132.png` · 12:04 · on screen 6.3s
-2. **Narration:** "But slowly, something new grew—not the relationship they had before, but a more honest one."
+1. **Scene / file:** S84 → `S84.png` · 07:45 · on screen 5.2s
+2. **Narration:** "But slowly, something grew: not the old relationship, but a more honest one."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Marcus (44), Walter – Marcus's father (72). Marcus: rectangular black glasses, salt-and-pepper beard. Walter: full short white beard, camel cardigan, pale-blue shirt.
 5. **Camera & composition:** Medium-wide shot, slightly low angle.
@@ -4125,10 +2661,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S133 · `S133.png`
+### S85 · `S85.png`
 
-1. **Scene / file:** S133 → `S133.png` · 12:10 · on screen 4.8s
-2. **Narration:** "For Elena, reconciliation hasn't happened. Maybe it will someday. Maybe it won't."
+1. **Scene / file:** S85 → `S85.png` · 07:50 · on screen 6.4s
+2. **Narration:** "For Elena, reconciliation hasn't happened. Maybe it will. Either way, her life can still be whole."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
 5. **Camera & composition:** Medium close-up over her shoulder.
@@ -4156,44 +2692,13 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S134 · `S134.png`
-
-1. **Scene / file:** S134 → `S134.png` · 12:15 · on screen 5.5s
-2. **Narration:** "Both outcomes can be part of a life that's still whole."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants).
-5. **Camera & composition:** Wide shot from inside the room, Elena silhouetted against the city.
-6. **Lighting, atmosphere & palette:** City lights, warm interior lamp.
-7. **Emotion & body language:** Acceptance.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Adult Elena sets the phone down on the windowsill and looks out at the city lights, calm, a small peaceful exhale.
-
-SETTING: ELENA'S CITY APARTMENT (recurring location): a small top-floor flat with an exposed red-brick wall, a worn teal velvet armchair, a large multi-pane window overlooking city rooftops, many potted green plants, a warm brass floor lamp, a small kitchen counter with open wooden shelves.
-
-CHARACTERS (draw exactly as described): Elena, a 32-year-old woman of Mediterranean descent with warm olive skin, dark brown almond-shaped eyes, thick dark brown shoulder-length wavy hair pinned in a loose low messy bun with a few strands falling around her face, a slim build and average height, a small thin pale scar through her LEFT eyebrow, a single small silver hoop earring in her LEFT ear only, and a thin silver chain bracelet on her RIGHT wrist; wearing her signature oversized deep oxblood-red chunky-knit cardigan over a plain cream crew-neck t-shirt and dark indigo jeans.
-
-CAMERA & COMPOSITION: Wide shot from inside the room, Elena silhouetted against the city. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: City lights, warm interior lamp.
-
-EMOTION & BODY LANGUAGE: Acceptance.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
 
 ## Chapter Eight — What Home Really Means
 
-### S135 · `S135.png`
+### S86 · `S86.png`
 
-1. **Scene / file:** S135 → `S135.png` · 12:20 · on screen 7.5s
-2. **Narration:** "Chapter eight. What home really means. Because after everything, that's the question left standing."
+1. **Scene / file:** S86 → `S86.png` · 07:57 · on screen 7.4s
+2. **Narration:** "Chapter eight. What home really means. Because after everything, that's the question that remains."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible. Chapter card: leave clean negative space for the chapter title (added in edit).
 5. **Camera & composition:** Wide landscape shot, house small on the right third, sky on the left for the chapter title.
@@ -4223,10 +2728,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S136 · `S136.png`
+### S87 · `S87.png`
 
-1. **Scene / file:** S136 → `S136.png` · 12:28 · on screen 9.4s
-2. **Narration:** "We grow up hearing that family is forever, that you only get one, and that no matter what happens, you can always go home."
+1. **Scene / file:** S87 → `S87.png` · 08:04 · on screen 6.4s
+2. **Narration:** "We're told family is forever. But home was never just an address, or a last name."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: portrait must match the Visual Bible.
 5. **Camera & composition:** High-angle close-up.
@@ -4254,39 +2759,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S137 · `S137.png`
+### S88 · `S88.png`
 
-1. **Scene / file:** S137 → `S137.png` · 12:37 · on screen 8.6s
-2. **Narration:** "But home was never meant to be just an address, or a last name, or a set of people in old photographs."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
-5. **Camera & composition:** Wide shot, symmetrical.
-6. **Lighting, atmosphere & palette:** Soft sunlight beams, pale and quiet.
-7. **Emotion & body language:** Emptiness of a place without warmth.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: The interior of an empty house with furniture under white dust sheets, sunlight streaming through tall windows, dust in the air.
-
-CHARACTERS: no recurring characters in this shot.
-
-CAMERA & COMPOSITION: Wide shot, symmetrical. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Soft sunlight beams, pale and quiet.
-
-EMOTION & BODY LANGUAGE: Emptiness of a place without warmth.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S138 · `S138.png`
-
-1. **Scene / file:** S138 → `S138.png` · 12:46 · on screen 7.8s
-2. **Narration:** "At its best, home is a place where you're allowed to be yourself without fear. Where your feelings are welcome."
+1. **Scene / file:** S88 → `S88.png` · 08:10 · on screen 4.9s
+2. **Narration:** "At its best, home is where you can be yourself without fear,"
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
 5. **Camera & composition:** Medium-wide shot from the corner.
@@ -4314,10 +2790,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S139 · `S139.png`
+### S89 · `S89.png`
 
-1. **Scene / file:** S139 → `S139.png` · 12:53 · on screen 5.0s
-2. **Narration:** "Where love doesn't come with conditions you have to keep earning."
+1. **Scene / file:** S89 → `S89.png` · 08:15 · on screen 3.5s
+2. **Narration:** "where love doesn't have to be earned."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: drawing must match the Visual Bible.
 5. **Camera & composition:** Close-up, slightly angled.
@@ -4347,44 +2823,15 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S140 · `S140.png`
+### S90 · `S90.png`
 
-1. **Scene / file:** S140 → `S140.png` · 12:58 · on screen 4.8s
-2. **Narration:** "Some people find that home with the family they were born into."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
-5. **Camera & composition:** Wide shot from the lawn.
-6. **Lighting, atmosphere & palette:** Warm golden hour.
-7. **Emotion & body language:** Genuine closeness.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: An anonymous multi-generational family on a porch on a summer evening: grandparents, parents and kids laughing together around a table.
-
-CHARACTERS: no recurring characters in this shot (any people shown are anonymous background figures).
-
-CAMERA & COMPOSITION: Wide shot from the lawn. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Warm golden hour.
-
-EMOTION & BODY LANGUAGE: Genuine closeness.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S141 · `S141.png`
-
-1. **Scene / file:** S141 → `S141.png` · 13:03 · on screen 4.8s
-2. **Narration:** "Some rebuild it after years of hard, honest work on both sides."
+1. **Scene / file:** S90 → `S90.png` · 08:19 · on screen 7.6s
+2. **Narration:** "Some find it with the family they were born into. Some rebuild it, through honest work on both sides."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Walter – Marcus's father (72), Marcus (44), Marcus's son (7). Walter: full short white beard, camel cardigan, pale-blue shirt. Marcus: rectangular black glasses, salt-and-pepper beard.
 5. **Camera & composition:** Wide shot from behind, silhouettes against the sunset.
 6. **Lighting, atmosphere & palette:** Deep gold and copper-gold sunset over water.
-7. **Emotion & body language:** Healed, multi-generational connection.
+7. **Emotion & body language:** Healed, multi-generational connection; quiet contentment.
 8. **Aspect ratio:** 16:9 (1920×1080)
 
 ```text
@@ -4398,17 +2845,17 @@ CAMERA & COMPOSITION: Wide shot from behind, silhouettes against the sunset. Kee
 
 LIGHTING, ATMOSPHERE & PALETTE: Deep gold and copper-gold sunset over water.
 
-EMOTION & BODY LANGUAGE: Healed, multi-generational connection.
+EMOTION & BODY LANGUAGE: Healed, multi-generational connection; quiet contentment.
 
 ASPECT RATIO: 16:9 landscape, 1920x1080.
 
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S142 · `S142.png`
+### S91 · `S91.png`
 
-1. **Scene / file:** S142 → `S142.png` · 13:08 · on screen 8.2s
-2. **Narration:** "And some have to build it somewhere else: around a table of friends, in a partner's kitchen, and slowly, within themselves."
+1. **Scene / file:** S91 → `S91.png` · 08:26 · on screen 4.5s
+2. **Narration:** "And some build it elsewhere: with friends, and slowly, within themselves."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Jonah – Elena's partner. Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Jonah: short curly black hair, olive-green waxed-cotton jacket.
 5. **Camera & composition:** Medium-wide shot from the balcony corner.
@@ -4436,39 +2883,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S143 · `S143.png`
+### S92 · `S92.png`
 
-1. **Scene / file:** S143 → `S143.png` · 13:16 · on screen 6.3s
-2. **Narration:** "None of these paths is easy. None of them should be judged from the outside."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
-5. **Camera & composition:** High aerial shot.
-6. **Lighting, atmosphere & palette:** Late golden light, long shadows.
-7. **Emotion & body language:** Respect for different journeys.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Aerial view of three separate dirt paths winding through a golden wheat field toward the same distant horizon.
-
-CHARACTERS: no recurring characters in this shot.
-
-CAMERA & COMPOSITION: High aerial shot. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Late golden light, long shadows.
-
-EMOTION & BODY LANGUAGE: Respect for different journeys.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S144 · `S144.png`
-
-1. **Scene / file:** S144 → `S144.png` · 13:23 · on screen 8.2s
-2. **Narration:** "So the next time you hear that someone has stopped speaking to their family, maybe pause before deciding who's to blame."
+1. **Scene / file:** S92 → `S92.png` · 08:31 · on screen 5.2s
+2. **Narration:** "So when you hear someone stopped speaking to their family, pause before judging."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
 5. **Camera & composition:** Wide shot from across the street.
@@ -4498,14 +2916,14 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S145 · `S145.png`
+### S93 · `S93.png`
 
-1. **Scene / file:** S145 → `S145.png` · 13:31 · on screen 6.5s
-2. **Narration:** "You only ever see the photographs. You don't see what happened after the door closed."
+1. **Scene / file:** S93 → `S93.png` · 08:36 · on screen 5.5s
+2. **Narration:** "You only see the photographs, not what happened after the door closed."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Helen – mother (mid-30s), George – father (late 30s), Daniel (age 11), Elena (age 8). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. George: moustache, steel watch on LEFT wrist, white rolled-sleeve shirt. Young Elena: two braids with red elastics, oxblood-red cardigan (white nightgown only where the scene says so). Motif continuity: portrait must match the Visual Bible.
-5. **Camera & composition:** Close-up, matching the framing of scene S003.
-6. **Lighting, atmosphere & palette:** Dim, cooler than S003, glass reflection.
+5. **Camera & composition:** Close-up, matching the framing of scene S03.
+6. **Lighting, atmosphere & palette:** Dim, cooler than S03, glass reflection.
 7. **Emotion & body language:** Hidden truth.
 8. **Aspect ratio:** 16:9 (1920×1080)
 
@@ -4520,9 +2938,9 @@ CHARACTERS (draw exactly as described): Elena's mother, Helen, in her mid-thirti
 
 RECURRING OBJECTS (keep consistent): the framed family portrait: young parents seated, 11-year-old Daniel and 8-year-old Elena standing in front, all smiling stiffly, in a gilded frame.
 
-CAMERA & COMPOSITION: Close-up, matching the framing of scene S003. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
+CAMERA & COMPOSITION: Close-up, matching the framing of scene S03. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
 
-LIGHTING, ATMOSPHERE & PALETTE: Dim, cooler than S003, glass reflection.
+LIGHTING, ATMOSPHERE & PALETTE: Dim, cooler than S03, glass reflection.
 
 EMOTION & BODY LANGUAGE: Hidden truth.
 
@@ -4531,10 +2949,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S146 · `S146.png`
+### S94 · `S94.png`
 
-1. **Scene / file:** S146 → `S146.png` · 13:37 · on screen 10.9s
-2. **Narration:** "And if you're living some version of this story yourself—whether you're the one who left, the one who was left, or the one still trying to decide—"
+1. **Scene / file:** S94 → `S94.png` · 08:42 · on screen 7.6s
+2. **Narration:** "And if you're living this story, whether you left, were left, or are still deciding, your feelings make sense."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult), Helen – mother (62), Daniel – brother (35). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Helen: chin-length bob, pearl studs, navy blouse buttoned to the top. Daniel: short beard, green-black checked flannel. Motif continuity: teacup must match the Visual Bible.
 5. **Camera & composition:** Three equal vertical panels, each a medium shot.
@@ -4562,39 +2980,10 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S147 · `S147.png`
+### S95 · `S95.png`
 
-1. **Scene / file:** S147 → `S147.png` · 13:48 · on screen 6.7s
-2. **Narration:** "know that your feelings make sense, and that far more people share them than you might think."
-3. **Prompt:** see code block below
-4. **Characters & continuity:** None (environment / symbolic). No recurring characters; match the CS Vault teal/copper-gold palette.
-5. **Camera & composition:** Wide shot from the riverbank, lanterns filling the upper two-thirds of the frame.
-6. **Lighting, atmosphere & palette:** Deep teal night, dozens of floating copper-gold lanterns reflected in the river.
-7. **Emotion & body language:** Shared humanity.
-8. **Aspect ratio:** 16:9 (1920×1080)
-
-```text
-Cinematic painterly digital illustration in a semi-realistic graphic-novel style, visible textured brushstrokes, subtle 35mm film grain, soft volumetric light, muted desaturated colour palette built on deep teal and slate-blue shadows with selective warm copper-gold and ember highlights (the CS Vault signature look; never flat saturated yellow), realistic human anatomy and proportions, emotionally expressive faces, shallow depth of field, 16:9 widescreen cinematic frame (1920x1080 composition).
-
-SCENE: Night on a wide river promenade. Dozens of different people — young and old, alone or in pairs — each release a small glowing paper lantern into the dark sky. The lanterns drift up together over the water.
-
-CHARACTERS: no recurring characters in this shot.
-
-CAMERA & COMPOSITION: Wide shot from the riverbank, lanterns filling the upper two-thirds of the frame. Keep important subjects inside the central safe area so a slow 8% zoom will not crop them.
-
-LIGHTING, ATMOSPHERE & PALETTE: Deep teal night, dozens of floating copper-gold lanterns reflected in the river.
-
-EMOTION & BODY LANGUAGE: Shared humanity.
-
-ASPECT RATIO: 16:9 landscape, 1920x1080.
-
-No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
-```
-
-### S148 · `S148.png`
-
-1. **Scene / file:** S148 → `S148.png` · 13:55 · on screen 6.3s
-2. **Narration:** "And it's never too late to build somewhere that finally feels like home."
+1. **Scene / file:** S95 → `S95.png` · 08:49 · on screen 6.0s
+2. **Narration:** "It's never too late to build somewhere that finally feels like home."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** Elena (adult). Elena: scar through LEFT eyebrow, silver hoop in LEFT ear only, silver chain bracelet on RIGHT wrist, oxblood-red cardigan visible (except graduation gown / sleepwear variants). Motif continuity: lantern must match the Visual Bible.
 5. **Camera & composition:** Medium-wide shot from outside the window, rain-free night, plants framing.
@@ -4624,9 +3013,9 @@ ASPECT RATIO: 16:9 landscape, 1920x1080.
 No text, no letters, no words, no captions, no subtitles, no logos, no watermarks, no signatures, no UI elements, no readable writing on paper, screens or signs. No extra fingers or distorted hands, no duplicated people, no cartoon or anime style, no photorealistic 3D render look, no bright oversaturated colours.
 ```
 
-### S149 · `S149.png`
+### S96 · `S96.png`
 
-1. **Scene / file:** S149 → `S149.png` · 14:01 · on screen 4.3s
+1. **Scene / file:** S96 → `S96.png` · 08:55 · on screen 4.4s
 2. **Narration:** "This has been CS Vault."
 3. **Prompt:** see code block below
 4. **Characters & continuity:** None (environment / symbolic). Motif continuity: lantern must match the Visual Bible.
