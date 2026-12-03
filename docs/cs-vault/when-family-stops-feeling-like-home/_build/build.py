@@ -240,7 +240,7 @@ def build_prompts():
          "1. Start a **fresh ChatGPT image chat for each chapter** (about 7–14 images each). Long chats drift in style.",
          "2. **Before the first image of each chat**, paste the *Session Primer* below once. Then paste the prompts one at a time, using the text inside each code block.",
          "3. Ask for **one image per prompt, landscape 16:9**. If ChatGPT offers 1536×1024, accept it and crop or extend to 1920×1080 in the edit (all compositions leave safe margins).",
-         "4. **Continuity:** after the first good image of Elena, Helen, George, Marcus and Walter, save it as a reference. When a later image drifts, re-run the prompt and attach the reference with: *\"Keep this character's face, hair, clothing and accessories identical to the attached reference.\"*",
+         "4. **Continuity:** before generating any scene, create the character reference sheets in [`04c_character_reference_prompts.md`](04c_character_reference_prompts.md) (`REF_*.png`). Attach the matching reference sheet(s) to every prompt that features that character, and add: *\"Keep this character's face, hair, clothing and accessories identical to the attached reference.\"*",
          "5. **Check every image** against the Continuity Checklist (end of this file) before you approve it. Hands, the scar through the **left** eyebrow, the hoop in the **left** ear and the bracelet on the **right** wrist are the details most likely to slip.",
          "6. Save each image with the exact filename shown (e.g. `S01.png`) into `generated/images/cs-vault-family/`.\n",
          "## Session Primer (paste once at the start of each chat)\n",
@@ -306,6 +306,48 @@ def build_prompts():
     for sc in SCENES:
         P.append(f"===== {sc['file']} =====\n{compose_prompt(sc)}\n")
     write("04b_image_prompts_plain.txt", "\n".join(P))
+
+
+# ---- Deliverable 4c: character reference sheets ----------------------------
+REF_ORDER = [
+    ("ELENA", "REF_Elena_adult"), ("ELENA_CHILD", "REF_Elena_age8"),
+    ("MOTHER", "REF_Helen_62"), ("MOTHER_YOUNG", "REF_Helen_mid30s"),
+    ("FATHER", "REF_George_65"), ("FATHER_YOUNG", "REF_George_late30s"),
+    ("DANIEL", "REF_Daniel_35"), ("JONAH", "REF_Jonah_34"),
+    ("MARCUS", "REF_Marcus_44"), ("MARCUS_YOUNG", "REF_Marcus_38"),
+    ("WALTER", "REF_Walter_72"),
+]
+VARIANT_OF = {"ELENA": ["ELENA", "ELENA_COAT", "ELENA_GRAD", "ELENA_DINNER", "ELENA_SLEEP"],
+              "MARCUS": ["MARCUS", "MARCUS_INDOOR"], "WALTER": ["WALTER", "WALTER_INDOOR"]}
+
+
+def build_refs():
+    L = ["# Deliverable 4c — Character Reference Sheets (generate these FIRST)\n",
+         "Generate these sheets before any scene image. They are the identity anchors for the whole film. "
+         "Attach the matching sheet(s) whenever a scene prompt features that character, and say: "
+         "*\"Keep this character's face, hair, clothing and accessories identical to the attached reference.\"* "
+         "The sheets are for production only and never appear in the video.\n",
+         "Save them to `generated/images/cs-vault-family/refs/` with the exact filenames below.\n",
+         "| Reference file | Character | Used in scenes |", "|---|---|---|"]
+    for key, fname in REF_ORDER:
+        keys = VARIANT_OF.get(key, [key])
+        ids = [s["id"] for s in SCENES if any(k in s["chars"] for k in keys)]
+        L.append(f"| `{fname}.png` | {CHAR_LABEL[key]} | {', '.join(ids) or '—'} |")
+    L.append("\n---\n")
+    for key, fname in REF_ORDER:
+        L.append(f"## `{fname}.png` · {CHAR_LABEL[key]}\n")
+        L.append("```text")
+        L.append(STYLE.replace("16:9 widescreen cinematic frame (1920x1080 composition)", "16:9 landscape 1920x1080") + ".\n\n"
+                 "CHARACTER REFERENCE SHEET (model sheet) on a plain, evenly lit warm mid-grey studio background. "
+                 "Show the SAME single character four times in one row, evenly spaced, at the same scale: "
+                 "(1) full body front view, (2) full body three-quarter view, (3) full body side profile, "
+                 "(4) a large head-and-shoulders close-up. Neutral, calm expression; relaxed natural standing pose; arms at the sides. "
+                 "Clean, consistent lighting from the front-left so the face, hair, clothing and accessories are clearly readable.\n\n"
+                 "CHARACTER: " + CHARS[key] + ".\n\n"
+                 "Every detail (age, skin tone, face shape, hairstyle, clothing, colours and the side of the body each accessory is on) must be identical in all four views.\n\n"
+                 + NEGATIVE)
+        L.append("```\n")
+    write("04c_character_reference_prompts.md", "\n".join(L) + "\n")
 
 
 # ---- Deliverable 6 support: timeline CSV + SRT ------------------------------
@@ -408,6 +450,7 @@ if __name__ == "__main__":
     build_script()
     build_storyboard()
     build_prompts()
+    build_refs()
     build_timeline()
     cues = build_srt()
     with open(os.path.join(OUT, "_build", "stats.txt"), "w") as f:

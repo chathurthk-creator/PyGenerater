@@ -7,7 +7,7 @@
 1. Start a **fresh ChatGPT image chat for each chapter** (about 7–14 images each). Long chats drift in style.
 2. **Before the first image of each chat**, paste the *Session Primer* below once. Then paste the prompts one at a time, using the text inside each code block.
 3. Ask for **one image per prompt, landscape 16:9**. If ChatGPT offers 1536×1024, accept it and crop or extend to 1920×1080 in the edit (all compositions leave safe margins).
-4. **Continuity:** after the first good image of Elena, Helen, George, Marcus and Walter, save it as a reference. When a later image drifts, re-run the prompt and attach the reference with: *"Keep this character's face, hair, clothing and accessories identical to the attached reference."*
+4. **Continuity:** before generating any scene, create the character reference sheets in [`04c_character_reference_prompts.md`](04c_character_reference_prompts.md) (`REF_*.png`). Attach the matching reference sheet(s) to every prompt that features that character, and add: *"Keep this character's face, hair, clothing and accessories identical to the attached reference."*
 5. **Check every image** against the Continuity Checklist (end of this file) before you approve it. Hands, the scar through the **left** eyebrow, the hoop in the **left** ear and the bracelet on the **right** wrist are the details most likely to slip.
 6. Save each image with the exact filename shown (e.g. `S01.png`) into `generated/images/cs-vault-family/`.
 
