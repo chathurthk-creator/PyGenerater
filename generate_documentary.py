@@ -41,8 +41,9 @@ def main() -> None:
     ap.add_argument("--no-music", action="store_true", help="Narration only, no ambient pad")
     ap.add_argument("--no-burn-subs", action="store_true", help="Don't burn subtitles in (SRT is still written)")
     ap.add_argument("--out", type=Path, default=None, help="Output folder")
-    ap.add_argument("--intro", type=Path, default=Path("generated/brand/cs_vault_intro_1080p.mp4"),
-                    help="Channel intro to prepend (build it with scripts/make_intro.py)")
+    ap.add_argument("--intro", type=Path, default=None,
+                    help="Channel intro to prepend (default: the 15 s documentary intro with the edit "
+                         "layer, else the 8 s sting; build them with scripts/make_intro.py [--long])")
     ap.add_argument("--sample", action="store_true",
                     help="Review sample: logo intro + hook + introduction + Chapter 1 transition (sample.mp4)")
     ap.add_argument("--no-edit", action="store_true",
@@ -54,7 +55,7 @@ def main() -> None:
     result = generate_documentary(
         a.script, out_dir=a.out, engine=a.tts, voice=a.voice, fps=a.fps,
         music=not a.no_music, burn_subs=not a.no_burn_subs, images_dir=a.images,
-        preview=a.preview, preview_start=a.preview_start, intro=a.intro, allow_missing=a.allow_missing,
+        preview=a.preview, preview_start=a.preview_start, intro=a.intro or Path('generated/brand/' + ('cs_vault_intro_1080p.mp4' if a.no_edit else 'cs_vault_intro_15s_1080p.mp4')), allow_missing=a.allow_missing,
         sample=a.sample, use_edit=not a.no_edit)
     print(json.dumps(result, indent=2))
 

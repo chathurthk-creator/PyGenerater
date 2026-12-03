@@ -59,7 +59,7 @@ PARAGRAPH_GAP = 0.78
 SECTION_GAP = 1.2
 TITLE_CARD = 5.0
 CHAPTER_CARD = 3.6
-HOOK_LEAD = 1.8                          # music breathes before the first hook line
+HOOK_LEAD = 1.0                          # hook starts as the first image is up (right after the intro)
 HOOK_GAP = 1.6                           # beat between the hook and the story
 INTRO_VO_AT = 1.3                        # chapter introduction starts this far into the card
 CARD_WITH_VO = 5.4                       # chapter card length when it carries a spoken intro
@@ -1175,6 +1175,27 @@ def concat_with_intro(intro: Path, body: Path, out: Path, fps: int) -> Path:
     return out
 
 
+def mux_with_intro(intro: Path, body: Path, audio: Path, out: Path, fps: int, dur: float,
+                   tail_fade: bool = False) -> Path:
+    """Intro pictures + documentary pictures, under one continuous soundtrack (audio covers
+    both, so the music runs through the join)."""
+    vf = (f"[0:v]fps={fps},scale={W}:{H},setsar=1,format=yuv420p[v0];"
+          f"[1:v]fps={fps},scale={W}:{H},setsar=1,format=yuv420p[v1];"
+          "[v0][v1]concat=n=2:v=1:a=0[vc]")
+    af = "aresample=48000,aformat=channel_layouts=stereo"
+    if tail_fade:                    # review samples end on a short fade rather than a hard cut
+        vf += f";[vc]fade=t=out:st={dur - 1.2:.3f}:d=1.2[v]"
+        af += f",afade=t=out:st={dur - 2.0:.3f}:d=2.0"
+    else:
+        vf += ";[vc]null[v]"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(intro), "-i", str(body), "-i", str(audio),
+                    "-filter_complex", vf, "-map", "[v]", "-map", "2:a", "-af", af, "-t", f"{dur:.3f}",
+                    "-c:v", "libx264", "-preset", "medium", "-tune", "film", "-crf", "20", "-maxrate", "12M",
+                    "-bufsize", "24M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+                    "-movflags", "+faststart", str(out)], check=True)
+    return out
+
+
 def media_duration(path: Path) -> float:
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                         str(path)], capture_output=True, text=True, check=True)
@@ -1217,23 +1238,59 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
 
     peak = np.abs(tl.narration).max() or 1.0
     audio_path = out_dir / "audio_mix.wav"
+    # With the edit layer and a long intro, the intro and the film get ONE continuous score:
+    # the music starts on the first logo frame and carries straight into the hook.
+    lead = 0.0
+    want_intro = bool(intro and intro.exists() and (sample or not preview))
+    if edit is not None and want_intro and intro.with_suffix(".vo.wav").exists():
+        lead = media_duration(intro)
     if edit is not None:
-        from src import doc_audio
-        concl = tl.anchors.get("conclusion")
+        from src import branding, doc_audio
+        L = lead
+        narr = doc_audio.resample_mono(tl.narration, tl.sr)
+        speech = [(a + L, b + L) for a, b in tl.speech]
+        anchors = {k: v + L for k, v in tl.anchors.items()}
+        anchors["intro"] = 0.0
+        swells = [(a + L, b + L) for a, b in tl.swells]
+        hits: list = [h + L for h in tl.hits]
+        whooshes: list = [w + L for w in tl.whooshes]
+        ramps = []
+        if L:
+            tm = branding.intro_timing(L)
+            vo = doc_audio.decode(intro.with_suffix(".vo.wav"), channels=1)[:, 0]
+            head = np.zeros(int(round(L * doc_audio.SR)), np.float32)
+            i = int(tm["vo_at"] * doc_audio.SR)
+            head[i:i + len(vo)] += vo[: len(head) - i]
+            narr = np.concatenate([head, narr])
+            # welcome line: a lighter duck (music ≈13 dB under it) so the logo keeps its score
+            vo_end = tm["vo_at"] + len(vo) / doc_audio.SR
+            speech.insert(0, (tm["vo_at"], vo_end - 0.7, 0.42))      # music returns as the line ends
+            hits.insert(0, (tm["reveal"], -17.0))                      # logo reveal impact
+            whooshes = [(tm["reveal"], -27.0), (L + 0.1, -30.0)] + [w for w in whooshes if w > L + 3]
+            boost = doc_audio.INTRO_BOOST
+            ramps = [(0.0, tm["reveal"], 5.0, boost), (tm["reveal"], L - 0.5, boost, boost),
+                     (L - 0.5, L + 0.8, boost - 1.5, 2.0)]
+        total = L + tl.duration
+        concl = anchors.get("conclusion")
         raw = doc_audio.build_mix(
-            tl.narration, tl.sr, tl.speech, tl.anchors, tl.swells, tl.hits, tl.whooshes,
-            edit.get("music") if music else None, config.BASE_DIR, tl.duration,
-            crescendo=(concl, tl.anchors.get("end_screen", tl.duration)) if concl else None,
-            out_dir=out_dir)
+            narr, doc_audio.SR, speech, anchors, swells, hits, whooshes,
+            edit.get("music") if music else None, config.BASE_DIR, total,
+            crescendo=(concl, anchors.get("end_screen", total)) if concl else None,
+            out_dir=out_dir, ramps=ramps)
         doc_audio.write_wav(out_dir / "audio_premix.wav", raw)
+        del raw
         m = doc_audio.loudnorm(out_dir / "audio_premix.wav", audio_path)
         log.info("mix loudness before normalisation: %s LUFS, %s dBTP", m["input_i"], m["input_tp"])
+        if L:
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{L}", "-i", str(audio_path),
+                            "-c:a", "pcm_s16le", str(out_dir / "audio_body.wav")], check=True)
     else:
         mix = tl.narration.copy()
         mix *= 0.89 / peak                                         # ≈ -1 dBFS voice peak
         if music:
             mix += ambient_pad(tl.duration, tl.sr, mix)
         write_wav(audio_path, mix, tl.sr)
+    body_audio = out_dir / "audio_body.wav" if lead else audio_path
     write_wav(out_dir / "narration.wav", tl.narration * 0.89 / peak, tl.sr)
     (out_dir / "timeline.json").write_text(json.dumps({
         "duration": round(tl.duration, 2), "anchors": {k: round(v, 2) for k, v in tl.anchors.items()},
@@ -1242,11 +1299,11 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
         "shots": [[round(x.start, 2), round(x.end, 2), tl.prompts[x.image_key].get("file"), x.variant % 8]
                   for x in tl.shots]}, indent=1, ensure_ascii=False), encoding="utf-8")
 
-    if sample:                       # review sample: intro + hook + story + first chapter transition
+    if sample:                       # review sample: intro + hook + story + Chapter 1 transition
         c1 = tl.anchors.get("chapter_1", 90.0)
         after = [b for a, b in tl.speech if a >= c1]
-        preview, preview_start = (after[min(2, len(after) - 1)] if after else c1 + 15) + 1.5, 0.0
-    intro_dur = media_duration(intro) if intro and intro.exists() and (sample or not preview) else 0.0
+        preview, preview_start = (after[min(1, len(after) - 1)] if after else c1 + 12) + 3.0, 0.0
+    intro_dur = media_duration(intro) if want_intro else 0.0
     write_srt(out_dir / "subtitles.srt", tl.cues + tl.end_cues, offset=intro_dur)
 
     shotlist = [{"file": e.get("file"), "split_with": e.get("split_with"),
@@ -1263,26 +1320,27 @@ def generate_documentary(script_path: Path, *, out_dir: Path | None = None, engi
     plates = load_plates(tl, out_dir, images_dir, allow_missing)
     make_thumbnail(doc, plates[0], out_dir / "thumbnail.jpg")
 
-    if sample:
-        body = render_video(tl, plates, audio_path, out_dir / "sample_body.mp4", fps=fps,
-                            burn_subs=burn_subs, limit=preview, start=0.0)
-        video_path = out_dir / "sample.mp4"
-        if intro_dur:
-            concat_with_intro(intro, body, video_path, fps)
-            body.unlink()
+    def finish(body: Path, final: Path, tail_fade: bool = False) -> Path:
+        if lead:                     # one continuous score over intro + film
+            mux_with_intro(intro, body, audio_path, final, fps, lead + media_duration(body), tail_fade)
+        elif intro_dur:
+            concat_with_intro(intro, body, final, fps)
         else:
-            body.replace(video_path)
+            body.replace(final)
+            return final
+        body.unlink()
+        return final
+
+    if sample:
+        body = render_video(tl, plates, body_audio, out_dir / "sample_body.mp4", fps=fps,
+                            burn_subs=burn_subs, limit=preview, start=0.0)
+        video_path = finish(body, out_dir / "sample.mp4", tail_fade=True)
     elif preview:
-        video_path = render_video(tl, plates, audio_path, out_dir / "preview.mp4", fps=fps,
+        video_path = render_video(tl, plates, body_audio, out_dir / "preview.mp4", fps=fps,
                                   burn_subs=burn_subs, limit=preview, start=preview_start)
     else:
-        body = render_video(tl, plates, audio_path, out_dir / "body.mp4", fps=fps, burn_subs=burn_subs)
-        video_path = out_dir / "video.mp4"
-        if intro_dur:
-            concat_with_intro(intro, body, video_path, fps)
-            body.unlink()
-        else:
-            body.replace(video_path)
+        body = render_video(tl, plates, body_audio, out_dir / "body.mp4", fps=fps, burn_subs=burn_subs)
+        video_path = finish(body, out_dir / "video.mp4")
     log.info("Done → %s", video_path)
     return {"video": str(video_path), "out_dir": str(out_dir), "duration": media_duration(video_path),
             "intro_seconds": intro_dur, "engine": narrator.engine, "chapters": meta["chapters"]}

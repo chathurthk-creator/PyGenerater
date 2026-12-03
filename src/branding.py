@@ -225,15 +225,30 @@ def _sfx(duration: float, sr: int, hits: list[float], riser_end: float, out_star
     return out
 
 
+# Timings of the long (documentary) intro. The documentary mixer scores it as one piece with the
+# film, so it imports these to place the reveal impact, the welcome line and the music build.
+INTRO_LONG = {"duration": 15.0, "reveal": 2.6, "vo_at": 3.8, "seg_rate": 0.8, "shine2": 11.2, "out": 13.9}
+
+
+def intro_timing(duration: float) -> dict:
+    if duration >= 12:
+        return dict(INTRO_LONG, duration=duration, out=duration - 1.1)
+    return {"duration": duration, "reveal": 1.05, "vo_at": 0.75, "seg_rate": 1.0, "shine2": None,
+            "out": duration - 0.85}
+
+
 def build_intro(out_path: Path, narrator, work_dir: Path, duration: float = 8.0) -> Path:
+    """Logo intro. 8 s: the original short sting. 15 s (documentary): a slower energy build,
+    the reveal at 2.6 s, the original logo animation at 0.8× speed, then a held logo with a
+    slow push-in and a second glint, and a light sweep into the film — no empty frames."""
     up = Upscaler()
     seg = logo_segment(up, work_dir / "logo_frames")
     sr = narrator.sr
     vo = narrator.synth(INTRO_VO)
-    vo_start = 0.75
-    reveal_at = 1.05
+    tm = intro_timing(duration)
+    vo_start, reveal_at, out_t = tm["vo_at"], tm["reveal"], tm["out"]
     seg_t0 = reveal_at - 0.05
-    out_t = duration - 0.85
+    build = reveal_at / 1.05                       # stretch of the energy build-up
 
     n = int(duration * sr)
     audio = _sfx(duration, sr, hits=[reveal_at], riser_end=reveal_at, out_start=out_t - 0.2) * 0.5
@@ -243,6 +258,7 @@ def build_intro(out_path: Path, narrator, work_dir: Path, duration: float = 8.0)
     wav = work_dir / "intro_audio.wav"
     from src.documentary import write_wav
     write_wav(wav, audio, sr)
+    write_wav(out_path.with_suffix(".vo.wav"), vo, sr)      # the welcome line, for the documentary mix
 
     cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
            "-r", str(FPS), "-i", "pipe:0", "-i", str(wav), "-map", "0:v", "-map", "1:a",
@@ -252,10 +268,13 @@ def build_intro(out_path: Path, narrator, work_dir: Path, duration: float = 8.0)
     proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for fi in range(int(duration * FPS)):
         t = fi / FPS
-        energy = _energy_frame(t) if t < reveal_at + 0.6 else None
-        si = min(max(int((t - seg_t0) * FPS), 0), len(seg) - 1)
-        logo = _zoom(seg[si], 1.0 + 0.05 * _ease((t - seg_t0) / (duration - seg_t0)))
-        logo = _shine(logo, t, 2.6)
+        energy = _energy_frame(t / build) if t < reveal_at + 0.6 else None
+        si = min(max(int((t - seg_t0) * FPS * tm["seg_rate"]), 0), len(seg) - 1)
+        push = 0.05 if duration < 12 else 0.09
+        logo = _zoom(seg[si], 1.0 + push * _ease((t - seg_t0) / (duration - seg_t0)))
+        logo = _shine(logo, t, reveal_at + 1.55)
+        if tm["shine2"]:
+            logo = _shine(logo, t, tm["shine2"], dur=1.4)
         if t < reveal_at:
             frame = energy
         else:

@@ -32,9 +32,9 @@
       "C": "assets/music/trackC_documentary-piano-background_191757.mp3"
     },
     "cues": [
-      {"anchor": "start",      "offset": 0.0,  "track": "B", "from": 0.0,  "xfade": 1.5, "note": "hook: B's opening build"},
+      {"anchor": "intro",      "offset": 0.0,  "track": "B", "from": 0.0,  "xfade": 0.3, "note": "from the first logo frame: B's opening build, carries through the hook"},
       {"anchor": "story",      "offset": -1.2, "track": "C", "from": 0.0,  "xfade": 2.5, "note": "introduction: soft piano"},
-      {"anchor": "title_card", "offset": -0.8, "track": "B", "from": 16.0, "xfade": 2.5, "note": "title swell, carries Chapter 1"}
+      {"anchor": "title_card", "offset": -0.8, "track": "B", "from": 34.0, "xfade": 2.5, "note": "title swell, carries Chapter 1 (continues where the hook left B, no repeat)"}
     ]
   }
 }
