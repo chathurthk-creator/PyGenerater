@@ -1,7 +1,9 @@
 # CS Vault: *India's Delimitation Bill Explained: Who Gains, Who Loses?*
 ### 850 Seats, Women's Reservation and the Battle Over Federal Representation
 
-**Status: Stage 4 package complete; ChatGPT images in review; voice-recording script ready. The producer records the narration in their own voice (no AI narration or TTS).**
+**Status: ON HOLD (5 Dec 2026).** CS Vault has moved to mystery storytelling. Everything here is preserved unchanged so the project can be resumed: the approved Stage 4 package, the 40 reviewed ChatGPT images (stored outside the repo), the voice-recording script (`09`) and the unapproved story-driven draft (`10`). Do not continue the rewrite or generate assets until the producer resumes it.
+
+*Previous status:* Stage 4 package complete; ChatGPT images in review; voice-recording script ready. The producer records the narration in their own voice (no AI narration or TTS).
 - **ChatGPT generates every image.** Claude prepares the prompts only.
 - No images have been generated and no video has been rendered.
 - Image generation starts only after you approve this package.
