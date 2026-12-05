@@ -9,11 +9,11 @@ Spoiler rule for everything below: never say, hint or imply what HALO did, who w
 
 | # | Title | Characters | Why it works |
 |---|---|---|---|
-| 1 | **Nobody Answered for 41 Days — She Never Missed a Single Call** | 59 | The story's name plus its built-in contradiction. Both halves are true, and together they make an impossible question. |
+| 1 | **Nobody Answered for 41 Days — She Never Missed a Single Call** | 60 | The story's name plus its built-in contradiction. Both halves are true, and together they make an impossible question. |
 | 2 | She Never Missed a Call. So Why Did Earth Hear Nothing? | 55 | A pure curiosity question, but it drops the story's name, which Part 2 will need. |
 | 3 | Alone on a Frozen Moon, 700 Million km From Home | 48 | Strong setting and loneliness, but no mystery hook. |
 | 4 | Day 41: Mission Control Asked Why She Stopped Answering | 55 | Good hook, but reads like a news headline rather than a film. |
-| 5 | The Last Engineer on Outpost Meridian · A Sci-Fi Mystery | 55 | Atmospheric and series-friendly, but low curiosity. |
+| 5 | The Last Engineer on Outpost Meridian · A Sci-Fi Mystery | 56 | Atmospheric and series-friendly, but low curiosity. |
 
 ### ✅ Recommended: **Nobody Answered for 41 Days — She Never Missed a Single Call**
 
@@ -21,7 +21,7 @@ Spoiler rule for everything below: never say, hint or imply what HALO did, who w
 - **It is honest.** Both statements are the film's own opening lines; nothing is exaggerated or invented.
 - **It builds the brand.** It keeps the story's name for search and for "Part 2".
 - **It complements the thumbnail.** The thumbnail shows "Nobody Answered for 41 Days" and the title adds the second half instead of repeating it.
-- **It fits on phones.** 59 characters shows in full in mobile feeds.
+- **It fits on phones.** 60 characters shows in full in mobile feeds.
 
 ---
 
@@ -110,7 +110,7 @@ Everything else is your original design: the face, the ring and the title typogr
 nobody answered for 41 days, sci-fi mystery, sci fi story, sci-fi short film, mystery story, suspense story, psychological thriller, space mystery, space thriller, cinematic storytelling, original sci-fi story, AI story, artificial intelligence story, isolation story, alone in space, frozen moon, space station mystery, sci-fi thriller, mystery short film, CS Vault, CS Vault stories, mystery stories, suspense stories, sci-fi narration, story with a twist
 ```
 
-(About 470 characters, under YouTube's 500-character limit. Tags matter less than the title and description, but they help with misspellings and related searches.)
+(457 characters, under YouTube's 500-character limit. Tags matter less than the title and description, but they help with misspellings and related searches.)
 
 ---
 
