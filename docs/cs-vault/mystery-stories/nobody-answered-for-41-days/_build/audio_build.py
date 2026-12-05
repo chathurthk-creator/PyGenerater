@@ -13,7 +13,7 @@ import build  # noqa: E402  (locked timings)
 from build import rows, SCENES, TOTAL, ts, words  # noqa: E402
 from audio_direction import (MUSIC_V2, SYNTH_V2, SILENCES_V2,  # noqa
                              VOICES, LEXICON, NARR, DIALOGUE, ORDER, LEAD, TRACKS, MUSIC, SILENCES, SFX,  # noqa
-                             LEAD_DEFAULT, DELIVERY, HOLD, MIN_SCENE, TAIL, PAUSE_BEAT, PAUSE_LONG, TURN_GAP, READ_WPS)  # noqa: E402
+                             LEAD_DEFAULT, CARD_S, ENDSCREEN_S, DELIVERY, HOLD, MIN_SCENE, TAIL, PAUSE_BEAT, PAUSE_LONG, TURN_GAP, READ_WPS)  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TTS = os.path.join(ROOT, "tts")
@@ -115,7 +115,7 @@ def export_json():
                            speed=DELIVERY.get(i, 1.0), hold=HOLD.get(i, 0.0)))
     cfg = dict(total=round(TOTAL, 3), intro=dict(start=round(INTRO_AT, 3), dur=build.INTRO),
                voices={k: dict(engine_voice=v["engine_voice"], lang=v["lang"], speed=v["speed"]) for k, v in VOICES.items()},
-               scenes=scenes, retime=dict(min_scene=MIN_SCENE, tail=TAIL))
+               scenes=scenes, retime=dict(min_scene=MIN_SCENE, tail=TAIL, card=CARD_S, endscreen=ENDSCREEN_S))
     os.makedirs(TTS, exist_ok=True)
     json.dump(cfg, open(os.path.join(TTS, "tts_lines.json"), "w"), indent=1)
     return cfg
@@ -207,6 +207,11 @@ def build_audio_doc(rep, mix):
         L.append(f"| {sid} | {ts(st)} | {vin} | {who} | {spd} | {mus} | {fx[0][2] if fx else '—'} |")
         if sid == "S02":
             L.append(f"| INTRO | {ts(cfg['intro']['start'])} | — | — | — | — | CS Vault intro ({cfg['intro']['dur']:.1f} s) |")
+            if "card" in cfg:
+                L.append(f"| CARD | {ts(cfg['card']['start'])} | — | — | — | soft air swell | 'For the best experience, wear headphones.' ({cfg['card']['dur']:.1f} s) |")
+    if "endscreen" in cfg:
+        e = cfg["endscreen"]
+        L.append(f"| END SCREEN | {ts(e['start'])} | — | — | — | haunting tritone drone | 'STAY TUNED FOR PART 2' + CS Vault logo + amber ring; distant HALO chime ({e['dur']:.1f} s) |")
     L += ["", "## 5. Music cue sheet", "", "| Cue | Track | Film in | Film out | File offset | Clip gain | Fade in/out | Action |",
           "|---|---|---|---|---|---|---|---|"]
     acts = {m["id"]: m for m in MUSIC_V2}

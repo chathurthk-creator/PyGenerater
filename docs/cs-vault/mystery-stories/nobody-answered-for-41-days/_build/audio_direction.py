@@ -289,6 +289,8 @@ DELIVERY = {
 HOLD = {2: 0.6, 8: 0.3, 14: 0.2, 17: 0.5, 22: 0.6, 24: 0.3, 26: 0.5, 29: 0.4, 30: 0.8, 31: 0.6, 33: 0.8,
         34: 0.4, 35: 3.0}
 MIN_SCENE = 4.0
+# Final-version cards: headphone card straight after the CS Vault intro; Part 2 end screen after S35.
+CARD_S, ENDSCREEN_S = 3.0, 6.0
 TAIL = 0.25
 # Pause markup values for v2 (v1: || 0.55 s, ||| 1.1 s, dialogue turn 0.6 s, read 3.0 words/s).
 PAUSE_BEAT, PAUSE_LONG, TURN_GAP, READ_WPS = 0.3, 0.55, 0.3, 3.6

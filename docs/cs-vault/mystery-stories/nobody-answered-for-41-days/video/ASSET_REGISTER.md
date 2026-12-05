@@ -60,4 +60,6 @@ Python 3, numpy, Pillow (MIT-CMU), soundfile (BSD-3), and FFmpeg 6.1.1 (LGPL/GPL
 | Asset | Source | Notes |
 |---|---|---|
 | `assets/intro/CS_Vault_intro.mp4` | CS Vault channel intro supplied by the channel owner (`CS_Vault_intro_with_voice_preview.mp4`) | 21.1 s, 1920×1080, 30 fps, with its own voice and audio (about −14.4 LUFS). Used unaltered after S02. The owner confirms the rights to its visuals, voice and any music in it. |
+| `assets/branding/CS_Vault_logo_frame.png` | Still frame (17 s) from the supplied CS Vault intro | Used for the Part 2 end screen. |
+| Inter / Inter Display fonts (headphone card, end screen) | SIL Open Font License 1.1 | Free, including commercial use. |
 | "CS VAULT" watermark | Text set in DejaVu Sans | Subtle, bottom-right, throughout the story scenes. |

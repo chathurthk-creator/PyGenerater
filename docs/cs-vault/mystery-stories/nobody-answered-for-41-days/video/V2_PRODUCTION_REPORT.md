@@ -1,9 +1,26 @@
-# v2 production report — Nobody Answered for 41 Days
+# v2 / final production report — Nobody Answered for 41 Days
 
 **Render:** `video/render/NobodyAnswered41Days_v2.mp4`, 1920×1080, 16:9, 30 fps, H.264 High (CRF 17), AAC-LC 320 kb/s 48 kHz stereo, master −14.3 LUFS, true peak −1.3 dBFS.
 **Length:** 5:41.4 (story 5:20.3 plus the 21.1 s CS Vault intro after S02). v1 was 6:11.7.
 
 Unchanged from v1: the story, narration words, dialogue, scene order (S01–S35) and on-screen text. The script check `_build/audio_build.py` still passes word for word. v1's scripts, timings and report are kept in `versions/v1/production/`, and the v1 MP4 stays in `video/render/`.
+
+## Final version additions (on top of the approved v2)
+
+**Final render:** `video/render/NobodyAnswered41Days_final.mp4`, 5:50.4 (v2 plus 3 s for the headphone card and 6 s for the end screen). Same export settings; master −14.3 LUFS. The approved v2 MP4 is kept alongside it.
+
+1. **Headphone card (0:33.5–0:36.5).**
+   - Placement: straight after the CS Vault intro and before S03. The S01–S02 hook still opens the film unchanged.
+   - Text: "For the best experience, wear headphones." in Inter Light.
+   - Design: a thin line headphone icon and a short amber rule on a dark radial background.
+   - Motion: 0.5 s fade in, a slow 6 px settle, 0.6 s fade out.
+   - Sound: a soft air swell over a faint warm low tone (original synth `card_air`); the station bed fades in under its last second.
+2. **Part 2 end screen (5:44.4–5:50.4).**
+   - Placement: after S35 plays in full. The final narration, the end title and the fade to black are intact, then a brief pause.
+   - Content: the CS Vault logo, taken from your intro's final frame and keyed so it floats on a dark navy background; HALO's amber ring breathing slowly behind it; "STAY TUNED FOR PART 2" (Inter Display SemiBold); an amber rule; "The story isn't over yet..." in amber italic.
+   - Motion: 1.2 s fade in (the words follow 0.6 s after the logo) and 1.4 s fade out.
+   - Sound: an unresolved, slowly beating tritone drone with a faint high whistle and a breath rising into the title (original synth `haunt`), plus a distant, slowed HALO chime at +1.4 s. About 6 dB under the ending: noticeable, curious, no jump scare.
+3. **Unchanged:** story, narration, dialogue, scene lengths, visuals. The voice files are byte-identical to v2; only the start times after the intro move by +3 s, and the subtitles follow.
 
 ## 1. Narration pace and delivery
 

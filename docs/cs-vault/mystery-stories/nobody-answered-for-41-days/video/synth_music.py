@@ -129,6 +129,32 @@ def _piano_note(freq, seconds, vel=0.7):
     return x
 
 
+def card_air(seconds=3.0):
+    """Headphone card: a soft stereo-feeling air swell over a faint, warm low tone (no hit)."""
+    n = int(seconds * SR)
+    t = np.arange(n) / SR
+    env = np.sin(np.pi * np.clip(t / seconds, 0, 1)) ** 1.5
+    air = _fft_band(RNG.standard_normal(n), 400, 5000, 2)
+    air = air / np.std(air) * 0.35
+    tone = 0.5 * np.sin(2 * np.pi * 98 * t) + 0.25 * np.sin(2 * np.pi * 147 * t) + 0.12 * np.sin(2 * np.pi * 196.4 * t)
+    return _norm((air + tone) * env, 0.7)
+
+
+def haunt(seconds=6.0):
+    """End screen: a slow, unresolved low drone (Eb + A, a tritone) with beating, a faint high whistle
+    and a reversed-reverb breath rising into the title. Haunting, curious, no jump scare."""
+    n = int(seconds * SR)
+    t = np.arange(n) / SR
+    drone = (np.sin(2 * np.pi * 77.78 * t) + np.sin(2 * np.pi * 78.2 * t) + 0.6 * np.sin(2 * np.pi * 110.0 * t)
+             + 0.35 * np.sin(2 * np.pi * 155.56 * t + 0.5 * np.sin(2 * np.pi * 0.3 * t)))
+    whistle = 0.06 * np.sin(2 * np.pi * (1244.5 + 6 * np.sin(2 * np.pi * 0.5 * t)) * t)
+    breath = _fft_band(RNG.standard_normal(n), 300, 3000, 2)
+    breath = breath / np.std(breath) * 0.25 * np.clip(t / 2.0, 0, 1) ** 3 * (t < 2.2)
+    breath = reverb(breath, 2.5, 0.8)[:n]
+    env = np.minimum(1, t / 1.2) * np.minimum(1, (seconds - t) / 1.8)
+    return _norm((drone * 0.4 + whistle + breath) * np.clip(env, 0, 1), 0.75)
+
+
 def midi(m):
     return 440.0 * 2 ** ((m - 69) / 12)
 

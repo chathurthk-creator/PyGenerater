@@ -2,7 +2,7 @@
 """
 Renders the picture for "Nobody Answered for 41 Days" (1920x1080, 30 fps) and muxes the master audio.
 
-  python render_video.py                 full render -> render/NobodyAnswered41Days_v2.mp4
+  python render_video.py                 full render -> render/NobodyAnswered41Days_final.mp4
   python render_video.py --preview 60    first 60 s only (quick check)
   python render_video.py --stills        one contact frame per scene -> render/qc/
 
@@ -35,6 +35,8 @@ TOTAL = CFG["total"]
 SC = CFG["scenes"]
 INTRO = (CFG["intro"]["start"], CFG["intro"]["start"] + CFG["intro"]["dur"])
 INTRO_CLIP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "intro", "CS_Vault_intro.mp4")
+CARD = (CFG["card"]["start"], CFG["card"]["start"] + CFG["card"]["dur"]) if "card" in CFG else None
+ENDS = (CFG["endscreen"]["start"], CFG["endscreen"]["start"] + CFG["endscreen"]["dur"]) if "endscreen" in CFG else None
 VOX = {x["file"]: x for x in REP if x.get("file")}
 IMG_DIR = os.path.join(HERE, "assets", "images")
 OUT_DIR = os.path.join(HERE, "render")
@@ -106,7 +108,7 @@ def placeholder(i):
     return im
 
 
-VERSION = "v2"
+VERSION = "final"
 
 
 def image_path(i):
@@ -305,6 +307,94 @@ def intro_frame(t):
     return np.asarray(im.convert("RGB"), dtype=np.float32)
 
 
+# ------------------------------------------------------------------ final-version cards
+INTER = "/usr/share/fonts/opentype/inter/"
+F_CARD = ImageFont.truetype(INTER + "Inter-Light.otf", 46)
+F_ES_TITLE = ImageFont.truetype(INTER + "InterDisplay-SemiBold.otf", 70)
+F_ES_SUB = ImageFont.truetype(INTER + "Inter-LightItalic.otf", 40)
+
+
+def radial_bg(cx, cy, inner, outer, radius):
+    yy, xx = np.mgrid[0:H, 0:W]
+    r = np.clip(np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2) / radius, 0, 1)[..., None] ** 1.4
+    return np.array(inner, np.float32) * (1 - r) + np.array(outer, np.float32) * r
+
+
+def _headphones(d, cx, cy, col):
+    d.arc([cx - 70, cy - 78, cx + 70, cy + 62], 180, 360, fill=col, width=7)
+    for sx in (-1, 1):
+        x = cx + sx * 70
+        d.rounded_rectangle([x - 16, cy - 4, x + 16, cy + 58], radius=12, outline=col, width=6)
+        d.line([(x, cy - 10), (x, cy - 4)], fill=col, width=7)
+
+
+def _card_layer():
+    L = text_layer(lambda d: (_headphones(d, W / 2, 430, (232, 232, 236, 235)),
+                              spaced(d, (W / 2, 548), "For the best experience, wear headphones.", F_CARD,
+                                     (232, 232, 236, 255), 2),
+                              d.line([(W / 2 - 90, 632), (W / 2 + 90, 632)], fill=AMBER + (200,), width=2)))
+    return L
+
+
+CARD_BG = radial_bg(W / 2, H / 2, (16, 19, 27), (2, 3, 5), 1100)
+CARD_L = _card_layer()
+
+
+def card_frame(t):
+    lt, d = t - CARD[0], CARD[1] - CARD[0]
+    a = max(0.0, min(1.0, lt / 0.5, (d - lt) / 0.6))
+    im = Image.fromarray(np.clip(CARD_BG * (0.35 + 0.65 * a), 0, 255).astype(np.uint8)).convert("RGBA")
+    L = CARD_L.copy()
+    L.putalpha(L.getchannel("A").point(lambda v: int(v * a)))
+    im.alpha_composite(L, (0, int(6 * (1 - min(1.0, lt / 1.2)))))  # a slow 6 px settle
+    return np.asarray(im.convert("RGB"), dtype=np.float32)
+
+
+def _end_layers():
+    bg = radial_bg(W / 2, 400, (18, 22, 34), (2, 3, 6), 1150)
+    # CS Vault logo from the channel intro's final frame, softly vignetted into the dark
+    logo = Image.open(os.path.join(HERE, "assets", "branding", "CS_Vault_logo_frame.png")).convert("RGB")
+    logo = logo.crop((330, 0, 1590, 860)).resize((780, 532), Image.LANCZOS)
+    arr = np.asarray(logo, dtype=np.float32)
+    # luminance key: the intro's dark starfield drops away, the gold and the glowing wings stay
+    lum = arr.max(axis=2)
+    alpha = np.clip((lum - 38) / 70, 0, 1) ** 1.2
+    yy, xx = np.mgrid[0:532, 0:780]
+    edge = np.clip(np.minimum.reduce([xx, 779 - xx, yy, 531 - yy]) / 50.0, 0, 1)  # feathered borders
+    logo.putalpha(Image.fromarray((alpha * edge * 255).astype(np.uint8)))
+    # HALO's amber ring: thin, glowing, behind the emblem
+    cy, r = 330, 315
+    ring = text_layer(lambda d: d.ellipse([W / 2 - r, cy - r, W / 2 + r, cy + r], outline=AMBER + (150,), width=5))
+    glow = text_layer(lambda d: d.ellipse([W / 2 - r, cy - r, W / 2 + r, cy + r], outline=AMBER + (255,), width=22)).filter(
+        ImageFilter.GaussianBlur(26))
+    text = text_layer(lambda d: (spaced(d, (W / 2, 700), "STAY TUNED FOR PART 2", F_ES_TITLE, (238, 238, 240, 255), 9),
+                                 d.line([(W / 2 - 120, 806), (W / 2 + 120, 806)], fill=AMBER + (220,), width=2),
+                                 spaced(d, (W / 2, 830), "The story isn't over yet...", F_ES_SUB, AMBER + (255,), 2)))
+    return bg, logo, ring, glow, text
+
+
+ES_BG, ES_LOGO, ES_RING, ES_GLOW, ES_TEXT = _end_layers()
+
+
+def end_frame(t):
+    lt, d = t - ENDS[0], ENDS[1] - ENDS[0]
+    a = max(0.0, min(1.0, lt / 1.2, (d - lt) / 1.4))  # smooth fade in and out
+    im = Image.fromarray(np.clip(ES_BG * a, 0, 255).astype(np.uint8)).convert("RGBA")
+    pulse = 0.55 + 0.25 * math.sin(2 * math.pi * lt / 3.2)  # the ring breathes, slowly
+    for layer, k in ((ES_GLOW, 0.35 * pulse), (ES_RING, 0.5 + 0.3 * pulse)):
+        L = layer.copy()
+        L.putalpha(L.getchannel("A").point(lambda v: int(v * a * k)))
+        im.alpha_composite(L)
+    lg = ES_LOGO.copy()
+    lg.putalpha(lg.getchannel("A").point(lambda v: int(v * a)))
+    im.alpha_composite(lg, (W // 2 - 390, 70))
+    ta = max(0.0, min(1.0, (lt - 0.6) / 1.0, (d - lt) / 1.4))  # the words arrive just after the logo
+    L = ES_TEXT.copy()
+    L.putalpha(L.getchannel("A").point(lambda v: int(v * ta)))
+    im.alpha_composite(L)
+    return np.asarray(im.convert("RGB"), dtype=np.float32)
+
+
 END_TITLE = text_layer(lambda d: spaced(d, (W / 2, 470), "NOBODY ANSWERED FOR 41 DAYS", F_TITLE, (236, 236, 236, 255), 6))
 
 
@@ -317,6 +407,10 @@ def scene_index(t):
 
 
 def composite(t):
+    if CARD and CARD[0] <= t < CARD[1]:
+        return card_frame(t), False
+    if ENDS and t >= ENDS[0]:
+        return end_frame(t), False
     if INTRO[0] <= t < INTRO[1]:
         if os.path.exists(INTRO_CLIP):
             return np.zeros((H, W, 3), dtype=np.float32), False  # the real intro clip is laid in at the mux
@@ -373,7 +467,8 @@ def render_frame_fast(n):
             y -= 16
         s35 = VOX["S35_NAR"]["film_out"] + 0.4
         if t > s35:
-            a2 = min(1.0, (t - s35) / 1.2) * max(0.0, min(1.0, (TOTAL - t) / 0.4))
+            s35_end = SC[-1]["start"] + SC[-1]["dur"]
+            a2 = min(1.0, (t - s35) / 1.2) * max(0.0, min(1.0, (s35_end - t) / 0.4))
             L = END_TITLE.copy()
             L.putalpha(L.getchannel("A").point(lambda v: int(v * a2)))
             im.alpha_composite(L)

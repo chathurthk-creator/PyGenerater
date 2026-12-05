@@ -31,6 +31,8 @@ START = {s["id"]: s["start"] for s in CFG["scenes"]}
 END = {s["id"]: s["start"] + s["dur"] for s in CFG["scenes"]}
 INTRO = (CFG["intro"]["start"], CFG["intro"]["start"] + CFG["intro"]["dur"])
 INTRO_CLIP = os.path.join(ROOT, "video", "assets", "intro", "CS_Vault_intro.mp4")
+CARD = (CFG["card"]["start"], CFG["card"]["start"] + CFG["card"]["dur"]) if "card" in CFG else None
+ENDS = (CFG["endscreen"]["start"], CFG["endscreen"]["start"] + CFG["endscreen"]["dur"]) if "endscreen" in CFG else None
 VOX = {x["file"]: x for x in REP if x.get("file")}
 READS = [x for x in REP if x["role"] == "TEXT"]
 OUT = os.path.join(HERE, "render", "audio")
@@ -174,8 +176,9 @@ def build_music():
                             gain_db=round(gain, 1), fade_in=c["fade_in"], fade_out=fo, role=c["role"]))
     # ---- original synth layers
     syn = np.zeros((N, 2), dtype=np.float32)
-    end = VOX["S35_NAR"]["film_out"] + 4.0
-    for a_, b_ in ((0.0, INTRO[0]), (INTRO[1], end)):
+    end = END["S35"] if ENDS else VOX["S35_NAR"]["film_out"] + 4.0
+    story_from = CARD[1] - 0.8 if CARD else INTRO[1]
+    for a_, b_ in ((0.0, INTRO[0]), (story_from, end)):
         b = SM.bed(b_ - a_)
         place(syn, b, a_, -17, 2.0 if a_ else 0.5, 1.0 if a_ else 0.3)
     hits = []
@@ -206,6 +209,10 @@ def build_music():
     place(syn, piano, p0, -17, 0.05, 3.0)
     cue_log.append(dict(id="SYN", track="synth", film_in=0.0, film_out=round(end, 2), file_offset=0, gain_db=-17,
                         fade_in=0.5, fade_out=1.0, role="Station bed, bass pulses, risers, swells, felt piano"))
+    if CARD:  # headphone card: a soft atmospheric swell, gone before S03 begins
+        place(syn, SM.card_air(CARD[1] - CARD[0]), CARD[0], -15, 0.3, 0.6)
+    if ENDS:  # Part 2 end screen: haunting, unresolved drone and a distant, slowed HALO chime
+        place(syn, SM.haunt(ENDS[1] - ENDS[0]), ENDS[0], -8)
     mus += syn
     # S26: 1.6 s of total digital silence
     s0 = int(VOX["S26_NAR"]["film_out"] * SR)
@@ -303,6 +310,9 @@ def build_sfx():
     one("key_taps_two", START["S33"] + 0.05, -10)
     one("msg_outgoing", START["S33"] + 0.85, -14)
     one("halo_chime_soft", VOX["S34_HALO_1"]["film_in"] - 0.5, -12)
+    if ENDS:
+        one("halo_chime_low", ENDS[0] + 1.4, -12)
+        ev.append(("bed", segment("static_bed", ENDS[0] + 3.2, ENDS[1] - 0.3, -34, 1.5, 1.2)))
     log = []
     for e in ev:
         if e[0] == "one":
@@ -379,7 +389,7 @@ def qc(vo, mus, fx, master):
     rows = []
     for i in range(0, n - w, w):
         t = i / SR
-        if INTRO[0] <= t < INTRO[1]:
+        if INTRO[0] <= t < INTRO[1] or (ENDS and t >= ENDS[0]):
             continue
         rows.append((t, rms_db(vo[i:i + w, 0]), rms_db(mus[i:i + w].mean(1)), rms_db(fx[i:i + w].mean(1)),
                      rms_db(master[i:i + w].mean(1)), rms_db(vb[i:i + w]) - rms_db(bgb[i:i + w])))

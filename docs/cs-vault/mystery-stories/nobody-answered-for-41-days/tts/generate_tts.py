@@ -169,10 +169,16 @@ def main():
             if sc["id"] == "S02":
                 cfg["intro"]["start"] = round(t, 3)
                 t += cfg["intro"]["dur"]
+                if rt.get("card"):  # headphone card right after the intro
+                    cfg["card"] = dict(start=round(t, 3), dur=rt["card"])
+                    t += rt["card"]
+        if rt.get("endscreen"):  # Part 2 end screen after the film's ending
+            cfg["endscreen"] = dict(start=round(t, 3), dur=rt["endscreen"])
+            t += rt["endscreen"]
         cfg["total"] = total = round(t, 3)
         cfg["retimed"] = True
         json.dump(cfg, open(os.path.join(HERE, "tts_lines.json"), "w"), indent=1)
-        print(f"retimed: story {total - cfg['intro']['dur']:.1f} s + intro {cfg['intro']['dur']} s = {total:.1f} s")
+        print(f"retimed: total {total:.1f} s (intro {cfg['intro']['dur']} s, card {rt.get('card', 0)} s, end screen {rt.get('endscreen', 0)} s)")
     stems = {r: np.zeros(int(total * SR) + SR, dtype=np.float32) for r in ("NARRATOR", "HALO", "IRA")}
     report = []
     for sc in cfg["scenes"]:
