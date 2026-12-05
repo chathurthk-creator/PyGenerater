@@ -48,4 +48,4 @@ Timing rule: narration at ~147 wpm + on-screen text read at ~3 words/s + ~1.0 s 
 - Every image is a still; motion comes from slow push-ins, pull-outs, pans and subtle flicker in the edit.
 - On-screen messages: amber monospace for HALO and Ira's station screens; cold white for Earth/Control messages. Type them on with a short typewriter reveal.
 - S19 and S34 are deliberately the same framing — the ring dims in the second one.
-- S03 and S35 mirror each other — the dish is pointing at Earth only in S35.
+- Dish continuity: S04 shows the dish correctly aimed at Earth before the storm. S06 shows the storm knocking it out of alignment, and it stays misaligned (S12, S20) until S21, when Ira repairs and realigns it. S35 mirrors the opening environment of S03, with the dish pointing towards Earth again.
