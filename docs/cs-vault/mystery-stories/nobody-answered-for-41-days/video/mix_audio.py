@@ -18,7 +18,9 @@ import soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "_build"))
-from audio_direction import MUSIC, TRACKS  # noqa: E402
+sys.path.insert(0, HERE)
+from audio_direction import MUSIC_V2, TRACKS  # noqa: E402
+import synth_music as SM  # noqa: E402
 
 SR = 48000
 CFG = json.load(open(os.path.join(ROOT, "tts", "tts_lines.json")))
@@ -28,6 +30,7 @@ N = int(TOTAL * SR) + SR * 2
 START = {s["id"]: s["start"] for s in CFG["scenes"]}
 END = {s["id"]: s["start"] + s["dur"] for s in CFG["scenes"]}
 INTRO = (CFG["intro"]["start"], CFG["intro"]["start"] + CFG["intro"]["dur"])
+INTRO_CLIP = os.path.join(ROOT, "video", "assets", "intro", "CS_Vault_intro.mp4")
 VOX = {x["file"]: x for x in REP if x.get("file")}
 READS = [x for x in REP if x["role"] == "TEXT"]
 OUT = os.path.join(HERE, "render", "audio")
@@ -101,52 +104,112 @@ def anchor(a):
         return VOX["S25_HALO_3"]["film_in"]
     if what == "silence":
         return VOX["S26_NAR"]["film_out"]
+    if what == "after_silence":
+        return VOX["S26_NAR"]["film_out"] + SILENCE_S26 + 0.3
+    if what == "final+3":
+        return VOX["S35_NAR"]["film_out"] + 3.0
     raise ValueError(a)
 
 
+SILENCE_S26 = 1.6
+DUCK_DB, DUCK_LOW_DB, DUCK_ATT, DUCK_REL = -12.0, -6.0, 0.08, 0.45  # speech band / below 250 Hz
+
+
+def lowpass(a, fc):
+    out = a.copy()
+    f = np.fft.rfftfreq(len(a), 1 / SR)
+    for ch in range(a.shape[1]):
+        out[:, ch] = np.fft.irfft(np.fft.rfft(a[:, ch]) / (1 + (f / fc) ** 8), len(a))
+    return out
+
+
+def take(src, off, n, xfade=2.0):
+    """n samples of a track from `off`, looping back (with a crossfade) if the cue outlasts the file."""
+    i0 = int(off * SR)
+    out = src[i0:i0 + n].copy()
+    loop_from = int(min(off, len(src) / 3) * SR)
+    xf = int(xfade * SR)
+    while len(out) < n:
+        nxt = src[loop_from:].copy()
+        k = min(xf, len(out), len(nxt))
+        out[-k:] = out[-k:] * ramp(k, 1, 0)[:, None] + nxt[:k] * ramp(k, 0, 1)[:, None]
+        out = np.concatenate([out, nxt[k:]])
+    return out[:n]
+
+
 def build_music():
+    """v2: 13 track cues from the 4 Pixabay files + original synth layers, all on the music bus (ducked later)."""
     mus = np.zeros((N, 2), dtype=np.float32)
     files = {k: os.path.join(MUSIC_DIR, f"{k}_{v['file']}") for k, v in TRACKS.items()}
-    cache = {}
-    cue_log = []
-    for c in MUSIC:
+    cache, cue_log = {}, []
+    for c in MUSIC_V2:
         k = c["track"]
         if k not in cache:
             cache[k] = load(files[k])
         t0, t1 = anchor(c["start"]), anchor(c["end"])
-        if c["id"] == "M10":
-            t1 = VOX["S35_NAR"]["film_out"] + 1.5
-        a = cache[k][int(c["off"] * SR): int((c["off"] + t1 - t0) * SR)].copy()
-        if c["id"] == "M7":  # sub pulse only: steep low-pass at 200 Hz
-            for ch in range(2):
-                X = np.fft.rfft(a[:, ch])
-                f = np.fft.rfftfreq(len(a), 1 / SR)
-                a[:, ch] = np.fft.irfft(X / (1 + (f / 200.0) ** 8), len(a))
-            gain = c["gain"] - 2
-        else:
-            gain = c["gain"]
-        if c["id"] == "M3":  # 1.5 s dropout on 'already waiting' (S15)
+        a = take(cache[k], c["off"], int((t1 - t0) * SR))
+        gain = c["target"] - TRACKS[k]["lufs"]
+        if c.get("lp"):
+            a = lowpass(a, c["lp"])
+            gain += 5.0  # the low-pass removes most of the measured loudness; compensate
+        if c["id"] == "M4":  # 1.5 s dropout on 'already waiting' (S15)
             ch = VOX["S15_NAR"]["chunks"][1]
             d0 = ch["film_in"] + 0.55 * (ch["film_out"] - ch["film_in"]) - t0
             env = np.ones(len(a))
-            i0, i1, r = int(d0 * SR), int((d0 + 1.5) * SR), int(0.15 * SR)
-            env[i0:i1] = 0
-            env[i0 - r:i0] = ramp(r, 1, 0)
-            env[i1:i1 + r] = ramp(r, 0, 1)
+            i0_, i1_, r = int(d0 * SR), int((d0 + 1.5) * SR), int(0.15 * SR)
+            env[i0_:i1_] = 0
+            env[i0_ - r:i0_] = ramp(r, 1, 0)
+            env[i1_:i1_ + r] = ramp(r, 0, 1)
             a *= env[:, None]
-        if c["id"] == "M9":  # -6 dB under S32 narration
+        if c["id"] == "M12":  # the swell is the release; tuck it 7 dB under S32's narration
             env = np.ones(len(a))
-            i0 = int((START["S32"] - t0) * SR)
-            r = int(1.0 * SR)
-            env[i0:] = db(-6)
-            env[i0 - r:i0] = ramp(r, 1, db(-6))
+            i0_, r = int((START["S32"] - t0) * SR), int(1.0 * SR)
+            if 0 < i0_ < len(a):
+                env[i0_:] = db(-7)
+                env[max(0, i0_ - r):i0_] = ramp(min(r, i0_), 1, db(-7))
             a *= env[:, None]
         fo = c["fade_out"] if c["fade_out"] else 0.04  # hard stops still get a 40 ms de-click
-        if c["id"] == "M10":
-            fo = 3.0
         place(mus, a, t0, gain, c["fade_in"], fo)
         cue_log.append(dict(id=c["id"], track=k, film_in=round(t0, 2), film_out=round(t1, 2), file_offset=c["off"],
-                            gain_db=gain, fade_in=c["fade_in"], fade_out=fo))
+                            gain_db=round(gain, 1), fade_in=c["fade_in"], fade_out=fo, role=c["role"]))
+    # ---- original synth layers
+    syn = np.zeros((N, 2), dtype=np.float32)
+    end = VOX["S35_NAR"]["film_out"] + 4.0
+    for a_, b_ in ((0.0, INTRO[0]), (INTRO[1], end)):
+        b = SM.bed(b_ - a_)
+        place(syn, b, a_, -17, 2.0 if a_ else 0.5, 1.0 if a_ else 0.3)
+    hits = []
+    t, step = START["S20"] + 0.5, 1.7
+    while t < VOX["S21_NAR"]["film_out"] - 0.3:  # accelerating pulse into 'noise'
+        hits.append((t, -9 + 3 * (t - START["S20"]) / (VOX["S21_NAR"]["film_out"] - START["S20"])))
+        t += step
+        step = max(0.95, step * 0.94)
+    t = START["S23"] + 0.4
+    while t < VOX["S24_IRA_1"]["film_in"] - 0.8:  # heartbeat pairs during the discovery
+        hits += [(t, -9), (t + 0.28, -14)]
+        t += 1.15
+    t = START["S25"] + 1.0
+    while t < VOX["S26_NAR"]["film_out"] - 1.5:  # slow dread under the confession
+        hits.append((t, -11))
+        t += 2.6
+    bp = SM.bass_pulse()
+    for t, g in hits:
+        place(syn, bp, t, g)
+    for t_hit, dur, g in ((VOX["S21_NAR"]["film_out"], 4.0, -15), (VOX["S26_NAR"]["film_out"], 3.5, -15),
+                          (START["S31"] + 0.4, 3.0, -15)):
+        place(syn, SM.riser(dur), t_hit - dur, g, 0.0, 0.03)
+    for sid in ("S03", "S10", "S20", "S27"):
+        place(syn, SM.swell(2.4), START[sid] - 1.2, -20)
+    piano = SM.piano_phrase(SM.ENDING_NOTES, 26.0)
+    p0 = VOX["S34_HALO_1"]["film_out"] - 0.2  # enters as HALO's last words fade
+    piano = piano[: int((VOX["S35_NAR"]["film_out"] + 3.5 - p0) * SR)]
+    place(syn, piano, p0, -17, 0.05, 3.0)
+    cue_log.append(dict(id="SYN", track="synth", film_in=0.0, film_out=round(end, 2), file_offset=0, gain_db=-17,
+                        fade_in=0.5, fade_out=1.0, role="Station bed, bass pulses, risers, swells, felt piano"))
+    mus += syn
+    # S26: 1.6 s of total digital silence
+    s0 = int(VOX["S26_NAR"]["film_out"] * SR)
+    mus[s0:s0 + int(SILENCE_S26 * SR)] = 0
     return mus, cue_log
 
 
@@ -158,22 +221,29 @@ def build_sfx():
         ev.append(("one", name, t, g))
 
     # ---- room tone (interior only), with deliberate silences
-    room = [("S01", 0.0, "S02", None, -2), ("S05", 0.0, "S05", None, 0), ("S07", 0.4, "S11", None, 0),
-            ("S13", 0.0, "S19", None, 0), ("S23", 0.0, "S23", None, 0), ("S24", 0.0, "S24", None, -4),
-            ("S27", 0.0, "S34", None, -3)]
+    room = [("S01", 0.0, "S02", None, 0), ("S05", 0.0, "S05", None, 0), ("S07", 0.4, "S11", None, 0),
+            ("S13", 0.0, "S19", None, 0), ("S23", 0.0, "S23", None, 0), ("S24", 0.0, "S24", None, -2),
+            ("S27", 0.0, "S34", None, -1)]
     for a, ao, b, _, g in room:
-        ev.append(("bed", segment("room_tone_loop", START[a] + ao, END[b], -24 + g, 1.0, 1.0)))
+        ev.append(("bed", segment("room_tone_loop", START[a] + ao, END[b], -21 + g, 1.0, 1.0)))
+    # v2: radio interference and electrical life in the quiet stretches (never under a key word)
+    for t, g in ((START["S08"] + 2.0, -24), (END["S08"] - 1.2, -26), (START["S12"] + 1.5, -25),
+                 (END["S17"] - 1.0, -26), (START["S30"] + 1.5, -26), (END["S30"] - 2.0, -24)):
+        one("static_burst", t, g)
+    for t, g in ((START["S19"] + 0.3, -26), (START["S23"] + 2.5, -22), (START["S25"] + 0.2, -24)):
+        one("electrical_flicker", t, g)
     # S25: room tone fades out across the confession
-    seg = segment("room_tone_loop", START["S25"], VOX["S25_HALO_3"]["film_in"], -24 - 4, 0.2, 3.0)
+    seg = segment("room_tone_loop", START["S25"], VOX["S25_HALO_3"]["film_in"], -21 - 3, 0.2, 3.0)
     ev.append(("bed", seg))
     # S26: digital silence after 'never received', then room tone returns very low
-    ev.append(("bed", segment("room_tone_loop", START["S26"], VOX["S26_NAR"]["film_out"], -34, 1.5, 0.05)))
-    ev.append(("bed", segment("room_tone_loop", VOX["S26_NAR"]["film_out"] + 1.6, END["S26"], -30, 2.0, 0.5)))
+    ev.append(("bed", segment("room_tone_loop", START["S26"], VOX["S26_NAR"]["film_out"], -27, 1.5, 0.05)))
+    ev.append(("bed", segment("room_tone_loop", VOX["S26_NAR"]["film_out"] + SILENCE_S26, END["S26"], -25, 2.0, 0.5)))
     # ---- exterior beds
-    ev.append(("bed", segment("storm_ambience", START["S03"], END["S04"], -20, 1.5, 1.5)))
+    ev.append(("bed", segment("storm_ambience", START["S03"], END["S04"], -19, 1.5, 1.5)))
+    ev.append(("bed", segment("storm_ambience", START["S12"], END["S12"], -23, 1.0, 1.0)))
+    ev.append(("bed", segment("storm_ambience", START["S20"], VOX["S22_NAR"]["film_out"] + 0.5, -24, 1.0, 1.0)))
     ev.append(("bed", segment("storm_ambience", START["S06"], END["S06"] + 0.6, -15, 1.5, 0.8)))
     ev.append(("bed", segment("storm_ambience", START["S35"], VOX["S35_NAR"]["film_out"] + 1.0, -22, 2.0, 2.0)))
-    ev.append(("bed", segment("storm_ambience", INTRO[0] + 0.8, INTRO[1], -26, 3.0, 3.0)))  # placeholder-intro bed
     # ---- S01-S02
     one("static_burst", START["S01"] + 0.6, -4)
     one("earth_incoming_distorted", START["S01"] + 1.2, -14)
@@ -218,7 +288,7 @@ def build_sfx():
     one("gear_clunk", START["S20"] + 5.2, -8)
     one("dish_motor_whine", START["S21"] + 0.1, -18)
     one("static_burst", VOX["S21_NAR"]["film_out"], -5)
-    ev.append(("bed", segment("static_bed", VOX["S21_NAR"]["film_out"] + 0.8, VOX["S22_NAR"]["film_out"] + 0.3, -13, 0.3, 0.05)))
+    ev.append(("bed", segment("static_bed", VOX["S21_NAR"]["film_out"] + 0.8, VOX["S22_NAR"]["film_out"] + 0.3, -17, 0.3, 0.05)))
     one("helmet_clunk", START["S23"] + 0.1, -8)
     one("scroll_ticks", START["S23"] + 1.0, -12)
     one("scroll_ticks", START["S23"] + 4.0, -14)
@@ -245,29 +315,28 @@ def build_sfx():
             log.append(dict(sfx="bed", film_in=round(b["t0"], 2), film_out=round(b["t0"] + len(b["clip"]) / SR, 2),
                             gain_db=b["gain"]))
     # hard digital silence windows (nothing at all)
-    for t0, t1 in ((VOX["S26_NAR"]["film_out"], VOX["S26_NAR"]["film_out"] + 1.6),):
+    for t0, t1 in ((VOX["S26_NAR"]["film_out"], VOX["S26_NAR"]["film_out"] + SILENCE_S26),):
         fx[int(t0 * SR): int(t1 * SR)] = 0
     return fx, log
 
 
 def voice():
     v = np.zeros((N, 2), dtype=np.float32)
-    for r in ("NARRATOR", "HALO", "IRA"):
+    for r, g in (("NARRATOR", 0.0), ("HALO", 1.5), ("IRA", 1.0)):  # v2: lift the fragile filtered voices a little
         a, _ = sf.read(os.path.join(ROOT, "tts", "out", "stems", f"VO_{r}.wav"), dtype="float32")
         n = min(N, len(a))
-        v[:n] += a[:n, None]
+        v[:n] += a[:n, None] * db(g)
     return v
 
 
 def duck(music, vo):
-    """Sidechain-style ducking: music down up to 4 dB while any voice is speaking."""
+    """Sidechain-style ducking: music down DUCK_DB while any voice is speaking, back up in every gap."""
     env = np.abs(vo[:, 0])
     w = int(0.05 * SR)
     env = np.convolve(env, np.ones(w) / w, mode="same")
     speaking = (env > db(-42)).astype(np.float32)
-    # smooth: 250 ms attack / 700 ms release
     out = np.zeros_like(speaking)
-    a_att, a_rel = np.exp(-1 / (0.25 * SR)), np.exp(-1 / (0.7 * SR))
+    a_att, a_rel = np.exp(-1 / (DUCK_ATT * SR)), np.exp(-1 / (DUCK_REL * SR))
     acc = 0.0
     step = 48  # 1 ms resolution for speed
     for i in range(0, len(speaking), step):
@@ -275,8 +344,13 @@ def duck(music, vo):
         coef = a_att ** step if x > acc else a_rel ** step
         acc = coef * acc + (1 - coef) * x
         out[i:i + step] = acc
-    g = db(-4) ** out
-    return music * g[:, None]
+    # two-band duck: the speech band drops DUCK_DB, the bass only DUCK_LOW_DB (stays immersive, never masks words)
+    f = np.fft.rfftfreq(len(music), 1 / SR)
+    low = np.empty_like(music)
+    for ch in range(music.shape[1]):
+        low[:, ch] = np.fft.irfft(np.fft.rfft(music[:, ch]) / np.sqrt(1 + (f / 250.0) ** 8), len(music))
+    high = music - low
+    return low * (db(DUCK_LOW_DB) ** out)[:, None] + high * (db(DUCK_DB) ** out)[:, None]
 
 
 def lufs(path):
@@ -286,6 +360,42 @@ def lufs(path):
     i = [l for l in lines if l.strip().startswith("I:")][-1]
     tp = [l for l in lines if l.strip().startswith("Peak:")][-1]
     return float(i.split()[1]), float(tp.split()[1])
+
+
+def rms_db(x):
+    return 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-12)
+
+
+def qc(vo, mus, fx, master):
+    """Objective checks: voice clarity over music, music audible in gaps, no unintended empty stretches."""
+    w = int(0.4 * SR)
+    n = min(len(master), int(TOTAL * SR))
+    f = np.fft.rfftfreq(n, 1 / SR)
+    keep = (f >= 300) & (f <= 4000)
+
+    def band(x):  # speech band (300 Hz-4 kHz): where music actually masks words
+        return np.fft.irfft(np.fft.rfft(x[:n]) * keep, n)
+    vb, bgb = band(vo[:, 0]), band(mus.mean(1) + fx.mean(1))
+    rows = []
+    for i in range(0, n - w, w):
+        t = i / SR
+        if INTRO[0] <= t < INTRO[1]:
+            continue
+        rows.append((t, rms_db(vo[i:i + w, 0]), rms_db(mus[i:i + w].mean(1)), rms_db(fx[i:i + w].mean(1)),
+                     rms_db(master[i:i + w].mean(1)), rms_db(vb[i:i + w]) - rms_db(bgb[i:i + w])))
+    r = np.array(rows)
+    speech = r[r[:, 1] > -38]
+    margin = speech[:, 5]
+    gaps = r[r[:, 1] <= -50]
+    s26 = (VOX["S26_NAR"]["film_out"], VOX["S26_NAR"]["film_out"] + SILENCE_S26)
+    quiet = [round(x[0], 1) for x in r if x[4] < -52 and not (s26[0] - 0.4 <= x[0] <= s26[1]) and x[0] < TOTAL - 2.5]
+    return dict(
+        voice_over_music_and_sfx_speech_band_db=dict(median=round(float(np.median(margin)), 1), p5=round(float(np.percentile(margin, 5)), 1),
+                                 windows_under_10db=int(np.sum(margin < 10)), windows=int(len(margin))),
+        music_rms_dbfs=dict(under_voice_median=round(float(np.median(speech[:, 2])), 1),
+                            in_gaps_median=round(float(np.median(gaps[:, 2])), 1)),
+        empty_windows_s=quiet,
+    )
 
 
 def main():
@@ -307,8 +417,19 @@ def main():
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", paths["MIX_premaster"], "-af",
                     f"volume={gain:.2f}dB,alimiter=limit=0.79:attack=5:release=80:level=false",
                     "-c:a", "pcm_s24le", "-ar", str(SR), master], check=True)
+    # The CS Vault intro arrives already mastered (about -14 LUFS), so it is dropped into the master untouched,
+    # in the gap left for it after S02 (nothing else plays there).
+    m, _ = sf.read(master, dtype="float32")
+    clip = load(INTRO_CLIP)
+    s0 = int(INTRO[0] * SR)
+    clip = clip[: min(len(clip), len(m) - s0, int((INTRO[1] - INTRO[0]) * SR))]
+    m[s0:s0 + len(clip)] += clip
+    sf.write(master, np.clip(m, -1, 1), SR, subtype="PCM_24")
     mi, mtp = lufs(master)
-    json.dump(dict(premaster_lufs=i_lufs, premaster_peak=tp, master_gain_db=round(gain, 2), master_lufs=mi,
+    mm, _ = sf.read(master, dtype="float32")
+    q = qc(vo, mus * db(gain), fx * db(gain), mm)
+    print("QC", json.dumps(q))
+    json.dump(dict(qc=q, premaster_lufs=i_lufs, premaster_peak=tp, master_gain_db=round(gain, 2), master_lufs=mi,
                    master_true_peak_dbfs=mtp, music_cues=cues, sfx_events=fxlog),
               open(os.path.join(OUT, "mix_report.json"), "w"), indent=1)
     for name in ("VOICE", "MUSIC", "SFX"):

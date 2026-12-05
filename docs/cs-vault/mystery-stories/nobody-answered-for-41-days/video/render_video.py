@@ -2,15 +2,15 @@
 """
 Renders the picture for "Nobody Answered for 41 Days" (1920x1080, 30 fps) and muxes the master audio.
 
-  python render_video.py                 full render -> render/NobodyAnswered41Days_v1.mp4
+  python render_video.py                 full render -> render/NobodyAnswered41Days_v2.mp4
   python render_video.py --preview 60    first 60 s only (quick check)
   python render_video.py --stills        one contact frame per scene -> render/qc/
 
 Picture rules come from the locked scene breakdown (story.py) and the measured voice timings
 (tts/out/render_report.json): each scene starts exactly at its locked time, camera moves follow the
 breakdown's 'camera move' column, message overlays appear when the line is spoken or read.
-Missing scene images are replaced by a clearly marked placeholder card (drop the real image into
-assets/images/Sxx.webp and re-run).
+Every scene image (assets/images/S01-S35, .webp/.png/.jpg) is checked before rendering: a full render
+refuses to start if any is missing (python render_video.py --allow-placeholders overrides, for drafts only).
 """
 import json
 import math
@@ -34,6 +34,7 @@ REP = json.load(open(os.path.join(ROOT, "tts", "out", "render_report.json")))
 TOTAL = CFG["total"]
 SC = CFG["scenes"]
 INTRO = (CFG["intro"]["start"], CFG["intro"]["start"] + CFG["intro"]["dur"])
+INTRO_CLIP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "intro", "CS_Vault_intro.mp4")
 VOX = {x["file"]: x for x in REP if x.get("file")}
 IMG_DIR = os.path.join(HERE, "assets", "images")
 OUT_DIR = os.path.join(HERE, "render")
@@ -105,12 +106,28 @@ def placeholder(i):
     return im
 
 
+VERSION = "v2"
+
+
+def image_path(i):
+    for ext in ("webp", "png", "jpg"):
+        p = os.path.join(IMG_DIR, f"S{i + 1:02d}.{ext}")
+        if os.path.exists(p):
+            return p
+    return None
+
+
+def preflight():
+    """Every scene must have its image; report which file each scene loads."""
+    missing = [f"S{i + 1:02d}" for i in range(len(SCENES)) if not image_path(i)]
+    assert len(SC) == len(SCENES) == 35, "scene count mismatch"
+    assert [s["id"] for s in SC] == [f"S{i:02d}" for i in range(1, 36)], "scene order mismatch"
+    return missing
+
+
 def source(i):
     if i not in _cache:
-        p = os.path.join(IMG_DIR, f"S{i + 1:02d}.webp")
-        if not os.path.exists(p):
-            p2 = os.path.join(IMG_DIR, f"S{i + 1:02d}.png")
-            p = p2 if os.path.exists(p2) else None
+        p = image_path(i)
         if p:
             im = Image.open(p).convert("RGB")
             # centre-crop to exact 16:9 (never stretch)
@@ -301,6 +318,8 @@ def scene_index(t):
 
 def composite(t):
     if INTRO[0] <= t < INTRO[1]:
+        if os.path.exists(INTRO_CLIP):
+            return np.zeros((H, W, 3), dtype=np.float32), False  # the real intro clip is laid in at the mux
         return intro_frame(t), False
     k = scene_index(t)
     if t < SC[0]["start"]:
@@ -365,6 +384,10 @@ def render_frame_fast(n):
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
     args = sys.argv[1:]
+    missing = preflight()
+    if missing and "--allow-placeholders" not in args:
+        sys.exit(f"Missing scene images: {', '.join(missing)}. Add them to {IMG_DIR} (or pass --allow-placeholders).")
+    print("preflight: all 35 scene images present, scene order S01-S35 OK")
     if "--stills" in args:
         qc = os.path.join(OUT_DIR, "qc")
         os.makedirs(qc, exist_ok=True)
@@ -392,9 +415,19 @@ def main():
     ff.stdin.close()
     ff.wait()
     master = os.path.join(OUT_DIR, "audio", "MIX_master.wav")
-    final = os.path.join(OUT_DIR, "NobodyAnswered41Days_v1.mp4" if "--preview" not in args else "_preview.mp4")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", video_only, "-i", master, "-map", "0:v", "-map", "1:a",
-                    "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-t", f"{dur:.3f}",
+    final = os.path.join(OUT_DIR, f"NobodyAnswered41Days_{VERSION}.mp4" if "--preview" not in args else "_preview.mp4")
+    vmap, vcodec, extra = ["-map", "0:v"], ["-c:v", "copy"], []
+    if os.path.exists(INTRO_CLIP) and dur > INTRO[0]:
+        # lay the CS Vault intro clip (picture only; its audio is already in the master) into its slot after S02
+        extra = ["-i", INTRO_CLIP]
+        a, b = INTRO
+        flt = (f"[2:v]scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,"
+               f"fps={FPS},trim=0:{b - a:.3f},setpts=PTS-STARTPTS+{a:.3f}/TB[iv];"
+               f"[0:v][iv]overlay=eof_action=pass:enable='between(t,{a:.3f},{b - 0.001:.3f})',format=yuv420p[v]")
+        vmap = ["-filter_complex", flt, "-map", "[v]"]
+        vcodec = ["-c:v", "libx264", "-preset", "medium", "-crf", "17", "-tune", "film", "-r", str(FPS)]
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", video_only, "-i", master] + extra + vmap + ["-map", "1:a"]
+                   + vcodec + [ "-c:a", "aac", "-b:a", "320k", "-ar", "48000", "-t", f"{dur:.3f}",
                     "-movflags", "+faststart", final], check=True)
     print("wrote", final)
 

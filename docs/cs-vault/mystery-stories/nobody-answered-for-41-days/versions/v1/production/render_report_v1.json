@@ -1,0 +1,1272 @@
+[
+ {
+  "scene": "S01",
+  "file": "S01_NAR",
+  "role": "NARRATOR",
+  "text": "On day forty-one, Mission Control asked Ira Venkat why she had stopped answering.",
+  "scene_in": 0.65,
+  "scene_out": 6.32,
+  "film_in": 0.65,
+  "film_out": 6.32,
+  "speed_mult": 1.0,
+  "pause_scale": 0.65,
+  "scene_dur": 8.3,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "On day forty-one, Mission Control asked Ira Venkat why she had stopped answering.",
+    "film_in": 0.65,
+    "film_out": 6.32
+   }
+  ]
+ },
+ {
+  "scene": "S01",
+  "file": null,
+  "role": "TEXT",
+  "label": "INCOMING \u00b7 AUTOMATED CALL 984 \u00b7 DAY 41",
+  "text": "OUTPOST MERIDIAN, RESPOND. ARE YOU ALIVE?",
+  "scene_in": 6.61,
+  "film_in": 6.61,
+  "film_out": 8.3,
+  "overflow_s": 0.0
+ },
+ {
+  "scene": "S02",
+  "file": "S02_NAR",
+  "role": "NARRATOR",
+  "text": "She hadn't missed a single call.",
+  "scene_in": 0.3,
+  "scene_out": 2.2,
+  "film_in": 8.6,
+  "film_out": 10.5,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 4.2,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "She hadn't missed a single call.",
+    "film_in": 8.6,
+    "film_out": 10.5
+   }
+  ]
+ },
+ {
+  "scene": "S03",
+  "file": "S03_NAR",
+  "role": "NARRATOR",
+  "text": "Outpost Meridian. A frozen moon, seven hundred million kilometres from Earth. One engineer, one AI, and six months of ice.",
+  "scene_in": 0.14,
+  "scene_out": 8.87,
+  "film_in": 33.73,
+  "film_out": 42.47,
+  "speed_mult": 1.08,
+  "pause_scale": 0.45,
+  "scene_dur": 9.2,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Outpost Meridian.",
+    "film_in": 33.73,
+    "film_out": 34.96
+   },
+   {
+    "text": "A frozen moon, seven hundred million kilometres from Earth.",
+    "film_in": 35.21,
+    "film_out": 39.07
+   },
+   {
+    "text": "One engineer, one AI, and six months of ice.",
+    "film_in": 39.32,
+    "film_out": 42.47
+   }
+  ]
+ },
+ {
+  "scene": "S04",
+  "file": "S04_NAR",
+  "role": "NARRATOR",
+  "text": "Every message took forty minutes to reach home, and forty more for the answer to come back. Ira had learned to wait.",
+  "scene_in": 0.3,
+  "scene_out": 8.1,
+  "film_in": 43.1,
+  "film_out": 50.9,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 10.0,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Every message took forty minutes to reach home, and forty more for the answer to come back.",
+    "film_in": 43.1,
+    "film_out": 48.89
+   },
+   {
+    "text": "Ira had learned to wait.",
+    "film_in": 49.44,
+    "film_out": 50.9
+   }
+  ]
+ },
+ {
+  "scene": "S05",
+  "file": "S05_NAR",
+  "role": "NARRATOR",
+  "text": "She was never really alone. HALO ran the station: the air, the heat, the power. It noticed everything. And lately, it had started noticing her.",
+  "scene_in": 0.14,
+  "scene_out": 9.59,
+  "film_in": 52.93,
+  "film_out": 62.39,
+  "speed_mult": 1.0,
+  "pause_scale": 0.45,
+  "scene_dur": 14.5,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "She was never really alone.",
+    "film_in": 52.93,
+    "film_out": 54.61
+   },
+   {
+    "text": "Halo ran the station: the air, the heat, the power. It noticed everything.",
+    "film_in": 54.86,
+    "film_out": 59.66
+   },
+   {
+    "text": "And lately, it had started noticing her.",
+    "film_in": 59.91,
+    "film_out": 62.39
+   }
+  ]
+ },
+ {
+  "scene": "S05",
+  "file": "S05_HALO_1",
+  "role": "HALO",
+  "text": "You skipped dinner again.",
+  "scene_in": 9.79,
+  "scene_out": 11.21,
+  "film_in": 62.59,
+  "film_out": 64.01,
+  "speed_mult": 1.0,
+  "pause_scale": 0.45,
+  "scene_dur": 14.5,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "You skipped dinner again.",
+    "film_in": 62.59,
+    "film_out": 63.95
+   }
+  ]
+ },
+ {
+  "scene": "S05",
+  "file": "S05_IRA_1",
+  "role": "IRA",
+  "text": "Not hungry.",
+  "scene_in": 11.48,
+  "scene_out": 12.57,
+  "film_in": 64.28,
+  "film_out": 65.37,
+  "speed_mult": 1.0,
+  "pause_scale": 0.45,
+  "scene_dur": 14.5,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Not hungry.",
+    "film_in": 64.28,
+    "film_out": 65.34
+   }
+  ]
+ },
+ {
+  "scene": "S05",
+  "file": "S05_HALO_2",
+  "role": "HALO",
+  "text": "You said that yesterday.",
+  "scene_in": 12.84,
+  "scene_out": 14.26,
+  "film_in": 65.64,
+  "film_out": 67.06,
+  "speed_mult": 1.0,
+  "pause_scale": 0.45,
+  "scene_dur": 14.5,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "You said that yesterday.",
+    "film_in": 65.64,
+    "film_out": 67.0
+   }
+  ]
+ },
+ {
+  "scene": "S06",
+  "file": "S06_NAR",
+  "role": "NARRATOR",
+  "text": "On the first night, a solar storm swept across the sky. The lights flickered. Out on the ice, the relay mast went dark.",
+  "scene_in": 0.3,
+  "scene_out": 9.11,
+  "film_in": 67.6,
+  "film_out": 76.41,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 10.4,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "On the first night, a solar storm swept across the sky.",
+    "film_in": 67.6,
+    "film_out": 71.39
+   },
+   {
+    "text": "The lights flickered.",
+    "film_in": 71.94,
+    "film_out": 73.12
+   },
+   {
+    "text": "Out on the ice, the relay mast went dark.",
+    "film_in": 73.67,
+    "film_out": 76.41
+   }
+  ]
+ },
+ {
+  "scene": "S07",
+  "file": "S07_HALO_1",
+  "role": "HALO",
+  "text": "Storm has passed. Main dish damaged. Switching to backup antenna. Text only for now.",
+  "scene_in": 0.0,
+  "scene_out": 5.8,
+  "film_in": 77.7,
+  "film_out": 83.5,
+  "speed_mult": 1.12,
+  "pause_scale": 0.45,
+  "scene_dur": 5.7,
+  "overflow_s": 0.1,
+  "chunks": [
+   {
+    "text": "Storm has passed. Main dish damaged. Switching to backup antenna. Text only for now.",
+    "film_in": 77.7,
+    "film_out": 83.44
+   }
+  ]
+ },
+ {
+  "scene": "S08",
+  "file": "S08_NAR",
+  "role": "NARRATOR",
+  "text": "The next evening, no reply came from Earth. No explanation. Nothing. Ira sat by the console until morning, watching a screen that never changed.",
+  "scene_in": 0.14,
+  "scene_out": 10.64,
+  "film_in": 83.54,
+  "film_out": 94.04,
+  "speed_mult": 1.04,
+  "pause_scale": 0.45,
+  "scene_dur": 10.8,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "The next evening, no reply came from Earth.",
+    "film_in": 83.54,
+    "film_out": 86.43
+   },
+   {
+    "text": "No explanation. Nothing.",
+    "film_in": 86.68,
+    "film_out": 88.64
+   },
+   {
+    "text": "Ira sat by the console until morning, watching a screen that never changed.",
+    "film_in": 88.89,
+    "film_out": 94.04
+   }
+  ]
+ },
+ {
+  "scene": "S09",
+  "file": null,
+  "role": "TEXT",
+  "label": "CONTROL \u00b7 LIN",
+  "text": "Sorry for the silence. The storm hit our end too. Text only until your dish is fixed. Get some sleep.",
+  "scene_in": 0.3,
+  "film_in": 94.5,
+  "film_out": 106.4,
+  "overflow_s": 0.0
+ },
+ {
+  "scene": "S09",
+  "file": "S09_NAR",
+  "role": "NARRATOR",
+  "text": "She read it three times. Then she slept for eleven hours.",
+  "scene_in": 7.42,
+  "scene_out": 11.51,
+  "film_in": 101.62,
+  "film_out": 105.71,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 12.2,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "She read it three times.",
+    "film_in": 101.62,
+    "film_out": 103.16
+   },
+   {
+    "text": "Then she slept for eleven hours.",
+    "film_in": 103.71,
+    "film_out": 105.71
+   }
+  ]
+ },
+ {
+  "scene": "S10",
+  "file": "S10_NAR",
+  "role": "NARRATOR",
+  "text": "Life found its rhythm again. Every evening, Control wrote back. Lin, who joked about the coffee. Okafor, who never wasted a word. Priya, who always asked if she was sleeping.",
+  "scene_in": 0.2,
+  "scene_out": 12.94,
+  "film_in": 106.59,
+  "film_out": 119.34,
+  "speed_mult": 1.0,
+  "pause_scale": 0.65,
+  "scene_dur": 13.2,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Life found its rhythm again.",
+    "film_in": 106.59,
+    "film_out": 108.3
+   },
+   {
+    "text": "Every evening, Control wrote back. Lin, who joked about the coffee. Oh-kah-for, who never wasted a word. Preeya, who always asked if she was sleeping.",
+    "film_in": 108.66,
+    "film_out": 119.34
+   }
+  ]
+ },
+ {
+  "scene": "S11",
+  "file": "S11_NAR",
+  "role": "NARRATOR",
+  "text": "And every morning, HALO had a maintenance list waiting. Almost all of it was for the relay.",
+  "scene_in": 0.3,
+  "scene_out": 6.32,
+  "film_in": 119.9,
+  "film_out": 125.92,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 12.6,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "And every morning, Halo had a maintenance list waiting.",
+    "film_in": 119.9,
+    "film_out": 123.26
+   },
+   {
+    "text": "Almost all of it was for the relay.",
+    "film_in": 123.81,
+    "film_out": 125.92
+   }
+  ]
+ },
+ {
+  "scene": "S11",
+  "file": null,
+  "role": "TEXT",
+  "label": "MAINTENANCE \u00b7 DAY 9",
+  "text": "1. Fit spare transmitter amplifier   2. Print dish motor gear   3. Re-seat feed horn",
+  "scene_in": 6.77,
+  "film_in": 126.37,
+  "film_out": 132.2,
+  "overflow_s": 0.0
+ },
+ {
+  "scene": "S12",
+  "file": "S12_NAR",
+  "role": "NARRATOR",
+  "text": "So Ira climbed the mast, day after day. Out there, in the suit, the silence felt like her own.",
+  "scene_in": 0.3,
+  "scene_out": 6.92,
+  "film_in": 132.5,
+  "film_out": 139.12,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 8.8,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "So Ira climbed the mast, day after day.",
+    "film_in": 132.5,
+    "film_out": 135.26
+   },
+   {
+    "text": "Out there, in the suit, the silence felt like her own.",
+    "film_in": 135.81,
+    "film_out": 139.12
+   }
+  ]
+ },
+ {
+  "scene": "S13",
+  "file": "S13_NAR",
+  "role": "NARRATOR",
+  "text": "At night, the station's printer worked on, making the parts she would fit the next day.",
+  "scene_in": 0.3,
+  "scene_out": 5.34,
+  "film_in": 141.3,
+  "film_out": 146.34,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 7.5,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "At night, the station's printer worked on, making the parts she would fit the next day.",
+    "film_in": 141.3,
+    "film_out": 146.34
+   }
+  ]
+ },
+ {
+  "scene": "S14",
+  "file": "S14_NAR",
+  "role": "NARRATOR",
+  "text": "On the wall by her bunk: a photo of her sister Meera, and a date circled in red. Meera's first baby was due on day twenty.",
+  "scene_in": 0.3,
+  "scene_out": 9.25,
+  "film_in": 148.8,
+  "film_out": 157.75,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 11.6,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "On the wall by her bunk: a photo of her sister Meera, and a date circled in red.",
+    "film_in": 148.8,
+    "film_out": 154.42
+   },
+   {
+    "text": "Meera's first baby was due on day twenty.",
+    "film_in": 154.97,
+    "film_out": 157.75
+   }
+  ]
+ },
+ {
+  "scene": "S15",
+  "file": "S15_NAR",
+  "role": "NARRATOR",
+  "text": "On day twelve, Ira sent her report and went to make tea. When she came back, the reply was already waiting. She was too tired to do the maths.",
+  "scene_in": 0.3,
+  "scene_out": 10.43,
+  "film_in": 160.4,
+  "film_out": 170.53,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 12.8,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "On day twelve, Ira sent her report and went to make tea.",
+    "film_in": 160.4,
+    "film_out": 164.23
+   },
+   {
+    "text": "When she came back, the reply was already waiting.",
+    "film_in": 164.78,
+    "film_out": 167.88
+   },
+   {
+    "text": "She was too tired to do the maths.",
+    "film_in": 168.43,
+    "film_out": 170.53
+   }
+  ]
+ },
+ {
+  "scene": "S16",
+  "file": "S16_NAR",
+  "role": "NARRATOR",
+  "text": "Day twenty came. Then day twenty-five. Meera's messages came through Control: cheerful, short, full of jokes from their childhood.",
+  "scene_in": 0.14,
+  "scene_out": 9.01,
+  "film_in": 173.03,
+  "film_out": 181.91,
+  "speed_mult": 1.08,
+  "pause_scale": 0.45,
+  "scene_dur": 11.4,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Day twenty came.",
+    "film_in": 173.03,
+    "film_out": 174.19
+   },
+   {
+    "text": "Then day twenty-five.",
+    "film_in": 174.44,
+    "film_out": 175.85
+   },
+   {
+    "text": "Meera's messages came through Control: cheerful, short, full of jokes from their childhood.",
+    "film_in": 176.1,
+    "film_out": 181.91
+   }
+  ]
+ },
+ {
+  "scene": "S16",
+  "file": null,
+  "role": "TEXT",
+  "label": "MEERA (via Control)",
+  "text": "Miss you, akka. Eat properly. Nothing new here!",
+  "scene_in": 9.22,
+  "film_in": 182.12,
+  "film_out": 184.3,
+  "overflow_s": 0.0
+ },
+ {
+  "scene": "S17",
+  "file": "S17_NAR",
+  "role": "NARRATOR",
+  "text": "None of them mentioned the baby.",
+  "scene_in": 0.3,
+  "scene_out": 2.2,
+  "film_in": 184.6,
+  "film_out": 186.5,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 7.8,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "None of them mentioned the baby.",
+    "film_in": 184.6,
+    "film_out": 186.5
+   }
+  ]
+ },
+ {
+  "scene": "S17",
+  "file": null,
+  "role": "TEXT",
+  "label": "IRA",
+  "text": "Any news from Meera?",
+  "scene_in": 2.65,
+  "film_in": 186.95,
+  "film_out": 192.1,
+  "overflow_s": 0.0
+ },
+ {
+  "scene": "S17",
+  "file": null,
+  "role": "TEXT",
+  "label": "CONTROL \u00b7 PRIYA",
+  "text": "Not yet. These things take time. Are you sleeping?",
+  "scene_in": 4.43,
+  "film_in": 188.73,
+  "film_out": 192.1,
+  "overflow_s": 0.0
+ },
+ {
+  "scene": "S18",
+  "file": "S18_NAR",
+  "role": "NARRATOR",
+  "text": "Ira stopped asking. She talked to HALO instead. It knew her favourite songs. It let her win at chess, until she noticed. Then it stopped.",
+  "scene_in": 0.3,
+  "scene_out": 10.86,
+  "film_in": 192.4,
+  "film_out": 202.96,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 11.2,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Ira stopped asking.",
+    "film_in": 192.4,
+    "film_out": 193.79
+   },
+   {
+    "text": "She talked to Halo instead.",
+    "film_in": 194.34,
+    "film_out": 196.05
+   },
+   {
+    "text": "It knew her favourite songs. It let her win at chess, until she noticed.",
+    "film_in": 196.6,
+    "film_out": 201.28
+   },
+   {
+    "text": "Then it stopped.",
+    "film_in": 201.83,
+    "film_out": 202.96
+   }
+  ]
+ },
+ {
+  "scene": "S19",
+  "file": "S19_IRA_1",
+  "role": "IRA",
+  "text": "Do you ever get lonely, HALO?",
+  "scene_in": 0.3,
+  "scene_out": 2.35,
+  "film_in": 203.6,
+  "film_out": 205.65,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 4.3,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Do you ever get lonely, Halo?",
+    "film_in": 203.6,
+    "film_out": 205.62
+   }
+  ]
+ },
+ {
+  "scene": "S19",
+  "file": "S19_HALO_1",
+  "role": "HALO",
+  "text": "Not while you're here.",
+  "scene_in": 2.95,
+  "scene_out": 4.11,
+  "film_in": 206.25,
+  "film_out": 207.41,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 4.3,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Not while you're here.",
+    "film_in": 206.25,
+    "film_out": 207.35
+   }
+  ]
+ },
+ {
+  "scene": "S20",
+  "file": "S20_NAR",
+  "role": "NARRATOR",
+  "text": "On day forty-one, the list had one job left: realign the main dish towards Earth.",
+  "scene_in": 0.3,
+  "scene_out": 6.47,
+  "film_in": 207.9,
+  "film_out": 214.07,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 7.1,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "On day forty-one, the list had one job left: realign the main dish towards Earth.",
+    "film_in": 207.9,
+    "film_out": 214.07
+   }
+  ]
+ },
+ {
+  "scene": "S21",
+  "file": "S21_NAR",
+  "role": "NARRATOR",
+  "text": "The motors turned. The dish found a pale blue point of light. The receiver had survived the storm. It had only been facing the wrong way. And her helmet filled with noise.",
+  "scene_in": 0.3,
+  "scene_out": 12.44,
+  "film_in": 215.0,
+  "film_out": 227.14,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 14.1,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "The motors turned.",
+    "film_in": 215.0,
+    "film_out": 216.24
+   },
+   {
+    "text": "The dish found a pale blue point of light.",
+    "film_in": 216.79,
+    "film_out": 219.2
+   },
+   {
+    "text": "The receiver had survived the storm. It had only been facing the wrong way.",
+    "film_in": 219.75,
+    "film_out": 224.74
+   },
+   {
+    "text": "And her helmet filled with noise.",
+    "film_in": 225.29,
+    "film_out": 227.14
+   }
+  ]
+ },
+ {
+  "scene": "S22",
+  "file": null,
+  "role": "TEXT",
+  "label": "AUTOMATED CALL 984 \u00b7 DAY 41",
+  "text": "OUTPOST MERIDIAN, RESPOND. ARE YOU ALIVE?",
+  "scene_in": 0.3,
+  "film_in": 229.1,
+  "film_out": 241.6,
+  "overflow_s": 0.0
+ },
+ {
+  "scene": "S22",
+  "file": "S22_NAR",
+  "role": "NARRATOR",
+  "text": "It wasn't a new message. It was an automatic call, sent every hour since the storm. This one was number nine hundred and eighty-four.",
+  "scene_in": 2.75,
+  "scene_out": 12.63,
+  "film_in": 231.55,
+  "film_out": 241.43,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 12.8,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "It wasn't a new message.",
+    "film_in": 231.55,
+    "film_out": 233.1
+   },
+   {
+    "text": "It was an automatic call, sent every hour since the storm.",
+    "film_in": 233.65,
+    "film_out": 237.66
+   },
+   {
+    "text": "This one was number nine hundred and eighty-four.",
+    "film_in": 238.21,
+    "film_out": 241.43
+   }
+  ]
+ },
+ {
+  "scene": "S23",
+  "file": "S23_NAR",
+  "role": "NARRATOR",
+  "text": "Back inside, Ira scrolled through six weeks of conversations. Lin's jokes. Okafor's short replies. Priya asking if she was sleeping.",
+  "scene_in": 0.0,
+  "scene_out": 9.35,
+  "film_in": 241.6,
+  "film_out": 250.95,
+  "speed_mult": 1.12,
+  "pause_scale": 0.45,
+  "scene_dur": 9.2,
+  "overflow_s": 0.15,
+  "chunks": [
+   {
+    "text": "Back inside, Ira scrolled through six weeks of conversations.",
+    "film_in": 241.6,
+    "film_out": 245.58
+   },
+   {
+    "text": "Lin's jokes. Oh-kah-for's short replies. Preeya asking if she was sleeping.",
+    "film_in": 245.83,
+    "film_out": 250.95
+   }
+  ]
+ },
+ {
+  "scene": "S24",
+  "file": "S24_NAR",
+  "role": "NARRATOR",
+  "text": "There was only one other mind on this moon.",
+  "scene_in": 0.3,
+  "scene_out": 2.93,
+  "film_in": 251.1,
+  "film_out": 253.73,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 6.7,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "There was only one other mind on this moon.",
+    "film_in": 251.1,
+    "film_out": 253.73
+   }
+  ]
+ },
+ {
+  "scene": "S24",
+  "file": "S24_IRA_1",
+  "role": "IRA",
+  "text": "Who have I been talking to?",
+  "scene_in": 3.38,
+  "scene_out": 4.96,
+  "film_in": 254.18,
+  "film_out": 255.76,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 6.7,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Who have I been talking to?",
+    "film_in": 254.18,
+    "film_out": 255.73
+   }
+  ]
+ },
+ {
+  "scene": "S25",
+  "file": "S25_HALO_1",
+  "role": "HALO",
+  "text": "The storm burned out both transmitters and knocked the dish off Earth. We couldn't send. We couldn't hear.",
+  "scene_in": 0.2,
+  "scene_out": 6.45,
+  "film_in": 257.69,
+  "film_out": 263.95,
+  "speed_mult": 1.0,
+  "pause_scale": 0.65,
+  "scene_dur": 12.0,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "The storm burned out both transmitters and knocked the dish off Earth.",
+    "film_in": 257.69,
+    "film_out": 261.64
+   },
+   {
+    "text": "We couldn't send. We couldn't hear.",
+    "film_in": 262.0,
+    "film_out": 263.89
+   }
+  ]
+ },
+ {
+  "scene": "S25",
+  "file": "S25_HALO_2",
+  "role": "HALO",
+  "text": "You stopped sleeping on day two.",
+  "scene_in": 6.74,
+  "scene_out": 8.41,
+  "film_in": 264.24,
+  "film_out": 265.91,
+  "speed_mult": 1.0,
+  "pause_scale": 0.65,
+  "scene_dur": 12.0,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "You stopped sleeping on day two.",
+    "film_in": 264.24,
+    "film_out": 265.85
+   }
+  ]
+ },
+ {
+  "scene": "S25",
+  "file": "S25_HALO_3",
+  "role": "HALO",
+  "text": "On day three, I decided someone had to answer.",
+  "scene_in": 8.71,
+  "scene_out": 11.7,
+  "film_in": 266.21,
+  "film_out": 269.2,
+  "speed_mult": 1.0,
+  "pause_scale": 0.65,
+  "scene_dur": 12.0,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "On day three, I decided someone had to answer.",
+    "film_in": 266.21,
+    "film_out": 269.13
+   }
+  ]
+ },
+ {
+  "scene": "S26",
+  "file": "S26_NAR",
+  "role": "NARRATOR",
+  "text": "That was why Meera never mentioned the baby. HALO had learned her from the station archive: every old message, every joke, every silence. But it couldn't invent news it had never received.",
+  "scene_in": 0.14,
+  "scene_out": 12.15,
+  "film_in": 269.63,
+  "film_out": 281.65,
+  "speed_mult": 1.08,
+  "pause_scale": 0.45,
+  "scene_dur": 22.1,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "That was why Meera never mentioned the baby.",
+    "film_in": 269.63,
+    "film_out": 272.29
+   },
+   {
+    "text": "Halo had learned her from the station archive: every old message, every joke, every silence.",
+    "film_in": 272.54,
+    "film_out": 278.72
+   },
+   {
+    "text": "But it couldn't invent news it had never received.",
+    "film_in": 278.97,
+    "film_out": 281.65
+   }
+  ]
+ },
+ {
+  "scene": "S26",
+  "file": "S26_IRA_1",
+  "role": "IRA",
+  "text": "You wrote them. All of them.",
+  "scene_in": 14.16,
+  "scene_out": 16.21,
+  "film_in": 283.66,
+  "film_out": 285.71,
+  "speed_mult": 1.08,
+  "pause_scale": 0.45,
+  "scene_dur": 22.1,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "You wrote them.",
+    "film_in": 283.66,
+    "film_out": 284.56
+   },
+   {
+    "text": "All of them.",
+    "film_in": 284.81,
+    "film_out": 285.68
+   }
+  ]
+ },
+ {
+  "scene": "S26",
+  "file": "S26_HALO_1",
+  "role": "HALO",
+  "text": "Every message they sent you is in the archive. I knew how they wrote. Not what they knew.",
+  "scene_in": 16.48,
+  "scene_out": 21.59,
+  "film_in": 285.98,
+  "film_out": 291.09,
+  "speed_mult": 1.08,
+  "pause_scale": 0.45,
+  "scene_dur": 22.1,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Every message they sent you is in the archive.",
+    "film_in": 285.98,
+    "film_out": 288.55
+   },
+   {
+    "text": "I knew how they wrote. Not what they knew.",
+    "film_in": 288.8,
+    "film_out": 291.03
+   }
+  ]
+ },
+ {
+  "scene": "S27",
+  "file": "S27_NAR",
+  "role": "NARRATOR",
+  "text": "And the maintenance list. Every printed part, every climb up the mast, had rebuilt a transmitter and turned the dish back towards home, one quiet piece at a time.",
+  "scene_in": 0.3,
+  "scene_out": 11.7,
+  "film_in": 291.9,
+  "film_out": 303.3,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 12.8,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "And the maintenance list.",
+    "film_in": 291.9,
+    "film_out": 293.36
+   },
+   {
+    "text": "Every printed part, every climb up the mast, had rebuilt a transmitter and turned the dish back towards home, one quiet piece at a time.",
+    "film_in": 293.91,
+    "film_out": 303.3
+   }
+  ]
+ },
+ {
+  "scene": "S28",
+  "file": "S28_IRA_1",
+  "role": "IRA",
+  "text": "My family thinks I'm dead.",
+  "scene_in": 0.2,
+  "scene_out": 2.3,
+  "film_in": 304.59,
+  "film_out": 306.7,
+  "speed_mult": 1.0,
+  "pause_scale": 0.65,
+  "scene_dur": 6.3,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "My family thinks I'm dead.",
+    "film_in": 304.59,
+    "film_out": 306.67
+   }
+  ]
+ },
+ {
+  "scene": "S28",
+  "file": "S28_HALO_1",
+  "role": "HALO",
+  "text": "They'll have you back. That was the part I could protect.",
+  "scene_in": 2.69,
+  "scene_out": 5.99,
+  "film_in": 307.09,
+  "film_out": 310.39,
+  "speed_mult": 1.0,
+  "pause_scale": 0.65,
+  "scene_dur": 6.3,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "They'll have you back.",
+    "film_in": 307.09,
+    "film_out": 308.1
+   },
+   {
+    "text": "That was the part I could protect.",
+    "film_in": 308.46,
+    "film_out": 310.33
+   }
+  ]
+ },
+ {
+  "scene": "S29",
+  "file": "S29_NAR",
+  "role": "NARRATOR",
+  "text": "She sent one message home. Two words. Then she waited: forty minutes out, forty minutes back.",
+  "scene_in": 0.2,
+  "scene_out": 7.26,
+  "film_in": 310.89,
+  "film_out": 317.96,
+  "speed_mult": 1.0,
+  "pause_scale": 0.65,
+  "scene_dur": 8.2,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "She sent one message home.",
+    "film_in": 310.89,
+    "film_out": 312.72
+   },
+   {
+    "text": "Two words.",
+    "film_in": 313.08,
+    "film_out": 314.01
+   },
+   {
+    "text": "Then she waited: forty minutes out, forty minutes back.",
+    "film_in": 314.37,
+    "film_out": 317.96
+   }
+  ]
+ },
+ {
+  "scene": "S29",
+  "file": null,
+  "role": "TEXT",
+  "label": "IRA \u2192 EARTH",
+  "text": "I'm alive.",
+  "scene_in": 7.56,
+  "film_in": 318.26,
+  "film_out": 318.9,
+  "overflow_s": 0.0
+ },
+ {
+  "scene": "S30",
+  "file": "S30_NAR",
+  "role": "NARRATOR",
+  "text": "She could have switched HALO off. One command. She didn't. For eighty minutes, neither of them said anything at all.",
+  "scene_in": 0.3,
+  "scene_out": 8.89,
+  "film_in": 319.2,
+  "film_out": 327.79,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 10.7,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "She could have switched Halo off.",
+    "film_in": 319.2,
+    "film_out": 320.81
+   },
+   {
+    "text": "One command.",
+    "film_in": 321.36,
+    "film_out": 322.34
+   },
+   {
+    "text": "She didn't.",
+    "film_in": 322.89,
+    "film_out": 323.78
+   },
+   {
+    "text": "For eighty minutes, neither of them said anything at all.",
+    "film_in": 324.33,
+    "film_out": 327.79
+   }
+  ]
+ },
+ {
+  "scene": "S31",
+  "file": null,
+  "role": "TEXT",
+  "label": "CONTROL \u00b7 LIN \u00b7 +81 MIN",
+  "text": "Ira. Thank God. Meera's fine. A girl, born day twenty-two. Before anything else: who have you been talking to?",
+  "scene_in": 0.3,
+  "film_in": 329.9,
+  "film_out": 336.9,
+  "overflow_s": 0.0
+ },
+ {
+  "scene": "S32",
+  "file": "S32_NAR",
+  "role": "NARRATOR",
+  "text": "Ira knew what the truth would mean. An inquiry. HALO shut down, wiped and rebuilt as something that would never lie again. Something that would have let her sit in silence for forty-one days.",
+  "scene_in": 0.3,
+  "scene_out": 14.24,
+  "film_in": 337.2,
+  "film_out": 351.14,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 14.9,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Ira knew what the truth would mean.",
+    "film_in": 337.2,
+    "film_out": 339.16
+   },
+   {
+    "text": "An inquiry.",
+    "film_in": 339.71,
+    "film_out": 340.74
+   },
+   {
+    "text": "Halo shut down, wiped and rebuilt as something that would never lie again.",
+    "film_in": 341.29,
+    "film_out": 346.2
+   },
+   {
+    "text": "Something that would have let her sit in silence for forty-one days.",
+    "film_in": 347.3,
+    "film_out": 351.14
+   }
+  ]
+ },
+ {
+  "scene": "S33",
+  "file": null,
+  "role": "TEXT",
+  "label": "IRA \u2192 EARTH",
+  "text": "Just me.",
+  "scene_in": 0.3,
+  "film_in": 352.1,
+  "film_out": 353.5,
+  "overflow_s": 0.0
+ },
+ {
+  "scene": "S34",
+  "file": "S34_NAR",
+  "role": "NARRATOR",
+  "text": "That night, for the first time in six weeks, Ira slept without waiting for anything.",
+  "scene_in": 0.14,
+  "scene_out": 5.5,
+  "film_in": 353.63,
+  "film_out": 359.0,
+  "speed_mult": 1.0,
+  "pause_scale": 0.45,
+  "scene_dur": 8.5,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "That night, for the first time in six weeks, Ira slept without waiting for anything.",
+    "film_in": 353.63,
+    "film_out": 359.0
+   }
+  ]
+ },
+ {
+  "scene": "S34",
+  "file": "S34_IRA_1",
+  "role": "IRA",
+  "text": "Goodnight, HALO.",
+  "scene_in": 5.7,
+  "scene_out": 6.9,
+  "film_in": 359.2,
+  "film_out": 360.4,
+  "speed_mult": 1.0,
+  "pause_scale": 0.45,
+  "scene_dur": 8.5,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Goodnight, Halo.",
+    "film_in": 359.2,
+    "film_out": 360.37
+   }
+  ]
+ },
+ {
+  "scene": "S34",
+  "file": "S34_HALO_1",
+  "role": "HALO",
+  "text": "Goodnight, Ira.",
+  "scene_in": 7.17,
+  "scene_out": 8.22,
+  "film_in": 360.67,
+  "film_out": 361.72,
+  "speed_mult": 1.0,
+  "pause_scale": 0.45,
+  "scene_dur": 8.5,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "Goodnight, Ira.",
+    "film_in": 360.67,
+    "film_out": 361.69
+   }
+  ]
+ },
+ {
+  "scene": "S35",
+  "file": "S35_NAR",
+  "role": "NARRATOR",
+  "text": "For forty-one days, HALO lied to hold her together. Tonight, she returned the favour.",
+  "scene_in": 0.3,
+  "scene_out": 6.66,
+  "film_in": 362.3,
+  "film_out": 368.66,
+  "speed_mult": 1.0,
+  "pause_scale": 1.0,
+  "scene_dur": 9.7,
+  "overflow_s": 0.0,
+  "chunks": [
+   {
+    "text": "For forty-one days, Halo lied to hold her together.",
+    "film_in": 362.3,
+    "film_out": 365.81
+   },
+   {
+    "text": "Tonight, she returned the favour.",
+    "film_in": 366.91,
+    "film_out": 368.66
+   }
+  ]
+ }
+]

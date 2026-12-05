@@ -14,7 +14,7 @@ CS Vault original sci-fi mystery · standalone · Status: **story, scene breakdo
 | `_build/` | `story.py` (single source) and `build.py` (regenerates the files above) |
 
 - Spoken narration: **591 words**; on-screen text: 207 words
-- Runtime: story 5:50 + intro 0:20 = **6:10**
+- Runtime: story 5:50 + intro 21.1 s = **6:11**
 
 ## Version history
 

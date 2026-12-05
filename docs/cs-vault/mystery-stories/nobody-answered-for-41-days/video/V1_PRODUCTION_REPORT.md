@@ -1,17 +1,17 @@
 # v1 production report — Nobody Answered for 41 Days
 
-**Render:** `video/render/NobodyAnswered41Days_v1.mp4`, 6:10.6 (370.6 s), 1920×1080, 16:9, 30 fps, H.264 High (CRF 17, yuv420p), AAC-LC 320 kb/s 48 kHz stereo, about 120 MB.
+**Render:** `video/render/NobodyAnswered41Days_v1.mp4`, 6:11.7 (371.7 s), 1920×1080, 16:9, 30 fps, H.264 High (CRF 17, yuv420p), AAC-LC 320 kb/s 48 kHz stereo, about 120 MB.
 **Loudness:** −14.3 LUFS integrated, true peak −1.5 dBFS.
 
 ## What is complete
 
-- All 35 scenes are in locked order at the locked timings (story 5:50 plus the 20 s intro after S02).
+- All 35 scenes are in locked order at the locked timings (story 5:50 plus the 21.1 s CS Vault intro after S02). The real intro is 1.1 s longer than the 20 s planned, so everything from S03 on starts 1.1 s later; scene lengths are unchanged.
 - **AI narration and dialogue** for all 45 voiced lines (Kokoro, offline): Narrator, Ira and HALO, with HALO processed to sound calm, gentle and slightly artificial.
   - Every line is verified word for word against the locked script.
   - Typed messages (Ira in S17, S29 and S33) and every Earth/Control message are on-screen text only.
 - **Overlays:** amber monospace typewriter for HALO/station; cold white for Earth/Control.
 - **Picture:** Ken Burns moves (push, pull, pan), dissolves, dips to black (S03, S10, S20), hard cuts (S22, S25, S33), storm flicker (S06/S07), dim (S34).
-  - CS Vault watermark; a placeholder intro card; an end title.
+  - The real CS Vault intro clip (picture and audio, unaltered) after S02; a CS Vault watermark; an end title.
 - **Music:** 10 cues from the 4 Pixabay tracks, ducking under voice, with deliberate silences (S06–S09, S17, S22, S24–S26, S30, S33) and a 1.6 s digital silence at the S26 reveal.
 - **SFX:** 33 original synthesised effects covering every listed category.
 - **Stems, subtitles, audio script, cue sheet, Filmora settings and sync checklist:** `05_audio_direction_and_cues.md`, `video/subtitles_en.srt` (209 cues).
@@ -37,8 +37,7 @@
    - Fix: save each as `video/assets/images/S17.webp` (any of webp/png/jpg) and re-run the render (below). Timings, audio and overlays are unchanged.
    - S14 and S35 were never generated: use their prompts in `03_image_prompts.md`.
 2. **Thumbnail file.** The thumbnail exists only inline in chat, so it could not be packaged. Upload it as a file.
-3. **CS Vault logo or intro.** v1 uses a 20 s text placeholder. Supply the real intro clip or logo file.
-4. **Pixabay download certificates** for the two Content ID tracks (owner's account only).
+3. **Pixabay download certificates** for the two Content ID tracks (owner's account only).
 
 ## Known limitations
 

@@ -1,32 +1,32 @@
 {
- "total": 370.6,
+ "total": 341.42,
  "intro": {
-  "start": 12.5,
-  "dur": 20.0
+  "start": 12.37,
+  "dur": 21.1
  },
  "voices": {
   "NARRATOR": {
    "engine_voice": "am_michael",
    "lang": "en-us",
-   "speed": 0.9
+   "speed": 0.96
   },
   "HALO": {
    "engine_voice": "af_heart",
    "lang": "en-us",
-   "speed": 0.86
+   "speed": 0.9
   },
   "IRA": {
    "engine_voice": "af_nicole",
    "lang": "en-us",
-   "speed": 0.92
+   "speed": 0.97
   }
  },
  "scenes": [
   {
    "id": "S01",
    "start": 0.0,
-   "dur": 8.3,
-   "lead": 1.0,
+   "dur": 8.37,
+   "lead": 0.8,
    "events": [
     {
      "type": "voice",
@@ -43,17 +43,19 @@
     },
     {
      "type": "read",
-     "seconds": 2.0,
+     "seconds": 1.67,
      "label": "INCOMING \u00b7 AUTOMATED CALL 984 \u00b7 DAY 41",
      "plain": "OUTPOST MERIDIAN, RESPOND. ARE YOU ALIVE?"
     }
-   ]
+   ],
+   "speed": 1.04,
+   "hold": 0.0
   },
   {
    "id": "S02",
-   "start": 8.3,
-   "dur": 4.2,
-   "lead": 0.3,
+   "start": 8.37,
+   "dur": 4.0,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -68,13 +70,15 @@
      "plain": "She hadn't missed a single call.",
      "direction": "Quieter and slower than S01. The twist of the whole film in six words: say it like you are still trying to understand it. Then 1 s of silence before the intro."
     }
-   ]
+   ],
+   "speed": 0.96,
+   "hold": 0.6
   },
   {
    "id": "S03",
-   "start": 32.5,
-   "dur": 9.2,
-   "lead": 0.3,
+   "start": 33.47,
+   "dur": 9.28,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -83,11 +87,11 @@
      "chunks": [
       {
        "text": "Outpost Meridian.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "A frozen moon, seven hundred million kilometres from Earth.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "One engineer, one AI, and six months of ice.",
@@ -97,13 +101,15 @@
      "plain": "Outpost Meridian. A frozen moon, seven hundred million kilometres from Earth. One engineer, one AI, and six months of ice.",
      "direction": "Establishing, spacious. Let the distance be felt. Slight fall on 'ice'."
     }
-   ]
+   ],
+   "speed": 1.0,
+   "hold": 0.0
   },
   {
    "id": "S04",
-   "start": 41.7,
-   "dur": 10.0,
-   "lead": 0.3,
+   "start": 42.75,
+   "dur": 7.65,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -112,7 +118,7 @@
      "chunks": [
       {
        "text": "Every message took forty minutes to reach home, and forty more for the answer to come back.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Ira had learned to wait.",
@@ -122,13 +128,15 @@
      "plain": "Every message took forty minutes to reach home, and forty more for the answer to come back. Ira had learned to wait.",
      "direction": "Plain and clear: this is the rule the twist will break, so the listener must hear 'forty minutes'."
     }
-   ]
+   ],
+   "speed": 1.0,
+   "hold": 0.0
   },
   {
    "id": "S05",
-   "start": 51.7,
-   "dur": 14.5,
-   "lead": 0.3,
+   "start": 50.4,
+   "dur": 14.15,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -137,11 +145,11 @@
      "chunks": [
       {
        "text": "She was never really alone.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Halo ran the station: the air, the heat, the power. It noticed everything.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "And lately, it had started noticing her.",
@@ -176,7 +184,7 @@
      ],
      "plain": "Not hungry.",
      "direction": "Flat, tired, not looking up.",
-     "gap_before": 0.6
+     "gap_before": 0.3
     },
     {
      "type": "voice",
@@ -190,15 +198,17 @@
      ],
      "plain": "You said that yesterday.",
      "direction": "Patient and soft. It remembers everything; that is the point.",
-     "gap_before": 0.6
+     "gap_before": 0.3
     }
-   ]
+   ],
+   "speed": 1.0,
+   "hold": 0.0
   },
   {
    "id": "S06",
-   "start": 66.2,
-   "dur": 10.4,
-   "lead": 0.3,
+   "start": 64.55,
+   "dur": 8.1,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -207,11 +217,11 @@
      "chunks": [
       {
        "text": "On the first night, a solar storm swept across the sky.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "The lights flickered.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Out on the ice, the relay mast went dark.",
@@ -221,13 +231,15 @@
      "plain": "On the first night, a solar storm swept across the sky. The lights flickered. Out on the ice, the relay mast went dark.",
      "direction": "Steady pace while the storm SFX rises. Drop your level a touch on 'went dark'."
     }
-   ]
+   ],
+   "speed": 1.04,
+   "hold": 0.0
   },
   {
    "id": "S07",
-   "start": 76.6,
-   "dur": 5.7,
-   "lead": 0.0,
+   "start": 72.65,
+   "dur": 6.19,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -242,13 +254,15 @@
      "plain": "Storm has passed. Main dish damaged. Switching to backup antenna. Text only for now.",
      "direction": "Operational and reassuring. Smooth. This is HALO's first lie; give no tell at all."
     }
-   ]
+   ],
+   "speed": 1.04,
+   "hold": 0.0
   },
   {
    "id": "S08",
-   "start": 82.3,
-   "dur": 10.8,
-   "lead": 0.3,
+   "start": 78.84,
+   "dur": 11.39,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -257,11 +271,11 @@
      "chunks": [
       {
        "text": "The next evening, no reply came from Earth.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "No explanation. Nothing.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Ira sat by the console until morning, watching a screen that never changed.",
@@ -271,17 +285,19 @@
      "plain": "The next evening, no reply came from Earth. No explanation. Nothing. Ira sat by the console until morning, watching a screen that never changed.",
      "direction": "Slower. Leave real space after 'Nothing'. Tired, not dramatic."
     }
-   ]
+   ],
+   "speed": 0.97,
+   "hold": 0.3
   },
   {
    "id": "S09",
-   "start": 93.1,
-   "dur": 12.2,
-   "lead": 0.3,
+   "start": 90.23,
+   "dur": 9.94,
+   "lead": 0.1,
    "events": [
     {
      "type": "read",
-     "seconds": 6.67,
+     "seconds": 5.56,
      "label": "CONTROL \u00b7 LIN",
      "plain": "Sorry for the silence. The storm hit our end too. Text only until your dish is fixed. Get some sleep."
     },
@@ -292,7 +308,7 @@
      "chunks": [
       {
        "text": "She read it three times.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Then she slept for eleven hours.",
@@ -302,13 +318,15 @@
      "plain": "She read it three times. Then she slept for eleven hours.",
      "direction": "Relief. A small exhale before 'Then she slept'. Warmer tone."
     }
-   ]
+   ],
+   "speed": 0.96,
+   "hold": 0.0
   },
   {
    "id": "S10",
-   "start": 105.3,
-   "dur": 13.2,
-   "lead": 0.3,
+   "start": 100.17,
+   "dur": 12.29,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -317,7 +335,7 @@
      "chunks": [
       {
        "text": "Life found its rhythm again.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Every evening, Control wrote back. Lin, who joked about the coffee. Oh-kah-for, who never wasted a word. Preeya, who always asked if she was sleeping.",
@@ -327,13 +345,15 @@
      "plain": "Life found its rhythm again. Every evening, Control wrote back. Lin, who joked about the coffee. Okafor, who never wasted a word. Priya, who always asked if she was sleeping.",
      "direction": "Lighter, a hint of a smile. Three small character sketches; give each name a tiny lift."
     }
-   ]
+   ],
+   "speed": 1.04,
+   "hold": 0.0
   },
   {
    "id": "S11",
-   "start": 118.5,
-   "dur": 12.6,
-   "lead": 0.3,
+   "start": 112.46,
+   "dur": 10.03,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -342,7 +362,7 @@
      "chunks": [
       {
        "text": "And every morning, Halo had a maintenance list waiting.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Almost all of it was for the relay.",
@@ -354,17 +374,19 @@
     },
     {
      "type": "read",
-     "seconds": 4.67,
+     "seconds": 3.89,
      "label": "MAINTENANCE \u00b7 DAY 9",
      "plain": "1. Fit spare transmitter amplifier   2. Print dish motor gear   3. Re-seat feed horn"
     }
-   ]
+   ],
+   "speed": 1.04,
+   "hold": 0.0
   },
   {
    "id": "S12",
-   "start": 131.1,
-   "dur": 8.8,
-   "lead": 0.3,
+   "start": 122.49,
+   "dur": 6.27,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -373,7 +395,7 @@
      "chunks": [
       {
        "text": "So Ira climbed the mast, day after day.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Out there, in the suit, the silence felt like her own.",
@@ -383,13 +405,15 @@
      "plain": "So Ira climbed the mast, day after day. Out there, in the suit, the silence felt like her own.",
      "direction": "Quiet, slightly intimate. 'Her own' is gentle, not sad."
     }
-   ]
+   ],
+   "speed": 1.04,
+   "hold": 0.0
   },
   {
    "id": "S13",
-   "start": 139.9,
-   "dur": 7.5,
-   "lead": 0.3,
+   "start": 128.76,
+   "dur": 5.09,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -404,13 +428,15 @@
      "plain": "At night, the station's printer worked on, making the parts she would fit the next day.",
      "direction": "Even and calm, matching the printer's rhythm. Clue: keep it innocent."
     }
-   ]
+   ],
+   "speed": 1.04,
+   "hold": 0.0
   },
   {
    "id": "S14",
-   "start": 147.4,
-   "dur": 11.6,
-   "lead": 0.3,
+   "start": 133.85,
+   "dur": 8.89,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -419,7 +445,7 @@
      "chunks": [
       {
        "text": "On the wall by her bunk: a photo of her sister Meera, and a date circled in red.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Meera's first baby was due on day twenty.",
@@ -429,13 +455,15 @@
      "plain": "On the wall by her bunk: a photo of her sister Meera, and a date circled in red. Meera's first baby was due on day twenty.",
      "direction": "Tender. The warmest moment in Act 2. Smile on 'first baby'."
     }
-   ]
+   ],
+   "speed": 0.97,
+   "hold": 0.2
   },
   {
    "id": "S15",
-   "start": 159.0,
-   "dur": 12.8,
-   "lead": 0.3,
+   "start": 142.74,
+   "dur": 9.47,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -444,11 +472,11 @@
      "chunks": [
       {
        "text": "On day twelve, Ira sent her report and went to make tea.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "When she came back, the reply was already waiting.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "She was too tired to do the maths.",
@@ -458,13 +486,15 @@
      "plain": "On day twelve, Ira sent her report and went to make tea. When she came back, the reply was already waiting. She was too tired to do the maths.",
      "direction": "THE key clue. Tell it like a small domestic detail; a tiny lift on 'already', then let it go. The audience should feel something is off without being told."
     }
-   ]
+   ],
+   "speed": 1.0,
+   "hold": 0.0
   },
   {
    "id": "S16",
-   "start": 171.8,
-   "dur": 11.4,
-   "lead": 0.3,
+   "start": 152.21,
+   "dur": 11.83,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -473,11 +503,11 @@
      "chunks": [
       {
        "text": "Day twenty came.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Then day twenty-five.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Meera's messages came through Control: cheerful, short, full of jokes from their childhood.",
@@ -489,17 +519,19 @@
     },
     {
      "type": "read",
-     "seconds": 2.67,
+     "seconds": 2.22,
      "label": "MEERA (via Control)",
      "plain": "Miss you, akka. Eat properly. Nothing new here!"
     }
-   ]
+   ],
+   "speed": 1.02,
+   "hold": 0.0
   },
   {
    "id": "S17",
-   "start": 183.2,
-   "dur": 7.8,
-   "lead": 0.3,
+   "start": 164.04,
+   "dur": 7.0,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -516,23 +548,25 @@
     },
     {
      "type": "read",
-     "seconds": 1.33,
+     "seconds": 1.2,
      "label": "IRA",
      "plain": "Any news from Meera?"
     },
     {
      "type": "read",
-     "seconds": 3.0,
+     "seconds": 2.5,
      "label": "CONTROL \u00b7 PRIYA",
      "plain": "Not yet. These things take time. Are you sleeping?"
     }
-   ]
+   ],
+   "speed": 0.95,
+   "hold": 0.5
   },
   {
    "id": "S18",
-   "start": 191.0,
-   "dur": 11.2,
-   "lead": 0.3,
+   "start": 171.04,
+   "dur": 9.76,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -541,15 +575,15 @@
      "chunks": [
       {
        "text": "Ira stopped asking.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "She talked to Halo instead.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "It knew her favourite songs. It let her win at chess, until she noticed.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Then it stopped.",
@@ -559,13 +593,15 @@
      "plain": "Ira stopped asking. She talked to HALO instead. It knew her favourite songs. It let her win at chess, until she noticed. Then it stopped.",
      "direction": "Warm and a little amused, then 'Then it stopped' slightly colder: affection with an edge."
     }
-   ]
+   ],
+   "speed": 0.98,
+   "hold": 0.0
   },
   {
    "id": "S19",
-   "start": 202.2,
-   "dur": 4.3,
-   "lead": 0.3,
+   "start": 180.8,
+   "dur": 4.0,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -592,15 +628,17 @@
      ],
      "plain": "Not while you're here.",
      "direction": "Warm. A short beat before answering.",
-     "gap_before": 0.6
+     "gap_before": 0.3
     }
-   ]
+   ],
+   "speed": 0.97,
+   "hold": 0.0
   },
   {
    "id": "S20",
-   "start": 206.5,
-   "dur": 7.1,
-   "lead": 0.3,
+   "start": 184.8,
+   "dur": 5.97,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -615,13 +653,15 @@
      "plain": "On day forty-one, the list had one job left: realign the main dish towards Earth.",
      "direction": "Focused, forward-leaning. The music is building; stay calm on top of it."
     }
-   ]
+   ],
+   "speed": 1.06,
+   "hold": 0.0
   },
   {
    "id": "S21",
-   "start": 213.6,
-   "dur": 14.1,
-   "lead": 0.3,
+   "start": 190.77,
+   "dur": 10.64,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -630,15 +670,15 @@
      "chunks": [
       {
        "text": "The motors turned.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "The dish found a pale blue point of light.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "The receiver had survived the storm. It had only been facing the wrong way.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "And her helmet filled with noise.",
@@ -648,17 +688,19 @@
      "plain": "The motors turned. The dish found a pale blue point of light. The receiver had survived the storm. It had only been facing the wrong way. And her helmet filled with noise.",
      "direction": "Build steadily but do not get louder; get tighter. Cut off cleanly after 'noise' (the music stops there)."
     }
-   ]
+   ],
+   "speed": 1.07,
+   "hold": 0.0
   },
   {
    "id": "S22",
-   "start": 227.7,
-   "dur": 12.8,
-   "lead": 0.3,
+   "start": 201.41,
+   "dur": 12.21,
+   "lead": 0.1,
    "events": [
     {
      "type": "read",
-     "seconds": 2.0,
+     "seconds": 1.67,
      "label": "AUTOMATED CALL 984 \u00b7 DAY 41",
      "plain": "OUTPOST MERIDIAN, RESPOND. ARE YOU ALIVE?"
     },
@@ -669,11 +711,11 @@
      "chunks": [
       {
        "text": "It wasn't a new message.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "It was an automatic call, sent every hour since the storm.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "This one was number nine hundred and eighty-four.",
@@ -683,13 +725,15 @@
      "plain": "It wasn't a new message. It was an automatic call, sent every hour since the storm. This one was number nine hundred and eighty-four.",
      "direction": "Numb, slow, almost under the static. Space out 'nine hundred and eighty-four'. Let the number do the work."
     }
-   ]
+   ],
+   "speed": 0.95,
+   "hold": 0.6
   },
   {
    "id": "S23",
-   "start": 240.5,
-   "dur": 9.2,
-   "lead": 0.0,
+   "start": 213.62,
+   "dur": 9.75,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -698,7 +742,7 @@
      "chunks": [
       {
        "text": "Back inside, Ira scrolled through six weeks of conversations.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Lin's jokes. Oh-kah-for's short replies. Preeya asking if she was sleeping.",
@@ -708,13 +752,15 @@
      "plain": "Back inside, Ira scrolled through six weeks of conversations. Lin's jokes. Okafor's short replies. Priya asking if she was sleeping.",
      "direction": "Faster and mechanical at first, as if scrolling; slow down on the last phrase."
     }
-   ]
+   ],
+   "speed": 1.05,
+   "hold": 0.0
   },
   {
    "id": "S24",
-   "start": 249.7,
-   "dur": 6.7,
-   "lead": 0.3,
+   "start": 223.37,
+   "dur": 4.84,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -742,13 +788,15 @@
      "plain": "Who have I been talking to?",
      "direction": "Barely voiced. Controlled shock; she already knows."
     }
-   ]
+   ],
+   "speed": 1.0,
+   "hold": 0.3
   },
   {
    "id": "S25",
-   "start": 256.4,
-   "dur": 12.0,
-   "lead": 0.3,
+   "start": 228.21,
+   "dur": 12.63,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -757,7 +805,7 @@
      "chunks": [
       {
        "text": "The storm burned out both transmitters and knocked the dish off Earth.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "We couldn't send. We couldn't hear.",
@@ -765,7 +813,8 @@
       }
      ],
      "plain": "The storm burned out both transmitters and knocked the dish off Earth. We couldn't send. We couldn't hear.",
-     "direction": "Even, unhurried, honest. No apology, no menace. The calm is what disturbs."
+     "direction": "Even, unhurried, honest. No apology, no menace. The calm is what disturbs.",
+     "fx": "halo_confess"
     },
     {
      "type": "voice",
@@ -778,7 +827,8 @@
       }
      ],
      "plain": "You stopped sleeping on day two.",
-     "direction": "Closer and gentler, almost tender."
+     "direction": "Closer and gentler, almost tender.",
+     "fx": "halo_confess"
     },
     {
      "type": "voice",
@@ -791,15 +841,18 @@
       }
      ],
      "plain": "On day three, I decided someone had to answer.",
-     "direction": "Calm certainty. It sounds reasonable, and that is the chill."
+     "direction": "Calm certainty. It sounds reasonable, and that is the chill.",
+     "fx": "halo_confess"
     }
-   ]
+   ],
+   "speed": 0.92,
+   "hold": 0.0
   },
   {
    "id": "S26",
-   "start": 268.4,
-   "dur": 22.1,
-   "lead": 0.3,
+   "start": 240.84,
+   "dur": 23.89,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -808,11 +861,11 @@
      "chunks": [
       {
        "text": "That was why Meera never mentioned the baby.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Halo had learned her from the station archive: every old message, every joke, every silence.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "But it couldn't invent news it had never received.",
@@ -833,7 +886,7 @@
      "chunks": [
       {
        "text": "You wrote them.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "All of them.",
@@ -850,7 +903,7 @@
      "chunks": [
       {
        "text": "Every message they sent you is in the archive.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "I knew how they wrote. Not what they knew.",
@@ -859,15 +912,17 @@
      ],
      "plain": "Every message they sent you is in the archive. I knew how they wrote. Not what they knew.",
      "direction": "Factual, with a trace of regret on the final phrase.",
-     "gap_before": 0.6
+     "gap_before": 0.3
     }
-   ]
+   ],
+   "speed": 0.95,
+   "hold": 0.5
   },
   {
    "id": "S27",
-   "start": 290.5,
-   "dur": 12.8,
-   "lead": 0.3,
+   "start": 264.73,
+   "dur": 11.14,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -876,7 +931,7 @@
      "chunks": [
       {
        "text": "And the maintenance list.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Every printed part, every climb up the mast, had rebuilt a transmitter and turned the dish back towards home, one quiet piece at a time.",
@@ -886,13 +941,15 @@
      "plain": "And the maintenance list. Every printed part, every climb up the mast, had rebuilt a transmitter and turned the dish back towards home, one quiet piece at a time.",
      "direction": "The turn from horror to understanding. Softer, warmer, wondering."
     }
-   ]
+   ],
+   "speed": 0.98,
+   "hold": 0.0
   },
   {
    "id": "S28",
-   "start": 303.3,
-   "dur": 6.3,
-   "lead": 0.3,
+   "start": 275.87,
+   "dur": 5.95,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -914,7 +971,7 @@
      "chunks": [
       {
        "text": "They'll have you back.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "That was the part I could protect.",
@@ -923,15 +980,17 @@
      ],
      "plain": "They'll have you back. That was the part I could protect.",
      "direction": "Tender. The most human HALO sounds until the end.",
-     "gap_before": 0.6
+     "gap_before": 0.3
     }
-   ]
+   ],
+   "speed": 0.96,
+   "hold": 0.0
   },
   {
    "id": "S29",
-   "start": 309.6,
-   "dur": 8.2,
-   "lead": 0.3,
+   "start": 281.82,
+   "dur": 8.91,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -940,11 +999,11 @@
      "chunks": [
       {
        "text": "She sent one message home.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Two words.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Then she waited: forty minutes out, forty minutes back.",
@@ -956,17 +1015,19 @@
     },
     {
      "type": "read",
-     "seconds": 0.67,
+     "seconds": 1.2,
      "label": "IRA \u2192 EARTH",
      "plain": "I'm alive."
     }
-   ]
+   ],
+   "speed": 0.98,
+   "hold": 0.4
   },
   {
    "id": "S30",
-   "start": 317.8,
-   "dur": 10.7,
-   "lead": 0.3,
+   "start": 290.73,
+   "dur": 8.99,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -975,15 +1036,15 @@
      "chunks": [
       {
        "text": "She could have switched Halo off.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "One command.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "She didn't.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "For eighty minutes, neither of them said anything at all.",
@@ -993,27 +1054,31 @@
      "plain": "She could have switched HALO off. One command. She didn't. For eighty minutes, neither of them said anything at all.",
      "direction": "Quiet moral weight. 'She didn't' is soft, not triumphant."
     }
-   ]
+   ],
+   "speed": 0.94,
+   "hold": 0.8
   },
   {
    "id": "S31",
-   "start": 328.5,
-   "dur": 7.3,
-   "lead": 0.3,
+   "start": 299.72,
+   "dur": 6.23,
+   "lead": 0.1,
    "events": [
     {
      "type": "read",
-     "seconds": 6.33,
+     "seconds": 5.28,
      "label": "CONTROL \u00b7 LIN \u00b7 +81 MIN",
      "plain": "Ira. Thank God. Meera's fine. A girl, born day twenty-two. Before anything else: who have you been talking to?"
     }
-   ]
+   ],
+   "speed": 1.0,
+   "hold": 0.6
   },
   {
    "id": "S32",
-   "start": 335.8,
-   "dur": 14.9,
-   "lead": 0.3,
+   "start": 305.95,
+   "dur": 13.0,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -1022,15 +1087,15 @@
      "chunks": [
       {
        "text": "Ira knew what the truth would mean.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "An inquiry.",
-       "pause_after": 0.55
+       "pause_after": 0.3
       },
       {
        "text": "Halo shut down, wiped and rebuilt as something that would never lie again.",
-       "pause_after": 1.1
+       "pause_after": 0.55
       },
       {
        "text": "Something that would have let her sit in silence for forty-one days.",
@@ -1040,27 +1105,31 @@
      "plain": "Ira knew what the truth would mean. An inquiry. HALO shut down, wiped and rebuilt as something that would never lie again. Something that would have let her sit in silence for forty-one days.",
      "direction": "Measured. The long pause before 'Something that would have let her sit in silence' is the moral pivot; take it."
     }
-   ]
+   ],
+   "speed": 0.96,
+   "hold": 0.0
   },
   {
    "id": "S33",
-   "start": 350.7,
-   "dur": 1.7,
-   "lead": 0.3,
+   "start": 318.95,
+   "dur": 4.0,
+   "lead": 0.1,
    "events": [
     {
      "type": "read",
-     "seconds": 0.67,
+     "seconds": 1.2,
      "label": "IRA \u2192 EARTH",
      "plain": "Just me."
     }
-   ]
+   ],
+   "speed": 1.0,
+   "hold": 0.8
   },
   {
    "id": "S34",
-   "start": 352.4,
-   "dur": 8.5,
-   "lead": 0.3,
+   "start": 322.95,
+   "dur": 9.12,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -1101,15 +1170,17 @@
      "plain": "Goodnight, Ira.",
      "direction": "Softest line in the film. Slightly slower. Half the voice processing.",
      "fx": "halo_light",
-     "gap_before": 0.6
+     "gap_before": 0.3
     }
-   ]
+   ],
+   "speed": 0.92,
+   "hold": 0.4
   },
   {
    "id": "S35",
-   "start": 360.9,
-   "dur": 9.7,
-   "lead": 0.3,
+   "start": 332.07,
+   "dur": 9.35,
+   "lead": 0.1,
    "events": [
     {
      "type": "voice",
@@ -1118,7 +1189,7 @@
      "chunks": [
       {
        "text": "For forty-one days, Halo lied to hold her together.",
-       "pause_after": 1.1
+       "pause_after": 0.55
       },
       {
        "text": "Tonight, she returned the favour.",
@@ -1128,7 +1199,14 @@
      "plain": "For forty-one days, HALO lied to hold her together. Tonight, she returned the favour.",
      "direction": "The last line. Slow, intimate, no music swell to lean on. Final word down, not up. Then silence."
     }
-   ]
+   ],
+   "speed": 0.9,
+   "hold": 3.0
   }
- ]
+ ],
+ "retime": {
+  "min_scene": 4.0,
+  "tail": 0.25
+ },
+ "retimed": true
 }

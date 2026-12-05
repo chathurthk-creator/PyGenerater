@@ -11,7 +11,9 @@ import sys
 sys.path.insert(0, os.path.dirname(__file__))
 import build  # noqa: E402  (locked timings)
 from build import rows, SCENES, TOTAL, ts, words  # noqa: E402
-from audio_direction import (VOICES, LEXICON, NARR, DIALOGUE, ORDER, LEAD, TRACKS, MUSIC, SILENCES, SFX)  # noqa: E402
+from audio_direction import (MUSIC_V2, SYNTH_V2, SILENCES_V2,  # noqa
+                             VOICES, LEXICON, NARR, DIALOGUE, ORDER, LEAD, TRACKS, MUSIC, SILENCES, SFX,  # noqa
+                             LEAD_DEFAULT, DELIVERY, HOLD, MIN_SCENE, TAIL, PAUSE_BEAT, PAUSE_LONG, TURN_GAP, READ_WPS)  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TTS = os.path.join(ROOT, "tts")
@@ -64,7 +66,7 @@ def chunks(markup):
     for piece in re.split(r"(\|\|\|?)", markup):
         if piece in ("||", "|||"):
             if out:
-                out[-1]["pause_after"] = 0.55 if piece == "||" else 1.1
+                out[-1]["pause_after"] = PAUSE_BEAT if piece == "||" else PAUSE_LONG
             continue
         txt = strip(piece)
         if txt:
@@ -93,12 +95,14 @@ def scene_events(i):
                           plain=text, direction=d[2])
                 if r == "HALO" and i == 34:
                     ev["fx"] = "halo_light"
+                if r == "HALO" and i == 25:
+                    ev["fx"] = "halo_confess"
                 if prev_role in ("HALO", "IRA") and prev_role != r:
-                    ev["gap_before"] = 0.6
+                    ev["gap_before"] = TURN_GAP
                 evs.append(ev)
                 prev_role = r
             else:
-                evs.append(dict(type="read", seconds=round(words(text) / 3.0, 2), label=label, plain=text))
+                evs.append(dict(type="read", seconds=round(max(1.2, words(text) / READ_WPS), 2), label=label, plain=text))
                 prev_role = None
     return evs
 
@@ -107,16 +111,17 @@ def export_json():
     scenes = []
     for sid, (st, du) in START.items():
         i = int(sid[1:])
-        scenes.append(dict(id=sid, start=round(st, 3), dur=du, lead=LEAD.get(i, 0.3), events=scene_events(i)))
-    cfg = dict(total=round(TOTAL, 3), intro=dict(start=round(INTRO_AT, 3), dur=20.0),
+        scenes.append(dict(id=sid, start=round(st, 3), dur=du, lead=LEAD.get(i, LEAD_DEFAULT), events=scene_events(i),
+                           speed=DELIVERY.get(i, 1.0), hold=HOLD.get(i, 0.0)))
+    cfg = dict(total=round(TOTAL, 3), intro=dict(start=round(INTRO_AT, 3), dur=build.INTRO),
                voices={k: dict(engine_voice=v["engine_voice"], lang=v["lang"], speed=v["speed"]) for k, v in VOICES.items()},
-               scenes=scenes)
+               scenes=scenes, retime=dict(min_scene=MIN_SCENE, tail=TAIL))
     os.makedirs(TTS, exist_ok=True)
     json.dump(cfg, open(os.path.join(TTS, "tts_lines.json"), "w"), indent=1)
     return cfg
 
 
-if __name__ == "__main__":
+if __name__ == "__main__" and "--docs" not in sys.argv:
     e = verify()
     if e:
         print("\n".join(e))
@@ -161,13 +166,13 @@ def build_srt(rep):
 
 def build_audio_doc(rep, mix):
     vox = {x["file"]: x for x in rep if x.get("file")}
-    L = ["# Nobody Answered for 41 Days — Audio Direction, Timeline & Cue Sheet (v1)", "",
+    L = ["# Nobody Answered for 41 Days — Audio Direction, Timeline & Cue Sheet (v2)", "",
          "Audio production only. The story, narration, dialogue, scene order and timings are locked; every line "
          "below is checked word for word against `_build/story.py` by `_build/audio_build.py`.", "",
          "Markup (performance only): `|` short breath, `||` beat (~0.6 s), `|||` long pause (~1.1 s), "
          "`*word*` gentle emphasis.", "", "## 1. Voices", ""]
     for r, v in VOICES.items():
-        L += [f"### {r}", f"- **Engine voice:** Kokoro `{v['engine_voice']}` ({v['lang']}), speed {v['speed']}. "
+        L += [f"### {r}", f"- **Engine voice:** Kokoro `{v['engine_voice']}` ({v['lang']}), base speed {v['speed']} (x the scene's delivery multiplier). "
               f"Alternatives to audition: {v['alternatives']}.", f"- **Performance:** {v['brief']}",
               f"- **Processing:** {v['fx']}", ""]
     L += ["### Pronunciation", "", "| Word | Say | Fed to the TTS as |", "|---|---|---|"]
@@ -177,7 +182,7 @@ def build_audio_doc(rep, mix):
           "## 2. Narration script with voice direction", ""]
     for i, (mk, d) in sorted(NARR.items()):
         x = vox.get(f"S{i:02d}_NAR")
-        when = f" · {ts(x['film_in'])}" if x else ""
+        when = f" · {ts(x['film_in'])} · delivery x{DELIVERY.get(i, 1.0)}" if x else ""
         L += [f"**S{i:02d}{when}** — *{d}*", "", "> " + mk.replace("*", "**"), ""]
     L += ["## 3. Dialogue script — Ira and HALO", "", "| Scene | Time | Speaker | Line (with markup) | Direction |",
           "|---|---|---|---|---|"]
@@ -188,9 +193,11 @@ def build_audio_doc(rep, mix):
             L.append(f"| S{i:02d} | {ts(f['film_in'])} | {label} | {mk} | {d} |")
         else:
             L.append(f"| S{i:02d} | — | {label} (typed) | *{text}* (not voiced) | {d} |")
-    L += ["", "## 4. Scene-wise audio timeline (measured from the v1 render)", "",
+    L += ["", "## 4. Scene-wise audio timeline (measured from the v2 render; scene lengths follow the delivery)", "",
           "| Scene | Start | Voice in → out | Voices | Speed used | Music | Key SFX |", "|---|---|---|---|---|---|---|"]
-    for sid, (st, du) in START.items():
+    cfg = json.load(open(os.path.join(TTS, "tts_lines.json")))
+    tl = {s_["id"]: (s_["start"], s_["dur"]) for s_ in cfg["scenes"]}
+    for sid, (st, du) in tl.items():
         xs = [x for x in rep if x["scene"] == sid and x.get("file")]
         vin = f"{min(x['film_in'] for x in xs):.1f} → {max(x['film_out'] for x in xs):.1f}" if xs else "—"
         who = ", ".join(sorted({x['role'] for x in xs})) or "—"
@@ -199,15 +206,21 @@ def build_audio_doc(rep, mix):
         fx = [s for s in SFX if f"S{s[0]:02d}" == sid]
         L.append(f"| {sid} | {ts(st)} | {vin} | {who} | {spd} | {mus} | {fx[0][2] if fx else '—'} |")
         if sid == "S02":
-            L.append(f"| INTRO | {ts(INTRO_AT)} | — | — | — | — | CS Vault intro (20 s) |")
+            L.append(f"| INTRO | {ts(cfg['intro']['start'])} | — | — | — | — | CS Vault intro ({cfg['intro']['dur']:.1f} s) |")
     L += ["", "## 5. Music cue sheet", "", "| Cue | Track | Film in | Film out | File offset | Clip gain | Fade in/out | Action |",
           "|---|---|---|---|---|---|---|---|"]
-    for c, m in zip(mix["music_cues"], MUSIC):
-        t = TRACKS[c["track"]]
-        L.append(f"| {c['id']} | {t['title']} ({t['artist']}) | {ts(c['film_in'])} ({c['film_in']}) | {ts(c['film_out'])} ({c['film_out']}) | "
+    acts = {m["id"]: m for m in MUSIC_V2}
+    for c in mix["music_cues"]:
+        if c["track"] == "synth":
+            continue
+        t, m = TRACKS[c["track"]], acts[c["id"]]
+        L.append(f"| {c['id']} · {m['role']} | {t['title']} ({t['artist']}) | {ts(c['film_in'])} ({c['film_in']}) | {ts(c['film_out'])} ({c['film_out']}) | "
                  f"{c['file_offset']} s | {c['gain_db']:+.1f} dB | {c['fade_in']} / {c['fade_out']} s | {m['action']} |")
-    L += ["", "Music also ducks automatically by up to 4 dB under any voice (250 ms attack, 700 ms release).", "",
-          "### Deliberate silences", ""] + [f"- **{a}:** {b}" for a, b in SILENCES]
+    L += ["", "Ducking (v2): under any voice the music drops 12 dB in the speech band and 6 dB below 250 Hz "
+          "(80 ms attack, 450 ms release), so it rises in every gap but never covers a word.", "",
+          "### Original synthesised score layers (video/synth_music.py)", "", "| Layer | Where | What |", "|---|---|---|"]
+    L += [f"| {a} | {b} | {c_} |" for a, b, c_ in SYNTH_V2]
+    L += ["", "### Intentional silences (the only places the music stops)", ""] + [f"- **{a}:** {b}" for a, b in SILENCES_V2]
     L += ["", "## 6. SFX list", "", "| Scene | Cue | Sound | Source |", "|---|---|---|---|"]
     L += [f"| S{s:02d} | {c} | {d} | {src} |" for s, c, d, src in SFX]
     L += ["", "All SFX in v1 are synthesised by `tts/make_sfx.py` (original, no licence needed). "
@@ -218,16 +231,16 @@ def build_audio_doc(rep, mix):
           "- **Video:** 1920×1080, 16:9, 30 fps, H.264 High profile, yuv420p, CRF 17; AAC-LC 320 kb/s, 48 kHz stereo; MP4 with faststart.",
           "- **Filmora export:** MP4 · H.264 · 1920×1080 · 30 fps · bitrate 'High' (≥ 16 Mb/s) · AAC 320 kb/s 48 kHz.", "",
           "## 8. Sync checklist", "",
-          "- [ ] All 35 scene images are present in `video/assets/images/` (v1: 16 of 35; see the report).",
-          "- [ ] All stems start at 0:00 and are 6:10.6 long (VOICE, MUSIC, SFX, MIX).",
-          "- [ ] S01 static burst at 0:00.6; the music hard-stops at 0:12.5; the intro runs 0:12.5–0:32.5.",
+          "- [ ] All 35 scene images are present in `video/assets/images/` (the renderer refuses to run otherwise).",
+          f"- [ ] All stems start at 0:00 and are {ts(cfg['total'])} ({cfg['total']:.1f} s) long (VOICE, MUSIC, SFX, MIX).",
+          f"- [ ] S01 static burst at 0:00.6; the music hard-stops at {cfg['intro']['start']:.1f} s; the CS Vault intro clip (with its own audio) runs {cfg['intro']['start']:.1f}–{cfg['intro']['start'] + cfg['intro']['dur']:.1f} s.",
           "- [ ] HALO's chime comes 0.4 s before each HALO line (S05, S07, S19, S25, S28, S34).",
           "- [ ] S15: the message tone lands right after the kettle click; the music drops out for 1.5 s on 'already waiting'.",
           "- [ ] S21: the music cuts exactly on 'noise' and the static takes over.",
           "- [ ] S26: 1.6 s of total silence after 'never received'.",
           "- [ ] S31: the Earth transmission tone comes 0.5 s before the music swell.",
           "- [ ] S33: only keys and the send tone under 'Just me.'",
-          "- [ ] Final line ends around 6:07; silence and the end title follow; the film ends at 6:10.6.",
+          f"- [ ] After the final line: silence and the end title; the film ends at {cfg['total']:.1f} s.",
           "- [ ] Subtitles (`video/subtitles_en.srt`) match the spoken audio.", ""]
     return "\n".join(L)
 

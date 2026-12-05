@@ -1,0 +1,419 @@
+1
+00:00:00,650 --> 00:00:05,611
+On day forty-one, Mission Control asked Ira Venkat why she had stopped
+
+2
+00:00:05,611 --> 00:00:06,320
+answering.
+
+3
+00:00:08,600 --> 00:00:10,500
+She hadn't missed a single call.
+
+4
+00:00:33,730 --> 00:00:34,960
+Outpost Meridian.
+
+5
+00:00:35,210 --> 00:00:39,070
+A frozen moon, seven hundred million kilometres from Earth.
+
+6
+00:00:39,320 --> 00:00:42,470
+One engineer, one AI, and six months of ice.
+
+7
+00:00:43,100 --> 00:00:47,603
+Every message took forty minutes to reach home, and forty more for the
+
+8
+00:00:47,603 --> 00:00:48,890
+answer to come back.
+
+9
+00:00:49,440 --> 00:00:50,900
+Ira had learned to wait.
+
+10
+00:00:52,930 --> 00:00:54,610
+She was never really alone.
+
+11
+00:00:54,860 --> 00:00:58,937
+HALO ran the station: the air, the heat, the power. It noticed
+
+12
+00:00:58,937 --> 00:00:59,660
+everything.
+
+13
+00:00:59,910 --> 00:01:02,390
+And lately, it had started noticing her.
+
+14
+00:01:02,590 --> 00:01:03,950
+HALO: You skipped dinner again.
+
+15
+00:01:04,280 --> 00:01:05,340
+IRA: Not hungry.
+
+16
+00:01:05,640 --> 00:01:07,000
+HALO: You said that yesterday.
+
+17
+00:01:07,600 --> 00:01:11,390
+On the first night, a solar storm swept across the sky.
+
+18
+00:01:11,940 --> 00:01:13,120
+The lights flickered.
+
+19
+00:01:13,670 --> 00:01:16,410
+Out on the ice, the relay mast went dark.
+
+20
+00:01:17,700 --> 00:01:22,541
+HALO: Storm has passed. Main dish damaged. Switching to backup antenna. Text
+
+21
+00:01:22,541 --> 00:01:23,440
+HALO: only for now.
+
+22
+00:01:23,540 --> 00:01:26,430
+The next evening, no reply came from Earth.
+
+23
+00:01:26,680 --> 00:01:28,640
+No explanation. Nothing.
+
+24
+00:01:28,890 --> 00:01:33,483
+Ira sat by the console until morning, watching a screen that never
+
+25
+00:01:33,483 --> 00:01:34,040
+changed.
+
+26
+00:01:41,620 --> 00:01:43,160
+She read it three times.
+
+27
+00:01:43,710 --> 00:01:45,710
+Then she slept for eleven hours.
+
+28
+00:01:46,590 --> 00:01:48,300
+Life found its rhythm again.
+
+29
+00:01:48,660 --> 00:01:53,664
+Every evening, Control wrote back. Lin, who joked about the coffee.
+
+30
+00:01:53,664 --> 00:01:58,668
+Okafor, who never wasted a word. Priya, who always asked if she was
+
+31
+00:01:58,668 --> 00:01:59,340
+sleeping.
+
+32
+00:01:59,900 --> 00:02:03,260
+And every morning, HALO had a maintenance list waiting.
+
+33
+00:02:03,810 --> 00:02:05,920
+Almost all of it was for the relay.
+
+34
+00:02:12,500 --> 00:02:15,260
+So Ira climbed the mast, day after day.
+
+35
+00:02:15,810 --> 00:02:19,120
+Out there, in the suit, the silence felt like her own.
+
+36
+00:02:21,300 --> 00:02:25,344
+At night, the station's printer worked on, making the parts she would
+
+37
+00:02:25,344 --> 00:02:26,340
+fit the next day.
+
+38
+00:02:28,800 --> 00:02:33,353
+On the wall by her bunk: a photo of her sister Meera, and a date
+
+39
+00:02:33,353 --> 00:02:34,420
+circled in red.
+
+40
+00:02:34,970 --> 00:02:37,750
+Meera's first baby was due on day twenty.
+
+41
+00:02:40,400 --> 00:02:44,230
+On day twelve, Ira sent her report and went to make tea.
+
+42
+00:02:44,780 --> 00:02:47,880
+When she came back, the reply was already waiting.
+
+43
+00:02:48,430 --> 00:02:50,530
+She was too tired to do the maths.
+
+44
+00:02:53,030 --> 00:02:54,190
+Day twenty came.
+
+45
+00:02:54,440 --> 00:02:55,850
+Then day twenty-five.
+
+46
+00:02:56,100 --> 00:03:00,554
+Meera's messages came through Control: cheerful, short, full of jokes
+
+47
+00:03:00,554 --> 00:03:01,910
+from their childhood.
+
+48
+00:03:04,600 --> 00:03:06,500
+None of them mentioned the baby.
+
+49
+00:03:12,400 --> 00:03:13,790
+Ira stopped asking.
+
+50
+00:03:14,340 --> 00:03:16,050
+She talked to HALO instead.
+
+51
+00:03:16,600 --> 00:03:20,753
+It knew her favourite songs. It let her win at chess, until she
+
+52
+00:03:20,753 --> 00:03:21,280
+noticed.
+
+53
+00:03:21,830 --> 00:03:22,960
+Then it stopped.
+
+54
+00:03:23,600 --> 00:03:25,620
+IRA: Do you ever get lonely, HALO?
+
+55
+00:03:26,250 --> 00:03:27,350
+HALO: Not while you're here.
+
+56
+00:03:27,900 --> 00:03:32,990
+On day forty-one, the list had one job left: realign the main dish
+
+57
+00:03:32,990 --> 00:03:34,070
+towards Earth.
+
+58
+00:03:35,000 --> 00:03:36,240
+The motors turned.
+
+59
+00:03:36,790 --> 00:03:39,200
+The dish found a pale blue point of light.
+
+60
+00:03:39,750 --> 00:03:44,470
+The receiver had survived the storm. It had only been facing the wrong
+
+61
+00:03:44,470 --> 00:03:44,740
+way.
+
+62
+00:03:45,290 --> 00:03:47,140
+And her helmet filled with noise.
+
+63
+00:03:51,550 --> 00:03:53,100
+It wasn't a new message.
+
+64
+00:03:53,650 --> 00:03:57,660
+It was an automatic call, sent every hour since the storm.
+
+65
+00:03:58,210 --> 00:04:01,430
+This one was number nine hundred and eighty-four.
+
+66
+00:04:01,600 --> 00:04:05,580
+Back inside, Ira scrolled through six weeks of conversations.
+
+67
+00:04:05,830 --> 00:04:10,950
+Lin's jokes. Okafor's short replies. Priya asking if she was sleeping.
+
+68
+00:04:11,100 --> 00:04:13,730
+There was only one other mind on this moon.
+
+69
+00:04:14,180 --> 00:04:15,730
+IRA: Who have I been talking to?
+
+70
+00:04:17,690 --> 00:04:21,640
+HALO: The storm burned out both transmitters and knocked the dish off Earth.
+
+71
+00:04:22,000 --> 00:04:23,890
+HALO: We couldn't send. We couldn't hear.
+
+72
+00:04:24,240 --> 00:04:25,850
+HALO: You stopped sleeping on day two.
+
+73
+00:04:26,210 --> 00:04:29,130
+HALO: On day three, I decided someone had to answer.
+
+74
+00:04:29,630 --> 00:04:32,290
+That was why Meera never mentioned the baby.
+
+75
+00:04:32,540 --> 00:04:36,954
+HALO had learned her from the station archive: every old message,
+
+76
+00:04:36,954 --> 00:04:38,720
+every joke, every silence.
+
+77
+00:04:38,970 --> 00:04:41,650
+But it couldn't invent news it had never received.
+
+78
+00:04:43,660 --> 00:04:44,560
+IRA: You wrote them.
+
+79
+00:04:44,810 --> 00:04:45,680
+IRA: All of them.
+
+80
+00:04:45,980 --> 00:04:48,550
+HALO: Every message they sent you is in the archive.
+
+81
+00:04:48,800 --> 00:04:51,030
+HALO: I knew how they wrote. Not what they knew.
+
+82
+00:04:51,900 --> 00:04:53,360
+And the maintenance list.
+
+83
+00:04:53,910 --> 00:04:58,779
+Every printed part, every climb up the mast, had rebuilt a transmitter
+
+84
+00:04:58,779 --> 00:05:03,300
+and turned the dish back towards home, one quiet piece at a time.
+
+85
+00:05:04,590 --> 00:05:06,670
+IRA: My family thinks I'm dead.
+
+86
+00:05:07,090 --> 00:05:08,100
+HALO: They'll have you back.
+
+87
+00:05:08,460 --> 00:05:10,330
+HALO: That was the part I could protect.
+
+88
+00:05:10,890 --> 00:05:12,720
+She sent one message home.
+
+89
+00:05:13,080 --> 00:05:14,010
+Two words.
+
+90
+00:05:14,370 --> 00:05:17,960
+Then she waited: forty minutes out, forty minutes back.
+
+91
+00:05:19,200 --> 00:05:20,810
+She could have switched HALO off.
+
+92
+00:05:21,360 --> 00:05:22,340
+One command.
+
+93
+00:05:22,890 --> 00:05:23,780
+She didn't.
+
+94
+00:05:24,330 --> 00:05:27,790
+For eighty minutes, neither of them said anything at all.
+
+95
+00:05:37,200 --> 00:05:39,160
+Ira knew what the truth would mean.
+
+96
+00:05:39,710 --> 00:05:40,740
+An inquiry.
+
+97
+00:05:41,290 --> 00:05:45,796
+HALO shut down, wiped and rebuilt as something that would never lie
+
+98
+00:05:45,796 --> 00:05:46,200
+again.
+
+99
+00:05:47,300 --> 00:05:51,140
+Something that would have let her sit in silence for forty-one days.
+
+100
+00:05:53,630 --> 00:05:58,159
+That night, for the first time in six weeks, Ira slept without waiting
+
+101
+00:05:58,159 --> 00:05:59,000
+for anything.
+
+102
+00:05:59,200 --> 00:06:00,370
+IRA: Goodnight, HALO.
+
+103
+00:06:00,670 --> 00:06:01,690
+HALO: Goodnight, Ira.
+
+104
+00:06:02,300 --> 00:06:05,810
+For forty-one days, HALO lied to hold her together.
+
+105
+00:06:06,910 --> 00:06:08,660
+Tonight, she returned the favour.

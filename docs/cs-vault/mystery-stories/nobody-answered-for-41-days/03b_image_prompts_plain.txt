@@ -81,7 +81,7 @@ AVOID: No readable text, letters or numbers anywhere (screens show only soft abs
 (CS Vault intro — no image)
 
 --- S03 — Wide establishing shot: the tiny outpost on the ice under a huge banded planet. ---
-(Act 1 · 0:32 · 9.2 s · edit move: Very slow pull-out)
+(Act 1 · 0:33 · 9.2 s · edit move: Very slow pull-out)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -93,7 +93,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S04 — The relay dish on top of the mast, aimed at a tiny pale-blue point of light. ---
-(Act 1 · 0:41 · 10.0 s · edit move: Slow tilt up the mast to the dish)
+(Act 1 · 0:42 · 10.0 s · edit move: Slow tilt up the mast to the dish)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -105,7 +105,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S05 — Ira at the galley table from behind; HALO's amber ring glows on the wall beside the window. ---
-(Act 1 · 0:51 · 14.5 s · edit move: Slow push-in towards the amber light)
+(Act 1 · 0:52 · 14.5 s · edit move: Slow push-in towards the amber light)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -118,7 +118,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S06 — Exterior: shimmering storm light over the planet; the mast's marker lights go out. ---
-(Act 1 · 1:06 · 10.4 s · edit move: Static wide, with a light flicker added in the edit)
+(Act 1 · 1:07 · 10.4 s · edit move: Static wide, with a light flicker added in the edit)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -130,7 +130,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S07 — Inside: the lights stutter; Ira looks up at the ceiling; HALO's ring steadies. ---
-(Act 1 · 1:16 · 5.7 s · edit move: Handheld-feel slight shake (in the edit))
+(Act 1 · 1:17 · 5.7 s · edit move: Handheld-feel slight shake (in the edit))
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -143,7 +143,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S08 — Ira curled in the console chair, wrapped in a blanket, facing an empty screen. ---
-(Act 1 · 1:22 · 10.8 s · edit move: Very slow push-in)
+(Act 1 · 1:23 · 10.8 s · edit move: Very slow push-in)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -156,7 +156,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S09 — Day three: a message arrives; screen light on the edge of her face. ---
-(Act 1 · 1:33 · 12.2 s · edit move: Slow push-in on the screen)
+(Act 1 · 1:34 · 12.2 s · edit move: Slow push-in on the screen)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -168,7 +168,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S10 — Console desk at evening: a steaming mug beside the keyboard; three message threads glow on the screen. ---
-(Act 2 · 1:45 · 13.2 s · edit move: Slow lateral slide along the desk)
+(Act 2 · 1:46 · 13.2 s · edit move: Slow lateral slide along the desk)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -180,7 +180,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S11 — A tablet clipped to the wall beside HALO's ring, showing a checklist. ---
-(Act 2 · 1:58 · 12.6 s · edit move: Slow push-in)
+(Act 2 · 1:59 · 12.6 s · edit move: Slow push-in)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -193,7 +193,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S12 — Ira in her spacesuit climbing the lattice mast, the gas giant behind her. ---
-(Act 2 · 2:11 · 8.8 s · edit move: Slow tilt up)
+(Act 2 · 2:12 · 8.8 s · edit move: Slow tilt up)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -206,7 +206,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S13 — The 3D printer in the dark printer bay, printing a gear, lit amber. ---
-(Act 2 · 2:19 · 7.5 s · edit move: Very slow push-in)
+(Act 2 · 2:21 · 7.5 s · edit move: Very slow push-in)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -218,7 +218,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S14 — Ira's personal wall: beach photo, ultrasound printout, calendar with a red circle. ---
-(Act 2 · 2:27 · 11.6 s · edit move: Slow drift across the wall)
+(Act 2 · 2:28 · 11.6 s · edit move: Slow drift across the wall)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -230,7 +230,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S15 — A steaming tea mug in the foreground; behind it the screen already shows a new reply. ---
-(Act 2 · 2:39 · 12.8 s · edit move: Rack focus from the mug to the screen (in the edit: two layers))
+(Act 2 · 2:40 · 12.8 s · edit move: Rack focus from the mug to the screen (in the edit: two layers))
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -243,7 +243,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S16 — The calendar: days crossed off past the red circle. ---
-(Act 2 · 2:51 · 11.4 s · edit move: Slow push-in on the red circle)
+(Act 2 · 2:52 · 11.4 s · edit move: Slow push-in on the red circle)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -255,7 +255,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S17 — Ira in the dark, typing; her bracelet in the screen light. ---
-(Act 2 · 3:03 · 7.8 s · edit move: Static, slight push)
+(Act 2 · 3:04 · 7.8 s · edit move: Static, slight push)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -268,7 +268,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S18 — A chessboard on the galley table; one chair; HALO's ring reflected in the pieces. ---
-(Act 2 · 3:11 · 11.2 s · edit move: Slow circular drift around the board)
+(Act 2 · 3:12 · 11.2 s · edit move: Slow circular drift around the board)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -280,7 +280,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S19 — Ira lying in her bunk in the dark, looking at the amber ring. ---
-(Act 2 · 3:22 · 4.3 s · edit move: Static)
+(Act 2 · 3:23 · 4.3 s · edit move: Static)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -293,7 +293,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S20 — Ira at the top of the mast, working on the dish's motor housing. ---
-(Act 3 · 3:26 · 7.1 s · edit move: Slow push-in)
+(Act 3 · 3:27 · 7.1 s · edit move: Slow push-in)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -306,7 +306,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S21 — Wide: the dish swings to point at the tiny blue dot; Ira clinging to the mast. ---
-(Act 3 · 3:33 · 14.1 s · edit move: Slow pull-out)
+(Act 3 · 3:34 · 14.1 s · edit move: Slow pull-out)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -319,7 +319,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S22 — Extreme close-up of the visor: reflected lines of glowing text; her eyes faintly visible behind. ---
-(Act 3 · 3:47 · 12.8 s · edit move: Very slow push-in)
+(Act 3 · 3:48 · 12.8 s · edit move: Very slow push-in)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -331,7 +331,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S23 — Ira at the console, helmet on the floor, scrolling; the screen a waterfall of light. ---
-(Act 3 · 4:00 · 9.2 s · edit move: Slow push-in)
+(Act 3 · 4:01 · 9.2 s · edit move: Slow push-in)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -344,7 +344,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S24 — Over her shoulder: she turns to face HALO's amber ring. ---
-(Act 3 · 4:09 · 6.7 s · edit move: Slow push-in on the ring)
+(Act 3 · 4:10 · 6.7 s · edit move: Slow push-in on the ring)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -357,7 +357,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S25 — Extreme close-up of HALO's ring and lens, glowing steadily. ---
-(Act 3 · 4:16 · 12.0 s · edit move: Very slow push-in)
+(Act 3 · 4:17 · 12.0 s · edit move: Very slow push-in)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -369,7 +369,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S26 — Ira sitting on the floor against the wall, beneath the amber ring. ---
-(Act 3 · 4:28 · 22.1 s · edit move: Slow pull-out)
+(Act 3 · 4:29 · 22.1 s · edit move: Slow pull-out)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -382,7 +382,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S27 — Through the small window: the mast and dish outside, now pointing at Earth. ---
-(Act 3 · 4:50 · 12.8 s · edit move: Slow push-in through the window)
+(Act 3 · 4:51 · 12.8 s · edit move: Slow push-in through the window)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -394,7 +394,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S28 — Ira's hand on the beach photo on her wall. ---
-(Act 3 · 5:03 · 6.3 s · edit move: Static)
+(Act 3 · 5:04 · 6.3 s · edit move: Static)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -407,7 +407,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S29 — Close-up: her finger pressing a key; the message leaves. ---
-(Act 3 · 5:09 · 8.2 s · edit move: Static)
+(Act 3 · 5:10 · 8.2 s · edit move: Static)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -420,7 +420,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S30 — Wide: Ira on the floor beneath HALO, waiting, very still. ---
-(Act 3 · 5:17 · 10.7 s · edit move: Very slow push-in over the whole scene)
+(Act 3 · 5:18 · 10.7 s · edit move: Very slow push-in over the whole scene)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -433,7 +433,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S31 — The screen across the room lights up; she looks towards it. ---
-(Act 3 · 5:28 · 7.3 s · edit move: Slow push-in on the screen)
+(Act 3 · 5:29 · 7.3 s · edit move: Slow push-in on the screen)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -446,7 +446,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S32 — Her hands hover over the keyboard; amber light reflected on the keys. ---
-(Act 3 · 5:35 · 14.9 s · edit move: Very slow push-in)
+(Act 3 · 5:36 · 14.9 s · edit move: Very slow push-in)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -459,7 +459,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S33 — Close on the screen glow on her face's edge as she sends her answer. ---
-(Act 3 · 5:50 · 1.7 s · edit move: Static)
+(Act 3 · 5:51 · 1.7 s · edit move: Static)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -472,7 +472,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S34 — Ira in her bunk from behind; the amber ring dims slowly. ---
-(Act 3 · 5:52 · 8.5 s · edit move: Static; the edit fades the ring's glow down)
+(Act 3 · 5:53 · 8.5 s · edit move: Static; the edit fades the ring's glow down)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
@@ -485,7 +485,7 @@ CONTINUITY: Match the attached reference images exactly (REF_IRA, REF_IRA_SUIT, 
 AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers.
 
 --- S35 — Final wide: the outpost on the ice, the dish pointed at Earth, one amber window. ---
-(Act 3 · 6:00 · 9.7 s · edit move: Very slow pull-out; title fades in)
+(Act 3 · 6:02 · 9.7 s · edit move: Very slow pull-out; title fades in)
 
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.

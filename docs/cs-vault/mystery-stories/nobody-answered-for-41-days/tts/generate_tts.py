@@ -18,7 +18,8 @@ Requirements (all free, offline after the first download):
   ffmpeg on PATH
   kokoro-v1.0.onnx and voices-v1.0.bin in this folder (see 09_tts_workflow_export_checklist.md)
 
-Usage:  python generate_tts.py            (all scenes)
+Usage:  python generate_tts.py --retime   (v2: scene lengths follow the delivery; rewrites tts_lines.json timings)
+        python generate_tts.py            (all scenes, fitted into the planned timings as in v1)
         python generate_tts.py S25 S26    (only these scenes; stems are still rebuilt from out/lines)
 """
 import json
@@ -40,6 +41,11 @@ FX = {
     "IRA": "highpass=f=90,aecho=0.9:0.85:18|29:0.06|0.04",
     "HALO": "highpass=f=180,lowpass=f=7500,chorus=0.85:0.9:25:0.25:0.3:1.5,aecho=0.9:0.8:35:0.12",
     "HALO_LIGHT": "highpass=f=150,lowpass=f=9000,aecho=0.9:0.8:35:0.06",
+    # v2 confession: the same calm voice, but with a faint sub-octave shadow under it and a longer, colder tail
+    "HALO_CONFESS": ("highpass=f=160,lowpass=f=7200,asplit[a][b];"
+                     "[b]rubberband=pitch=0.5:formant=preserved,lowpass=f=1400,volume=0.32[b2];"
+                     "[a]chorus=0.8:0.9:28:0.3:0.32:1.1,aecho=0.9:0.85:70|140:0.16|0.09[a2];"
+                     "[a2][b2]amix=inputs=2:normalize=0"),
 }
 TARGET_RMS_DB = {"NARRATOR": -20.0, "IRA": -21.5, "HALO": -21.0}
 PEAK_DB = -2.0
@@ -110,7 +116,7 @@ class Voice:
                 parts.append(np.zeros(z, dtype=np.float32))
                 pos += z
         a = np.concatenate(parts)
-        chain = FX["HALO_LIGHT"] if ev.get("fx") == "halo_light" else FX[role]
+        chain = {"halo_light": FX["HALO_LIGHT"], "halo_confess": FX["HALO_CONFESS"]}.get(ev.get("fx"), FX[role])
         return normalise(ffmpeg_fx(a, sr, chain), role), marks
 
 
@@ -118,7 +124,7 @@ def plan_scene(voice, sc, speed_mult, pause_scale):
     rendered, t = [], sc["lead"] * pause_scale
     for n, ev in enumerate(sc["events"]):
         if n > 0:
-            t += ev.get("gap_before", 0.45) * pause_scale
+            t += ev.get("gap_before", 0.3) * pause_scale
         if ev["type"] == "voice":
             a, marks = voice.line(ev, speed_mult, pause_scale)
             rendered.append((ev, t, a, marks))
@@ -147,6 +153,26 @@ def main():
         os.makedirs(os.path.join(OUT, d), exist_ok=True)
     voice = Voice(cfg)
     total = cfg["total"]
+    retime = "--retime" in sys.argv
+    only.discard("--retime")
+    pre = {}
+    if retime:
+        # v2: the performance sets the clock. Render every scene at its delivery speed with full pauses,
+        # then give it exactly the time it needs plus a short tail and any deliberate hold.
+        rt, t = cfg["retime"], 0.0
+        for sc in cfg["scenes"]:
+            rendered, need = plan_scene(voice, sc, sc["speed"], 1.0)
+            dur = round(max(rt["min_scene"], need + rt["tail"] + sc["hold"]), 2)
+            pre[sc["id"]] = (rendered, need, sc["speed"], 1.0, 0.0)
+            sc["start"], sc["dur"] = round(t, 3), dur
+            t += dur
+            if sc["id"] == "S02":
+                cfg["intro"]["start"] = round(t, 3)
+                t += cfg["intro"]["dur"]
+        cfg["total"] = total = round(t, 3)
+        cfg["retimed"] = True
+        json.dump(cfg, open(os.path.join(HERE, "tts_lines.json"), "w"), indent=1)
+        print(f"retimed: story {total - cfg['intro']['dur']:.1f} s + intro {cfg['intro']['dur']} s = {total:.1f} s")
     stems = {r: np.zeros(int(total * SR) + SR, dtype=np.float32) for r in ("NARRATOR", "HALO", "IRA")}
     report = []
     for sc in cfg["scenes"]:
@@ -165,7 +191,7 @@ def main():
                             stems[ev["role"]][s:s + len(a)] += a
                             report.append(old[ev["file"]])
             continue
-        rendered, need, spd, ps, over = fit_scene(voice, sc)
+        rendered, need, spd, ps, over = pre[sid] if retime else fit_scene(voice, sc)
         scene_mix = np.zeros(int(max(sc["dur"], need) * SR) + 1, dtype=np.float32)
         for ev, t, a, marks in rendered:
             if a is None:

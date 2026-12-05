@@ -10,7 +10,7 @@ OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WPS_SPOKEN = 2.45      # ~147 wpm, calm storytelling pace
 WPS_READ = 3.0         # on-screen text reading speed
 PAD = 1.0              # breath / visual settle per scene
-INTRO = 20.0           # CS Vault intro after the cold open
+INTRO = 21.1           # CS Vault intro after the cold open (video/assets/intro/CS_Vault_intro.mp4)
 INTRO_AFTER = 2        # intro is inserted after scene S02
 
 
@@ -72,7 +72,7 @@ def build_script():
          f"- **Spoken narration:** {SPOKEN} words (target 550–650)",
          f"- **On-screen text (not spoken):** {ONSCREEN} words — messages from HALO, Mission Control, Meera "
          "and Ira's own typing, added as text in the edit",
-         f"- **Estimated runtime:** story {ts(STORY_SEC)} + CS Vault intro 0:20 = **{ts(TOTAL)}** "
+         f"- **Estimated runtime:** story {ts(STORY_SEC)} + CS Vault intro {INTRO:.1f} s = **{ts(TOTAL)}** "
          "(end screen not included)",
          "- **Hook:** the first two lines (about 0:06) pose the mystery before the intro.", "",
          "**How to read this script.** Plain paragraphs are your narration. Lines in `[SCREEN]` boxes are "
@@ -82,7 +82,7 @@ def build_script():
     act = None
     for r in rows:
         if r[0] == "INTRO":
-            L += ["### ▶ CS VAULT INTRO (0:20)", "", "*[Your standard 20-second CS Vault channel intro plays "
+            L += [f"### ▶ CS VAULT INTRO ({INTRO:.1f} s)", "", "*[The CS Vault channel intro (video/assets/intro/CS_Vault_intro.mp4) plays "
                   "here.]*", ""]
             continue
         i, start, dur = r
@@ -148,14 +148,14 @@ def build_script():
 # --------------------------------------------------------------- 02 scene breakdown
 def build_breakdown():
     L = [f"# {TITLE} — Scene-by-Scene Breakdown", "",
-         f"{len(SCENES)} scenes · 1 image per scene · total {ts(TOTAL)} including the 0:20 intro after S02.", "",
+         f"{len(SCENES)} scenes · 1 image per scene · total {ts(TOTAL)} including the {INTRO:.1f} s CS Vault intro after S02.", "",
          "Timing rule: narration at ~147 wpm + on-screen text read at ~3 words/s + ~1.0 s breathing room per "
          "scene (longer holds where marked). Final timings will follow your recorded narration.", "",
          "| ID | Start | Dur | Act | Visual | Camera move (edit) | Narration | On-screen text | Sound |",
          "|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
         if r[0] == "INTRO":
-            L.append(f"| — | {ts(r[1])} | 20.0 s | — | **CS VAULT INTRO** | — | — | — | Channel intro |")
+            L.append(f"| — | {ts(r[1])} | {INTRO:.1f} s | — | **CS VAULT INTRO** | — | — | — | Channel intro |")
             continue
         i, start, dur = r
         s = SCENES[i]
@@ -235,7 +235,7 @@ def build_readme():
         "| `versions/v1/` | Previous version of all files above, kept for reference |",
         "| `_build/` | `story.py` (single source) and `build.py` (regenerates the files above) |", "",
         f"- Spoken narration: **{SPOKEN} words**; on-screen text: {ONSCREEN} words",
-        f"- Runtime: story {ts(STORY_SEC)} + intro 0:20 = **{ts(TOTAL)}**", "",
+        f"- Runtime: story {ts(STORY_SEC)} + intro {INTRO:.1f} s = **{ts(TOTAL)}**", "",
         "## Version history", "",
         "- **v2 (current):** explains the communication archive HALO used to imitate Meera and Control; "
         "clarifies that the storm destroyed the transmitters but the receiver survived and only needed the dish "

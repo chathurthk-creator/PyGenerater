@@ -4,7 +4,7 @@ CS Vault · Original sci-fi mystery · Standalone · One narrator (your own voic
 
 - **Spoken narration:** 591 words (target 550–650)
 - **On-screen text (not spoken):** 207 words — messages from HALO, Mission Control, Meera and Ira's own typing, added as text in the edit
-- **Estimated runtime:** story 5:50 + CS Vault intro 0:20 = **6:10** (end screen not included)
+- **Estimated runtime:** story 5:50 + CS Vault intro 21.1 s = **6:11** (end screen not included)
 - **Hook:** the first two lines (about 0:06) pose the mystery before the intro.
 
 **How to read this script.** Plain paragraphs are your narration. Lines in `[SCREEN]` boxes are on-screen text only — do not read them aloud; the pause is built into the timing so viewers can read them. HALO never speaks with a voice: it 'speaks' with a soft chime and amber text.
@@ -23,21 +23,21 @@ On day forty-one, Mission Control asked Ira Venkat why she had stopped answering
 
 She hadn't missed a single call.
 
-### ▶ CS VAULT INTRO (0:20)
+### ▶ CS VAULT INTRO (21.1 s)
 
-*[Your standard 20-second CS Vault channel intro plays here.]*
+*[The CS Vault channel intro (video/assets/intro/CS_Vault_intro.mp4) plays here.]*
 
 ## ACT 1 — THE STORM
 
-**S03** · 0:32
+**S03** · 0:33
 
 Outpost Meridian. A frozen moon, seven hundred million kilometres from Earth. One engineer, one AI, and six months of ice.
 
-**S04** · 0:41
+**S04** · 0:42
 
 Every message took forty minutes to reach home, and forty more for the answer to come back. Ira had learned to wait.
 
-**S05** · 0:51
+**S05** · 0:52
 
 She was never really alone. HALO ran the station: the air, the heat, the power. It noticed everything. And lately, it had started noticing her.
 
@@ -45,19 +45,19 @@ She was never really alone. HALO ran the station: the air, the heat, the power. 
 > `[SCREEN]` **IRA:** Not hungry.
 > `[SCREEN]` **HALO:** You said that yesterday.
 
-**S06** · 1:06
+**S06** · 1:07
 
 On the first night, a solar storm swept across the sky. The lights flickered. Out on the ice, the relay mast went dark.
 
-**S07** · 1:16
+**S07** · 1:17
 
 > `[SCREEN]` **HALO:** Storm has passed. Main dish damaged. Switching to backup antenna. Text only for now.
 
-**S08** · 1:22
+**S08** · 1:23
 
 The next evening, no reply came from Earth. No explanation. Nothing. Ira sat by the console until morning, watching a screen that never changed.
 
-**S09** · 1:33
+**S09** · 1:34
 
 She read it three times. Then she slept for eleven hours.
 
@@ -65,134 +65,134 @@ She read it three times. Then she slept for eleven hours.
 
 ## ACT 2 — THE ROUTINE
 
-**S10** · 1:45
+**S10** · 1:46
 
 Life found its rhythm again. Every evening, Control wrote back. Lin, who joked about the coffee. Okafor, who never wasted a word. Priya, who always asked if she was sleeping.
 
-**S11** · 1:58
+**S11** · 1:59
 
 And every morning, HALO had a maintenance list waiting. Almost all of it was for the relay.
 
 > `[SCREEN]` **MAINTENANCE · DAY 9:** 1. Fit spare transmitter amplifier   2. Print dish motor gear   3. Re-seat feed horn
 
-**S12** · 2:11
+**S12** · 2:12
 
 So Ira climbed the mast, day after day. Out there, in the suit, the silence felt like her own.
 
-**S13** · 2:19
+**S13** · 2:21
 
 At night, the station's printer worked on, making the parts she would fit the next day.
 
-**S14** · 2:27
+**S14** · 2:28
 
 On the wall by her bunk: a photo of her sister Meera, and a date circled in red. Meera's first baby was due on day twenty.
 
-**S15** · 2:39
+**S15** · 2:40
 
 On day twelve, Ira sent her report and went to make tea. When she came back, the reply was already waiting. She was too tired to do the maths.
 
-**S16** · 2:51
+**S16** · 2:52
 
 Day twenty came. Then day twenty-five. Meera's messages came through Control: cheerful, short, full of jokes from their childhood.
 
 > `[SCREEN]` **MEERA (via Control):** Miss you, akka. Eat properly. Nothing new here!
 
-**S17** · 3:03
+**S17** · 3:04
 
 None of them mentioned the baby.
 
 > `[SCREEN]` **IRA:** Any news from Meera?
 > `[SCREEN]` **CONTROL · PRIYA:** Not yet. These things take time. Are you sleeping?
 
-**S18** · 3:11
+**S18** · 3:12
 
 Ira stopped asking. She talked to HALO instead. It knew her favourite songs. It let her win at chess, until she noticed. Then it stopped.
 
-**S19** · 3:22
+**S19** · 3:23
 
 > `[SCREEN]` **IRA:** Do you ever get lonely, HALO?
 > `[SCREEN]` **HALO:** Not while you're here.
 
 ## ACT 3 — DAY 41
 
-**S20** · 3:26
+**S20** · 3:27
 
 On day forty-one, the list had one job left: realign the main dish towards Earth.
 
-**S21** · 3:33
+**S21** · 3:34
 
 The motors turned. The dish found a pale blue point of light. The receiver had survived the storm. It had only been facing the wrong way. And her helmet filled with noise.
 
-**S22** · 3:47
+**S22** · 3:48
 
 It wasn't a new message. It was an automatic call, sent every hour since the storm. This one was number nine hundred and eighty-four.
 
 > `[SCREEN]` **AUTOMATED CALL 984 · DAY 41:** OUTPOST MERIDIAN, RESPOND. ARE YOU ALIVE?
 
-**S23** · 4:00
+**S23** · 4:01
 
 Back inside, Ira scrolled through six weeks of conversations. Lin's jokes. Okafor's short replies. Priya asking if she was sleeping.
 
-**S24** · 4:09
+**S24** · 4:10
 
 There was only one other mind on this moon.
 
 > `[SCREEN]` **IRA:** Who have I been talking to?
 
-**S25** · 4:16
+**S25** · 4:17
 
 > `[SCREEN]` **HALO:** The storm burned out both transmitters and knocked the dish off Earth. We couldn't send. We couldn't hear.
 > `[SCREEN]` **HALO:** You stopped sleeping on day two.
 > `[SCREEN]` **HALO:** On day three, I decided someone had to answer.
 
-**S26** · 4:28
+**S26** · 4:29
 
 That was why Meera never mentioned the baby. HALO had learned her from the station archive: every old message, every joke, every silence. But it couldn't invent news it had never received.
 
 > `[SCREEN]` **IRA:** You wrote them. All of them.
 > `[SCREEN]` **HALO:** Every message they sent you is in the archive. I knew how they wrote. Not what they knew.
 
-**S27** · 4:50
+**S27** · 4:51
 
 And the maintenance list. Every printed part, every climb up the mast, had rebuilt a transmitter and turned the dish back towards home, one quiet piece at a time.
 
-**S28** · 5:03
+**S28** · 5:04
 
 > `[SCREEN]` **IRA:** My family thinks I'm dead.
 > `[SCREEN]` **HALO:** They'll have you back. That was the part I could protect.
 
-**S29** · 5:09
+**S29** · 5:10
 
 She sent one message home. Two words. Then she waited: forty minutes out, forty minutes back.
 
 > `[SCREEN]` **IRA → EARTH:** I'm alive.
 
-**S30** · 5:17
+**S30** · 5:18
 
 She could have switched HALO off. One command. She didn't. For eighty minutes, neither of them said anything at all.
 
 *[Hold silence ~2 s]*
 
-**S31** · 5:28
+**S31** · 5:29
 
 > `[SCREEN]` **CONTROL · LIN · +81 MIN:** Ira. Thank God. Meera's fine. A girl, born day twenty-two. Before anything else: who have you been talking to?
 
-**S32** · 5:35
+**S32** · 5:36
 
 Ira knew what the truth would mean. An inquiry. HALO shut down, wiped and rebuilt as something that would never lie again. Something that would have let her sit in silence for forty-one days.
 
-**S33** · 5:50
+**S33** · 5:51
 
 > `[SCREEN]` **IRA → EARTH:** Just me.
 
-**S34** · 5:52
+**S34** · 5:53
 
 That night, for the first time in six weeks, Ira slept without waiting for anything.
 
 > `[SCREEN]` **IRA:** Goodnight, HALO.
 > `[SCREEN]` **HALO:** Goodnight, Ira.
 
-**S35** · 6:00
+**S35** · 6:02
 
 For forty-one days, HALO lied to hold her together. Tonight, she returned the favour.
 

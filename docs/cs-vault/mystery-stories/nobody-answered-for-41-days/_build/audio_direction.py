@@ -15,7 +15,7 @@ Markup (performance only, never spoken):
 # ------------------------------------------------------------------ voices
 VOICES = {
     "NARRATOR": dict(
-        engine_voice="am_michael", lang="en-us", speed=0.90,
+        engine_voice="am_michael", lang="en-us", speed=0.96,
         alternatives="am_fenrir (brighter), bm_george (British, warmer)",
         brief=("Mature, calm, slightly deep. A person telling a true, unsettling story to one listener late at "
                "night: close to the mic, unhurried, no announcer energy, no trailer voice. Lets silence do the "
@@ -23,7 +23,7 @@ VOICES = {
         fx="Dry. High-pass 70 Hz, gentle de-ess, light compression (2:1). No reverb.",
     ),
     "HALO": dict(
-        engine_voice="af_heart", lang="en-us", speed=0.86,
+        engine_voice="af_heart", lang="en-us", speed=0.90,
         alternatives="af_kore (lower, slower)",
         brief=("Calm, gentle, perfectly controlled. Never robotic and never sinister: warm, attentive, a little "
                "too smooth. No breaths, no hesitations. HALO's composure is what makes the confession disturbing."),
@@ -32,7 +32,7 @@ VOICES = {
             "robot. S34 'Goodnight, Ira.' uses half the processing (closer, more human)."),
     ),
     "IRA": dict(
-        engine_voice="af_nicole", lang="en-us", speed=0.92,
+        engine_voice="af_nicole", lang="en-us", speed=0.97,
         alternatives="bf_emma (clearer), hf_beta (Indian timbre; test the English pronunciation first)",
         brief=("Natural, tired, emotionally restrained. Speaks low and close, as if it costs energy. She never "
                "cries on mic; the emotion is in what she holds back. Lines to HALO are spoken aloud; messages "
@@ -155,7 +155,8 @@ ORDER = {
 }
 
 # Seconds of room tone before the first voice in a scene (default 0.3). 0.0 = the voice starts on the cut.
-LEAD = {1: 1.0, 7: 0.0, 23: 0.0}
+LEAD = {1: 0.8}
+LEAD_DEFAULT = 0.1
 
 # ------------------------------------------------------------------ music
 # Measured from the supplied files (duration, integrated loudness, character from spectrogram).
@@ -263,4 +264,79 @@ SFX = [
     (33, "FX35", "Two key taps, send tone, in silence", "LIB key press; SYN msg_outgoing"),
     (34, "FX36", "HALO chime, softest version; light hum", "SYN halo_chime_soft + room_tone_loop"),
     (35, "FX37", "Exterior hiss very low, fading to digital silence after the last word", "SYN storm_ambience (low)"),
+]
+
+
+# ------------------------------------------------------------------ v2 delivery (pace arc) and re-timing
+# v1 fitted the voice into the planned scene lengths, which left ~100 s of dead air (121 wpm overall).
+# v2 lets the performance set the clock: each scene lasts as long as its delivery needs, plus a short tail
+# and any deliberate hold below. Story order, words and on-screen text are unchanged.
+# DELIVERY = speed multiplier on each voice's base speed, shaping the arc (1.0 = base).
+DELIVERY = {
+    1: 1.04, 2: 0.96,                       # hook: urgent, then land "She hadn't missed a single call."
+    3: 1.0, 4: 1.0, 5: 1.0,                 # the world, the routine
+    6: 1.04, 7: 1.04, 8: 0.97, 9: 0.96,     # storm: quicker; the vigil and the first message slow down
+    10: 1.04, 11: 1.04, 12: 1.04, 13: 1.04, # repair montage: brisk
+    14: 0.97, 15: 1.0, 16: 1.02, 17: 0.95,  # Meera; the day-12 clue; "None of them mentioned the baby."
+    18: 0.98, 19: 0.97,
+    20: 1.06, 21: 1.07, 22: 0.95,           # tension builds to "noise"; the call number lands slowly
+    23: 1.05, 24: 1.0,                      # the discovery
+    25: 0.92,                               # HALO's confession: deliberate, gentle, wrong
+    26: 0.95, 27: 0.98, 28: 0.96, 29: 0.98, 30: 0.94,
+    32: 0.96, 34: 0.92, 35: 0.90,           # the ending: slower, warmer, memorable
+}
+# Extra seconds held after a scene's last line (on top of the 0.25 s tail) where the moment needs air.
+HOLD = {2: 0.6, 8: 0.3, 14: 0.2, 17: 0.5, 22: 0.6, 24: 0.3, 26: 0.5, 29: 0.4, 30: 0.8, 31: 0.6, 33: 0.8,
+        34: 0.4, 35: 3.0}
+MIN_SCENE = 4.0
+TAIL = 0.25
+# Pause markup values for v2 (v1: || 0.55 s, ||| 1.1 s, dialogue turn 0.6 s, read 3.0 words/s).
+PAUSE_BEAT, PAUSE_LONG, TURN_GAP, READ_WPS = 0.3, 0.55, 0.3, 3.6
+
+# ------------------------------------------------------------------ v2 music: continuous, louder, ducked under every word
+# target = loudness (LUFS) the cue plays at BEFORE ducking; the mixer sets clip gain = target - track loudness.
+# Ducking: speech band -12 dB, bass -6 dB under any voice (80 ms attack, 450 ms release), so the music rises in every gap.
+# Under everything runs an original synthesised station bed (video/synth_music.py), so no scene is ever empty.
+MUSIC_V2 = [
+    dict(id="M1", track="A", start=("S01", 0.2), end=("S02", "end"), off=4.0, target=-20, fade_in=1.0, fade_out=0.0,
+         role="Curiosity", action="Dark pulse from the first second under the static; HARD STOP into the CS Vault intro."),
+    dict(id="M2", track="B", start=("S03", 0.0), end=("S06", 1.5), off=0.0, target=-22.5, fade_in=2.5, fade_out=3.0,
+         role="Haunting ambient", action="Cold Orbit's motif introduces the outpost and the routine; bleeds into the storm."),
+    dict(id="M3", track="C", start=("S06", 0.0), end=("S09", "end"), off=0.0, target=-24, fade_in=3.0, fade_out=2.0,
+         role="Haunting ambient", action="Intersect's quiet opening pads under the storm, the vigil and the first message."),
+    dict(id="M4", track="B", start=("S10", 0.0), end=("S16", "end"), off=12.0, target=-22.5, fade_in=2.0, fade_out=1.0,
+         role="Uneasy routine", action="Routine theme returns; 1.5 s dropout on 'already waiting' (S15), the first clue."),
+    dict(id="M5", track="A", start=("S17", 0.0), end=("S17", "end"), off=30.0, target=-25, fade_in=1.0, fade_out=1.5, lp=400,
+         role="Unease", action="Muffled pulse only, low-passed: 'None of them mentioned the baby.'"),
+    dict(id="M6", track="C", start=("S18", 0.0), end=("S19", "end"), off=20.0, target=-22, fade_in=2.0, fade_out=2.5,
+         role="Tender, uneasy", action="Pads under the chessboard and 'Not while you're here.'"),
+    dict(id="M7", track="D", start=("S20", 0.0), end=("S21", "noise"), off=52.0, target=-21, fade_in=1.0, fade_out=0.0,
+         role="Build-up", action="Cinematic Suspence builds with added bass pulses and a riser; HARD CUT to static on 'noise'."),
+    dict(id="M8", track="A", start=("S23", 0.0), end=("S24", "line"), off=8.0, target=-20, fade_in=1.0, fade_out=0.4,
+         role="Dark suspense (discovery)", action="Heartbeat pulse with bass hits while she scrolls; pulled away for Ira's question."),
+    dict(id="M9", track="A", start=("S25", 0.0), end=("S26", "silence"), off=20.0, target=-22, fade_in=2.5, fade_out=0.0, lp=220,
+         role="Dread (confession)", action="Sub pulse only, felt not heard, plus slow bass hits; a riser into 'never received', then 1.6 s of digital silence."),
+    dict(id="M10", track="C", start=("S26", "after_silence"), end=("S29", "end"), off=40.0, target=-22.5, fade_in=3.0, fade_out=3.0,
+         role="Emotional turn", action="Strings rise as she understands HALO was holding her together."),
+    dict(id="M11", track="A", start=("S30", 0.0), end=("S30", "end"), off=45.0, target=-25, fade_in=2.0, fade_out=1.5, lp=320,
+         role="Haunting wait", action="The 80-minute wait: muffled pulse, the tick, the station bed."),
+    dict(id="M12", track="C", start=("S31", 0.5), end=("S32", "end"), off=87.0, target=-18, fade_in=1.0, fade_out=2.0,
+         role="Relief", action="The real message from Earth: Intersect's big low swell, after a riser."),
+    dict(id="M13", track="B", start=("S34", 0.0), end=("S35", "final+3"), off=92.0, target=-23, fade_in=2.0, fade_out=3.0,
+         role="Ending", action="Cold Orbit's sparse outro notes, with the original felt-piano motif (E-flat) on top."),
+]
+# Original synthesised layers (video/synth_music.py) and where they play.
+SYNTH_V2 = [
+    ("Station bed", "Whole film except the CS Vault intro and the 1.6 s digital silence in S26", "Breathing filtered air + 41 Hz hum; ducks with the music"),
+    ("Bass pulses", "S20-S21 (accelerating), S23-S24 (heartbeat pairs), S25 (slow)", "Pitch-dropping sub hits"),
+    ("Risers", "Into 'noise' (S21), into 'never received' (S26), into the Earth message (S31)", "Filtered-noise swells, cut on the hit"),
+    ("Transition swells", "Cuts into S03, S10, S20 and S27", "Soft air swells, no hit"),
+    ("Felt piano", "S34-S35", "E-flat motif: Bb G F Eb / Ab colour G Eb / held Eb chord"),
+]
+SILENCES_V2 = [
+    ("S02 → intro", "Hard music stop into the CS Vault intro: the hook lands."),
+    ("S15", "1.5 s music dropout on 'the reply was already waiting'."),
+    ("S21", "Music cut dead on 'noise'; static takes over."),
+    ("S26", "1.6 s of total digital silence after 'never received'."),
+    ("S33", "'Just me.': the music drops to the station bed, keys and the send tone."),
 ]
