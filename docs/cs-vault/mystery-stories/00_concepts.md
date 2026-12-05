@@ -58,18 +58,18 @@ Status: waiting for the producer to choose one concept. No script has been writt
 ## Concept 3: *The Monsoon Passenger*
 **Genre:** strange disappearance / suspense
 
-**Opening hook (first 10 s):** *"Raghu stopped at a red light in the pouring rain. When the light turned green, the back seat of his taxi was empty. The door was still locked."*
+**Opening hook (first 10 s):** *"Raghu stopped his old black-and-yellow taxi at a red light in the pouring rain. When the light turned green, the back seat of his taxi was empty. The door was still locked."*
 
 **Setting:** Mumbai during the monsoon, night: flooded streets, neon reflections, a shuttered house near the old docks.
 
 **Characters**
-- **Raghu**, 58, taxi driver for thirty years, tired and observant.
+- **Raghu**, 58, has driven the same old black-and-yellow taxi for thirty years; tired and observant.
 - **The passenger**, a woman in her thirties with a wet umbrella, who gives an address near the docks and says almost nothing.
 - **A neighbour at the shuttered house**, who appears briefly.
 
 **Central mystery:** The passenger left behind an umbrella and a train ticket dated **1993**. The address belongs to a house whose owner, a young mother, vanished on a monsoon night in 1993. Was Raghu's passenger a ghost?
 
-**Major twist:** The passenger is real: the missing woman's daughter. Each year on the anniversary she retraces her mother's last journey, testing taxi drivers who worked the docks in 1993, because she believes one of them saw something. (She slipped out of the unlocked door on the far side while Raghu looked at the signal; the "locked door" was the child lock, which locks only from inside.) Raghu realises he was that driver. He remembers the night: the young mother didn't disappear by force. She boarded a ship and asked him to tell her family she would write.
+**Major twist:** The passenger is real: the missing woman's daughter. Each year on the anniversary she retraces her mother's last journey, testing taxi drivers who worked the docks in 1993, because she believes one of them saw something. (She slipped out of the far-side door while Raghu watched the signal through the rain, pressed the lock knob down and shut the door: in his old black-and-yellow taxi, that locks the door from outside without a key. Raghu himself mentions this quirk early on, so the clue is planted.) Raghu realises he was that driver. He remembers the night: the young mother didn't disappear by force. She boarded a ship and asked him to tell her family she would write.
 
 **Ending:** Raghu finds the daughter waiting at the house and gives her the message thirty years late: *"She said she would write."* The final image: a bundle of unopened letters in the neighbour's old post box, addressed to the daughter.
 
