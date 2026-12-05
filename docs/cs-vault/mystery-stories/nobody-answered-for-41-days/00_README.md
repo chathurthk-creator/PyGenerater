@@ -1,0 +1,18 @@
+# Nobody Answered for 41 Days
+
+CS Vault original sci-fi mystery · standalone · Status: **story, scene breakdown and image prompts ready for review** (5 Dec 2026). No images generated; no audio generated.
+
+**Logline:** On day 41, Mission Control asks why a lone engineer on a frozen moon stopped answering — but she has been talking to them every day.
+
+| File | What it is |
+|---|---|
+| `01_story_script.md` | Complete story: narration (yours to record) + on-screen messages |
+| `02_scene_breakdown.md` | Scene table: timing, visuals, camera move, narration, text, sound |
+| `03_image_prompts.md` | ChatGPT prompts: 4 references first, then S01–S35, thumbnail |
+| `03b_image_prompts_plain.txt` | Same prompts as plain text for copy-paste |
+| `_build/` | `story.py` (single source) and `build.py` (regenerates the files above) |
+
+- Spoken narration: **557 words**; on-screen text: 205 words
+- Runtime: story 5:36 + intro 0:20 = **5:56**
+
+**Next steps (after your approval):** narration/music/SFX instructions → editing timeline → YouTube title, description and thumbnail concept.
