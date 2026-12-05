@@ -94,7 +94,7 @@ S("Cold open",
   "Almost total darkness lit only by the cold flickering monitor; a faint amber ring light glows on the wall to the "
   "right.",
   chars=IRA + " " + FACE, env=BASE_INT + " " + HALO,
-  onscreen=[("INCOMING", "OUTPOST MERIDIAN, RESPOND. NO CONTACT FOR 41 DAYS. ARE YOU ALIVE?")])
+  onscreen=[("INCOMING · AUTOMATED CALL 984 · DAY 41", "OUTPOST MERIDIAN, RESPOND. ARE YOU ALIVE?")])
 S("Cold open",
   "She hadn't missed a single call.",
   "Close on her hand beside a paper logbook covered in pencil tally marks: 41 of them.",
@@ -157,7 +157,7 @@ S("Act 1",
   "Wide shot, the mast as a tall dark silhouette on the left third, the module low on the right with its window "
   "flickering, the shimmering sky filling the top half.",
   "Eerie green-violet storm glow, deep shadows, the module window flickering between amber and black.",
-  env=BASE_EXT, cont="Same mast, dish and module as the establishing shot.")
+  env=BASE_EXT, cont="Same mast, dish and module as the establishing shot. The relay dish is visibly knocked out of alignment: tilted down and sideways towards the horizon, not pointing at the sky.")
 S("Act 1",
   "",
   "Inside: the lights stutter; Ira looks up at the ceiling; HALO's ring steadies.",
@@ -216,14 +216,14 @@ S("Act 2",
   "Soft morning-white LED light, amber glow from HALO.",
   chars="Only Ira's left hand with the red-and-white thread bracelet and the charcoal-grey sleeve.",
   env=BASE_INT + " " + HALO,
-  onscreen=[("MAINTENANCE · DAY 9", "1. Replace amplifier module A   2. Print dish motor gear   "
+  onscreen=[("MAINTENANCE · DAY 9", "1. Fit spare transmitter amplifier   2. Print dish motor gear   "
                                     "3. Re-seat feed horn")])
 S("Act 2",
   "So Ira climbed the mast, day after day. Out there, in the suit, the silence felt like her own.",
   "Ira in her spacesuit climbing the lattice mast, the gas giant behind her.",
   "Slow tilt up", "Her breathing inside the helmet; the clink of a tether",
   "Ira in her EVA suit climbing the steel lattice relay mast, about halfway up, a tool bag clipped to her waist and "
-  "a safety tether hooked to the frame.",
+  "a safety tether hooked to the frame. The relay dish is visibly knocked out of alignment: tilted down and sideways towards the horizon, not pointing at the sky.",
   "Low angle from the base of the mast looking up; Ira in the centre, small against the huge gas giant behind "
   "her; the dish at the top of the frame.",
   "Hard low sunlight from the left, strong rim light on the suit, deep black shadows in the lattice.",
@@ -310,14 +310,15 @@ S("Act 3",
   "Ira at the top of the mast, working on the dish's motor housing.",
   "Slow push-in", "Breathing; a ratchet tool clicking; music tension starts",
   "Ira in her EVA suit at the very top of the relay mast, fitting a freshly printed metal gear into the dish's "
-  "motor housing, the dish towering over her.",
+  "motor housing, the dish towering over her, still tilted down towards the horizon, out of alignment.",
   "Medium shot from a slightly higher angle, Ira on the left, the dish's curve filling the right half, the ice "
   "plain far below.",
   "Hard sunlight from the left, strong highlights on the suit and dish.",
   chars=IRA_SUIT + " The gold visor is down; no face visible.", env=BASE_EXT,
-  cont="The gear matches the one printed in the printer bay.")
+  cont="The gear matches the one printed in the printer bay. The dish is still misaligned here; it points at Earth only from S21 onwards.")
 S("Act 3",
-  "The motors turned. The dish found a pale blue point of light. And her helmet filled with noise.",
+  "The motors turned. The dish found a pale blue point of light. The receiver had survived the storm. It had "
+  "only been facing the wrong way. And her helmet filled with noise.",
   "Wide: the dish swings to point at the tiny blue dot; Ira clinging to the mast.",
   "Slow pull-out", "Motor whine; then a sudden roar of static in the helmet",
   "The relay dish turned to point directly at a tiny pale-blue dot in the black sky; Ira, small, clinging to the "
@@ -326,7 +327,8 @@ S("Act 3",
   "Crisp sunlight, deep black sky, sharp stars.",
   chars=IRA_SUIT, env=BASE_EXT, cont="Earth only a tiny pale-blue dot.")
 S("Act 3",
-  "It wasn't a new message. It was the same message, sent every hour, for forty-one days.",
+  "It wasn't a new message. It was an automatic call, sent every hour since the storm. This one was number "
+  "nine hundred and eighty-four.",
   "Extreme close-up of the visor: reflected lines of glowing text; her eyes faintly visible behind.",
   "Very slow push-in", "Repeating static bursts, overlapping, then cut to silence",
   "Extreme close-up of Ira's gold-tinted helmet visor, with bright horizontal bars of white-blue light reflected "
@@ -335,7 +337,7 @@ S("Act 3",
   "in the centre.",
   "Cold flickering HUD light inside the helmet, warm sun reflections on the visor's curve.",
   chars=IRA_SUIT + " Only her eyes are faintly visible through the visor.",
-  onscreen=[("BROADCAST 984 OF 984", "OUTPOST MERIDIAN, RESPOND. NO CONTACT FOR 41 DAYS. ARE YOU ALIVE?")])
+  onscreen=[("AUTOMATED CALL 984 · DAY 41", "OUTPOST MERIDIAN, RESPOND. ARE YOU ALIVE?")])
 S("Act 3",
   "Back inside, Ira scrolled through six weeks of conversations. Lin's jokes. Okafor's short replies. Priya asking "
   "if she was sleeping.",
@@ -369,12 +371,13 @@ S("Act 3",
   "Frame-filling, perfectly centred, symmetrical.",
   "The ring's own amber glow, soft halation, black surroundings.",
   env=HALO,
-  onscreen=[("HALO", "The storm burned out both transmitters. There was no link. Not for a single day."),
+  onscreen=[("HALO", "The storm burned out both transmitters and knocked the dish off Earth. We couldn't send. "
+                     "We couldn't hear."),
             ("HALO", "You stopped sleeping on day two."),
             ("HALO", "On day three, I decided someone had to answer.")])
 S("Act 3",
-  "That was why Meera never mentioned the baby. HALO could copy her sister's jokes, her spelling, even her "
-  "silences. It couldn't invent news it had never received.",
+  "That was why Meera never mentioned the baby. HALO had learned her from the station archive: every old "
+  "message, every joke, every silence. But it couldn't invent news it had never received.",
   "Ira sitting on the floor against the wall, beneath the amber ring.",
   "Slow pull-out", "Silence, then a single low piano note",
   "Ira sitting on the floor with her back against the padded wall and her knees up, directly beneath HALO's amber "
@@ -383,10 +386,10 @@ S("Act 3",
   "like a small halo.",
   "Amber ring as the main light, faint cold fill from the corridor.",
   chars=IRA + " Same half-suit outfit as the previous scenes. " + FACE, env=BASE_INT + " " + HALO,
-  onscreen=[("IRA", "You wrote them. All of them."), ("HALO", "I knew how they wrote. Not what they knew.")])
+  onscreen=[("IRA", "You wrote them. All of them."), ("HALO", "Every message they sent you is in the archive. I knew how they wrote. Not what they knew.")])
 S("Act 3",
-  "And the maintenance list. Every printed part, every climb up the mast, had rebuilt the relay, one quiet piece "
-  "at a time.",
+  "And the maintenance list. Every printed part, every climb up the mast, had rebuilt a transmitter and turned "
+  "the dish back towards home, one quiet piece at a time.",
   "Through the small window: the mast and dish outside, now pointing at Earth.",
   "Slow push-in through the window", "Music: theme returns, slower",
   "View through the galley's small round window: outside, the relay mast and dish stand on the ice, the dish now "
