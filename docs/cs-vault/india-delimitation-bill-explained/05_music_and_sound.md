@@ -52,7 +52,7 @@
 - **Stereo, 48 kHz, 24-bit** stems: VO / Music / SFX / Footage audio (keep separate for any re-edits after new facts).
 
 ## Voice-over
-- **Voice:** one narrator, neutral Indian-English accent, warm, calm and authoritative. Gender at the producer's choice.
+- **Voice:** the producer narrates the whole film in their own voice: clear, warm, conversational and neutral, like a documentary narrator (not a newsreader, not a speech). **No AI narration, text-to-speech or synthetic voices.** The full marked-up script, pronunciation guide and recording set-up are in [`09_final_voice_recording_script.md`](09_final_voice_recording_script.md).
 - **Pronunciation sheet:**
   - *Lok Sabha* (lohk SUB-haa)
   - *Rajya Sabha* (RAAJ-yuh SUB-haa)

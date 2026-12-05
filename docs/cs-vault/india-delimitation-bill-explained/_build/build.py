@@ -2,7 +2,8 @@
 Builds every generated deliverable from scenes.py:
   02_narration_script.md, 03_storyboard.md, 04_image_prompts.md, 04b_image_prompts_plain.txt,
   04c_character_reference_prompts.md, 04d_graphics_and_maps_spec.md, 06b_edit_timeline.csv,
-  06c_subtitles_en.srt, _build/stats.txt
+  06c_subtitles_en.srt, 09_final_voice_recording_script.md, 09a_voice_recording_script_plain.txt,
+  09b_vo_sync_sheet.csv, _build/stats.txt
 Usage: python build.py
 """
 import csv
@@ -12,6 +13,7 @@ import re
 import textwrap
 
 import image_prompts as IP
+import vo_direction as VO
 from scenes import CHAPTERS, SCENES
 
 OUT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
@@ -478,8 +480,306 @@ def build_srt():
     return n
 
 
+
+# ------------------------------------------------------------------ 09 voice-recording script (narrator's own voice)
+MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
+FACT_RE = [rf"\b(?:\d{{1,2}} )?(?:{MONTHS})(?: \d{{4}})?\b", r"\bArticles? \d+\b",
+           r"\b\d+(?:st|nd|rd|th) Amendment(?: Bill)?\b", r"\b(?:19|20)\d{2}s?\b", r"\b\d+\b"]
+SECTION_FILES = {"C0": "VO_01_cold_open", "INTRO": "VO_02_cs_vault_intro", "C1": "VO_03_ch1_drawing_the_map",
+                 "C2": "VO_04_ch2_the_freeze", "C3": "VO_05_ch3_southern_question", "C4": "VO_06_ch4_april_to_november",
+                 "C5": "VO_07_ch5_850_or_824", "C6": "VO_08_ch6_womens_reservation", "C7": "VO_09_ch7_lines_on_a_map",
+                 "C8": "VO_10_ch8_the_vote", "C9": "VO_11_ch9_what_happens_next", "C10": "VO_12_closing",
+                 "OUTRO": "VO_13_end_screen_subscribe"}
+
+
+def spans(text, st):
+    fs = []
+    for pat in FACT_RE:
+        fs += [(m.start(), m.end()) for m in re.finditer(pat, text)]
+    for term in VO.LEGAL_TERMS:
+        fs += [(m.start(), m.end()) for m in re.finditer(re.escape(term), text)]
+    fs.sort()
+    merged = []
+    for a, b in fs:
+        if merged and a <= merged[-1][1]:
+            merged[-1] = (merged[-1][0], max(b, merged[-1][1]))
+        else:
+            merged.append((a, b))
+    out = [(a, b, "F") for a, b in merged]
+    for ph in st:
+        m = re.search(r"(?<![A-Za-z])" + re.escape(ph) + r"(?![A-Za-z])", text)
+        if m and not any(m.start() < b and m.end() > a for a, b, _ in out):
+            out.append((m.start(), m.end(), "E"))
+    return sorted(out)
+
+
+def marked(text, st, md):
+    res, i = "", 0
+    for a, b, k in spans(text, st):
+        seg = text[a:b]
+        res += text[i:a] + (f"**{seg}**" if md else seg.upper()) if k == "F" else text[i:a] + f"*{seg}*"
+        i = b
+    return res + text[i:]
+
+
+def vo_line(sid, text, dd, md):
+    tag = (lambda x: f"*[{x}]*") if md else (lambda x: f"[{x}]")
+    pre = [f"[{sid}]"] if md is not None else []
+    if dd.get("slow"):
+        pre.append(tag("SLOW"))
+    if dd.get("d"):
+        pre.append(tag(dd["d"]))
+    body = marked(text, dd.get("st", []), md)
+    if dd.get("beat"):
+        body += " " + dd["beat"]
+    if dd.get("rc"):
+        body += " " + tag("RE-CHECK")
+    return " ".join(pre + [body])
+
+
+def strip_vo(line):
+    line = re.sub(r"\*?\[[^\]]*\]\*?", "", line)
+    line = line.replace("**", "").replace("*", "")
+    line = re.sub(r"\s\|\|?(?=\s|$)", "", line)
+    return re.sub(r"\s+", " ", line).strip()
+
+
+def mmss(sec):
+    sec = int(round(sec))
+    return f"{sec // 60}:{sec % 60:02d}"
+
+
+def vo_sections():
+    """(key, number, title, scenes, screen_start, screen_dur) in recording order."""
+    secs, n = [], 0
+    for code, title, num, sc in chapters():
+        if code == "LOGO":
+            n += 1
+            secs.append(("INTRO", n, "CS Vault introduction (over the logo sting)", sc, sc[0]["start"], sc[0]["dur"]))
+            continue
+        n += 1
+        label = f"{num}: {title}" if num and num != "Closing" else ("Closing: " + title if num == "Closing" else title)
+        secs.append((code, n, label, sc, sc[0]["start"], sum(s["dur"] for s in sc)))
+    n += 1
+    secs.append(("OUTRO", n, "End screen: subscribe", [], TOTAL, END_SCREEN))
+    return secs
+
+
+def check_vo(md_lines):
+    texts = [s["text"] for s in SCENES if s["text"]]
+    joined = " ".join(texts)
+    res = []
+    got = [strip_vo(l) for l in md_lines]
+    bad = [(t, g) for t, g in zip(texts, got) if t != g]
+    res.append(("Recording script vs approved narration (scenes.py)",
+                len(got) == len(texts) and not bad, f"{len(texts)} lines compared word for word"
+                + ("" if not bad else f"; mismatches: {bad[:3]}")))
+    s02 = open(os.path.join(OUT, "02_narration_script.md"), encoding="utf-8").read().replace(" ⟲", "")
+    miss02 = [t for t in texts if t not in s02]
+    res.append(("Approved narration script (02)", not miss02, f"{len(texts) - len(miss02)}/{len(texts)} lines found verbatim"))
+    s03 = open(os.path.join(OUT, "03_storyboard.md"), encoding="utf-8").read()
+    miss03 = [t for t in texts if t not in s03]
+    res.append(("Storyboard (03)", not miss03, f"{len(texts) - len(miss03)}/{len(texts)} lines found verbatim"))
+    srt = open(os.path.join(OUT, "06c_subtitles_en.srt"), encoding="utf-8").read().strip().split("\n\n")
+    cue_txt = " ".join(" ".join(b.split("\n")[2:]) for b in srt)
+    res.append(("Subtitles (06c)", re.sub(r"\s+", " ", cue_txt) == joined,
+                f"{len(srt)} cues; joined cue text {'equals' if re.sub(r'\s+', ' ', cue_txt) == joined else 'differs from'} the narration"))
+    with open(os.path.join(OUT, "06b_edit_timeline.csv"), encoding="utf-8") as f:
+        rows = [r for r in csv.DictReader(f) if r["narration"]]
+    csv_ok = [r["narration"] for r in rows] == texts
+    res.append(("Edit timeline (06b)", csv_ok, f"{len(rows)} narrated scenes; narration column {'matches' if csv_ok else 'differs'}"))
+    return res
+
+
+def build_vo():
+    secs = vo_sections()
+    nw = sum(words(s["text"]) for s in SCENES)
+    wi, wo = words(VO.INTRO["text"]), words(VO.OUTRO["text"])
+    sp_main = nw / WPS
+    sp_total = (nw + wi + wo) / WPS
+    rc_ids = [k for k, v in VO.D.items() if v.get("rc")]
+
+    def sec_rows(md):
+        L, plain_lines = [], []
+        for key, n, title, sc, st0, dur in secs:
+            if key == "INTRO":
+                spoken = wi / WPS
+                head = f"SECTION {n:02d} · {title}"
+                timing = f"Screen {ts(st0)}–{ts(st0 + dur)} ({mmss(dur)}) · Spoken ≈ {mmss(spoken)} · Record as {SECTION_FILES[key]}.wav"
+                d = dict(d=VO.INTRO["d"], st=VO.INTRO["st"], beat="||")
+                line = vo_line("NEW", VO.INTRO["text"], d, md)
+                note = f"[NEW LINE, added at your request; it is not in the approved script. Placement: {VO.INTRO['where']}]"
+            elif key == "OUTRO":
+                spoken = wo / WPS
+                head = f"SECTION {n:02d} · {title}"
+                timing = f"Screen {ts(st0)}–{ts(st0 + dur)} (end screen, outside the main runtime) · Spoken ≈ {mmss(spoken)} · Record as {SECTION_FILES[key]}.wav"
+                d = dict(d=VO.OUTRO["d"], st=VO.OUTRO["st"])
+                line = vo_line("NEW", VO.OUTRO["text"], d, md)
+                note = f"[NEW LINE, added at your request; it is not in the approved script. Placement: {VO.OUTRO['where']}]"
+            else:
+                spoken = sum(words(s["text"]) for s in sc) / WPS
+                head = f"SECTION {n:02d} · {title}"
+                timing = (f"Screen {ts(st0)}–{ts(st0 + dur)} ({mmss(dur)}) · Spoken ≈ {mmss(spoken)} · "
+                          f"{sum(words(s['text']) for s in sc)} words · Record as {SECTION_FILES[key]}.wav")
+            if md:
+                L += [f"## {head}", f"*[{timing}]*  "] + ([f"*[Tone: {VO.SECTION_TONE[key]}]*"] if key in VO.SECTION_TONE else [])
+            else:
+                L += ["=" * 72, head, f"[{timing}]"] + ([f"[Tone: {VO.SECTION_TONE[key]}]"] if key in VO.SECTION_TONE else [])
+            if key in ("INTRO", "OUTRO"):
+                L += ["", (f"*{note}*" if md else note), "", line, ""]
+                continue
+            if key in VO.CHAPTER_TITLES:
+                t = VO.CHAPTER_TITLES[key]
+                card = (f"[CHAPTER CARD on screen: 2-second silent beat. OPTIONAL spoken title, read only if you approve it: "
+                        f"\"{t}\"]")
+                L += ["", f"*{card}*" if md else card]
+            L.append("")
+            for s in sc:
+                ln = vo_line(s["id"], s["text"], VO.D.get(s["id"], {}), md)
+                plain_lines.append(ln)
+                L.append(ln + ("  " if md else ""))
+            L.append("")
+            if key == "C0":
+                L += [("*[LOGO STING STARTS: go straight into Section 02.]*" if md else "[LOGO STING STARTS: go straight into Section 02.]"), ""]
+            if key == "C10":
+                L += [("*[2 seconds of silence, then the end screen.]*" if md else "[2 seconds of silence, then the end screen.]"), ""]
+        return L, plain_lines
+
+    legend_md = [
+        "## How to read this script",
+        "| Mark | Meaning |", "|---|---|",
+        "| `[S014]` | Scene number: links the line to the storyboard and timeline. **Don't read it.** |",
+        "| *[ ... ]* | Any text in square brackets is a direction. **Never read it aloud.** |",
+        "| **bold** | A key fact (date, Article, amendment, figure or legal term). Say it clearly and slightly slower. |",
+        "| *italic* | Stress this word or phrase. |",
+        "| `\\|` | Short pause, about half a second. |",
+        "| `\\|\\|` | Longer pause, about one second (end of a thought, or let a graphic land). |",
+        "| *[SLOW]* | Slow down for the whole line (numbers or legal terms). |",
+        "| *[RE-CHECK]* | Fact to confirm on recording day (see the re-check list below). |",
+        "",
+        "Each line starts on a new row, so you can breathe between lines. Commas and colons are natural mini-pauses; the marks only add pauses the punctuation doesn't show.",
+        "",
+    ]
+    legend_txt = [
+        "HOW TO READ THIS SCRIPT",
+        "  [S014]        scene number: links the line to the storyboard and timeline. Don't read it.",
+        "  [ ... ]       anything in square brackets is a direction. Never read it aloud.",
+        "  CAPITALS      a key fact (date, Article, amendment, figure or legal term). Say it clearly, slightly slower.",
+        "  *word*        stress this word or phrase.",
+        "  |             short pause, about half a second.",
+        "  ||            longer pause, about one second.",
+        "  [SLOW]        slow down for the whole line.",
+        "  [RE-CHECK]    fact to confirm on recording day.",
+        "  Commas and colons are natural mini-pauses; the marks only add pauses the punctuation doesn't show.",
+        "",
+    ]
+    setup = [
+        "Format: WAV, 48 kHz, 24-bit, mono. Peaks around -6 dBFS; no compression or effects while recording (the edit adds them).",
+        "Room: a quiet, soft-furnished room (cupboard of clothes, curtains, sofa). Fans, AC and phones off.",
+        "Microphone: about a hand's width (15-20 cm) from your mouth, slightly off to one side, with a pop filter.",
+        "At the start of every file: 5 seconds of silence (room tone) for noise clean-up, then say a short slate such as 'Section three, take one' (the editor cuts it).",
+        "One WAV file per section, named as shown (VO_03_ch1_drawing_the_map.wav). Keep the best take; delete or rename the rest (e.g. _t2).",
+        "If you fluff a line: pause 2 seconds and restart the whole line. Don't stop the recording; the editor cuts the best version.",
+        "Re-record a single line as a pick-up named by scene: VO_PU_S102.wav. Match the distance and level of the main take.",
+        "Speak to one viewer, not an audience: clear, warm, neutral. Not a newsreader, not a speech.",
+        "Drink water between sections; record the whole script in one session if you can, so your voice matches.",
+    ]
+    secL_md, lines_md = sec_rows(True)
+    secL_txt, _ = sec_rows(False)
+    checks = check_vo(lines_md)
+    diffs = [
+        f"**Added: CS Vault introduction** (Section 02, {wi} words, ≈ {mmss(wi / WPS)}). Not in the approved script, storyboard, subtitles or timeline. "
+        "It is spoken over the logo sting, so the 9:42 runtime and every chapter timestamp stay the same. The sting's music must duck under the voice; "
+        "the editing guide previously said the sting runs unchanged. **Word count:** the spoken words inside the main runtime become "
+        f"{nw + wi}, slightly over the 1,100-1,250 target. A shorter option is \"Welcome to CS Vault.\" ({words('Welcome to CS Vault.')} words, total {nw + 4}).",
+        f"**Added: subscribe closing** (Section 13, {wo} words, ≈ {mmss(wo / WPS)}). Not in the approved script, storyboard, subtitles or timeline. "
+        "It plays over the 20-second end screen, outside the main runtime, so no timing changes.",
+        "**Optional: spoken chapter titles.** Printed inside brackets, so they are not read unless you approve them. Each fits the existing 2-second chapter-card hold, so no timing change if used.",
+        "**Subtitles and timeline don't include the two new lines.** If you approve them, add two subtitle cues (0:34 and 9:43) after the re-sync.",
+        "**Timings are estimates.** The storyboard, CSV and SRT assume about 147 words per minute. Your real pace will differ: the editor re-times each scene to your recording (see `09b_vo_sync_sheet.csv` and `06_editing_instructions.md`).",
+        "**Voice direction wording.** `02_narration_script.md` says \"like a trusted public broadcaster\" and `05_music_and_sound.md` says \"gender at the producer's choice\". You asked for a documentary narrator, not a newsreader, and you are the narrator. This script follows your instruction; the narration words are unchanged.",
+        "**Wording.** No narration word has been changed. Four optional rewordings for easier delivery are in Appendix B and are **not** applied.",
+    ]
+    rc_txt = ("Lines marked [RE-CHECK] (" + ", ".join(rc_ids) + ") depend on facts current to 3 December 2026: women's reservation timing (2029), "
+              "the cross-voting reports, the 15-day condonation window (ends 16 December), the ratification requirement and count, and presidential assent. "
+              "Check them against `08_sources_and_fact_check.md` on recording day. If anything has changed, tell me before you record those lines: "
+              "I'll update the approved wording (with your approval) so the script, subtitles and timeline stay in sync.")
+    head_md = [
+        "# Final voice-recording script",
+        "## India's Delimitation Bill Explained: Who Gains, Who Loses?",
+        "*850 Seats, Women's Reservation and the Battle Over Federal Representation*  ",
+        "**Narrator:** you, in your own voice. No AI narration, no text-to-speech, no synthetic voices. The narration track stays a placeholder in the edit until you deliver your recordings.\n",
+        "| | |", "|---|---|",
+        f"| Approved narration | {nw} words, unchanged |",
+        f"| New lines (your request) | CS Vault intro {wi} words · subscribe close {wo} words |",
+        f"| Main runtime (on screen) | **{ts(TOTAL)}** including the 15 s logo, unchanged · end screen +20 s |",
+        f"| Estimated spoken audio | main narration ≈ **{mmss(sp_main)}** · with intro ≈ {mmss(sp_main + wi / WPS)} · all lines ≈ **{mmss(sp_total)}** |",
+        "| Estimated session | 45-60 minutes, including retakes and pick-ups |",
+        f"| Sections | {len(secs)} (one WAV file each) |",
+        "| Facts current to | 3 December 2026 |",
+        "",
+        "Plain-text version for reading from a phone or tablet: [`09a_voice_recording_script_plain.txt`](09a_voice_recording_script_plain.txt). Timeline sync sheet: [`09b_vo_sync_sheet.csv`](09b_vo_sync_sheet.csv).\n",
+        "---\n",
+    ] + legend_md + ["## Before you record", ""] + [f"- {x}" for x in setup] + ["", f"**Re-check list.** {rc_txt}", "", "---\n"]
+    summary = ["## Section durations", "", "| # | Section | On screen | Screen time | Spoken (est.) | File |", "|---|---|---|---|---|---|"]
+    for key, n, title, sc, st0, dur in secs:
+        sp = (wi if key == "INTRO" else wo if key == "OUTRO" else sum(words(s["text"]) for s in sc)) / WPS
+        summary.append(f"| {n:02d} | {title} | {ts(st0)} | {mmss(dur)} | {mmss(sp)} | `{SECTION_FILES[key]}.wav` |")
+    summary += [f"| | **Total** | | **{ts(TOTAL)}** + 20 s end screen | **{mmss(sp_total)}** | |", "",
+                "*Screen time includes chapter cards, graphic holds and the logo; spoken time is the estimated length of your voice alone (about 147 words per minute).*", "", "---\n"]
+    app_a = ["## Appendix A · Pronunciation and numbers (not part of the narration)", "",
+             "| Word | Say it |", "|---|---|"] + [f"| {a} | {b} |" for a, b in VO.PRONOUNCE] + [
+             "", "**Numbers, dates and Articles.** The script keeps numerals (they match the subtitles and graphics); say them like this:", "",
+             "| Written | Say |", "|---|---|"] + [f"| {a} | {b} |" for a, b in VO.NUMBERS] + [""]
+    app_b = ["## Appendix B · Optional wording for easier delivery (NOT applied)", "",
+             "The recording script uses the approved wording. If you'd prefer any of these, tell me and I'll update the script, subtitles and timeline together.", "",
+             "| Scenes | Approved | Suggested | Why |", "|---|---|---|---|"] + [f"| {a} | {b} | {c} | {d} |" for a, b, c, d in VO.SUGGEST] + [""]
+    app_c = ["## Appendix C · Consistency check and differences", "",
+             "Generated by `_build/build.py`, which compares this script with the other deliverables every time it runs.", "",
+             "| Check | Result | Detail |", "|---|---|---|"] + [f"| {a} | {'✅ match' if ok else '❌ differs'} | {d} |" for a, ok, d in checks] + [
+             "", "**Differences to approve (nothing below has been changed silently):**", ""] + [f"{i}. {x}" for i, x in enumerate(diffs, 1)] + [""]
+    w("09_final_voice_recording_script.md", "\n".join(head_md + summary + secL_md + ["---\n"] + app_a + app_b + app_c))
+
+    tx = ["CS VAULT · FINAL VOICE-RECORDING SCRIPT (plain text)",
+          "India's Delimitation Bill Explained: Who Gains, Who Loses?",
+          "850 Seats, Women's Reservation and the Battle Over Federal Representation", "",
+          "[Narrator: you, in your own voice. No AI narration or text-to-speech.]",
+          f"[Approved narration: {nw} words, unchanged. New lines at your request: intro {wi} words, subscribe close {wo} words.]",
+          f"[Main runtime {ts(TOTAL)} + 20 s end screen. Estimated spoken audio: main narration {mmss(sp_main)}, all lines {mmss(sp_total)}. Session about 45-60 minutes.]",
+          "[Facts current to 3 December 2026. Re-check the lines marked [RE-CHECK] on recording day.]", ""] + legend_txt
+    tx += ["SECTION DURATIONS"]
+    for key, n, title, sc, st0, dur in secs:
+        sp = (wi if key == "INTRO" else wo if key == "OUTRO" else sum(words(s["text"]) for s in sc)) / WPS
+        tx.append(f"  {n:02d}  {title:<46} screen {mmss(dur):>5}   spoken {mmss(sp):>5}   {SECTION_FILES[key]}.wav")
+    tx += [f"  TOTAL spoken audio about {mmss(sp_total)} (main runtime {ts(TOTAL)}, unchanged)", ""] + secL_txt
+    tx += ["=" * 72, "PRONUNCIATION (not part of the narration)"] + [f"  {a:<24} {b}" for a, b in VO.PRONOUNCE]
+    tx += ["", "NUMBERS, DATES AND ARTICLES"] + [f"  {a:<40} {b}" for a, b in VO.NUMBERS] + [""]
+    w("09a_voice_recording_script_plain.txt", "\n".join(tx))
+
+    with open(os.path.join(OUT, "09b_vo_sync_sheet.csv"), "w", newline="", encoding="utf-8") as f:
+        c = csv.writer(f)
+        c.writerow(["section", "vo_file", "scene", "scene_start", "scene_end", "vo_in_estimate", "est_vo_seconds",
+                    "narration", "delivery", "re_check", "picture_asset", "status"])
+        for key, n, title, sc, st0, dur in secs:
+            fn = SECTION_FILES[key] + ".wav"
+            if key == "INTRO":
+                s = sc[0]
+                c.writerow([f"{n:02d}", fn, s["id"] + " (logo)", ts(s["start"], True), ts(s["end"], True), ts(s["start"] + 0.5, True),
+                            f"{wi / WPS:.1f}", VO.INTRO["text"], "NEW line: " + VO.INTRO["d"], "", s["file"], "placeholder: awaiting your recording"])
+            elif key == "OUTRO":
+                c.writerow([f"{n:02d}", fn, "END", ts(TOTAL, True), ts(TOTAL + END_SCREEN, True), ts(TOTAL + 1.0, True),
+                            f"{wo / WPS:.1f}", VO.OUTRO["text"], "NEW line: " + VO.OUTRO["d"], "", "end screen", "placeholder: awaiting your recording"])
+            else:
+                for s in sc:
+                    dd = VO.D.get(s["id"], {})
+                    c.writerow([f"{n:02d}", fn, s["id"], ts(s["start"], True), ts(s["end"], True), ts(s["vo_start"], True),
+                                f"{words(s['text']) / WPS:.1f}", s["text"], "; ".join(x for x in [("slow" if dd.get("slow") else ""), dd.get("d", "")] if x),
+                                "yes" if dd.get("rc") else "", s["file"], "placeholder: awaiting your recording"])
+    return checks
+
 if __name__ == "__main__":
     build_script(); build_storyboard(); build_prompts(); g = build_graphics(); build_csv(); ncue = build_srt()
+    vochecks = build_vo()
     k = lambda x: sum(1 for s in SCENES if s["kind"] == x)
     nw = sum(words(s["text"]) for s in SCENES)
     stats = [f"scenes={len(SCENES)}", f"words={nw}", f"main_runtime={ts(TOTAL)} ({TOTAL:.1f}s)",
@@ -490,5 +790,6 @@ if __name__ == "__main__":
              f"chapter_cards=10 srt_cues={ncue}"]
     for code, title, num, sc in chapters():
         stats.append(f"  {ts(sc[0]['start'])}  {code:5s} {title}  ({len(sc)} scenes, {sum(words(s['text']) for s in sc)} w)")
+    stats.append("vo_checks: " + ", ".join(f"{a}={'ok' if ok else 'DIFF'}" for a, ok, _ in vochecks))
     open(os.path.join(os.path.dirname(__file__), "stats.txt"), "w").write("\n".join(stats) + "\n")
     print("\n".join(stats))

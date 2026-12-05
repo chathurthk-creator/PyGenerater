@@ -13,19 +13,29 @@ Works in Premiere Pro + After Effects, DaVinci Resolve (Edit + Fusion), or Final
     maps/         SoI base map (source file + vector trace), ECI constituency layer
     footage/      licensed clips CH##_S##.mp4 + licences/
     logo/         cs_vault_logo_15s.mov (unchanged CS Vault sting)
-    audio/        vo/, music/, sfx/
+    audio/        vo/ (your recordings, VO_01 … VO_13 + VO_PU_S### pick-ups), music/, sfx/
     subs/         06c_subtitles_en.srt (re-timed)
   ```
 - **Video tracks:** V1 base images/footage/maps · V2 vector graphics · V3 overlays (lower-thirds, source lines, tags) · V4 chapter cards · V5 grain and vignette adjustment.
 
 ## 2. Order of work
-1. **Record the voice-over** from `02_narration_script.md` after the day-of-recording fact re-check (`08_sources_and_fact_check.md`).
-2. **Lay the VO** on A1 and cut it into lines matching the CSV scenes. Re-time every scene to the real VO; the CSV durations are estimates. Keep the CSV `hold` before chapter openings (2 s chapter card) and the `post` holds after S054 and S064 (graphic landing).
+1. **Voice-over: the producer's own voice.** The producer records the narration from [`09_final_voice_recording_script.md`](09_final_voice_recording_script.md) after the day-of-recording fact re-check (`08_sources_and_fact_check.md`). **No AI narration, text-to-speech or synthetic voices.** Until the recordings arrive, A1 holds a placeholder (silence or a "VO PENDING" slug) so picture, graphics, music and SFX can be built on the estimated timings.
+2. **Lay the VO** on A1 and sync it with [`09b_vo_sync_sheet.csv`](09b_vo_sync_sheet.csv) (Section 2a). Re-time every scene to the real VO; the CSV durations are estimates. Keep the CSV `hold` before chapter openings (2 s chapter card) and the `post` holds after S054 and S064 (graphic landing).
 3. **Place the stills and footage** on V1 using the `asset_file` column.
 4. **Build the graphics and maps** (Section 4) and drop them on V2.
 5. **Music and SFX** per `05_music_and_sound.md`.
 6. **Subtitles:** re-sync `06c_subtitles_en.srt` to the recorded VO (Section 7).
 7. **QC** (Section 9), then export (Section 8).
+
+## 2a. Syncing the recorded narration
+- **Files:** one WAV per section (`VO_01_cold_open.wav` … `VO_13_end_screen_subscribe.wav`, 48 kHz/24-bit). Pick-ups are named by scene (`VO_PU_S102.wav`) and replace that line only.
+- **Clean-up:** use the 5 s of room tone at the head of each file for noise reduction; cut the spoken slates. Then apply the VO chain in `05_music_and_sound.md`.
+- **Cut into lines:** split each section file into one clip per scene, using the `scene` and `narration` columns of `09b_vo_sync_sheet.csv` (every line in the recording script starts with its scene number).
+- **Place:** put each clip at its scene's `vo_in_estimate`, then ripple the picture to the voice. The voice leads: stretch or trim the scene, never the voice. Keep a natural breath (0.2–0.4 s) between lines and the `||` pauses marked in the script.
+- **Chapter cards:** keep the 2 s card before each chapter's first line. If the producer approves the optional spoken chapter titles, they sit inside that 2 s.
+- **CS Vault intro (if approved):** over the first ~8 s of the logo sting, with the sting's music ducked about 8 dB. The sting's picture stays unchanged.
+- **Subscribe close (if approved):** over the end screen, starting about 1 s after it appears.
+- **After sync:** update the CSV timings and chapter timestamps (YouTube description) from the real cut, and re-sync the SRT (Section 7). Facts or wording changes go through `scenes.py` so every file stays in step.
 
 ## 3. Motion on stills: no slideshow look
 Every ChatGPT image moves. Use the camera column in the storyboard:
@@ -67,7 +77,7 @@ Every ChatGPT image moves. Use the camera column in the storyboard:
 - **Footage credits:** bottom-right, 22 px, for every licensed clip (for example "Footage: Sansad TV").
 
 ## 6. Logo and branding
-- **The CS Vault logo sting (15 s)** goes exactly at **0:34**, right after "And the decision isn't final yet." It is unchanged from previous CS Vault videos, with a hard cut in and out.
+- **The CS Vault logo sting (15 s)** goes exactly at **0:34**, right after "And the decision isn't final yet." It is unchanged from previous CS Vault videos, with a hard cut in and out. If the producer approves the spoken CS Vault introduction (`09`, Section 02), it plays over the sting's first ~8 s with the sting music ducked; the picture is untouched.
 - **Watermark:** a small CS Vault bug (bottom-right, 60% opacity, 90 px wide) from 0:49 to the end of the closing, hidden during footage that carries a credit.
 - **End screen (+20 s after 9:42):** a navy background with a slow drift of the final map. A subscribe element on the left and two video elements on the right. Keep the centre clear.
 

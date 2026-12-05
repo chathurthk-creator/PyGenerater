@@ -1,7 +1,7 @@
 # CS Vault: *India's Delimitation Bill Explained: Who Gains, Who Loses?*
 ### 850 Seats, Women's Reservation and the Battle Over Federal Representation
 
-**Status: Stage 4 production package complete, with the image prompts expanded for ChatGPT. Waiting for review.**
+**Status: Stage 4 package complete; ChatGPT images in review; voice-recording script ready. The producer records the narration in their own voice (no AI narration or TTS).**
 - **ChatGPT generates every image.** Claude prepares the prompts only.
 - No images have been generated and no video has been rendered.
 - Image generation starts only after you approve this package.
@@ -25,6 +25,7 @@
 | 10 | English subtitles (SRT, 137 cues; re-sync to the final VO) | [`06c_subtitles_en.srt`](06c_subtitles_en.srt) |
 | 11 | YouTube titles, description, chapters, tags, thumbnail | [`07_youtube_package.md`](07_youtube_package.md) |
 | 12 | **Sources and fact-check** (every claim classified, line-by-line check of the final script, re-check list) | [`08_sources_and_fact_check.md`](08_sources_and_fact_check.md) |
+| 13 | **Final voice-recording script** (13 sections, delivery marks, durations, pronunciation, consistency check) · plain text · VO sync sheet | [`09_final_voice_recording_script.md`](09_final_voice_recording_script.md) · [`09a_voice_recording_script_plain.txt`](09a_voice_recording_script_plain.txt) · [`09b_vo_sync_sheet.csv`](09b_vo_sync_sheet.csv) |
 
 ## Key numbers
 
@@ -67,6 +68,7 @@ Every scene lives in one data file, [`_build/scenes.py`](_build/scenes.py): its 
 - the prompts and reference sheets
 - the graphics spec and seat table
 - the CSV and the SRT
+- the voice-recording script, its plain-text copy and the VO sync sheet (and it checks that their wording matches the approved script, storyboard, subtitles and timeline)
 
 To change a fact, edit `scenes.py` and rebuild; every deliverable updates together. The seat table is computed from current seats with PRS's rounding rule (×1.5, odd counts rounded up). It reconciles exactly with PRS's total of 824 (792 from states, 32 from UTs).
 
@@ -77,7 +79,7 @@ To change a fact, edit `scenes.py` and rebuild; every deliverable updates togeth
 3. **Check each chapter:** `python docs/cs-vault/india-delimitation-bill-explained/_build/check_images.py --chapter C3`. It checks names, PNG, aspect, resolution and duplicates, and writes labelled contact sheets to `review/`. Reject any image with text, maps, real people or bad hands.
 4. **Footage:** request licences for the 8 FOOT slots; use the fallback image wherever a licence isn't confirmed.
 5. **Graphics and maps:** build them in the editor from `04d` on the **Survey of India** base map. Never use AI-generated maps.
-6. **Voice-over:** do the day-of-recording re-check first (`08`, re-check list), then record.
+6. **Voice-over (your own voice):** do the day-of-recording re-check first (`08`, re-check list), then record from `09` (or the plain-text `09a`), one WAV per section. The edit keeps a placeholder on the VO track until your files arrive.
 7. **Edit:** assemble per `06_editing_instructions.md` and the CSV, re-sync the SRT, and run QC. **Render only when you ask.**
 
 ## Main sources (full list with links in `08`)

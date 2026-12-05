@@ -18,3 +18,4 @@ chapter_cards=10 srt_cues=137
   7:11  C8    The Vote  (14 scenes, 140 w)
   8:14  C9    What Happens Next  (12 scenes, 115 w)
   9:06  C10   What Is Fair?  (7 scenes, 76 w)
+vo_checks: Recording script vs approved narration (scenes.py)=ok, Approved narration script (02)=ok, Storyboard (03)=ok, Subtitles (06c)=ok, Edit timeline (06b)=ok
