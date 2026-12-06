@@ -1,18 +1,20 @@
 # YouTube description (DRAFT: do not publish until the script is locked and the community review is complete)
 
-**Title (working):** Before the Hill Stations: The Forgotten History of the Nilgiris
+**Title (working):** The Land They Refused to Sell | The Forgotten Mystery of the Nilgiris
+
+**Series:** CS VAULT DARK FILES · Episode 01
 
 In 1836, twenty-six Toda men put their marks on a paper handing over land where a British cantonment already stood. In 1837, others of their community refused the money, in writing. In 1840 the land was ceded for 150 rupees a year. This is the documented story of the people of the Nilgiri plateau before the hill station, and of one word that decided what they could keep.
 
 Chapters
 0:00 Cold open
-0:50 Todamala
-3:07 Surveyors and Smugglers
-4:38 Users, Not Owners
-6:30 Kandelmund
-9:53 The Word “Privilege”
-11:47 The Map
-14:26 Close
+0:59 Todamala
+3:17 Surveyors and Smugglers
+4:47 Users, Not Owners
+6:39 Kandelmund
+10:03 The Word “Privilege”
+11:56 The Map
+14:35 Close
 
 Sources
 - G. Cederlöf, Environment and History 8:3 (2002)
@@ -38,7 +40,7 @@ Present-day photographs (Creative Commons Attribution):
 - the Nilgiris: Valli Ravindran, CC BY 2.0
 - Kotagiri: Harsha328, CC BY 4.0
 Map data: Terrain Tiles (Mapzen / AWS Open Data; SRTM, NASA).
-Narration: AI voice. Music: original.
+Narration: AI voice. Music, sound design and the CS VAULT logo animation: original.
 Scenes marked Illustration or Schematic are designed graphics, not historical documents.
 
 Community review: [to be completed; credit as the reviewers prefer].

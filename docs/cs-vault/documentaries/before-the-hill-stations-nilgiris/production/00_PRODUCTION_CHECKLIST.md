@@ -1,8 +1,28 @@
-# Production checklist: *Before the Hill Stations*
+# Production checklist: CS VAULT DARK FILES · Episode 01
+## *The Land They Refused to Sell | The Forgotten Mystery of the Nilgiris*
+(working title; previously *Before the Hill Stations*)
 
-**Status: REVIEW CUT, not for publication.** The script isn't locked, the Toda community review hasn't started, and the narrator hasn't been chosen. Everything below is built so that any of those decisions can change the film without starting over.
+**Status: REVIEW CUT, not for publication.** The script isn't locked, the Toda community review hasn't started, the Vasamalli quotation isn't cleared, and the narrator, title and thumbnail aren't confirmed. Everything below is built so that any of those decisions can change the film without starting over.
 
 ---
+
+## 0. Dark Files re-edit (this version)
+
+The re-edit reuses the existing images, narration, score, maps and timeline; nothing was restarted. What changed:
+
+| Item | What was done |
+|---|---|
+| Animated logo intro (0:00–0:04.6) | Built frame by frame from the **official logo frame** (`CS_Vault_logo_frame.png`), with no redrawing. Effects: an exposure reveal (the brightest parts first), a light streak along the logo's own light line, controlled bloom limited to the gold and feathers, one specular sweep, a slow uniform push back to the full frame, and faint light motes for depth. Every transform is uniform scaling, so the design, colours, proportions and lettering are unchanged; QC measures this on the delivered MP4. Sound: rising air, a low impact and a shimmer, made in code. The old 4 s sting is no longer used. |
+| Headphones card (0:04.6–0:08.2) | "For the best experience, wear headphones." Serif italic on a dark textured background, with a line-drawn headphone icon and a soft two-note chime panned left to right. No logo, no call to action. |
+| Hook (from 0:08.2) | A 1-second breath of black, then the approved first line from 0:09.2, with no greeting. It now opens on Barron's 1837 *Kandelmund* aquatint, the strongest image of the place itself, under a low pulse and a rising tension tone. **The narration is unchanged** (the script's own opening). |
+| Series card (0:54) | "CS VAULT DARK FILES · EPISODE 01", then the title and subtitle over faint plateau contours. It appears **once**, replacing the old logo sting. The logo appears only at the start and the end. |
+| Chapter cards | Case-file treatment: amber corner brackets, the title typed letter by letter with soft typewriter clicks, and a transition whoosh. The chapter titles are unchanged. |
+| Ending | The closing narration, a 1.2 s pause, then the animated logo, which settles upward under "CS VAULT DARK FILES", "MORE FROM THE VAULT" and a quiet "Subscribe for the next file". |
+| Thumbnail | The approved design is unchanged: "WHO OWNS A HILL?", the Kandelmund aquatint and the original logo. A small "CS VAULT DARK FILES · EPISODE 01" tag is added top right. |
+| Review marks | **Both kept**: the "REVIEW CUT" corner mark (on every frame, logo included) and the ch. 4 "⚑ Passage pending community review" tag. |
+| Footage | No new moving footage was added. None cleared for commercial use was found (see §3). **No AI video and no AI images are used.** |
+
+**Title accuracy note (for your decision; nothing was changed).** *The Land They Refused to Sell* is accurate for the 1837 refusal of the money. The land was still ceded in 1840, and the narration says so plainly. Viewers who read only the title could take it to mean the Todas kept the land. The narration corrects this, so the title can stand. If you want it tighter, alternatives that keep your wording include "The Land They Refused to Sell, and Lost Anyway" or "The Money They Refused". These are suggestions only.
 
 ## 1. Script check (Stage 1)
 
@@ -25,8 +45,8 @@
 | A4 | **Replacing AI "Recreation" scenes** (see §3) | Replaced by real archive, present-day photographs and designed graphics. **No Recreation shots appear in this cut.** | The script's visual notes call for Recreations; I can't generate photoreal images here |
 | A5 | **Vasamalli Kurtozen quote** (ch. 7) | Included, credited to Mongabay India (2019), subject to her permission (`03`) | Permission requested in the outreach plan |
 | A6 | **Ouchterlony 1848 map**: request reproduction rights (BL, TNSA, NCBS) | Labelled schematic only | Required by your draft-2 note |
-| A7 | **End-screen "next video"** | Generic text, "More from the Vault" | No next video has been chosen yet |
-| A8 | **Final title and thumbnail text** | Working title. The thumbnail uses the 1837 Kandelmund aquatint (public domain). | You said you'd reconsider the title after the draft |
+| A7 | **End-screen "next video"** | "MORE FROM THE VAULT" plus a subscribe line (Dark Files outro) | Add a YouTube end-screen element pointing at the next file once it exists |
+| A8 | **Final title and thumbnail text** | "The Land They Refused to Sell \| The Forgotten Mystery of the Nilgiris"; thumbnail "WHO OWNS A HILL?" (1837 Kandelmund aquatint, original logo, Dark Files tag) | To be confirmed by you; see the title accuracy note in §0 |
 
 ## 3. What this environment cannot do (stated plainly)
 
@@ -67,7 +87,8 @@
 | 3 | SFX | ✅ wind and bell synthesised in code; no third-party recordings |
 | 3 | Licence register and credits | ✅ `LICENCE_REGISTER.csv` (every asset, with a `used_in_cut` column), `CREDITS.md` |
 | 4 | Narration: 04 master, 03 alternative, one WAV per chapter | ✅ `narration/hm_omega/`, `narration/bm_fable/` (48 kHz, −18 LUFS per chapter). Whisper QC per block: no missing words. 04 runs at 136 wpm with pauses; 03 at 127 wpm, below target (see `QC_REPORT.md`) |
-| 5 | Edit, mix, render 1920×1080 at 30 fps | ✅ master (04) rendered and muxed; 03 mix delivered, picture not rendered |
+| 5 | Edit, mix, render 1920×1080 at 30 fps | ✅ Dark Files master (04) rendered and muxed, with the logo animation inside the render; the 03 mix was rebuilt on the new structure, picture not rendered |
+| 5 | Dark Files branding: logo intro, headphones card, series card, typed chapter cards, outro | ✅ `tools/brand.py`; checked on the delivered MP4 by `tools/qc_brand.py` |
 | 6 | QC report | ✅ `QC_REPORT.md` |
 | 7 | Thumbnail, YouTube description (DRAFT), delivery ZIP | ✅ `delivery/` |
 | — | **Publication** | ⛔ **Not approved.** Kandelmund (ch. 4) is pending community review; the script isn't locked. This is a **review cut** with a burned-in "REVIEW CUT" mark. |

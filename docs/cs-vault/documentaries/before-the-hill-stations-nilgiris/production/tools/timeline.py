@@ -10,6 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import edit_spec as E
+import brand as BR
 
 XF = 0.5   # default crossfade between shots (s)
 
@@ -52,6 +53,9 @@ def build(voice="hm_omega"):
     tim = json.load(open(os.path.join(ROOT, "narration", voice, "timing.json")))
     t = 0.0
     shots, vox, chapters = [], [], []
+    # CS VAULT DARK FILES opening: animated logo, then the headphones message; the story starts after both
+    shots.append(dict(t0=t, t1=t + BR.LOGO_SEC, a="g:logo_intro", m="none", cut="hard")); t += BR.LOGO_SEC
+    shots.append(dict(t0=t, t1=t + BR.HEADPHONES_SEC, a="g:headphones", m="none", cut="hard")); t += BR.HEADPHONES_SEC
     for c in range(8):
         ch = tim[str(c)]
         c0 = t
@@ -86,12 +90,13 @@ def build(voice="hm_omega"):
                 shot.update(t0=u, t1=u + d, block=bid)
                 shots.append(shot)
                 u += d
-        if c == 0:
-            shots.append(dict(t0=t, t1=t + E.STING_SEC, a="g:sting", m="none", cut="hard"))
-            t += E.STING_SEC
+        if c == 0:   # series title card after the hook (replaces the mid-film logo sting: the logo appears only at the ends)
+            shots.append(dict(t0=t, t1=t + BR.SERIES_SEC, a="g:series", m="none", cut="dip"))
+            t += BR.SERIES_SEC
         chapters.append(dict(ch=c, t0=c0, t1=t))
-    shots.append(dict(t0=t, t1=t + E.END_SEC, a="g:end", m="drift", cut="dip"))
-    t += E.END_SEC
+    # after the closing line: a short pause in black, then the animated logo and the end screen
+    shots.append(dict(t0=t, t1=t + 1.2, a="g:black", m="none", cut="hard")); t += 1.2
+    shots.append(dict(t0=t, t1=t + BR.OUTRO_SEC, a="g:outro", m="none", cut="hard")); t += BR.OUTRO_SEC
     shots = split_long(shots)
     # report shot lengths
     short = [(s.get("block"), s["a"], round(s["t1"] - s["t0"], 2)) for s in shots if s["t1"] - s["t0"] < 2.5 and s["a"] not in ("g:black",)]

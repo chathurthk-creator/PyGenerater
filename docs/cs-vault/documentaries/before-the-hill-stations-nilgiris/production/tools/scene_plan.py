@@ -7,7 +7,7 @@ import edit_spec as E
 
 RECREATION_SLOTS = [
     ("0 Cold open", "Misty grassland at dawn, buffalo silhouettes, no people",
-     "Present-day photographs: Mukurthi National Park at sunset; Avalanche grasslands (CC BY 3.0)",
+     "The hook opens on R. Barron's 'Kandelmund' aquatint (1837, archive), then present-day photographs: Mukurthi National Park at sunset; Avalanche grasslands (CC BY 3.0)",
      "Photoreal wide shot, Nilgiri montane grassland at first light, low mist in the folds of rolling hills, dark shola forest patches in the valleys, three distant water-buffalo silhouettes on a ridge, no people, no buildings, 16:9, natural colour, 35 mm"),
     ("0 Cold open", "Hands, a paper, an inked mark; no faces",
      "Designed illustration: 26 marks appear one by one (ch. 4); the cold open uses the 1829 cantonment plan (archive) instead",
@@ -39,11 +39,23 @@ RECREATION_SLOTS = [
 ]
 
 
+BRAND_SHOTS = {
+    "logo_intro": "Animated CS VAULT logo, built from the official logo frame (design, colours, proportions and lettering unchanged; "
+                  "uniform scaling only): exposure reveal, light streak along the logo's light line, controlled bloom on the gold and "
+                  "feathers, one specular sweep, slow push back to the full frame, faint light motes. Sound: rising air, low impact, shimmer.",
+    "headphones": "Card: line-drawn headphones and \"For the best experience, wear headphones.\" Sound: soft two-note chime, panned left to right.",
+    "black": "Black (a breath before the hook, or the pause after the closing narration).",
+    "series": "Series card: CS VAULT DARK FILES · EPISODE 01 · The Land They Refused to Sell · The Forgotten Mystery of the Nilgiris, "
+              "over faint plateau contours. Sound: swell, low impact.",
+    "outro": "End: the animated logo again, settling upward; then CS VAULT DARK FILES, MORE FROM THE VAULT, and a quiet subscribe line.",
+}
+
+
 def main(voice="hm_omega"):
     tl = json.load(open(os.path.join(ROOT, "render", f"timeline_{voice}.json")))
     reg = {r["asset_id"]: r for r in json.load(open(os.path.join(ROOT, "assets", "images_register.json")))}
     blocks = {f"{c['ch']}.{i:02d}": b for c in json.load(open(os.path.join(ROOT, "narration", "script_blocks.json"))) for i, b in enumerate(c["blocks"])}
-    out = ["# Scene plan (review cut)", "",
+    out = ["# Scene plan: CS VAULT DARK FILES · Episode 01 (review cut)", "",
            f"Generated from `tools/edit_spec.py` and the measured narration ({voice}). Running time **{int(tl['total']//60)}:{tl['total']%60:04.1f}**, "
            f"{len(tl['shots'])} shots, average {sum(s['t1']-s['t0'] for s in tl['shots'])/len(tl['shots']):.1f} s.", "",
            "Labels: **Archive** = a real historical item (source on screen). **Present day** = a licensed modern photograph. "
@@ -57,7 +69,8 @@ def main(voice="hm_omega"):
             out += ["", f"### {b} · {int(s['t0']//60)}:{s['t0']%60:04.1f}", f"> {txt[:220]}{'…' if len(txt) > 220 else ''}", "",
                     "| Time | Shot | Move | On-screen label / overlay |", "|---|---|---|---|"]
         elif not b:
-            out += ["", f"### {s['a']} · {int(s['t0']//60)}:{s['t0']%60:04.1f}", ""]
+            out += ["", f"### {s['a']} · {int(s['t0']//60)}:{s['t0']%60:04.1f}–{int(s['t1']//60)}:{s['t1']%60:04.1f}",
+                    BRAND_SHOTS.get(s["a"].split(":", 2)[1] if s["a"].startswith("g:") else "", ""), ""]
             continue
         a = s["a"]
         if a.startswith("g:"):

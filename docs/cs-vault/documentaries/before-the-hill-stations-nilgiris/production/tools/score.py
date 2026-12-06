@@ -18,6 +18,8 @@ Usage: python3 score.py <voice>  ->  render/audio/MUSIC_<voice>.wav, SFX_<voice>
 import json, os, sys
 import numpy as np
 import soundfile as sf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import brand as BR
 
 SR = 48000
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -179,6 +181,109 @@ def chord_bed(track, t0, t1, prog, seg=8.0, gain=1.0, bright=1600, vib=0.0):
         t += seg; i += 1
 
 
+# ----------------------------------------------------------------------------- DARK FILES sound design
+def whoosh(dur, rise=True, lo=200, hi=5000):
+    """Noise through a band-pass whose centre sweeps up (rise) or down; state-variable filter, no block edges."""
+    n = int(dur * SR); t = np.arange(n) / SR
+    x = RNG.standard_normal(n)
+    u = t / dur if rise else 1 - t / dur
+    fc = lo * (hi / lo) ** u
+    f = 2 * np.sin(np.pi * np.minimum(fc, SR / 6) / SR)
+    q = 0.7
+    low = band_ = 0.0
+    y = np.empty(n)
+    for i in range(n):
+        hp = x[i] - low - q * band_
+        band_ += f[i] * hp
+        low += f[i] * band_
+        y[i] = band_
+    env = (t / dur) ** 2.2 if rise else np.exp(-t / (dur / 4)) * np.minimum(1, t / 0.02)
+    y = y * env
+    y[-int(0.01 * SR):] *= np.linspace(1, 0, int(0.01 * SR))
+    return y / (np.max(np.abs(y)) + 1e-9)
+
+
+def sub_boom(strength=1.0, dur=3.0):
+    n = int(dur * SR); t = np.arange(n) / SR
+    f = 30 + 34 * np.exp(-t / 0.12)
+    x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t / 0.9)
+    x += band(RNG.standard_normal(n), 40, 260, 2) * np.exp(-t / 0.08) * 0.35
+    x[: int(0.003 * SR)] *= np.linspace(0, 1, int(0.003 * SR))
+    return x / np.max(np.abs(x)) * strength
+
+
+def shimmer(dur=3.2, f0=1318.5):
+    n = int(dur * SR); t = np.arange(n) / SR
+    x = np.zeros(n)
+    for ratio, amp, d in ((1.0, 1.0, 1.8), (1.5, 0.6, 1.4), (2.0, 0.45, 1.1), (3.01, 0.25, 0.7), (4.2, 0.12, 0.5)):
+        x += amp * np.sin(2 * np.pi * f0 * ratio * t + RNG.uniform(0, 6)) * np.exp(-t / d) * (1 + 0.15 * np.sin(2 * np.pi * 5.5 * t))
+    x *= np.minimum(1, t / 0.04)
+    return band(x, 600, 9000, 2) / (np.max(np.abs(x)) + 1e-9)
+
+
+def click(seed):
+    r = np.random.default_rng(seed)
+    n = int(0.06 * SR); t = np.arange(n) / SR
+    x = band(r.standard_normal(n), 1800, 7000, 2) * np.exp(-t / 0.004) * 0.8
+    x += np.sin(2 * np.pi * (180 + r.uniform(-20, 20)) * t) * np.exp(-t / 0.012) * 0.5
+    return x
+
+
+def pan(x, p):
+    """p: -1 left .. +1 right (scalar or array); equal-power."""
+    a = (np.asarray(p) + 1) * np.pi / 4
+    return np.stack([x * np.cos(a), x * np.sin(a)], -1)
+
+
+def design_track(tl, N):
+    out = np.zeros((N, 2))
+    def put(sig2, t0, gain=1.0):
+        s_ = int(t0 * SR); e = min(N, s_ + len(sig2))
+        if s_ < N: out[s_:e] += sig2[: e - s_] * gain
+
+    def logo_sound(t0):
+        put(pan(whoosh(BR.T_IMPACT + 0.05, True, 150, 4000), 0.0), t0 + 0.0, 0.45)
+        b = sub_boom(1.0); put(pan(b, 0.0), t0 + BR.T_IMPACT, 0.95)
+        sh = shimmer(3.2); put(pan(sh, -0.25), t0 + BR.T_IMPACT + 0.02, 0.22); put(pan(shimmer(3.0, 1975.5), 0.3), t0 + BR.T_IMPACT + 0.05, 0.12)
+        sw = whoosh(1.1, True, 2500, 9000); swp = np.linspace(-0.7, 0.7, len(sw))
+        put(pan(sw, swp), t0 + BR.T_SWEEP0 + 0.15, 0.10)       # the light sweep, left to right
+    shots = tl["shots"]
+    for s_ in shots:
+        a, t0, t1 = s_["a"], s_["t0"], s_["t1"]
+        if a == "g:logo_intro":
+            logo_sound(t0)
+        elif a == "g:outro":
+            logo_sound(t0)
+        elif a == "g:headphones":
+            # a soft two-note cue that travels from the left ear to the right: you hear why headphones help
+            for k, (f, dt) in enumerate(((659.25, 0.35), (987.77, 0.75))):
+                n = int(2.4 * SR); tt = np.arange(n) / SR
+                x = (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * 2 * f * tt)) * np.exp(-tt / 0.9) * np.minimum(1, tt / 0.01)
+                put(pan(x, np.linspace(-0.8 + 1.2 * k, -0.2 + 1.0 * k, n)), t0 + dt, 0.10)
+        elif a == "g:series":
+            sw = whoosh(1.5, True, 100, 3000)
+            put(pan(sw, 0.0), t0 + 0.05, 0.25)
+            put(pan(sub_boom(0.8, 3.5), 0.0), t0 + 1.45, 0.7)
+            put(pan(shimmer(3.0, 880.0), 0.0), t0 + 1.47, 0.08)
+        elif a.startswith("g:chapter:"):
+            c = int(a.split(":")[2])
+            put(pan(whoosh(0.7, False, 4000, 300), 0.0), t0 - 0.15, 0.16)        # transition breath
+            title = BR_TITLE(c)
+            for k, ch in enumerate(title):
+                if ch != " ":
+                    put(pan(click(k + 31 * c), (k / max(1, len(title) - 1) - 0.5) * 0.5), t0 + BR.chapter_type(k), 0.22)
+    # a little room for the design sounds
+    L = reverb_st(out[:, 0], 0.25)[:, 0]; R = reverb_st(out[:, 1], 0.25)[:, 1]
+    st = np.stack([L, R], -1)
+    return st / (np.max(np.abs(st)) + 1e-9) * 0.9
+
+
+def BR_TITLE(c):
+    sys.path.insert(0, HERE)
+    import edit_spec as E
+    return E.CHAPTER_CARDS[c][0]
+
+
 def main():
     voice = sys.argv[1] if len(sys.argv) > 1 else "hm_omega"
     tl = json.load(open(os.path.join(ROOT, "render", f"timeline_{voice}.json")))
@@ -193,12 +298,23 @@ def main():
 
     # ---------- cold open
     c0 = chs[0]
-    sfx.add(wind(c0["t1"] - c0["t0"] + 2, 1) * env_adsr(int((c0["t1"] - c0["t0"] + 2) * SR), 1.5, 3.0), 0, 0.30)
+    h0 = c0["t0"]                         # start of the hook
+    sfx.add(wind(c0["t1"] - h0 + 2, 1) * env_adsr(int((c0["t1"] - h0 + 2) * SR), 1.5, 3.0), h0 - 0.6, 0.30)
     for tb in (1.0, 9.5, 21.0):
-        sfx.add(bell(1046.5, 4.0, 0.25), tb, 1.0)
+        sfx.add(bell(1046.5, 4.0, 0.25), h0 + tb, 1.0)
     drone_end = be("0.02") + 0.3
-    dr = pad([midi(26), midi(38), midi(45)], drone_end + 1.5, bright=500, attack=3.0, release=1.6)
-    music.add(dr, 0.0, 1.0)
+    dr = pad([midi(26), midi(38), midi(45)], drone_end - h0 + 1.5, bright=500, attack=2.0, release=1.6)
+    music.add(dr, h0, 1.0)
+    # suspense under the hook: a slow, low double pulse (like a held breath), out before the 1837 silence
+    t = bs("0.00") + 0.4
+    while t < be("0.02") - 1.0:
+        music.add(low_hit(0.55), t, 0.55); music.add(low_hit(0.35), t + 0.32, 0.45)
+        t += 2.4
+    # a thin high tension tone that rises under "refused the money"
+    n = int((be("0.02") - bs("0.01")) * SR); tt0 = np.arange(n) / SR
+    ten = (np.sin(2 * np.pi * midi(81) * tt0) + 0.6 * np.sin(2 * np.pi * midi(81) * 1.006 * tt0)) * (tt0 / tt0[-1]) ** 2 * 0.05
+    ten[-int(0.25 * SR):] *= np.linspace(1, 0, int(0.25 * SR))
+    music.add(ten, bs("0.01"), 1.0)
     # silence ~1.2 s after "hereafter" card starts, then the bed returns under "The land at the centre..."
     music.add(pad([midi(m) for m in CH["Dm9"]], be("0.04") - bs("0.03") + 2.5, bright=1200, attack=1.5, release=2.0), bs("0.03") - 0.6, 0.8)
     cues.append(("cold open drone, wind, bell", 0.0))
@@ -303,12 +419,15 @@ def main():
     cues.append(("ch7 felt piano + strings; held silence", c["t0"]))
 
     # ---------- end screen: curious drone
-    end_t = tl["shots"][-1]["t0"]
-    n = int(6.0 * SR); tt_ = np.arange(n) / SR
+    end_t = tl["shots"][-1]["t0"] + BR.LOGO_SEC - 0.4
+    n = int(7.5 * SR); tt_ = np.arange(n) / SR
     drn = (np.sin(2 * np.pi * midi(38) * tt_) + np.sin(2 * np.pi * midi(38) * 1.003 * tt_) + 0.5 * np.sin(2 * np.pi * midi(45) * tt_)
            + 0.25 * np.sin(2 * np.pi * midi(56) * tt_)) * env_adsr(n, 1.2, 2.0) * 0.18
     music.add(drn, end_t, 1.0)
     cues.append(("end screen drone", end_t))
+
+    # ---------- DARK FILES sound design (stereo): logo, headphones cue, series card, chapter cards
+    design = design_track(tl, N)
 
     # stereo + reverb + normalise per stem
     m = band(music.x, 35, 12000, 2)
@@ -319,6 +438,7 @@ def main():
     od = os.path.join(ROOT, "render", "audio"); os.makedirs(od, exist_ok=True)
     sf.write(os.path.join(od, f"MUSIC_{voice}.wav"), (M * 0.89).astype(np.float32), SR, subtype="FLOAT")
     sf.write(os.path.join(od, f"SFX_{voice}.wav"), (S_ * 0.7).astype(np.float32), SR, subtype="FLOAT")
+    sf.write(os.path.join(od, f"DESIGN_{voice}.wav"), design.astype(np.float32), SR, subtype="FLOAT")
     json.dump(cues, open(os.path.join(od, f"music_cues_{voice}.json"), "w"), indent=1)
     print("music + sfx written", round(total, 1), "s")
 

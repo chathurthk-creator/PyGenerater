@@ -1,11 +1,11 @@
 {
  "voice": "hm_omega",
- "total_s": 955.3399166666668,
- "integrated_lufs": -14.01,
- "true_peak_dbtp": -1.49,
- "lra": 3.2,
- "duck_margin_db_p5": 13.464118956727361,
- "duck_margin_db_median": 25.277531363595727,
+ "total_s": 971.7399166666667,
+ "integrated_lufs": -14.0,
+ "true_peak_dbtp": -1.45,
+ "lra": 3.5,
+ "duck_margin_db_p5": 13.090368472453351,
+ "duck_margin_db_median": 25.188450419788694,
  "music_targets_db": {
   "0": -24,
   "1": -26,

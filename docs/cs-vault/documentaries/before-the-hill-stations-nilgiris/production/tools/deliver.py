@@ -9,7 +9,7 @@ project files and documents into delivery/package/, then zips it. Every copied f
 import csv, json, os, re, shutil, subprocess, sys, zipfile
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 REPO = os.path.abspath(os.path.join(ROOT, "..", "..", "..", "..", ".."))
-NAME = "Before_the_Hill_Stations_REVIEW_CUT"
+NAME = "CS_VAULT_DARK_FILES_E01_REVIEW_CUT"
 
 
 def mux(voice, out):
@@ -17,7 +17,7 @@ def mux(voice, out):
                     "-i", os.path.join(ROOT, "render", "audio", f"MIX_{voice}.wav"),
                     "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac", "-b:a", "320k", "-ar", "48000",
                     "-shortest", "-movflags", "+faststart",
-                    "-metadata", "title=Before the Hill Stations (review cut, not for publication)", out], check=True)
+                    "-metadata", "title=CS VAULT DARK FILES E01: The Land They Refused to Sell (review cut, not for publication)", out], check=True)
 
 
 def ts(t):
@@ -110,7 +110,7 @@ def main():
     A = os.path.join(ROOT, "render", "audio")
     cp(os.path.join(A, f"MIX_{voice}.wav"), "audio/MIX_narrator04_master_-14LUFS.wav")
     cp(os.path.join(A, f"MIX_{alt}.wav"), "audio/MIX_narrator03_alternative_-14LUFS.wav")
-    for stem in ("VOICE", "MUSIC", "SFX"):
+    for stem in ("VOICE", "MUSIC", "SFX", "DESIGN"):
         cp(os.path.join(A, f"{stem}_{voice}.wav"), f"audio/stems_narrator04/{stem}.wav")
     for f in (f"mix_report_{voice}.json", f"mix_report_{alt}.json", f"music_cues_{voice}.json"):
         if os.path.exists(os.path.join(A, f)):
@@ -121,7 +121,6 @@ def main():
         if f.endswith(".png"):
             cp(os.path.join(ROOT, "assets", "graphics", f), f"assets/graphics/{f}")
     cp(os.path.join(ROOT, "assets", "images_register.json"), "assets/images_register.json")
-    cp(os.path.join(REPO, "docs/cs-vault/channel/branding/CS_Vault_logo_sting_4s.mp4"), "assets/branding/CS_Vault_logo_sting_4s.mp4")
     cp(os.path.join(REPO, "docs/cs-vault/mystery-stories/nobody-answered-for-41-days/video/assets/branding/CS_Vault_logo_frame.png"),
        "assets/branding/CS_Vault_logo_frame.png")
     # project: timelines, edit decisions and the code that renders them
@@ -136,6 +135,11 @@ def main():
         cp(os.path.join(ROOT, f), f"docs/{f}")
     cp(os.path.join(ROOT, "..", "05_narration_script_draft2.md"), "docs/05_narration_script_draft2.md")
     cp(os.path.join(ROOT, "render", f"qc_{voice}.json"), f"docs/qc_{voice}.json")
+    for f in ("qc_brand_hm_omega.json",):
+        if os.path.exists(os.path.join(ROOT, "render", f)):
+            cp(os.path.join(ROOT, "render", f), f"docs/{f}")
+    if os.path.isdir(os.path.join(ROOT, "render", "qc_frames")):
+        cp(os.path.join(ROOT, "render", "qc_frames"), "docs/qc_frames")
     for f in ("YOUTUBE_DESCRIPTION.md", "thumbnail_1280x720.jpg"):
         cp(os.path.join(ROOT, "delivery", f), f)
     open(os.path.join(P, "README.txt"), "w").write(README.format(n=n))
@@ -153,22 +157,31 @@ def main():
     print(f"{len(files)} files checked; zip {os.path.getsize(z)/1e9:.2f} GB; testzip={bad}")
 
 
-README = """BEFORE THE HILL STATIONS: REVIEW CUT (not for publication)
+README = """CS VAULT DARK FILES · EPISODE 01
+The Land They Refused to Sell | The Forgotten Mystery of the Nilgiris
+REVIEW CUT: NOT FOR PUBLICATION
 
-The Kandelmund passage (chapter 4) is pending community review and the script is not locked.
-Do not publish this cut. The final version renders without the "REVIEW CUT" mark (render.py --final)
-once the review is complete and you approve.
+The Kandelmund passage (chapter 4) is pending Toda community review and the script is not locked.
+The "REVIEW CUT" mark and the chapter 4 review tag stay burned in until: the community review is
+complete and its outcome applied, the script is locked, the Vasamalli quotation is cleared or removed,
+and the narrator, title and thumbnail are confirmed. Then render.py --final removes the marks.
 
-Before_the_Hill_Stations_REVIEW_CUT_narrator04_1080p30.mp4   the film (H.264 High, 1920x1080, 30 fps; AAC 320k, 48 kHz)
-Before_the_Hill_Stations_REVIEW_CUT_narrator04_captions_en.srt   English captions from the approved script ({n} cues)
+CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4   the film (H.264 High, 1920x1080, 30 fps; AAC 320k, 48 kHz)
+CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_captions_en.srt   English captions from the approved script ({n} cues)
 thumbnail_1280x720.jpg, YOUTUBE_DESCRIPTION.md   thumbnail and DRAFT description
+
+Opening: 0:00 animated CS VAULT logo (4.6 s, built from the official logo frame, uniform scaling only)
+         0:04.6 "For the best experience, wear headphones." (3.6 s)
+         0:08.2 hook (black 1.0 s, narration from 0:09.2), 0:54 series card "CS VAULT DARK FILES / EPISODE 01"
+Ending:  closing narration, 1.2 s pause, animated logo, "CS VAULT DARK FILES", "MORE FROM THE VAULT", subscribe line.
+
 narration/   one WAV per chapter for narrator 04 (master) and 03 (alternative), plus timing.json and the whisper QC
-audio/       finished mixes for both narrators (-14 LUFS, -1.5 dBTP) and the 04 stems (voice, music, SFX)
-assets/      every image (with its register), the drawn maps, and the existing CS VAULT branding (unchanged)
+audio/       finished mixes for both narrators (-14 LUFS, -1.5 dBTP) and the 04 stems (voice, music, SFX, design)
+assets/      every image (with its register), the drawn maps, and the official CS VAULT logo frame (unchanged)
 project/     the edit: timeline JSON (every shot, move, overlay and narration placement), a shot list CSV,
-             and the Python tools that rebuild the film from those files. There is no Premiere/Resolve project;
-             the timeline JSON and shot list are the edit decision list.
-docs/        production checklist, scene plan, licence register, credits, QC report, the narration script used
+             and the Python tools that rebuild the film (brand.py draws the logo animation and title cards).
+             There is no Premiere/Resolve project; the timeline JSON and shot list are the edit decision list.
+docs/        production checklist, scene plan, licence register, credits, QC report (+ QC frames), the script used
 
 Rebuild: python3 tools/timeline.py <voice>; tools/score.py <voice>; tools/mix.py <voice>; tools/render.py <voice>; tools/deliver.py <voice>
 """

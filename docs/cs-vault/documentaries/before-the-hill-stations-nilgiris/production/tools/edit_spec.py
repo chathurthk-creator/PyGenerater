@@ -30,7 +30,7 @@ HOLD_AFTER = {
     "7.01": 1.4, "7.02": 2.6, "7.04": 3.5,   # [SILENCE 1.5 s] + fade to black
 }
 # Time before a chapter's first block (chapter card / opening black).
-PRE = {0: 2.0, 1: 3.4, 2: 3.4, 3: 3.4, 4: 3.4, 5: 3.4, 6: 3.4, 7: 1.6}
+PRE = {0: 1.0, 1: 3.4, 2: 3.4, 3: 3.4, 4: 3.4, 5: 3.4, 6: 3.4, 7: 1.6}
 STING_SEC = 4.0
 END_SEC = 6.0
 
@@ -93,7 +93,8 @@ S = lambda a, w=1.0, m="in", **k: dict(a=a, w=w, m=m, **k)
 
 SHOTS = {
     # ---------------- 0 · COLD OPEN ----------------
-    "0.00": [S("mukurthi_sunset", 1, "in", fy=0.6), S("grass_avalanche", 1.2, "r")],
+    # Dark Files hook: open on the place itself (Barron's Kandelmund, 1837), then the present-day hills
+    "0.00": [S("kandelmund_1837", 1.3, "in", z=(1.02, 1.14), fx=0.42, fy=0.55), S("mukurthi_sunset", 0.9, "in", fy=0.6)],
     "0.01": [S("grigg_plan_1829", 1.3, "in", fx=0.45, fy=0.5, tl="1836"), S("peacocke_munds", 1, "l", tl="1836")],
     "0.02": [S("toda_hut_1870", 1, "in", fy=0.45, tl="1837"), S("g:quote:q1837a", 1.0, "drift", sec=5.2, tl="1837")],
     "0.03": [S("ooty_doddabetta", 1, "in", fy=0.55)],

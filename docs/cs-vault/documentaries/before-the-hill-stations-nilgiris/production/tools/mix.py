@@ -3,7 +3,7 @@
 Soundtrack mix for "Before the Hill Stations".
   python3 mix.py <voice>
 Inputs : render/timeline_<voice>.json, narration/<voice>/CH*.wav, render/audio/MUSIC_/SFX_<voice>.wav (score.py),
-         the channel logo sting (its own audio, as supplied).
+         render/audio/DESIGN_<voice>.wav (logo, headphones cue, series card, chapter-card typing).
 Outputs: render/audio/VOICE_<voice>.wav, MIX_<voice>.wav (48 kHz stereo 24-bit, -14 LUFS integrated, TP <= -1.5 dBTP)
          render/audio/mix_report_<voice>.json  (levels, ducking margins, silences)
 Music levels per chapter follow the intensity map in 01_research_and_direction.md (values are pre-ducking).
@@ -17,11 +17,11 @@ SR = 48000
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 REPO = os.path.abspath(os.path.join(ROOT, "..", "..", "..", "..", ".."))
-STING = os.path.join(REPO, "docs/cs-vault/channel/branding/CS_Vault_logo_sting_4s.mp4")
 
 # target music level (dBFS RMS, unducked) per chapter, relative scale matching the intensity map
 MUSIC_DB = {0: -24, 1: -26, 2: -25, 3: -24, 4: -23, 5: -23, 6: -23, 7: -26}
 SFX_DB = -27
+DESIGN_PEAK_DB = -4.0   # loudest design hit (the logo impact) before the master loudness normalisation
 
 
 def db(x): return 10 ** (x / 20)
@@ -135,15 +135,17 @@ def main():
     act = S_[np.abs(S_).max(axis=1) > 1e-4]
     S_ *= db(SFX_DB - rms_db(act)) if len(act) else 1
     S_ *= db(-6 * duck_amt)[:, None]
-    sting_t = next(s for s in tl["shots"] if s["a"] == "g:sting")["t0"]
-    st = load(STING)
-    a0 = int(sting_t * SR)
-    STG = np.zeros((N, 2)); STG[a0: a0 + len(st)] = st[: N - a0] * db(-3)
-    # music/SFX make way for the sting
-    win = np.ones(N); win[a0 - int(0.3 * SR): a0 + len(st)] = 0.0
-    win = smooth(win, 0.3)
+    # ---- DARK FILES sound design (logo, headphones cue, series card, chapter cards): fixed level, light duck
+    D_ = load(os.path.join(od, f"DESIGN_{voice}.wav"))[:N]
+    D_ = np.pad(D_, ((0, N - len(D_)), (0, 0)))
+    D_ *= db(DESIGN_PEAK_DB) / (np.max(np.abs(D_)) + 1e-9)
+    D_ *= db(-5 * duck_amt)[:, None]
+    # music and ambience stay out of the logo intro and the headphones card: the story's sound starts with the hook
+    hook = tl["chapters"][0]["t0"]
+    win = np.ones(N); win[: int((hook - 0.8) * SR)] = 0.0
+    win = smooth(win, 0.6)
     M *= win[:, None]; S_ *= win[:, None]
-
+    STG = D_
     MIX = V[:, None] + M + S_ + STG
     pre = os.path.join(od, f"MIX_pre_{voice}.wav")
     sf.write(pre, MIX.astype(np.float32), SR, subtype="FLOAT")

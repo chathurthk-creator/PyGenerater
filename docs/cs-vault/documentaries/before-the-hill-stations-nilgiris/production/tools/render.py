@@ -24,6 +24,7 @@ ROOT = os.path.dirname(HERE)
 REPO = os.path.abspath(os.path.join(ROOT, "..", "..", "..", "..", ".."))
 sys.path.insert(0, HERE)
 import edit_spec as E
+import brand as BR
 from dem import to_px
 
 W, H, FPS = 1920, 1080, 30
@@ -98,7 +99,8 @@ def grade_array(a, kind, cat):
         a = gray + (a - gray) * 0.82
         lum = a.mean(axis=2, keepdims=True)
         a = a + (lum - 0.5) * np.array([0.04, 0.0, -0.05])
-        a = 0.03 + a * 0.95
+        a = a + np.clip(0.45 - lum, 0, 1) * np.array([-0.025, 0.0, 0.035])   # cooler shadows
+        a = 0.025 + a * 0.90
     if kind == "night":
         lum = a.mean(axis=2, keepdims=True)
         a = (lum * 0.55) * np.array([0.62, 0.78, 1.05]) + 0.01
@@ -306,29 +308,50 @@ def quote_card(key, u, dur):
 
 @lru_cache(maxsize=8)
 def chapter_static(c):
-    title, sub = E.CHAPTER_CARDS[c]
+    """Background, CHAPTER label and case-file corner marks (the title is typed in per frame)."""
     im = bg_dark().copy()
     d = ImageDraw.Draw(im)
-    f1 = font("serif_b", 104)
-    sp = 10
-    tw = sum(d.textlength(ch, font=f1) + sp for ch in title) - sp
-    x = (W - tw) / 2
-    for ch in title:
-        d.text((x, H / 2 - 40), ch, font=f1, fill=PAPER, anchor="ls")
-        x += d.textlength(ch, font=f1) + sp
-    d.text((W / 2, H / 2 + 52), sub, font=font("sans_m", 32), fill=DIM, anchor="mm")
     d.text((W / 2, H / 2 - 150), f"CHAPTER {c}", font=font("sans_sb", 22), fill=AMBER, anchor="mm")
     return im
 
 
+def chapter_layout(c):
+    title, sub = E.CHAPTER_CARDS[c]
+    f1 = font("serif_b", 104); sp = 10
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    xs, x = [], 0.0
+    for ch in title:
+        xs.append(x); x += d.textlength(ch, font=f1) + sp
+    tw = x - sp
+    return title, sub, f1, [(W - tw) / 2 + v for v in xs], (W - tw) / 2 + tw
+
+
 def chapter_card(c, u, dur):
-    im = chapter_static(c)
-    z = 1.0 + 0.025 * u
-    fr = kb(im, z, 0.5, 0.5)
-    d = ImageDraw.Draw(fr)
-    k = ease((u * dur - 0.3) / 1.0)
-    d.line((W / 2 - 160 * k, H / 2 + 6, W / 2 + 160 * k, H / 2 + 6), fill=AMBER, width=2)
-    return fr
+    t = u * dur
+    im = chapter_static(c).copy()
+    d = ImageDraw.Draw(im)
+    title, sub, f1, xs, x_end = chapter_layout(c)
+    # case-file corner marks draw in
+    kb_ = ease((t - 0.05) / 0.6)
+    bx0, by0, bx1, by1 = W / 2 - 560, H / 2 - 215, W / 2 + 560, H / 2 + 120
+    L = 46 * kb_
+    col = tuple(int(v * 0.55) for v in AMBER)
+    for (x, y, sx, sy) in ((bx0, by0, 1, 1), (bx1, by0, -1, 1), (bx0, by1, 1, -1), (bx1, by1, -1, -1)):
+        if L > 1:
+            d.line((x, y, x + sx * L, y), fill=col, width=2); d.line((x, y, x, y + sy * L), fill=col, width=2)
+    # typed title (letter times shared with the sound design: brand.chapter_type)
+    n = sum(1 for k in range(len(title)) if BR.chapter_type(k) <= t)
+    for k in range(n):
+        d.text((xs[k], H / 2 - 40), title[k], font=f1, fill=PAPER, anchor="ls")
+    typing_done = BR.chapter_type(len(title) - 1)
+    if t < typing_done + 0.7 and int(t * 3.2) % 2 == 0:
+        cx = xs[n] if n < len(title) else x_end + 10
+        d.rectangle((cx + 2, H / 2 - 112, cx + 8, H / 2 - 32), fill=AMBER)
+    ks = ease((t - typing_done - 0.15) / 0.6)
+    if ks > 0.01:
+        d.text((W / 2, H / 2 + 52), sub, font=font("sans_m", 32), fill=tuple(int(v * ks) for v in DIM), anchor="mm")
+        d.line((W / 2 - 160 * ks, H / 2 + 6, W / 2 + 160 * ks, H / 2 + 6), fill=AMBER, width=2)
+    return kb(im, 1.0 + 0.02 * u, 0.5, 0.5)
 
 
 @lru_cache(maxsize=4)
@@ -748,6 +771,10 @@ def graphic(s, u, dur):
     if g == "timeline_full": return timeline_full(u, dur)
     if g == "end": return end_card(u, dur)
     if g == "sting": return sting_frame(u * dur)
+    if g == "logo_intro": return BR.logo_intro(u * dur)
+    if g == "headphones": return BR.headphones(u * dur, dur)
+    if g == "series": return BR.series_card(u * dur, dur)
+    if g == "outro": return BR.outro(u * dur, dur)
     raise ValueError(g)
 
 
@@ -848,7 +875,7 @@ def review_mark(fr):
 def vignette():
     y, x = np.mgrid[0:H, 0:W]
     r = np.hypot((x - W / 2) / (W / 2), (y - H / 2) / (H / 2))
-    return (1 - 0.28 * np.clip(r - 0.35, 0, 1) ** 1.6)[..., None].astype(np.float32)
+    return (1 - 0.34 * np.clip(r - 0.32, 0, 1) ** 1.6)[..., None].astype(np.float32)
 
 
 GRAIN = None
@@ -872,7 +899,7 @@ def shot_image(s, t):
     # per-shot overlays
     lt = t - s["t0"]
     k_in = ease((lt - 0.35) / 0.5) * (1 - ease((lt - dur + 0.4) / 0.4))
-    if s["a"] not in ("g:sting", "g:end", "g:black") and not s["a"].startswith(("g:chapter", "g:quote", "g:counter", "g:owners", "g:stat", "g:text", "g:census", "g:timeline_full", "g:area")):
+    if s["a"] not in ("g:sting", "g:end", "g:black", "g:logo_intro", "g:headphones", "g:series", "g:outro") and not s["a"].startswith(("g:chapter", "g:quote", "g:counter", "g:owners", "g:stat", "g:text", "g:census", "g:timeline_full", "g:area")):
         fr = draw_label(fr, label_for(s), k_in, narrow="tl" in s)
     if s.get("over"):
         fr = draw_over(fr, s["over"], ease((lt - 1.0) / 0.6))
@@ -930,6 +957,8 @@ def frame_at(fi, final=False):
         return np.asarray(fr)
     if not final and s["a"] not in ("g:black",):
         fr = review_mark(fr)
+    if s["a"] in ("g:logo_intro", "g:outro"):
+        return np.asarray(fr)          # the logo keeps its exact colours: no grain or vignette over it
     return finish(fr, fi)
 
 

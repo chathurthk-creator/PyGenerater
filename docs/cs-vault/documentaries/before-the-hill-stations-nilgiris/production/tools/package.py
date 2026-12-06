@@ -34,10 +34,19 @@ def extra_rows(voice):
              download_url="n/a (generated offline)", creator="Script: CS VAULT; voice model: Kokoro-82M (hexgrad)", date="2026",
              licence="Kokoro-82M model weights: Apache-2.0; generated audio owned by CS VAULT", licence_url="https://www.apache.org/licenses/LICENSE-2.0",
              commercial_use="yes", attribution_required="no (credited anyway)", restrictions="none", content_id="none", on_screen_label=""),
-        dict(asset_id="logo_sting", type="branding (existing)", scene="after cold open", file="docs/cs-vault/channel/branding/CS_Vault_logo_sting_4s.mp4",
+        dict(asset_id="logo_sting", type="branding (existing)", scene="not used", file="docs/cs-vault/channel/branding/CS_Vault_logo_sting_4s.mp4",
              category="channel", title="CS VAULT logo sting (existing channel asset, unchanged)", source_page="channel branding", download_url="n/a",
-             creator="CS VAULT", date="", licence="Channel's own branding", licence_url="", on_screen_label="", **own),
-        dict(asset_id="logo_frame", type="branding (existing)", scene="end screen, thumbnail",
+             creator="CS VAULT", date="", licence="Channel's own branding", licence_url="", on_screen_label="",
+             used_in_cut="no (replaced by the animated logo built from the official logo frame)", **own),
+        dict(asset_id="logo_animation", type="branding animation (original)", scene="opening 0:00-0:04.6; outro", file="tools/brand.py",
+             category="original", title="Animated CS VAULT logo: the official logo frame with light, glow, sweep and camera animation (design unchanged)",
+             source_page="tools/brand.py", download_url="n/a (generated)", creator="CS VAULT", date="2026", licence="Channel's own branding; animation code owned by CS VAULT",
+             licence_url="", on_screen_label="", **own),
+        dict(asset_id="sound_design", type="sound design (original)", scene="logo, headphones card, series card, chapter cards",
+             file=f"render/audio/DESIGN_{voice}.wav", category="original", title="Whooshes, sub impacts, shimmer, typing clicks, headphone cue: synthesised in code (tools/score.py)",
+             source_page="tools/score.py", download_url="n/a (generated)", creator="CS VAULT (generated for this film)", date="2026",
+             licence="Owned by CS VAULT (original)", licence_url="", on_screen_label="", **own),
+        dict(asset_id="logo_frame", type="branding (existing)", scene="animated logo (opening and outro), thumbnail",
              file="docs/cs-vault/mystery-stories/nobody-answered-for-41-days/video/assets/branding/CS_Vault_logo_frame.png", category="channel",
              title="CS VAULT logo frame (existing channel asset, unchanged)", source_page="channel branding", download_url="n/a", creator="CS VAULT",
              date="", licence="Channel's own branding", licence_url="", on_screen_label="", **own),
@@ -60,7 +69,7 @@ def write_register(voice):
     used = {sh["a"] for sh in json.load(open(os.path.join(ROOT, "render", f"timeline_{voice}.json")))["shots"]}
     for r in imgs:
         r["used_in_cut"] = "yes" if r["asset_id"] in used else "no (downloaded, not in this cut)"
-    rows = imgs + [dict(r, used_in_cut="yes") for r in extra_rows(voice)]
+    rows = imgs + [dict({"used_in_cut": "yes"}, **r) for r in extra_rows(voice)]
     with open(os.path.join(ROOT, "LICENCE_REGISTER.csv"), "w", newline="") as f:
         w = csv.DictWriter(f, FIELDS, extrasaction="ignore"); w.writeheader(); w.writerows(rows)
     return [r for r in imgs if r["used_in_cut"] == "yes"]
@@ -97,7 +106,8 @@ def description(voice, imgs):
         stamps.append(f"{int(t//60)}:{int(t%60):02d} {ch_names[c['ch']]}")
     pres = [r for r in imgs if r["category"] == "present"]
     D = ["# YouTube description (DRAFT: do not publish until the script is locked and the community review is complete)", "",
-         "**Title (working):** Before the Hill Stations: The Forgotten History of the Nilgiris", "",
+         "**Title (working):** The Land They Refused to Sell | The Forgotten Mystery of the Nilgiris", "",
+         "**Series:** CS VAULT DARK FILES · Episode 01", "",
          "In 1836, twenty-six Toda men put their marks on a paper handing over land where a British cantonment already stood. "
          "In 1837, others of their community refused the money, in writing. In 1840 the land was ceded for 150 rupees a year. "
          "This is the documented story of the people of the Nilgiri plateau before the hill station, and of one word that decided what they could keep.", "",
@@ -112,7 +122,7 @@ def description(voice, imgs):
         if r["licence"].upper().startswith("CC BY"):
             D.append(f"- {r['on_screen_label'].replace('Present day · ', '')}: {r['creator']}, {r['licence']}")
     D += ["Map data: Terrain Tiles (Mapzen / AWS Open Data; SRTM, NASA).",
-          "Narration: AI voice. Music: original.",
+          "Narration: AI voice. Music, sound design and the CS VAULT logo animation: original.",
           "Scenes marked Illustration or Schematic are designed graphics, not historical documents.", "",
           "Community review: [to be completed; credit as the reviewers prefer]."]
     os.makedirs(os.path.join(ROOT, "delivery"), exist_ok=True)
@@ -150,6 +160,10 @@ def thumbnail(imgs):
     for txt, y, f, col in (("WHO OWNS", 210, f1, (240, 232, 214)), ("A HILL?", 320, f1, (240, 232, 214)),
                            ("THE NILGIRIS · 1836–1843", 455, f2, (214, 176, 92))):
         d.text((W - 60, y), txt, font=f, fill=col, anchor="ra", stroke_width=5, stroke_fill=(8, 8, 8))
+    # series tag, small, top right: the identity without competing with the question
+    f3 = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-SemiBold.otf", 22)
+    x = W - 60; tag = "CS VAULT DARK FILES  ·  EPISODE 01"
+    d.text((x, 52), tag, font=f3, fill=(214, 176, 92), anchor="ra", stroke_width=3, stroke_fill=(8, 8, 8))
     lg = logo(190)
     im = im.convert("RGBA"); im.alpha_composite(lg, (24, 16))
     d = ImageDraw.Draw(im)
