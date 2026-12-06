@@ -61,7 +61,7 @@ With respect,
 ---
 
 ## 3. What we send after a positive reply
-1. `04_narration_script_draft1.md`, with the visuals described.
+1. The latest script draft (currently `05_narration_script_draft2.md`), with the visuals described and the ⚑ passage pointed out.
 2. `02_verification_log.md` (the sources).
 3. A one-page Tamil summary of the story and the commitments (to be prepared with a translator; not machine-translated).
 
