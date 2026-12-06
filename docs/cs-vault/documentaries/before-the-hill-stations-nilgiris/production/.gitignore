@@ -8,3 +8,4 @@ assets/graphics/
 delivery/*.zip
 delivery/*.mp4
 delivery/package/
+delivery/send/
