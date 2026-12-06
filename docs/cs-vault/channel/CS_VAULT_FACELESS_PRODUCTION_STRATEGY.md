@@ -17,7 +17,9 @@
 
 ## 0. Reference video
 
-**No new video was attached to the request of 6 Dec.** The newest uploads are the four music tracks and the CS Vault intro. Attach the reference video and I will analyse it against this checklist:
+**Analysed:** the Kodaikanal history video uploaded on 6 Dec. See `reference_analysis_kodaikanal.md`. In short, it is presenter-led (about 22% on screen), with 4.1 s average shots of AI period recreations, a hook that arrives 25 s late, a social CTA at 1:36, and a flat music bed with one silence in 29 minutes. We borrow the topic model, the recreations, the pacing and the map-pin and chapter-card text. Every presenter moment is replaced with a cold open, map sequences and archival documents. New from it: the **map-sequence template** and the **recreation label rule** (see that file, §5).
+
+The checklist used for every reference:
 
 | What I check | Why it matters for a faceless channel |
 |---|---|
