@@ -111,7 +111,7 @@ def grade_array(a, kind, cat):
 CROP = {"rijks_toda_men": (0.245, 0.215, 0.735, 0.715), "rijks_toda_women": (0.205, 0.200, 0.740, 0.715)}
 
 
-@lru_cache(maxsize=24)
+@lru_cache(maxsize=10)
 def load_asset(key, mode, grade, fy=0.5):
     r = REG[key]
     path = os.path.join(ROOT, r["file"])
@@ -964,10 +964,13 @@ def main():
                             "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-tune", "film",
                             "-pix_fmt", "yuv420p", "-r", str(FPS), vid], stdin=subprocess.PIPE)
     with Pool(4, initializer=_init, initargs=(voice, final)) as pool:
-        for k, b in enumerate(pool.imap(_render, range(n0, n1), chunksize=24)):
-            enc.stdin.write(b)
-            if k % 900 == 0:
-                print(f"  frame {n0 + k}/{n1}", flush=True)
+        # bounded batches: at most BATCH frames (6.2 MB each) wait for the encoder at any time
+        BATCH = 96
+        for b0 in range(n0, n1, BATCH):
+            for b in pool.map(_render, range(b0, min(n1, b0 + BATCH)), chunksize=8):
+                enc.stdin.write(b)
+            if (b0 - n0) % 960 == 0:
+                print(f"  frame {b0}/{n1}", flush=True)
     enc.stdin.close(); enc.wait()
     print("picture:", vid)
 

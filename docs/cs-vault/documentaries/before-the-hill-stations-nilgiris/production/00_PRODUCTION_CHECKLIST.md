@@ -40,7 +40,7 @@
 | **Commercial music libraries** | Not used | An **original score synthesised in code** for this film. You own it outright; there's no third-party licence and no Content ID risk. |
 | **Sending email** | No | You send the outreach letter |
 | **Full-resolution originals from Wikimedia Commons** | Partly. The upload server rate-limited this session hard (HTTP 429). | Files were taken as Wikimedia's standard 3840 px or 1920 px renditions, or at their original size when smaller. All 66 planned images arrived and open. Thirteen archive originals are smaller than 1920×1080 (the smallest is 320 px wide). They are **framed over a blurred copy of themselves**, at no more than 2.2× enlargement, rather than blown up to fill the frame. |
-| **A second full render (narrator 03)** | Time and CPU only | The 03 narration, timeline and finished mix are delivered. The picture renders with `python3 tools/render.py bm_fable` (about 40 min) and muxes the same way. |
+| **A second full render (narrator 03)** | Time and CPU only | The 03 narration, timeline and finished mix are delivered. The picture renders with `python3 tools/render.py bm_fable` (30–40 min) and muxes the same way. |
 
 ## 4. Rules built into the edit
 
@@ -66,7 +66,7 @@
 | 3 | Music | ✅ original score, synthesised in code (`tools/score.py`); no third-party licence and no Content ID exposure |
 | 3 | SFX | ✅ wind and bell synthesised in code; no third-party recordings |
 | 3 | Licence register and credits | ✅ `LICENCE_REGISTER.csv` (every asset, with a `used_in_cut` column), `CREDITS.md` |
-| 4 | Narration: 04 master, 03 alternative, one WAV per chapter | ✅ `narration/hm_omega/`, `narration/bm_fable/` (48 kHz, −18 LUFS per chapter). Whisper QC per block: no missing words (see `QC_REPORT.md`) |
+| 4 | Narration: 04 master, 03 alternative, one WAV per chapter | ✅ `narration/hm_omega/`, `narration/bm_fable/` (48 kHz, −18 LUFS per chapter). Whisper QC per block: no missing words. 04 runs at 136 wpm with pauses; 03 at 127 wpm, below target (see `QC_REPORT.md`) |
 | 5 | Edit, mix, render 1920×1080 at 30 fps | ✅ master (04) rendered and muxed; 03 mix delivered, picture not rendered |
 | 6 | QC report | ✅ `QC_REPORT.md` |
 | 7 | Thumbnail, YouTube description (DRAFT), delivery ZIP | ✅ `delivery/` |
