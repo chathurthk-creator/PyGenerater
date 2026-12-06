@@ -217,6 +217,8 @@ Silences: three in total (the open, chapter 4 and the close), within the standar
 ---
 
 ## 8. To verify before scripting (nothing here goes into the script until checked)
+
+> **Update:** these items are now checked. Results and changes are in `02_verification_log.md`. Corrections: the summer-capital start year and the 1899 railway date are dropped; the etymology is described as "doubtful"; the British Museum bronzes and the oral traditions are not used.
 1. **The 1117 Hoysala record:** the exact inscription and its wording about the Todas (Epigraphia Carnatica).
 2. **The date the Ootacamund cantonment was founded**, and the date of the Waste Land Rules that rescinded the Toda provisions (Grigg says "rescinded"; the year is still needed).
 3. **The etymology of "Ootacamund"** from a Toda mund name, checked against a scholarly source (Emeneau or Hockings).
