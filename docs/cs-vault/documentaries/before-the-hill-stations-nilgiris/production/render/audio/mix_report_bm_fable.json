@@ -1,11 +1,11 @@
 {
  "voice": "bm_fable",
- "total_s": 1016.3198333333331,
- "integrated_lufs": -14.04,
- "true_peak_dbtp": -1.49,
- "lra": 3.5,
- "duck_margin_db_p5": 12.582514747798001,
- "duck_margin_db_median": 23.52323793355405,
+ "total_s": 1032.719833333333,
+ "integrated_lufs": -14.03,
+ "true_peak_dbtp": -1.48,
+ "lra": 4.2,
+ "duck_margin_db_p5": 12.22206441224594,
+ "duck_margin_db_median": 23.561654938806143,
  "music_targets_db": {
   "0": -24,
   "1": -26,
