@@ -28,7 +28,7 @@ Status key: ✅ verified in a primary or scholarly source · ✏️ verified, bu
 | 1818: Whish and Kindersley chase tobacco smugglers onto the plateau | ✅ (reference) | Nilgiris district administration website (nilgiris.nic.in, history page). The narration says "the official history says" |
 | 1819: Sullivan's first visit; he himself reported paying 100 rupees for his first land | ✅ | Cederlöf 2002, pp. 327, 344 (citing Board of Revenue records) |
 | 1828 resolution: the Todas are users, entitled only to "compensation" for loss of "usufruct" | ✅ | Cederlöf 2002, pp. 346–347 |
-| Sullivan's letter of 31 Dec 1829 (quoted) | ✅ | Grigg 1880, ch. XIII pt. I, p. 330 |
+| Sullivan's letter of 31 Dec 1829 (quoted) | ✅ | Grigg 1880, ch. XIII pt. I, p. 329 (page checked against the scan; first logged as p. 330) |
 | 1831: Rumbold, 400 rupees, the temple at Kandelmund | ✅ | Grigg 1880, p. 332; Cederlöf 2002, p. 348 |
 | **1836:** 26 Todas sign the transfer of the cantonment lands | ✅ | Cederlöf 2002, p. 348 |
 | **1837:** written refusal; "wrote whatever they liked as the boundaries"; dreams, eight deaths, dry buffaloes; Brahmin suggestion | ✅ | Cederlöf 2002, pp. 349–350 (IOR, 31 Mar and 9 May 1837) |
@@ -42,7 +42,7 @@ Status key: ✅ verified in a primary or scholarly source · ✏️ verified, bu
 | Grasslands about 1,000 km² (1848) → about 200 km² (2018); about 90% of grassland bird species declined | ✅ | Ramesh et al. 2025, *Global Change Biology*, doi:10.1111/gcb.70358 (via the Cornell release and Mongabay) |
 | Census: 693 Todas (1871); 2,002 (2011) | ✅ | Emeneau 1984 (via Wikipedia); Census of India 2011 |
 | Vasamalli Kurtozen's quotes | ✅ | Mongabay India, 16 May 2019 |
-| Sullivan: *"The scanty number of the Toda population cannot be held to bar their claims"*; consent and *"a fair remuneration"* before colonising | ✅ | Grigg 1880, p. 330 (Sullivan's letter, 31 Dec 1829) |
+| Sullivan: *"The scanty number of the Toda population cannot be held to bar their claims"*; consent and *"a fair remuneration"* before colonising | ✅ | Grigg 1880, p. 329 (Sullivan's letter, 31 Dec 1829; page checked against the scan) |
 | Under a thousand Todas against tens of thousands of Badagas (later censuses) | ✅ | Census 1871: 693 Todas (Emeneau); Rivers 1906, p. 7: about 800 Todas and 34,000 Badagas |
 | 1849 rules: gudu on sold grazing land paid "to the party who has purchased the right of grazing from the Toda in the place of the Toda himself" | ✅ | Grigg 1880, p. 342 |
 | 1863 rules also swept away *"the communal claims of a village to the lands within its ancient limits"* | ✅ | Grigg 1880, p. 342 |

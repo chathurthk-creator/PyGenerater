@@ -1,0 +1,10 @@
+# Large media stay out of git; they ship in the delivery ZIP and are rebuilt by tools/.
+render/*.mp4
+render/stills/
+render/audio/*.wav
+narration/*/*.wav
+assets/images/
+assets/graphics/
+delivery/*.zip
+delivery/*.mp4
+delivery/package/

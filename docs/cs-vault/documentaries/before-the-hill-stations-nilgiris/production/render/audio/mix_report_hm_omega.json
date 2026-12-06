@@ -1,0 +1,19 @@
+{
+ "voice": "hm_omega",
+ "total_s": 955.3399166666668,
+ "integrated_lufs": -14.01,
+ "true_peak_dbtp": -1.49,
+ "lra": 3.2,
+ "duck_margin_db_p5": 13.464118956727361,
+ "duck_margin_db_median": 25.277531363595727,
+ "music_targets_db": {
+  "0": -24,
+  "1": -26,
+  "2": -25,
+  "3": -24,
+  "4": -23,
+  "5": -23,
+  "6": -23,
+  "7": -26
+ }
+}

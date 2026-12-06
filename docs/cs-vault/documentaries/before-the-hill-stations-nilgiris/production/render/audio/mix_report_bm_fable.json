@@ -1,0 +1,19 @@
+{
+ "voice": "bm_fable",
+ "total_s": 1016.3198333333331,
+ "integrated_lufs": -14.04,
+ "true_peak_dbtp": -1.49,
+ "lra": 3.5,
+ "duck_margin_db_p5": 12.582514747798001,
+ "duck_margin_db_median": 23.52323793355405,
+ "music_targets_db": {
+  "0": -24,
+  "1": -26,
+  "2": -25,
+  "3": -24,
+  "4": -23,
+  "5": -23,
+  "6": -23,
+  "7": -26
+ }
+}

@@ -1,0 +1,382 @@
+[
+ {
+  "block": "0.00",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "In 1836, on a hill in southern India, 26 men put their marks on a paper."
+ },
+ {
+  "block": "0.01",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "It handed over their land, land where British soldiers had already built a cantonment, to the government in return for compensation."
+ },
+ {
+  "block": "0.02",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "Then other men of the same community refused the money. In 1837, they put it in writing."
+ },
+ {
+  "block": "0.03",
+  "ratio": 0.923,
+  "missing": [],
+  "hyp": "The land at the centre of that refusal would become part of UTI."
+ },
+ {
+  "block": "0.04",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "This is the story of the people who lived on these hills. Before the hill station, and of one word, that decided what they could keep."
+ },
+ {
+  "block": "1.00",
+  "ratio": 0.975,
+  "missing": [],
+  "hyp": "The Niljiras rise out of the plains of southern India like a wall. On top lies a high, cool plateau of grass and forest. And for centuries, it was home to several communities, each with its own way of life."
+ },
+ {
+  "block": "1.01",
+  "ratio": 0.861,
+  "missing": [],
+  "hyp": "The todas kept herds of buffalo and lived in small hamlets called moons. The badugas farmed. The coaters were smiths, potters and musicians. In the forests and on the slopes lived the curumbas and the urulas."
+ },
+ {
+  "block": "1.02",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "They depended on one another. And the oldest written proof of that comes from an unexpected visitor."
+ },
+ {
+  "block": "1.03",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "In 1602, a Jesuit priest set out from Calicut, looking for a Christian community rumoured to live in these mountains. He climbed through the night by moonlight. Some slopes were so steep, he wrote, that his party had to come down them sitting."
+ },
+ {
+  "block": "1.04",
+  "ratio": 0.935,
+  "missing": [],
+  "hyp": "He found no Christians, but he found a Baduga village, and he wrote down how it lived. Baduga farmers sold rice to the todas and bought their buffalo butter in return."
+ },
+ {
+  "block": "1.05",
+  "ratio": 0.974,
+  "missing": [],
+  "hyp": "These hills were not empty, they were not unknown, the Hoysala kings knew them. An inscription of 1117 says one of their generals, frightened the todas and offered the peak of the Niljiri to the goddess of victory."
+ },
+ {
+  "block": "1.06",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "Later, a British official recorded that Tipu Sultan sent his own herds up here to graze, while making the Todas pay a tax for pasture."
+ },
+ {
+  "block": "1.07",
+  "ratio": 0.973,
+  "missing": [],
+  "hyp": "and scattered across the plateau were stone circles and canes, whose builders no one could name. When British officials later asked about them, the Todas told them they could give no account of who had built them."
+ },
+ {
+  "block": "1.08",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "After that Jesuit's visit, the written record falls almost silent. From 1602 to 1812, the anthropologist W.H. R. Rivers wrote, We have no record of the todas."
+ },
+ {
+  "block": "1.09",
+  "ratio": 0.667,
+  "missing": [
+   "two hundred and ten"
+  ],
+  "hyp": "210 years. Then the surveyors came."
+ },
+ {
+  "block": "2.00",
+  "ratio": 0.955,
+  "missing": [],
+  "hyp": "In 1799, after the defeat of Tipu Sultan, the Niljiras passed to the British East India Company. For years, almost nothing happened."
+ },
+ {
+  "block": "2.01",
+  "ratio": 0.875,
+  "missing": [],
+  "hyp": "In 1812, a surveyor named William Keyes reported a people he called the Thothovers, the Thodas, who kept buffaloes and never covered their heads."
+ },
+ {
+  "block": "2.02",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "In 1818, according to the district's official history, two young British officials chasing tobacco smugglers followed them up the hills and came back describing a plateau with a climate like Europe's."
+ },
+ {
+  "block": "2.03",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "The next year, the collector of Coimbatore, John Sullivan, went to see for himself. He was impressed. He came back, bought land from the todas, and in 1822 built a stone house, the first European home on the plateau."
+ },
+ {
+  "block": "2.04",
+  "ratio": 0.897,
+  "missing": [],
+  "hyp": "How much did he pay? Sullivan himself reported 100 rupees for his first land."
+ },
+ {
+  "block": "2.05",
+  "ratio": 0.941,
+  "missing": [],
+  "hyp": "Around his house, a town began to grow. Even its name may be borrowed. Officials later believed that Utakamund came from an old toda moon nearby, though they admitted that the origin was uncertain."
+ },
+ {
+  "block": "2.06",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "Within ten years of Sullivan's arrival, the question would no longer be how to reach these hills. But who owned them?"
+ },
+ {
+  "block": "3.00",
+  "ratio": 0.896,
+  "missing": [],
+  "hyp": "In 1827, the government made Utakamand a sanatorium for six soldiers. A hospital was ordered, bungalows, roads up the passes, and a military cantonment spread across the grass, where toad of buffaloes had grazed."
+ },
+ {
+  "block": "3.01",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "Settlers followed. Every new plot raised the same question. Did the land belong to the Todas? Or to the government?"
+ },
+ {
+  "block": "3.02",
+  "ratio": 0.98,
+  "missing": [],
+  "hyp": "In 1828, Madras gave its answer. The toders, it decided, were not owners of the land. They were users. If they lost their land, they could receive compensation for the loss of its use. And nothing more. The government chose its words carefully. It avoided the phrase, purchase money."
+ },
+ {
+  "block": "3.03",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "One man objected loudly on New Year's Eve 1829 John Sullivan the man who had opened these hills to Europeans Wrote to the Board of Revenue"
+ },
+ {
+  "block": "3.04",
+  "ratio": 0.959,
+  "missing": [],
+  "hyp": "The Todas were few. Later censuses counted fewer than a thousand of them, against tens of thousands of Baduga farmers. Sullivan answered that too. The scanty number of the Toda population cannot be held to bar their claims. Before anyone was settled on their land, he wrote, the Toda's consent should be obtained and a fair remuneration paid to them."
+ },
+ {
+  "block": "3.05",
+  "ratio": 0.968,
+  "missing": [],
+  "hyp": "He had brought the settlers. Now he argued for the people they were displacing. But in 1830, Sullivan left his post. And the Toaders would have to make their case themselves."
+ },
+ {
+  "block": "4.00",
+  "ratio": 0.873,
+  "missing": [],
+  "hyp": "Candlemooned was a toad of hamlet beside the growing town. In 1831, a wealthy settler, William Rambold, wanted its land for the house and grounds he was building."
+ },
+ {
+  "block": "4.01",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "The todas did not want to sell. In the middle of the land stood a small temple, which held, they said, the effigies of their gods and the monuments of their ancestors."
+ },
+ {
+  "block": "4.02",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "A local official pressed them hard. In the end, they accepted 400 rupees. That official was later dismissed for corruption."
+ },
+ {
+  "block": "4.03",
+  "ratio": 0.921,
+  "missing": [],
+  "hyp": "Then came the bigger question, the cantonment itself. Its land lay within the authority of two toda clans, at candle-mooned and at man-jackle-mooned. In 1836, an officer was sent to get their agreement, to hand it to the government, in return for compensation."
+ },
+ {
+  "block": "4.04",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "And at first, it worked. 26 todas signed."
+ },
+ {
+  "block": "4.05",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "The officer wanted the agreement to be secure. So he asked some of the community's most respected men to add their names."
+ },
+ {
+  "block": "4.06",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "They came and they refused the money Every man who had signed they said Had changed his mind"
+ },
+ {
+  "block": "4.07",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "In 1837, they put their refusal in writing."
+ },
+ {
+  "block": "4.08",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "Their reasons were practical first. Their buffaloes would lose their grazing and would stray across boundaries they could not see. And when they had signed papers before, they said the officers had wrote whatever they liked as the boundaries. We believed up to this time that it was our own."
+ },
+ {
+  "block": "4.09",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "But the deepest reason they gave was this. The land was sacred. They told the officials that their deity lived on it. After the signing they reported it had come to them in dreams and warned that those who sold the ground would lose all their prosperity and that they and their buffaloes would be brought to the brink of destruction. They also reported that since the signatures, eight people had died, and buffaloes had gone dry. This is how the British officer wrote down what they told him. These events appear in no other record."
+ },
+ {
+  "block": "4.10",
+  "ratio": 0.957,
+  "missing": [],
+  "hyp": "The British answer is in the files too. The collector of Malabar suggested a Brahmin could say a few prayers. And the temple could simply be moved. Officials called the toda's reasons superstitious beliefs."
+ },
+ {
+  "block": "4.11",
+  "ratio": 0.959,
+  "missing": [],
+  "hyp": "It was not a simple story of a community against an empire. The man who had persuaded the first 26 to sign was himself a toda. It's named Goon Dugal, working as the government's village officer. In the end, he signed the refusal too. And a local official who took money from the todas over this dispute was later dismissed."
+ },
+ {
+  "block": "4.12",
+  "ratio": 0.955,
+  "missing": [],
+  "hyp": "The refusal stood, but the toaders could refuse an offer. They could not stop a decision. That would be made in London."
+ },
+ {
+  "block": "5.00",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "In 1839, the company's directors in London urged Madras to settle with the todas, either by payment of annual rent or otherwise."
+ },
+ {
+  "block": "5.01",
+  "ratio": 0.951,
+  "missing": [],
+  "hyp": "In 1840, an agreement was reached. The Todas ceded the land of the Utakamund settlement to the government. Apart from certain reserved areas, in return for a rent of 150 rupees a year. The Cantonment land was gone."
+ },
+ {
+  "block": "5.02",
+  "ratio": 0.857,
+  "missing": [
+   "the twenty first of"
+  ],
+  "hyp": "Three years later, on 21 June 1843, the directors sent their final ruling on Toda land."
+ },
+ {
+  "block": "5.03",
+  "ratio": 0.871,
+  "missing": [],
+  "hyp": "It protected some things completely. The toad as hamlets and the places they used for religious rights were to be secured from all interference. And they are absolute right in them declared."
+ },
+ {
+  "block": "5.04",
+  "ratio": 0.977,
+  "missing": [],
+  "hyp": "But everywhere else, all that open grassland, the todas held only one thing. The right of occupying the land for purposes of pasturage, the grain the badugas had given them for centuries, was dismissed as a custom whose meaning had never been satisfactorily ascertained."
+ },
+ {
+  "block": "5.05",
+  "ratio": 0.944,
+  "missing": [],
+  "hyp": "The dispatch did grant compensation, but it described what the Todas were losing in one, carefully chosen word."
+ },
+ {
+  "block": "5.06",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "not their right, their privilege. In the Madras copy of the document, someone underlined that word and wrote beside it, and without paying anything for that privilege."
+ },
+ {
+  "block": "5.07",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "to carry out the ruling. London asked for one more thing. A full survey and map of the hills. That map still exists."
+ },
+ {
+  "block": "6.00",
+  "ratio": 0.918,
+  "missing": [],
+  "hyp": "Captain John Uctoloni's survey mapped the plateau in the late 1840s, hill by hill, marking the land the toad has occupied and the open grassland where they grazed their herds."
+ },
+ {
+  "block": "6.01",
+  "ratio": 0.968,
+  "missing": [],
+  "hyp": "The new land rules based on it were approved in 1849. They even dealt with the old Baduga grain gift. If grazing land was sold for farming, the grain would now be paid. To whoever had bought the grazing right. Not to the todas. One colonial official later admitted that they practically, though not overtly, deprived the toda. Of his rites of pasture,"
+ },
+ {
+  "block": "6.02",
+  "ratio": 0.919,
+  "missing": [
+   "the sixth of"
+  ],
+  "hyp": "Then, on 6 March 1863, new wasteland rules declared as waste any land in which no rights of private proprietorship or exclusive occupancy exist. Grazing land with no private owner could now be sold at auction. The same official wrote that the rules swept away. Not only the toda's grazing claims, but also the communal claims of a village to the lands within its ancient limits. Baduga villages lost their commons too."
+ },
+ {
+  "block": "6.03",
+  "ratio": 0.915,
+  "missing": [],
+  "hyp": "Tricaim, plantations of eucalyptus, wattle, and pine. By 1906, the Madras government was ruling from Utakamund for six months of every year. In 1908, the railway reached the town."
+ },
+ {
+  "block": "6.04",
+  "ratio": 0.96,
+  "missing": [],
+  "hyp": "for more than a century and a half. Uctoloni's map lay in pieces. Seven sheets in London, four in Chennai. And one still missing."
+ },
+ {
+  "block": "6.05",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "In 2025, a team of scientists led by the Cornell Lab of Ornithology traced it by hand and compared it with satellite images."
+ },
+ {
+  "block": "6.06",
+  "ratio": 0.844,
+  "missing": [
+   "ninety per cent"
+  ],
+  "hyp": "In 1848, the grasslands covered about a thousand square kilometres. By 2018, about 200 were left. Around 90% of the grassland bird species they studied have declined since the 1850s."
+ },
+ {
+  "block": "6.07",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "One of the researchers put it simply. British settlers viewed grasslands as wastelands."
+ },
+ {
+  "block": "7.00",
+  "ratio": 0.938,
+  "missing": [],
+  "hyp": "In 1871, the census counted 693 todas. In 2011, about 2,000. Today, most of the old grassland is gone. And keeping buffalo is harder than it was."
+ },
+ {
+  "block": "7.01",
+  "ratio": 0.919,
+  "missing": [],
+  "hyp": "A Toda educator, Varsamali Kurtozhen, remembers when every house had at least a hundred buffaloes. Now, she says, we managed to keep a few for our rituals. Without land, without buffalo, there is no Toda at all."
+ },
+ {
+  "block": "7.02",
+  "ratio": 0.95,
+  "missing": [],
+  "hyp": "The Todas did not keep the cantonment land. In 1840, they gave it up. For 150 rupees a year. What they kept was what the 1843 ruling promised. They are hamlets, and they're sacred places. And what they left is a record, 26 marks in 1836. And a year later, a refusal in their own words."
+ },
+ {
+  "block": "7.03",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "Long before the hill station, these hills were home to people who believed the land was theirs. London decided otherwise."
+ },
+ {
+  "block": "7.04",
+  "ratio": 1.0,
+  "missing": [],
+  "hyp": "So who owns a hill? The people who live on it? Or the people who map it?"
+ }
+]
