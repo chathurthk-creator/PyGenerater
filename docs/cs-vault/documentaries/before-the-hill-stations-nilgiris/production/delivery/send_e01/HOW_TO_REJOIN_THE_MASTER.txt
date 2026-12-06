@@ -1,0 +1,12 @@
+CS VAULT DARK FILES · Episode 01 · 1080p review master (REVIEW CUT, not for publication)
+
+The master (CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4, 3181035321 bytes) is split into
+9 parts of 350 MiB so each can be downloaded. Put all parts in one folder, then:
+
+  Windows (Command Prompt):  copy /b CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4.part00+CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4.part01+CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4.part02+CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4.part03+CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4.part04+CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4.part05+CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4.part06+CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4.part07+CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4.part08 CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4
+  macOS / Linux:             cat CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4.part* > CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4
+
+Check (optional): the joined file's SHA-256 must match the last line of SHA256SUMS.txt
+  Windows:  certutil -hashfile CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4 SHA256
+  macOS:    shasum -a 256 CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4
+  Linux:    sha256sum CS_VAULT_DARK_FILES_E01_REVIEW_CUT_narrator04_1080p30.mp4

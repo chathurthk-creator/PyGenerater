@@ -9,3 +9,4 @@ delivery/*.zip
 delivery/*.mp4
 delivery/package/
 delivery/send/
+delivery/send_e01/*.part*

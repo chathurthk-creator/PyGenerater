@@ -1,0 +1,169 @@
+#,start,end,duration_s,block,asset,file,move,on_screen_label,overlays
+1,"00:00:00,000","00:00:04,600",4.6,,g:logo_intro,(drawn in code),none,,
+2,"00:00:04,600","00:00:08,200",3.6,,g:headphones,(drawn in code),none,,
+3,"00:00:08,200","00:00:09,200",1.0,,g:black,(drawn in code),drift,,
+4,"00:00:09,200","00:00:13,814",4.61,0.00,kandelmund_1837,assets/images/S10_kandelmund/kandelmund_1837.jpg,in,"Archive · 'Kandelmund', drawn by R. Barron, published 1837",
+5,"00:00:13,814","00:00:17,008",3.19,0.00,mukurthi_sunset,assets/images/S01_cold_open/mukurthi_sunset.jpg,in,Present day · Mukurthi National Park,
+6,"00:00:17,008","00:00:22,425",5.42,0.01,grigg_plan_1829,assets/images/S07_cantonment_1827/grigg_plan_1829.jpg,in,"Archive · 'Plan of the Compounds in the Cantonment of Ootacamund, February 1829', in Grigg (1880) · Internet Archive",tl
+7,"00:00:22,425","00:00:26,591",4.17,0.01,peacocke_munds,assets/images/S10_kandelmund/peacocke_munds.jpg,l,"Archive · Todas and Toda munds, S. P. Peacocke, c. 1835–40",tl
+8,"00:00:26,591","00:00:32,008",5.42,0.02,toda_hut_1870,assets/images/S02_todamala/toda_hut_1870.jpg,in,"Archive · Toda family before their house, c. 1870",tl
+9,"00:00:32,008","00:00:37,208",5.2,0.02,g:quote:q1837a,(drawn in code),drift,,tl
+10,"00:00:37,208","00:00:42,979",5.77,0.03,ooty_doddabetta,assets/images/S01_cold_open/ooty_doddabetta.jpg,in,Present day · Ooty from Doddabetta,
+11,"00:00:42,979","00:00:46,529",3.55,0.04,bourne_plateau,assets/images/S02_todamala/bourne_plateau.jpg,in,"Archive · The Nilagiri plateau, c. 1863–73 · Rijksmuseum (CC0)",
+12,"00:00:46,529","00:00:50,079",3.55,0.04,toda_1871,assets/images/S02_todamala/toda_1871.jpg,u,"Archive · Toda men and women, Madras School of Arts, 1871 · British Library",
+13,"00:00:50,079","00:00:53,984",3.9,0.04,ooty_mist,assets/images/S01_cold_open/ooty_mist.jpg,r,Present day · Ooty,
+14,"00:00:53,984","00:00:59,984",6.0,,g:series,(drawn in code),none,,
+15,"00:00:59,984","00:01:03,384",3.4,,g:chapter:1,(drawn in code),drift,,
+16,"00:01:03,384","00:01:09,793",6.41,1.00,g:map_india:lift,(drawn in code),drift,,
+17,"00:01:09,793","00:01:14,371",4.58,1.00,nilgiri_bandipur,assets/images/S02_todamala/nilgiri_bandipur.jpg,r,Present day · the Nilgiris from the plains (Bandipur),
+18,"00:01:14,371","00:01:18,949",4.58,1.00,nilgiri_mountains,assets/images/S02_todamala/nilgiri_mountains.jpg,in,Present day · Nilgiri plateau grassland,
+19,"00:01:18,949","00:01:22,117",3.17,1.01,toda_buffalo_1909,assets/images/S02_todamala/toda_buffalo_1909.png,in,"Archive · Toda buffaloes in a pen, E. Thurston (1909)",
+20,"00:01:22,117","00:01:25,284",3.17,1.01,toda_mund_1913,assets/images/S02_todamala/toda_mund_1913.jpg,l,"Archive · Toda mund, in E. Thurston, The Madras Presidency (1913)",
+21,"00:01:25,284","00:01:28,769",3.48,1.01,badagas_thurston,assets/images/S02_todamala/badagas_thurston.jpg,in,"Archive · Badagas, E. Thurston (1909)",
+22,"00:01:28,769","00:01:31,620",2.85,1.01,shola,assets/images/S02_todamala/shola.jpg,r,Present day · shola forest and grassland,
+23,"00:01:31,620","00:01:34,471",2.85,1.01,kurumba_1906,assets/images/S02_todamala/kurumba_1906.png,in,"Archive · Kurumba man, in J. Deniker, The Races of Man (1906)",
+24,"00:01:34,471","00:01:41,490",7.02,1.02,badaga_toda_rivers,assets/images/S02_todamala/badaga_toda_rivers.png,in,"Archive · Badaga greeting a Toda, W. H. R. Rivers, The Todas (1906)",
+25,"00:01:41,490","00:01:47,774",6.28,1.03,g:map_india:calicut,(drawn in code),drift,,
+26,"00:01:47,774","00:01:53,010",5.24,1.03,nilgiri_slope,assets/images/S03_jesuit_1602/nilgiri_slope.jpg,u,Present day · Nilgiri slopes,grade
+27,"00:01:53,010","00:01:58,246",5.24,1.03,dutta_travel_1906,assets/images/S03_jesuit_1602/dutta_travel_1906.jpg,d,"Archive · 'Travelling in the Nilgiri Hills', in R. C. Dutt, History of India (1906)",
+28,"00:01:58,246","00:02:04,256",6.01,1.04,rivers_p721,assets/images/S03_jesuit_1602/rivers_p721.jpg,d,"Archive · Jesuit report of 1603, trans. in Rivers (1906), p. 721 · Internet Archive",
+29,"00:02:04,256","00:02:13,270",9.01,1.04,g:quote:qjesuit,(drawn in code),drift,,
+30,"00:02:13,270","00:02:18,157",4.89,1.05,misty_kotagiri,assets/images/S05_surveyors/misty_kotagiri.jpg,r,Present day · mist over the Nilgiri hills,
+31,"00:02:18,157","00:02:25,487",7.33,1.05,ec4_p19,assets/images/S04_silence/ec4_p19.jpg,in,"Archive · B. L. Rice, Epigraphia Carnatica IV (1898), introduction p. 19 · Internet Archive",
+32,"00:02:25,487","00:02:30,985",5.5,1.05,g:quote:qhoysala,(drawn in code),drift,,
+33,"00:02:30,985","00:02:35,849",4.86,1.06,nilgiri_mountains,assets/images/S02_todamala/nilgiri_mountains.jpg,l,Present day · Nilgiri plateau grassland,
+34,"00:02:35,849","00:02:40,713",4.86,1.06,nilgiri_mountains,assets/images/S02_todamala/nilgiri_mountains.jpg,r,Present day · Nilgiri plateau grassland,
+35,"00:02:40,713","00:02:47,823",7.11,1.07,breeks_map,assets/images/S05_surveyors/breeks_map.jpg,in,"Archive · Map of the Nilagiri District, in J. W. Breeks (1873)",
+36,"00:02:47,823","00:02:54,933",7.11,1.07,gentle_slopes,assets/images/S21_today/gentle_slopes.jpg,r,Present day · Nilgiri hills,
+37,"00:02:54,933","00:03:02,090",7.16,1.08,rivers_p694,assets/images/S04_silence/rivers_p694.jpg,d,"Archive · W. H. R. Rivers, The Todas (1906), p. 694 · Internet Archive",
+38,"00:03:02,090","00:03:12,109",10.02,1.08,g:counter,(drawn in code),drift,,
+39,"00:03:12,109","00:03:17,176",5.07,1.09,g:counter_end,(drawn in code),drift,,
+40,"00:03:17,176","00:03:20,576",3.4,,g:chapter:2,(drawn in code),drift,,
+41,"00:03:20,576","00:03:27,280",6.7,2.00,g:map_india:1799,(drawn in code),drift,,
+42,"00:03:27,280","00:03:32,866",5.59,2.00,fort_george_daniell,assets/images/S05_surveyors/fort_george_daniell.jpg,r,"Archive · Fort St George, Madras, Thomas Daniell (1793) · Yale Center for British Art",
+43,"00:03:32,866","00:03:38,726",5.86,2.01,rivers_p694,assets/images/S04_silence/rivers_p694.jpg,u,"Archive · W. H. R. Rivers, The Todas (1906), p. 694 · Internet Archive",
+44,"00:03:38,726","00:03:44,585",5.86,2.01,todas_1880s,assets/images/S02_todamala/todas_1880s.jpg,in,"Archive · Todas, 1880s",
+45,"00:03:44,585","00:03:49,602",5.02,2.02,madras_journal_1857,assets/images/S05_surveyors/madras_journal_1857.jpg,in,Archive · Madras Journal of Literature and Science (1857–58) · Biodiversity Heritage Library,
+46,"00:03:49,602","00:03:54,619",5.02,2.02,misty_kotagiri,assets/images/S05_surveyors/misty_kotagiri.jpg,r,Present day · mist over the Nilgiri hills,
+47,"00:03:54,619","00:03:59,636",5.02,2.02,nilgiri_mountains,assets/images/S02_todamala/nilgiri_mountains.jpg,in,Present day · Nilgiri plateau grassland,
+48,"00:03:59,636","00:04:04,191",4.55,2.03,lewis_ooty_1833,assets/images/S06_sullivan_town/lewis_ooty_1833.jpg,in,"Archive · Ootacamund, engraving by F. C. Lewis, c. 1833",
+49,"00:04:04,191","00:04:08,746",4.55,2.03,lewis_ooty_1833,assets/images/S06_sullivan_town/lewis_ooty_1833.jpg,out,"Archive · Ootacamund, engraving by F. C. Lewis, c. 1833",
+50,"00:04:08,746","00:04:12,541",3.8,2.03,stonehouse_1905,assets/images/S06_sullivan_town/stonehouse_1905.gif,in,"Archive · Stonehouse, Ootacamund, A. T. W. Penn, 1905",
+51,"00:04:12,541","00:04:16,337",3.8,2.03,stonehouse_1905,assets/images/S06_sullivan_town/stonehouse_1905.gif,out,"Archive · Stonehouse, Ootacamund, A. T. W. Penn, 1905",
+52,"00:04:16,337","00:04:22,941",6.6,2.04,"g:stat:Rs 100|Sullivan’s own figure for his first land, as reported in the Board of Revenue records|Cederlöf (2002)",(drawn in code),drift,,
+53,"00:04:22,941","00:04:29,903",6.96,2.05,bourne_lake_1864,assets/images/S06_sullivan_town/bourne_lake_1864.png,r,"Archive · The Lake, Ootacamund, Samuel Bourne, 1864 · RAMM Exeter",
+54,"00:04:29,903","00:04:34,429",4.53,2.05,grigg_p6,assets/images/S06_sullivan_town/grigg_p6.jpg,u,"Archive · H. B. Grigg, A Manual of the Nilagiri District (1880), p. 6 · Internet Archive",over
+55,"00:04:34,429","00:04:38,954",4.53,2.05,grigg_p6,assets/images/S06_sullivan_town/grigg_p6.jpg,d,"Archive · H. B. Grigg, A Manual of the Nilagiri District (1880), p. 6 · Internet Archive",over
+56,"00:04:38,954","00:04:43,276",4.32,2.06,peacocke_ooty,assets/images/S06_sullivan_town/peacocke_ooty.jpg,in,"Archive · View at Ootacamund, S. P. Peacocke, c. 1835–40",
+57,"00:04:43,276","00:04:47,598",4.32,2.06,peacocke_ooty,assets/images/S06_sullivan_town/peacocke_ooty.jpg,out,"Archive · View at Ootacamund, S. P. Peacocke, c. 1835–40",
+58,"00:04:47,598","00:04:50,998",3.4,,g:chapter:3,(drawn in code),drift,,
+59,"00:04:50,998","00:04:55,947",4.95,3.00,grigg_p290,assets/images/S07_cantonment_1827/grigg_p290.jpg,d,"Archive · Grigg (1880), p. 290 · Internet Archive",
+60,"00:04:55,947","00:05:03,096",7.15,3.00,grigg_plan_1829,assets/images/S07_cantonment_1827/grigg_plan_1829.jpg,in,"Archive · 'Plan of the Compounds in the Cantonment of Ootacamund, February 1829', in Grigg (1880) · Internet Archive",
+61,"00:05:03,096","00:05:08,595",5.5,3.00,bourne_todas_1865,assets/images/S02_todamala/bourne_todas_1865.jpg,in,"Archive · Todas, Samuel Bourne, c. 1865",
+62,"00:05:08,595","00:05:13,030",4.44,3.01,coonoor_1870,assets/images/S19_tea_railway/coonoor_1870.jpg,r,"Archive · Coonoor, c. 1870 · Leiden University Library, KITLV",
+63,"00:05:13,030","00:05:17,466",4.44,3.01,coonoor_1870,assets/images/S19_tea_railway/coonoor_1870.jpg,l,"Archive · Coonoor, c. 1870 · Leiden University Library, KITLV",
+64,"00:05:17,466","00:05:23,906",6.44,3.02,fort_george_daniell,assets/images/S05_surveyors/fort_george_daniell.jpg,l,"Archive · Fort St George, Madras, Thomas Daniell (1793) · Yale Center for British Art",
+65,"00:05:23,906","00:05:41,080",17.17,3.02,g:owners_users,(drawn in code),drift,,
+66,"00:05:41,080","00:05:48,312",7.23,3.03,grigg_p329,assets/images/S09_sullivan_letter/grigg_p329.jpg,d,"Archive · Sullivan's letter of 31 Dec 1829, in Grigg (1880), p. 329 · Internet Archive",
+67,"00:05:48,312","00:05:59,160",10.85,3.03,g:quote:qsullivan,(drawn in code),drift,,
+68,"00:05:59,160","00:06:03,513",4.35,3.04,rijks_toda_men,assets/images/S02_todamala/rijks_toda_men.jpg,in,"Archive · Two Toda men, Nilgiris, 19th c. · Rijksmuseum (CC0)",
+69,"00:06:03,513","00:06:07,866",4.35,3.04,rijks_toda_men,assets/images/S02_todamala/rijks_toda_men.jpg,out,"Archive · Two Toda men, Nilgiris, 19th c. · Rijksmuseum (CC0)",
+70,"00:06:07,866","00:06:12,219",4.35,3.04,rijks_toda_women,assets/images/S02_todamala/rijks_toda_women.jpg,in,"Archive · Two Toda women, Nilgiris, 19th c. · Rijksmuseum (CC0)",
+71,"00:06:12,219","00:06:16,573",4.35,3.04,rijks_toda_women,assets/images/S02_todamala/rijks_toda_women.jpg,out,"Archive · Two Toda women, Nilgiris, 19th c. · Rijksmuseum (CC0)",
+72,"00:06:16,573","00:06:27,020",10.45,3.04,g:quote:qscanty,(drawn in code),drift,,
+73,"00:06:27,020","00:06:33,411",6.39,3.05,kitlv_toda_house,assets/images/S02_todamala/kitlv_toda_house.jpg,in,"Archive · Todas, Ootacamund (postcard) · Leiden University Library, KITLV",
+74,"00:06:33,411","00:06:39,803",6.39,3.05,toda_hut_1870,assets/images/S02_todamala/toda_hut_1870.jpg,out,"Archive · Toda family before their house, c. 1870",
+75,"00:06:39,803","00:06:43,203",3.4,,g:chapter:4,(drawn in code),drift,,
+76,"00:06:43,203","00:06:49,534",6.33,4.00,kandelmund_1837,assets/images/S10_kandelmund/kandelmund_1837.jpg,out,"Archive · 'Kandelmund', drawn by R. Barron, published 1837",
+77,"00:06:49,534","00:06:55,289",5.76,4.00,kandelmund_1837,assets/images/S10_kandelmund/kandelmund_1837.jpg,r,"Archive · 'Kandelmund', drawn by R. Barron, published 1837",
+78,"00:06:55,289","00:07:01,832",6.54,4.01,grigg_p332,assets/images/S10_kandelmund/grigg_p332.jpg,d,"Archive · Grigg (1880), p. 332 · Internet Archive",
+79,"00:07:01,832","00:07:08,374",6.54,4.01,g:quote:qeffigies,(drawn in code),drift,,
+80,"00:07:08,374","00:07:12,948",4.57,4.02,peacocke_munds,assets/images/S10_kandelmund/peacocke_munds.jpg,in,"Archive · Todas and Toda munds, S. P. Peacocke, c. 1835–40",
+81,"00:07:12,948","00:07:17,522",4.57,4.02,peacocke_munds,assets/images/S10_kandelmund/peacocke_munds.jpg,out,"Archive · Todas and Toda munds, S. P. Peacocke, c. 1835–40",
+82,"00:07:17,522","00:07:22,353",4.83,4.03,grigg_plan_1829,assets/images/S07_cantonment_1827/grigg_plan_1829.jpg,out,"Archive · 'Plan of the Compounds in the Cantonment of Ootacamund, February 1829', in Grigg (1880) · Internet Archive",tl
+83,"00:07:22,353","00:07:27,184",4.83,4.03,grigg_plan_1829,assets/images/S07_cantonment_1827/grigg_plan_1829.jpg,in,"Archive · 'Plan of the Compounds in the Cantonment of Ootacamund, February 1829', in Grigg (1880) · Internet Archive",tl
+84,"00:07:27,184","00:07:38,779",11.59,4.03,g:map_plateau:ooty,(drawn in code),drift,,tl
+85,"00:07:38,779","00:07:46,558",7.78,4.04,g:marks,(drawn in code),drift,,tl
+86,"00:07:46,558","00:07:51,374",4.82,4.05,bourne_mund_1869,assets/images/S10_kandelmund/bourne_mund_1869.jpg,in,"Archive · Toda mund, Samuel Bourne, 1869 · British Library",tl
+87,"00:07:51,374","00:07:56,190",4.82,4.05,bourne_mund_1869,assets/images/S10_kandelmund/bourne_mund_1869.jpg,out,"Archive · Toda mund, Samuel Bourne, 1869 · British Library",tl
+88,"00:07:56,190","00:08:00,384",4.19,4.06,kandelmund_1837,assets/images/S10_kandelmund/kandelmund_1837.jpg,in,"Archive · 'Kandelmund', drawn by R. Barron, published 1837",tl
+89,"00:08:00,384","00:08:04,579",4.19,4.06,kandelmund_1837,assets/images/S10_kandelmund/kandelmund_1837.jpg,out,"Archive · 'Kandelmund', drawn by R. Barron, published 1837",tl
+90,"00:08:04,579","00:08:12,884",8.31,4.07,g:quote:q1837b,(drawn in code),drift,,tl
+91,"00:08:12,884","00:08:19,280",6.4,4.08,toda_buffalo_1909,assets/images/S02_todamala/toda_buffalo_1909.png,r,"Archive · Toda buffaloes in a pen, E. Thurston (1909)",tl
+92,"00:08:19,280","00:08:24,397",5.12,4.08,grass_avalanche,assets/images/S01_cold_open/grass_avalanche.jpg,in,"Present day · Avalanche grasslands, Nilgiris",tl
+93,"00:08:24,397","00:08:33,351",8.95,4.08,g:quote:qbound,(drawn in code),drift,,tl
+94,"00:08:33,351","00:08:37,498",4.15,4.09,misty_kotagiri,assets/images/S05_surveyors/misty_kotagiri.jpg,drift,Present day · mist over the Nilgiri hills,tl att review
+95,"00:08:37,498","00:08:41,646",4.15,4.09,misty_kotagiri,assets/images/S05_surveyors/misty_kotagiri.jpg,in,Present day · mist over the Nilgiri hills,tl att review
+96,"00:08:41,646","00:08:45,794",4.15,4.09,mukurthi_sunset,assets/images/S01_cold_open/mukurthi_sunset.jpg,in,Present day · Mukurthi National Park,tl att review
+97,"00:08:45,794","00:08:49,941",4.15,4.09,mukurthi_sunset,assets/images/S01_cold_open/mukurthi_sunset.jpg,out,Present day · Mukurthi National Park,tl att review
+98,"00:08:49,941","00:08:56,577",6.64,4.09,g:quote:qbrink,(drawn in code),drift,,tl att review
+99,"00:08:56,577","00:09:00,725",4.15,4.09,shola,assets/images/S02_todamala/shola.jpg,l,Present day · shola forest and grassland,tl att review grade
+100,"00:09:00,725","00:09:04,873",4.15,4.09,shola,assets/images/S02_todamala/shola.jpg,r,Present day · shola forest and grassland,tl att review grade
+101,"00:09:04,873","00:09:09,020",4.15,4.09,gentle_slopes,assets/images/S21_today/gentle_slopes.jpg,out,Present day · Nilgiri hills,tl att review grade
+102,"00:09:09,020","00:09:13,168",4.15,4.09,gentle_slopes,assets/images/S21_today/gentle_slopes.jpg,in,Present day · Nilgiri hills,tl att review grade
+103,"00:09:13,168","00:09:17,433",4.27,4.10,fort_george_daniell,assets/images/S05_surveyors/fort_george_daniell.jpg,in,"Archive · Fort St George, Madras, Thomas Daniell (1793) · Yale Center for British Art",tl
+104,"00:09:17,433","00:09:21,698",4.27,4.10,fort_george_daniell,assets/images/S05_surveyors/fort_george_daniell.jpg,out,"Archive · Fort St George, Madras, Thomas Daniell (1793) · Yale Center for British Art",tl
+105,"00:09:21,698","00:09:28,522",6.82,4.10,g:quote:qsuper,(drawn in code),drift,,tl
+106,"00:09:28,522","00:09:38,074",9.55,4.11,"g:text:Goondoogul|A Toda, working as the government’s village officer (monegar).|He persuaded the first signatories — and later signed the refusal.|Source: Cederlöf (2002), from the India Office Records",(drawn in code),drift,,tl
+107,"00:09:38,074","00:09:45,421",7.35,4.11,bourne_mund_1869,assets/images/S10_kandelmund/bourne_mund_1869.jpg,l,"Archive · Toda mund, Samuel Bourne, 1869 · British Library",tl
+108,"00:09:45,421","00:09:52,769",7.35,4.11,peacocke_munds,assets/images/S10_kandelmund/peacocke_munds.jpg,r,"Archive · Todas and Toda munds, S. P. Peacocke, c. 1835–40",tl
+109,"00:09:52,769","00:09:57,902",5.13,4.12,kandelmund_1837,assets/images/S10_kandelmund/kandelmund_1837.jpg,out,"Archive · 'Kandelmund', drawn by R. Barron, published 1837",tl
+110,"00:09:57,902","00:10:03,036",5.13,4.12,kandelmund_1837,assets/images/S10_kandelmund/kandelmund_1837.jpg,in,"Archive · 'Kandelmund', drawn by R. Barron, published 1837",tl
+111,"00:10:03,036","00:10:06,436",3.4,,g:chapter:5,(drawn in code),drift,,
+112,"00:10:06,436","00:10:11,685",5.25,5.00,east_india_house,assets/images/S15_london/east_india_house.jpg,in,"Archive · East India House, London, William Watts (1800) · Yale Center for British Art",
+113,"00:10:11,685","00:10:16,935",5.25,5.00,grigg_p335,assets/images/S15_london/grigg_p335.jpg,d,"Archive · Grigg (1880), p. 335 · Internet Archive",
+114,"00:10:16,935","00:10:23,546",6.61,5.01,grigg_p336,assets/images/S15_london/grigg_p336.jpg,d,"Archive · Grigg (1880), p. 336 · Internet Archive",tl
+115,"00:10:23,546","00:10:30,157",6.61,5.01,g:quote:qquitrent,(drawn in code),drift,,tl
+116,"00:10:30,157","00:10:37,430",7.27,5.01,grigg_plan_1829,assets/images/S07_cantonment_1827/grigg_plan_1829.jpg,drift,"Archive · 'Plan of the Compounds in the Cantonment of Ootacamund, February 1829', in Grigg (1880) · Internet Archive",tl tint
+117,"00:10:37,430","00:10:41,721",4.29,5.02,grigg_p339,assets/images/S16_despatch_1843/grigg_p339.jpg,d,"Archive · The 1843 despatch, in Grigg (1880), p. 339 · Internet Archive",tl
+118,"00:10:41,721","00:10:46,011",4.29,5.02,grigg_p339,assets/images/S16_despatch_1843/grigg_p339.jpg,u,"Archive · The 1843 despatch, in Grigg (1880), p. 339 · Internet Archive",tl
+119,"00:10:46,011","00:10:52,766",6.75,5.03,bourne_mund_1869,assets/images/S10_kandelmund/bourne_mund_1869.jpg,in,"Archive · Toda mund, Samuel Bourne, 1869 · British Library",tl
+120,"00:10:52,766","00:11:00,871",8.11,5.03,g:quote:qsecured,(drawn in code),drift,,tl
+121,"00:11:00,871","00:11:07,867",7.0,5.04,nilgiri_mountains,assets/images/S02_todamala/nilgiri_mountains.jpg,r,Present day · Nilgiri plateau grassland,tl
+122,"00:11:07,867","00:11:16,263",8.4,5.04,g:quote:qpasture,(drawn in code),drift,,tl
+123,"00:11:16,263","00:11:22,560",6.3,5.04,badagas_thurston,assets/images/S02_todamala/badagas_thurston.jpg,in,"Archive · Badagas, E. Thurston (1909)",tl
+124,"00:11:22,560","00:11:27,176",4.62,5.05,grigg_p340,assets/images/S16_despatch_1843/grigg_p340.jpg,u,"Archive · Grigg (1880), p. 340 · Internet Archive",tl
+125,"00:11:27,176","00:11:31,792",4.62,5.05,grigg_p340,assets/images/S16_despatch_1843/grigg_p340.jpg,d,"Archive · Grigg (1880), p. 340 · Internet Archive",tl
+126,"00:11:31,792","00:11:47,590",15.8,5.06,g:privilege,(drawn in code),drift,,tl
+127,"00:11:47,590","00:11:56,918",9.33,5.07,g:map_plateau:plain,(drawn in code),drift,,tl
+128,"00:11:56,918","00:12:00,318",3.4,,g:chapter:6,(drawn in code),drift,,
+129,"00:12:00,318","00:12:15,352",15.03,6.00,g:map_plateau:survey,(drawn in code),drift,,
+130,"00:12:15,352","00:12:20,005",4.65,6.01,grigg_p341,assets/images/S18_land_rules/grigg_p341.jpg,d,"Archive · Grigg (1880), p. 341 · Internet Archive",
+131,"00:12:20,005","00:12:24,657",4.65,6.01,grigg_p341,assets/images/S18_land_rules/grigg_p341.jpg,u,"Archive · Grigg (1880), p. 341 · Internet Archive",
+132,"00:12:24,657","00:12:29,310",4.65,6.01,grigg_p342,assets/images/S18_land_rules/grigg_p342.jpg,d,"Archive · Grigg (1880), p. 342 · Internet Archive",
+133,"00:12:29,310","00:12:33,962",4.65,6.01,grigg_p342,assets/images/S18_land_rules/grigg_p342.jpg,u,"Archive · Grigg (1880), p. 342 · Internet Archive",
+134,"00:12:33,962","00:12:43,268",9.31,6.01,g:quote:qdeprived,(drawn in code),drift,,
+135,"00:12:43,268","00:12:47,372",4.1,6.02,grigg_p342,assets/images/S18_land_rules/grigg_p342.jpg,d,"Archive · Grigg (1880), p. 342 · Internet Archive",
+136,"00:12:47,372","00:12:51,477",4.1,6.02,grigg_p342,assets/images/S18_land_rules/grigg_p342.jpg,u,"Archive · Grigg (1880), p. 342 · Internet Archive",
+137,"00:12:51,477","00:13:00,506",9.03,6.02,g:quote:qwaste,(drawn in code),drift,,
+138,"00:13:00,506","00:13:09,536",9.03,6.02,g:quote:qcommunal,(drawn in code),drift,,
+139,"00:13:09,536","00:13:16,924",7.39,6.02,kotagiri_view,assets/images/S21_today/kotagiri_view.jpg,r,Present day · Kotagiri,
+140,"00:13:16,924","00:13:20,035",3.11,6.03,tea_kotagiri,assets/images/S19_tea_railway/tea_kotagiri.jpg,r,"Present day · tea gardens, Kotagiri",
+141,"00:13:20,035","00:13:23,146",3.11,6.03,road_avalanche,assets/images/S19_tea_railway/road_avalanche.jpg,in,"Present day · plantation trees, road to Avalanche",
+142,"00:13:23,146","00:13:26,256",3.11,6.03,ooty_mountain_tea,assets/images/S19_tea_railway/ooty_mountain_tea.jpg,l,Present day · tea near Ooty,
+143,"00:13:26,256","00:13:30,145",3.89,6.03,rail_1900,assets/images/S19_tea_railway/rail_1900.jpg,in,"Archive · The railway to Coonoor and Ooty, c. 1900 · British Library",
+144,"00:13:30,145","00:13:33,644",3.5,6.03,nmr_steam,assets/images/S19_tea_railway/nmr_steam.jpg,r,Present day · Nilgiri Mountain Railway,
+145,"00:13:33,644","00:13:43,858",10.21,6.04,g:sheets,(drawn in code),drift,,
+146,"00:13:43,858","00:13:50,358",6.5,6.05,g:map_plateau:trace,(drawn in code),drift,,
+147,"00:13:50,358","00:14:03,358",13.0,6.05,g:area,(drawn in code),drift,,
+148,"00:14:03,358","00:14:09,364",6.01,6.05,ooty_tea_factory,assets/images/S20_grassland_loss/ooty_tea_factory.jpg,r,Present day · Ooty,
+149,"00:14:09,364","00:14:15,726",6.36,6.06,g:area_end,(drawn in code),drift,,
+150,"00:14:15,726","00:14:20,815",5.09,6.06,pipit,assets/images/S20_grassland_loss/pipit.jpg,in,"Present day · Nilgiri pipit, a grassland bird",
+151,"00:14:20,815","00:14:26,541",5.73,6.06,emerald_avalanche,assets/images/S20_grassland_loss/emerald_avalanche.jpg,r,Present day · Emerald and Avalanche,
+152,"00:14:26,541","00:14:35,309",8.77,6.07,g:quote:qwastelands,(drawn in code),drift,,
+153,"00:14:35,309","00:14:36,909",1.6,,g:black,(drawn in code),drift,,
+154,"00:14:36,909","00:14:42,609",5.7,7.00,g:census,(drawn in code),drift,,
+155,"00:14:42,609","00:14:47,359",4.75,7.00,avalanche_lake,assets/images/S20_grassland_loss/avalanche_lake.jpg,r,"Present day · Avalanche, Nilgiris",
+156,"00:14:47,359","00:14:51,635",4.28,7.00,grass_avalanche,assets/images/S01_cold_open/grass_avalanche.jpg,in,"Present day · Avalanche grasslands, Nilgiris",
+157,"00:14:51,635","00:14:58,193",6.56,7.01,gentle_slopes,assets/images/S21_today/gentle_slopes.jpg,r,Present day · Nilgiri hills,
+158,"00:14:58,193","00:15:09,125",10.93,7.01,g:quote:qvasamalli,(drawn in code),drift,,
+159,"00:15:09,125","00:15:16,041",6.92,7.02,ooty_doddabetta,assets/images/S01_cold_open/ooty_doddabetta.jpg,out,Present day · Ooty from Doddabetta,
+160,"00:15:16,041","00:15:22,958",6.92,7.02,toda_mund_1913,assets/images/S02_todamala/toda_mund_1913.jpg,in,"Archive · Toda mund, in E. Thurston, The Madras Presidency (1913)",
+161,"00:15:22,958","00:15:31,949",8.99,7.02,g:timeline_full,(drawn in code),drift,,
+162,"00:15:31,949","00:15:39,557",7.61,7.02,g:quote:q1837a,(drawn in code),drift,,
+163,"00:15:39,557","00:15:44,294",4.74,7.03,kandelmund_1837,assets/images/S10_kandelmund/kandelmund_1837.jpg,out,"Archive · 'Kandelmund', drawn by R. Barron, published 1837",
+164,"00:15:44,294","00:15:49,030",4.74,7.03,kandelmund_1837,assets/images/S10_kandelmund/kandelmund_1837.jpg,in,"Archive · 'Kandelmund', drawn by R. Barron, published 1837",
+165,"00:15:49,030","00:15:53,785",4.76,7.04,nilgiri_hills_vr,assets/images/S21_today/nilgiri_hills_vr.jpg,in,Present day · the Nilgiris,
+166,"00:15:53,785","00:15:58,540",4.76,7.04,nilgiri_hills_vr,assets/images/S21_today/nilgiri_hills_vr.jpg,out,Present day · the Nilgiris,
+167,"00:15:58,540","00:15:59,740",1.2,,g:black,(drawn in code),none,,
+168,"00:15:59,740","00:16:11,740",12.0,,g:outro,(drawn in code),none,,
