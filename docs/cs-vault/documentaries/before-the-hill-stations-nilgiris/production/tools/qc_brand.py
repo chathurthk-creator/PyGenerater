@@ -45,7 +45,8 @@ def sheet(frames, labels, path, cols=4):
 
 def scale_fit(frame, ref, cy=0.49):
     """Search x-scale and y-scale independently; a stretched logo would fit best with sx != sy."""
-    f = lum(frame)[::2, ::2]; r0 = lum(ref)
+    P = 80
+    f = lum(frame)[::2, ::2]; r0 = np.pad(lum(ref), P, mode="edge")      # padded so a scale below 1 stays inside the image
     mask = np.ones_like(f, bool); mask[:45, :420] = False             # exclude the burned-in review mark
     best = (-2, 1, 1)
     for sx in np.arange(0.97, 1.0301, 0.005):
@@ -54,7 +55,7 @@ def scale_fit(frame, ref, cy=0.49):
             x0 = W / 2 - bw / 2; y0 = cy * H - bh / 2
             y0 = min(max(y0, 0), H - bh) if bh <= H else y0
             x0 = min(max(x0, 0), W - bw) if bw <= W else x0
-            g = np.asarray(Image.fromarray(r0).resize((W // 2, H // 2), Image.BILINEAR, box=(x0, y0, x0 + bw, y0 + bh)))
+            g = np.asarray(Image.fromarray(r0).resize((W // 2, H // 2), Image.BILINEAR, box=(x0 + P, y0 + P, x0 + P + bw, y0 + P + bh)))
             a, b = f[mask], g[mask].astype(np.float32)
             c = float(np.corrcoef(a, b)[0, 1])
             if c > best[0]: best = (c, round(float(sx), 3), round(float(sy), 3))
@@ -108,11 +109,13 @@ def main():
     fr = [grab(vid, t) for t in ts]
     L = [float(lum(f).mean()) for f in fr]
     dif = [float(np.abs(fr[i + 1].astype(np.int16) - fr[i]).mean()) for i in range(len(fr) - 1)]
-    rep["logo_intro"] = dict(t0=li["t0"], t1=li["t1"], frames_sampled=len(fr), mean_luma_first=round(L[0], 1),
-                             mean_luma_peak=round(max(L), 1), t_of_peak=round(float(ts[int(np.argmax(L))]), 2),
-                             mean_frame_change=round(float(np.mean(dif)), 2),
-                             static_pairs=int(sum(d < 0.2 for d in dif)),
-                             animated=bool(max(L) - L[0] > 20 and np.mean(dif) > 0.5 and sum(d < 0.2 for d in dif) == 0))
+    first = next(i for i, x in enumerate(L) if x > 0.5)                  # the intro starts from darkness on purpose
+    live = dif[first:]
+    rep["logo_intro"] = dict(t0=li["t0"], t1=li["t1"], frames_sampled=len(fr), dark_lead_in_s=round(float(ts[first] - li["t0"]), 1),
+                             mean_luma_first=round(L[0], 1), mean_luma_peak=round(max(L), 1), t_of_peak=round(float(ts[int(np.argmax(L))]), 2),
+                             mean_frame_change=round(float(np.mean(live)), 2), min_frame_change_after_lead_in=round(float(min(live)), 2),
+                             static_pairs_after_lead_in=int(sum(d < 0.2 for d in live)),
+                             animated=bool(max(L) - L[0] > 20 and np.mean(live) > 0.5 and sum(d < 0.2 for d in live) == 0))
     pick = [0.0, 0.4, 0.7, 1.0, 1.3, 2.0, 2.6, 3.2, 3.8, 4.1, 4.35, 4.55]
     sheet([grab(vid, li["t0"] + t) for t in pick], [f"{t:.2f} s" for t in pick], os.path.join(OUT, "logo_intro_sheet.jpg"))
 

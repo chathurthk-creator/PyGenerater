@@ -1,0 +1,204 @@
+{
+ "logo_intro": {
+  "t0": 0.0,
+  "t1": 4.6,
+  "frames_sampled": 46,
+  "dark_lead_in_s": 0.6,
+  "mean_luma_first": 0.1,
+  "mean_luma_peak": 66.5,
+  "t_of_peak": 1.7,
+  "mean_frame_change": 5.37,
+  "min_frame_change_after_lead_in": 0.48,
+  "static_pairs_after_lead_in": 0,
+  "animated": true
+ },
+ "logo_geometry": {
+  "t": 4.0,
+  "best_corr": 0.9894,
+  "best_sx": 1.0,
+  "best_sy": 1.0,
+  "anisotropy_pct": 0.0,
+  "not_stretched": true
+ },
+ "headphones": {
+  "t0": 4.6,
+  "t1": 8.2,
+  "dur": 3.6,
+  "text_luma": 227.6,
+  "bg_luma": 11.0,
+  "contrast_ratio": 15.4,
+  "readable": true
+ },
+ "hook": {
+  "first_narration_t": 9.2,
+  "first_block": "0.00",
+  "gap_after_headphones_s": 1.0,
+  "first_shot_after_intro": "kandelmund_1837",
+  "voice_db_before": -180.0,
+  "voice_db_first_2s": -15.6,
+  "starts_immediately": true
+ },
+ "review_marks": {
+  "review_cut_samples": [
+   [
+    2.0,
+    104.5
+   ],
+   [
+    47.0,
+    75.4
+   ],
+   [
+    92.0,
+    75.2
+   ],
+   [
+    137.0,
+    74.9
+   ],
+   [
+    182.0,
+    75.8
+   ],
+   [
+    227.0,
+    77.7
+   ],
+   [
+    272.0,
+    74.8
+   ],
+   [
+    317.0,
+    75.5
+   ],
+   [
+    362.0,
+    75.1
+   ],
+   [
+    407.0,
+    75.7
+   ],
+   [
+    452.0,
+    75.5
+   ],
+   [
+    497.0,
+    75.8
+   ],
+   [
+    542.0,
+    74.9
+   ],
+   [
+    587.0,
+    75.2
+   ],
+   [
+    632.0,
+    74.2
+   ],
+   [
+    677.0,
+    74.7
+   ],
+   [
+    722.0,
+    75.9
+   ],
+   [
+    767.0,
+    75.3
+   ],
+   [
+    812.0,
+    75.7
+   ],
+   [
+    857.0,
+    74.9
+   ],
+   [
+    902.0,
+    75.1
+   ],
+   [
+    947.0,
+    75.2
+   ],
+   [
+    3.5,
+    104.8
+   ],
+   [
+    967.7,
+    104.8
+   ]
+  ],
+  "review_cut_all_present": true,
+  "ch4_tag_shots": 9,
+  "ch4_tag_span": [
+   513.4,
+   553.2
+  ],
+  "ch4_tag_samples": [
+   [
+    515.4,
+    99.0
+   ],
+   [
+    519.6,
+    98.7
+   ],
+   [
+    523.7,
+    99.3
+   ],
+   [
+    527.9,
+    99.2
+   ],
+   [
+    533.3,
+    99.1
+   ],
+   [
+    538.7,
+    99.7
+   ],
+   [
+    542.8,
+    99.3
+   ],
+   [
+    546.9,
+    99.6
+   ],
+   [
+    551.1,
+    99.2
+   ]
+  ],
+  "ch4_tag_all_present": true
+ },
+ "segment_lufs": {
+  "logo": -16.1,
+  "headphones": -19.6,
+  "hook": -13.2,
+  "series": -20.5,
+  "chapter1": -13.7,
+  "outro": -19.8
+ },
+ "series_card": {
+  "t0": 53.98,
+  "t1": 59.98,
+  "occurrences": 1
+ },
+ "logo_occurrences": {
+  "intro": 1,
+  "outro": 1,
+  "other": 0
+ }
+}
