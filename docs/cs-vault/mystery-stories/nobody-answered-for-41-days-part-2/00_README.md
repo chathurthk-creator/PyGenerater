@@ -1,6 +1,6 @@
 # Nobody Answered for 41 Days — Part 2: Someone Had to Answer
 
-CS VAULT ORIGINALS · sci-fi mystery series · **Status: Stage 3 revised (rev 2) for review** (7 Dec 2026).
+CS VAULT ORIGINALS · sci-fi mystery series · **Status: Stage 3 approved. Stage 4a reference prep ready for review** (7 Dec 2026). No scene images, audio or video yet.
 No images, video or audio produced yet.
 
 **Approved decisions:**
@@ -22,4 +22,10 @@ No images, video or audio produced yet.
 
 Part 1 source package: branch `claude/cs-vault-family-estrangement-doc-4aylua`, `docs/cs-vault/mystery-stories/nobody-answered-for-41-days/`.
 
-**Next (after your approval):** Stage 4 image prompts (references first), which you generate in ChatGPT.
+| `stage4/06_reference_assets.md` | **Stage 4a:** the four reference prompts, attachments, previews, acceptance checks, reuse map, consistency check and the continuity issues awaiting your approval |
+| `stage4/06b_reference_prompts_plain.txt` | The same prompts as plain text, in generation order |
+| `stage4/previews/` | One preview board per reference (a layout guide built from Part 1 frames, not the final image) |
+| `stage4/part1_sources/` | The exact Part 1 frames to attach in ChatGPT |
+| `_build/stage4_boards.py` | Rebuilds the previews and copies the sources |
+
+**Next (after your approval):** you generate the four references in ChatGPT. Then come the scene prompts and images for the 38 new frames.
