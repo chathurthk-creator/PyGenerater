@@ -262,9 +262,9 @@ def main(src_dir):
            "Three panels: product 3/4 · in place under the desk · macro of the seal."])
     board("REF_MEERA_PHOTO", "REF_MEERA_PHOTO · Meera and baby Ira", common, SOURCES["REF_MEERA_PHOTO"], src, guide_meera,
           [((120, 80, 58), "skin (as Ira)"), ((22, 18, 16), "dark hair"), ((110, 40, 48), "faded kurta"), ((236, 226, 208), "cream wrap"), ((200, 30, 40), "red thread")],
-          ["A real family photo on a phone: candid, tired, tender. Not a studio portrait, not posed.",
+          ["An ordinary family phone snapshot: calm, tired. Not a portrait, not a film still, not posed.",
            "Meera's face turned down to the baby, soft in backlight and hair: not identifiable.",
-           "Baby's face mostly turned into her chest. Baby's tiny wrist + red-and-white thread visible.",
+           "Fully covered: kurta + dupatta over both shoulders. Baby wrapped, on her lap, face turned away.",
            "Same family look as Ira (REF_IRA): medium-brown skin, dark hair. About 30, no make-up.",
            "No readable text, logos, religious text or other people. Natural hands (and baby fingers)."],
           captions={"S28.webp": "S28 · beach photo: the two sisters", "S17.webp": "S17 · Ira's thread (baby's must match)"})

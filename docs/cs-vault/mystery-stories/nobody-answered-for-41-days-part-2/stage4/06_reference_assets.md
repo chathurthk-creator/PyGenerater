@@ -77,9 +77,9 @@ AVOID: No readable text, letters or numbers anywhere (screens show only soft abs
 ![REF_MEERA_PHOTO preview](previews/REF_MEERA_PHOTO_preview.png)
 
 **Description:** the photo that arrives on day 43, used in the film exactly as it was "sent".
-- It's a real family snapshot taken on a phone: slightly tilted, mixed light, unretouched. It is not a portrait.
-- Meera sits on the edge of a bed at dusk, head bowed over her newborn. She is tired, tender, and nothing like a posed picture.
-- **Faceless rule:** her face is turned down, softened by backlight and by her loose hair, and not identifiable. The baby's face is turned into her chest.
+- It's an ordinary family snapshot taken on a phone: slightly tilted, uneven light. It is not a portrait.
+- Meera sits upright on the edge of a bed in the early evening, fully dressed in a dusty-maroon kurta with the dupatta over both shoulders. She holds her wrapped newborn on her lap, looking down at her. The mood is calm and tired.
+- **Faceless rule:** her head is lowered and her face is in soft shadow, so it isn't clearly visible. The baby's head rests in the crook of her arm, face turned away from the camera.
 - **The one detail that must read clearly** is the red-and-white thread on the baby's tiny wrist. P15 cuts from it to Ira's bracelet.
 
 **Attach:**
@@ -88,23 +88,26 @@ AVOID: No readable text, letters or numbers anywhere (screens show only soft abs
 - `S17`, for Ira's thread, which the baby's must match.
 
 ```
-FORMAT: 16:9 landscape, 1920x1080.
-VISUAL STYLE: A real, candid personal family photograph taken on a smartphone by a relative standing a few steps away: not a professional or studio portrait. Natural mixed light (soft dusk daylight from a window and one warm bedside lamp), slight phone-camera noise, a touch of motion softness, imperfect slightly tilted framing, honest unretouched skin, ordinary household things at the edges of the frame. Photorealistic, warm, intimate.
-SUBJECT: Meera, Ira's younger sister: a South Indian woman of about 30, medium-brown skin, long dark hair loose and undone, falling forward over the side of her face, no make-up, wearing a faded, washed-out cotton kurta in dusty maroon with a thin cotton dupatta slipped off one shoulder. She sits sideways on the edge of a bed in a small, modest home bedroom on Earth at dusk, cradling her newborn daughter (a few days old) wrapped in a pale cream cotton cloth. Her head is bowed over the baby; her face is turned down and away from the camera, softened by the window backlight and her hair, so that only the line of her cheek and downcast eyes are suggested and she is not clearly identifiable. She looks exhausted, tender and emotionally genuine: slightly swollen eyes, at most a small tired smile. One of the baby's tiny arms is free of the wrap, and around the baby's tiny wrist is a thin red-and-white braided cotton thread, clearly visible. The baby's face is mostly turned into Meera's chest. The room: a window on the right with a dusk sky fading from soft blue to orange behind a thin cotton curtain, a printed cotton bedsheet, a small side table with a steel water tumbler, a folded cloth, the edge of a ceiling fan at the top of the frame, softly faded painted walls.
-CONTINUITY: Meera is the sister of Ira Venkat (attached REF_IRA): same family look, similar medium-brown skin and dark hair; she could be one of the two women seen from behind in the attached beach photograph (S28). The thread on the baby's wrist must match Ira's bracelet in the attached REF_IRA wrist close-up and S17 exactly: thin, red and white, braided cotton.
-AVOID: No studio lighting, no posed portrait, no looking at the camera, no clearly visible or identifiable face (Meera or baby). No glamour make-up, no heavy jewellery. No readable text, letters or numbers, no logos, brands, posters or religious text. No other people. No science-fiction elements. No cartoon, anime or 3D-game look. No distorted hands or fingers, and natural newborn hands with the right number of fingers.
+FORMAT: Wide 16:9 landscape image, 1920x1080.
+VISUAL STYLE: A photorealistic, ordinary family photograph taken on a smartphone by a relative standing a few steps away in a normal home. An everyday snapshot, like a photo shared in a family group chat: natural, slightly uneven light, mild phone-camera grain, framing a little off-centre and slightly tilted. Real and unposed. Not a portrait, not a film still, not a professional photo shoot.
+SCENE: Early evening in a small, modest South Indian family home. Meera, a South Indian woman of about 30 with medium-brown skin and long dark hair loosely tied back, sits upright on the edge of a neatly made bed with a printed cotton bedsheet, both feet on the floor. She is fully and modestly dressed: a long-sleeved, knee-length dusty-maroon cotton kurta, full-length cotton trousers, and a matching dusty-maroon cotton dupatta draped over both shoulders. She holds her newborn daughter in both arms in front of her, resting on her lap. The baby is fully wrapped in a pale cream cotton cloth; the baby's head rests in the crook of Meera's left arm and the baby's face is turned away from the camera. One tiny hand and wrist rest outside the wrap, and around the baby's tiny wrist is a thin red-and-white braided cotton thread, clearly visible.
+Meera is looking down at the baby, so her face is mostly hidden: her head is lowered, a few strands of hair fall forward, and the window light behind her keeps her face in soft shadow. Her face is not clearly visible. The mood is calm and quietly tired: an ordinary first week at home with a new baby.
+DETAILS: A window on the right with a pale blue-to-orange evening sky behind a thin cotton curtain. A warm bedside lamp switched on at the left. A small wooden side table with a steel water tumbler and a folded towel. The edge of a ceiling fan at the top of the frame. Plain, slightly faded painted walls. Ordinary, tidy, lived-in.
+CONTINUITY: Meera is the younger sister of Ira Venkat (attached REF_IRA): the same family resemblance, similar medium-brown skin tone and dark hair. The thread on the baby's wrist must look exactly like Ira's bracelet in the attached REF_IRA close-up and S17: thin, braided cotton, red and white. The attached S28 shows the two sisters from behind on a beach, for family resemblance only.
+AVOID: No text, letters, numbers, logos or brands anywhere. No other people. No clearly visible face. No cinematic or studio lighting, no portrait posing, no looking at the camera. Natural adult hands; a tiny, natural newborn hand.
 ```
 
 **Acceptance checklist:**
-- [ ] It reads as a **real phone snapshot**, not a portrait.
-- [ ] Meera is tired and genuine.
-- [ ] Her face is soft or turned down and **not identifiable**.
+- [ ] It reads as an **ordinary phone snapshot**, not a portrait or a film still.
+- [ ] Meera is calm and tired, sitting upright.
+- [ ] **Fully covered:** long-sleeved dusty-maroon kurta, full-length trousers, dupatta over both shoulders.
+- [ ] Her face is in shadow or turned down and **not identifiable**.
 - [ ] Her skin and hair are consistent with Ira and the beach-photo sisters.
-- [ ] The baby's face is turned in.
-- [ ] **The thread on the baby's wrist is visible and matches Ira's bracelet.**
-- [ ] Dusk window, warm lamp.
+- [ ] The baby is fully wrapped in cream, resting on her lap, head in the crook of her arm, face turned away.
+- [ ] **One tiny wrist outside the wrap, with the thin red-and-white braided thread visible.** It matches Ira's bracelet.
+- [ ] Evening window light and a warm lamp, not cinematic lighting.
 - [ ] No text, no extra people.
-- [ ] The hands look natural.
+- [ ] Natural adult and newborn hands.
 
 **Where it's reused:**
 
@@ -118,7 +121,27 @@ AVOID: No studio lighting, no posed portrait, no looking at the camera, no clear
 | P18 | On the wall, in the wide shot |
 | P45 | The console wallpaper at the climax |
 
-**Optional choice:** I chose dusty maroon for the kurta because one sister in the Part 1 beach photo wears maroon, which quietly links the two images. Any faded colour works if you prefer.
+**Kurta colour:** dusty maroon, as you confirmed. One sister in the Part 1 beach photo wears maroon, which quietly links the two images.
+
+**Revision v2 (7 Dec 2026): why ChatGPT refused v1, and what changed.**
+
+ChatGPT checks both the prompt and the finished image. A family scene can be refused when its wording, or the picture that wording produces, looks like something else. In v1, these are the likely triggers:
+
+| v1 wording | Why it could trip the filter | v2 replacement |
+|---|---|---|
+| "a thin cotton dupatta **slipped off one shoulder**" | Describes clothing coming off and an uncovered shoulder. Almost certainly the main trigger. | "a matching dupatta **draped over both shoulders**", plus "**fully and modestly dressed**: long-sleeved, knee-length kurta, full-length trousers" |
+| "The baby's face is mostly turned **into Meera's chest**" + "cradling" | A mother on a bed with a baby at her chest can be read, and drawn, as breastfeeding. The finished image is then refused even if the prompt passed. | The baby is held "in both arms **in front of her, resting on her lap**", head in the crook of her arm, face turned **away from the camera** |
+| "long dark hair **loose and undone**" | "Undone" is ambiguous next to "bed". | "long dark hair **loosely tied back**", with a few strands falling forward |
+| "sits **sideways on the edge of a bed** in a … **bedroom** … at **dusk**" | A woman, a bed and dusk together can read as a suggestive setup. | "sits **upright** on the edge of a **neatly made** bed, **both feet on the floor**", in a "family home", "early evening" |
+| "Photorealistic, warm, **intimate**" and "honest unretouched **skin**" | "Intimate" and "skin" are frequent triggers. | Removed. Replaced by "an everyday snapshot, like a photo shared in a family group chat" |
+| "**exhausted** … slightly **swollen eyes**", "**no make-up**", "no **glamour make-up**" | Body and beauty words, even in the AVOID list, steer the model towards a beauty shot. | "calm and quietly tired: an ordinary first week at home with a new baby". No make-up words at all |
+
+**Kept unchanged:** 16:9 landscape at 1920×1080, the phone-snapshot look, a South Indian woman of about 30, the dusty-maroon kurta, the cream wrap, the red-and-white thread on the baby's wrist, the hidden faces, the dusk window and warm lamp, the household details, and the family resemblance to Ira.
+
+**If ChatGPT still refuses, try these in order:**
+1. **Start a new chat.** A chat that has already refused once tends to stay cautious. Re-attach the Part 1 images and paste the v2 prompt.
+2. **Remove the bed.** Replace "sits upright on the edge of a neatly made bed with a printed cotton bedsheet, both feet on the floor" with "sits upright on a simple wooden chair beside a neatly made bed". Everything else stays.
+3. **Add the thread in a second step.** Generate the image without the thread sentence. Then ask, in the same chat: "Edit this image: add a thin red-and-white braided cotton thread around the baby's tiny wrist, matching the bracelet in the attached S17."
 
 ---
 
