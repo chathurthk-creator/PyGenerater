@@ -38,7 +38,7 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 
 | # | Frame | Scene | Prompt completed | Generated | Reviewed | Approved | Final filename |
 |---|---|---|---|---|---|---|---|
-| 1 | P01 | P01 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P01.webp` |
+| 1 | P01 | P01 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P01.webp` |
 | 2 | P02 | P02 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P02.webp` |
 | 3 | P07 | P07 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P07.webp` |
 | 4 | P08 | P08 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P08.webp` |
@@ -78,4 +78,7 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 | 37 | P53 | P53 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P53.webp` |
 | 38 | P54 | P54 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P54.webp` |
 
-**Totals:** 38 frames to generate · 38 prompts completed · 0 generated · 0 reviewed · 0 approved.
+**Totals:** 38 frames to generate · 38 prompts completed · 1 generated · 1 reviewed · 0 approved.
+
+**Review notes:**
+- **P01:** ChatGPT v1, 1672x941; reviewed 7 Dec 2026, recommended for approval. Candidate kept as `stage4/candidates/P01_chatgpt_v1.webp`.

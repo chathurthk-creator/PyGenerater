@@ -521,6 +521,8 @@ frame(id="P54", scene="P54", title="The last shot: the window and the horizon",
  checks=["Window framing matches S27", "Dish aimed at Earth", "Ridge horizon as REF_HORIZON", "Empty dark stretch of horizon for the blink"],
  note="The single cold white-blue blink is added in the edit, never in the image.")
 
+import json
+STATUS = json.load(open(os.path.join(ROOT, "stage4", "07_scene_status.json"), encoding="utf-8"))
 # ---------------------------------------------------------------- checks
 ids = [f["scene"] for f in F]
 assert sorted(set(ids)) == sorted(BUDGET), set(BUDGET) ^ set(ids)
@@ -706,7 +708,13 @@ for f in F:
         c.append("| — | %s | %s | n/a (approved reference) | n/a | n/a | ✅ (REF_MEERA_PHOTO, approved 7 Dec 2026) | `references/REF_MEERA_PHOTO_v2_thread_patch.webp` |" % (f["id"], f["scene"]))
         continue
     n += 1
-    c.append("| %d | %s | %s | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/%s.webp` |" % (n, f["id"], f["scene"], f["id"]))
-c.append("\n**Totals:** 38 frames to generate · 38 prompts completed · 0 generated · 0 reviewed · 0 approved.\n")
+    st = STATUS.get(f["id"], {})
+    mk = lambda k: "✅" if st.get(k) else "☐"
+    c.append("| %d | %s | %s | ✅ | %s | %s | %s | `stage4/scenes/%s.webp` |" % (n, f["id"], f["scene"], mk("generated"), mk("reviewed"), mk("approved"), f["id"]))
+cnt = lambda k: sum(1 for f in F if f.get("mode") != "none" and STATUS.get(f["id"], {}).get(k))
+c.append("\n**Totals:** 38 frames to generate · 38 prompts completed · %d generated · %d reviewed · %d approved.\n" % (cnt("generated"), cnt("reviewed"), cnt("approved")))
+notes = [(k, v) for k, v in STATUS.items() if v.get("note")]
+if notes:
+    c.append("**Review notes:**\n" + "\n".join("- **%s:** %s. Candidate kept as `stage4/%s`." % (k, v["note"], v.get("candidate", "?")) for k, v in notes) + "\n")
 open(os.path.join(ROOT, "stage4", "07_image_generation_checklist.md"), "w", encoding="utf-8").write("\n".join(c))
 print("frames to generate:", len(GEN), "| scenes covered:", len(set(ids)), "| budget:", len(BUDGET))
