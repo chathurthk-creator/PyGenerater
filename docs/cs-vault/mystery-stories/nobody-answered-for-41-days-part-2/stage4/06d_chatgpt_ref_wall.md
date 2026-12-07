@@ -128,3 +128,14 @@ ChatGPT can't paste an uploaded photo exactly; it always redraws it. Options:
 6. **Unchanged:** ChatGPT's white border, the red sliver below the print, and everything else.
 
 **What changed:** 18,561 pixels, all inside the print opening (x 1503–1650, y 390–529). **The left panel and the rest of the right panel are pixel-identical** to ChatGPT's image. The script is kept as `review/REF_WALL_composite_script.py`.
+
+---
+
+## 7. Approved (7 Dec 2026)
+
+You approved `REF_WALL_composite_v1`. The final file is `references/REF_WALL.webp`:
+- **Size:** exactly 1920 × 1080, a Lanczos upscale of the composite.
+- **Scale:** 1.1483 horizontally and 1.1477 vertically. The 0.05% difference is the source's rounding from 16:9 and can't be seen.
+- **Format:** lossless WebP.
+- **No visual changes:** nothing was cropped, regenerated or retouched.
+- **Backups kept:** `references/REF_WALL_composite_v1.png`, `candidates/REF_WALL_chatgpt_v1.webp` and `candidates/REF_WALL_gemini_v1.webp`.

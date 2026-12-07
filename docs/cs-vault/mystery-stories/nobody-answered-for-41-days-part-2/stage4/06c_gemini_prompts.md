@@ -239,12 +239,12 @@ Three candidates came in at 1672 × 941. That matches Part 1's frames, so it's c
 
 ---
 
-## Stage 4a approval status (7 Dec 2026)
+## Stage 4a approval status (7 Dec 2026): **all four references APPROVED**
 
 | Reference | Status | Final file | Original kept as backup |
 |---|---|---|---|
 | REF_MEERA_PHOTO | ✅ **APPROVED** (7 Dec 2026) | `references/REF_MEERA_PHOTO_v2_thread_patch.webp` (1920 × 1080, lossless WebP) and `.png` (the same pixels) | `candidates/REF_MEERA_PHOTO_gemini_v1.webp`, `candidates/REF_MEERA_PHOTO_gemini_v2.webp` |
-| REF_WALL | **Pending your review:** ChatGPT board plus the exact approved photo composited into the print (`06d_chatgpt_ref_wall.md` section 6) | `references/REF_WALL_composite_v1.png` (not yet approved) | `candidates/REF_WALL_gemini_v1.webp`, `candidates/REF_WALL_chatgpt_v1.webp` |
+| REF_WALL | ✅ **APPROVED** (7 Dec 2026): ChatGPT board with the exact approved Meera photo composited into the print | `references/REF_WALL.webp` (1920 × 1080, lossless WebP, Lanczos upscale of the approved composite; no visual changes) | `references/REF_WALL_composite_v1.png` (approved composite, 1672 × 941), `candidates/REF_WALL_chatgpt_v1.webp`, `candidates/REF_WALL_gemini_v1.webp` |
 | REF_RECORDER | ✅ **APPROVED** | `references/REF_RECORDER.webp` (1672 × 941, byte-identical to the candidate) | `candidates/REF_RECORDER_gemini_v1.webp` |
 | REF_HORIZON | ✅ **APPROVED** | `references/REF_HORIZON.webp` (1672 × 941, byte-identical to the candidate). The horizon stays empty; the P54 blink is added in the edit | `candidates/REF_HORIZON_gemini_v1.webp` |
 
