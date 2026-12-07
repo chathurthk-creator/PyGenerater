@@ -83,3 +83,27 @@ ChatGPT redraws the whole picture every time, so a one-shot board can drift: the
 - [ ] Photorealistic and consistent with Part 1's S14/S28 look.
 
 When you send the result, I'll check it against this list and S14/S28, and report anything off. REF_WALL stays pending until you approve it.
+
+---
+
+## 5. Review of ChatGPT candidate v1 (7 Dec 2026)
+
+**File:** `candidates/REF_WALL_chatgpt_v1.webp`, 1672 × 941 (16:9), kept unchanged as a backup. **Status: pending.**
+
+| Check | Result |
+|---|---|
+| Format | ✅ 16:9, two equal panels (split at x ≈ 836), no captions, labels or visible watermark. ⚠️ 1672 × 941, below 1920 × 1080; send ChatGPT's own download if it's larger. |
+| Left panel vs Image 1 | ✅ Same angle, padding, frame, rivets, hatch edge, strip lamp, ledge, light and domed pins. |
+| Ultrasound, beach photo | ✅ Preserved. Sisters from behind, maroon left, off-white right, her arm over the maroon sister's shoulders (S28). No faces. |
+| **Red circle** | ✅ **Now in the third row**, matching S14/S28. Only one circle. No pencil marks. |
+| Calendar numbers | ⚠️ Garbled pseudo-numbers, semi-legible up close, as in the Gemini version. Not real dates; acceptable at film scale. |
+| Right panel matches left | ✅ Same items, positions and light; only small drawing differences, as expected from ChatGPT. |
+| Sliver of red | ✅ A small arc of the red circle shows just below the print. |
+| **The pinned print** | ⚠️ **Not the exact approved photograph; ChatGPT redrew it.** The composition is close (lamp left, Meera in maroon on the bed, cream-wrapped baby, nightstand), but the window is cropped off, the room is simplified, and her face is drawn turned slightly towards the camera (still in shadow, and too small to identify at this size). This breaks requirement 3. |
+
+### Verdict: very close; one fix needed for requirement 3
+
+ChatGPT can't paste an uploaded photo exactly; it always redraws it. Options:
+- **A, recommended, done by me with your permission:** composite the **exact approved REF_MEERA_PHOTO** into the inside of ChatGPT's print. It keeps ChatGPT's white border, pin, slight tilt and red sliver, matched to the wall's warm light, softness and grain. This is a pixel composite of your two approved/pending images; no generation. The print is close to 4:3, so the approved photo would be printed cropped to 4:3, keeping the lamp, Meera and the baby (only part of the window side is trimmed, as a real print would be). I'd show you before and after.
+- **B, in ChatGPT:** ask it to redo the print. It will still be a redraw, never the exact photo.
+- **C:** accept as is.
