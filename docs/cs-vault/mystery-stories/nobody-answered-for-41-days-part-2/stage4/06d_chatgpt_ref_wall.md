@@ -107,3 +107,24 @@ ChatGPT can't paste an uploaded photo exactly; it always redraws it. Options:
 - **A, recommended, done by me with your permission:** composite the **exact approved REF_MEERA_PHOTO** into the inside of ChatGPT's print. It keeps ChatGPT's white border, pin, slight tilt and red sliver, matched to the wall's warm light, softness and grain. This is a pixel composite of your two approved/pending images; no generation. The print is close to 4:3, so the approved photo would be printed cropped to 4:3, keeping the lamp, Meera and the baby (only part of the window side is trimmed, as a real print would be). I'd show you before and after.
 - **B, in ChatGPT:** ask it to redo the print. It will still be a redraw, never the exact photo.
 - **C:** accept as is.
+
+---
+
+## 6. Composite: the exact approved photo in the print (option 1, 7 Dec 2026)
+
+**File:** `references/REF_WALL_composite_v1.png` (1672 × 941, lossless). **Status: pending your review.**
+**Backup:** `candidates/REF_WALL_chatgpt_v1.webp`, unchanged.
+**Comparisons:** `review/REF_WALL_composite_before_after.png` (print close-up) and `review/REF_WALL_full_before_after.png` (whole board).
+
+**How it was made (no generation):**
+1. **Source:** the approved `REF_MEERA_PHOTO_v2_thread_patch` (the PNG and WebP have identical pixels).
+2. **Crop:** x 175–1395 of 1920, full height (1220 × 1080, ratio 1.13), to fit the print's opening. Meera, the baby, the maroon kurta and dupatta, the cream wrap, the bed and the nightstand are all inside. Only the lamp's left half and the window side are trimmed.
+3. **Fit:** a perspective warp onto the four inner corners of ChatGPT's print, so it follows the print's tilt and angle.
+4. **Match:**
+   - Colour and contrast pulled 60% towards ChatGPT's print, for the wall's warm light.
+   - A 0.6 px softening.
+   - Grain matched to the flat area inside ChatGPT's print.
+5. **Kept on top:** ChatGPT's magnet pin and its shadow.
+6. **Unchanged:** ChatGPT's white border, the red sliver below the print, and everything else.
+
+**What changed:** 18,561 pixels, all inside the print opening (x 1503–1650, y 390–529). **The left panel and the rest of the right panel are pixel-identical** to ChatGPT's image. The script is kept as `review/REF_WALL_composite_script.py`.
