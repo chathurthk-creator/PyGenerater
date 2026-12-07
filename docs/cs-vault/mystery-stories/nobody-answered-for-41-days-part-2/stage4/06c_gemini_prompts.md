@@ -201,3 +201,38 @@ AVOID: No readable text, letters or numbers anywhere. No logos, flags, watermark
 4. **REF_HORIZON.**
 
 REF_RECORDER and REF_HORIZON don't depend on Meera's photo, so you can generate them while REF_MEERA_PHOTO is being fixed if you like. Approval still happens in this order. Scene prompts for the 38 new frames wait until all four references are approved.
+
+---
+
+## Review round 2 (7 Dec 2026): four Gemini candidates
+
+Saved for the record in `candidates/`: `REF_MEERA_PHOTO_gemini_v2.webp` (1920 × 1080), `REF_WALL_gemini_v1.webp`, `REF_RECORDER_gemini_v1.webp` and `REF_HORIZON_gemini_v1.webp` (each 1672 × 941, the same size as Part 1's frames). **None is marked approved yet.**
+
+### REF_MEERA_PHOTO v2: one fix left
+| Check | Result |
+|---|---|
+| Face | ✅ Fixed. Hair and shadow now hide her eye, nose and mouth. |
+| Framed photos | ✅ Removed. |
+| Thread on Meera's wrist | ✅ Removed. |
+| Clothing, resemblance, room | ✅ Unchanged from v1, all good. |
+| **Baby's thread** | ❌ **Changed by the edits.** It is now a red band with white dots, like beads, not the thin twisted red-and-white cord of S17 that v1 had. That's your rule 1. |
+| Baby's face | ⚠️ Still in profile (the optional edit). Acceptable. |
+| Watermark | ⚠️ Partly visible at the right edge, bottom corner. I'll crop it out in finishing. |
+
+**Fix (pick one):**
+- **A, in Gemini:** attach S17 and send: `Edit this image: replace the band on the baby's tiny wrist with a thin twisted cord of red and white cotton threads spiralling together, exactly like the bracelet in the attached image. Change nothing else.`
+- **B, done by me:** paste v1's baby wrist and thread (which matched S17) into v2. This is a pixel patch of your own two images, with no generation. I'd show you before and after.
+
+### REF_WALL v1: panel A good; panel B must be redone
+- **Panel A:** ✅ ultrasound, beach photo and calendar, in S28/S14 order, with domed pins, strip lamp, hatch edge and no hand. The beach photo follows S28 (the off-white sister's arm over the maroon sister's shoulders). Film canon wins over the prompt's wording, so that's correct. ⚠️ The red circle is in the **fourth** row (S28/S14: the **third**). ⚠️ The calendar's numbers are garbled but semi-legible; acceptable.
+- **Panel B:** ❌ **The pinned print is not REF_MEERA_PHOTO.** Gemini invented a different picture: Meera standing, short sleeves, face partly visible, a white knit wrap, no lamp or bed. Expected, since it was made before Meera's photo was final.
+- **Fix, after REF_MEERA_PHOTO is approved:** in a new chat, upload panel A on its own (I can crop it out for you) plus the approved REF_MEERA_PHOTO, and send: `Edit Image 1: move the red circle on the calendar up one row, to the third row. Then pin a small printed copy of Image 2 with one domed magnet pin directly over the red-circled square, so only a sliver of red shows at one edge. Change nothing else.` Keep the circle-move result as panel A and the pinned result as panel B.
+
+### REF_RECORDER v1: recommended for approval
+✅ Black, armoured, shoebox-sized, bolted to a bracket, fan grille. ✅ Burnt-orange diagonal stripes. ✅ **One** port under a domed amber seal with a wire loop. ✅ Pale green-grey display with abstract bars only. ✅ Panel 2: under the dark steel desk at floor level, cabinet beside it, floor grating, HALO's ring soft and high in the background. ✅ No text, people or red lights. No watermark visible.
+
+### REF_HORIZON v1: recommended for approval
+✅ Module with burnt-orange rings, the shed, the lattice mast and the dish in REF_MERIDIAN/S03 proportions. ✅ The dish is aimed up towards the pale-blue Earth at the upper middle. ✅ Jagged low ridge line. ✅ Banded gas giant low on the right, small sun at the upper left. ✅ Red mast beacon and two red marker posts only. ✅ **The horizon between the station and the gas giant is empty.** ✅ No aurora, people or text. ⚠️ Watermark sparkle at the bottom right, on plain ice; I'll crop it out.
+
+### Resolution
+Three candidates came in at 1672 × 941. That matches Part 1's frames, so it's consistent with the series, but it is below the 1920 × 1080 target. If Gemini's own download button gives you larger files, send those. Otherwise I'll scale to 1920 × 1080 in finishing, as Part 1's edit already did.
