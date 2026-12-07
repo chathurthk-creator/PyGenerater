@@ -39,7 +39,7 @@ Attentive viewers can do the subtraction a beat before Ira does.
   - How far away it was.
   - How "they" could hear Meridian with both transmitters dead.
   - Why they wanted the dish kept where it was.
-- **The only clue we give** is the single blink of light on the horizon (P54).
+- **The only clue we give** is the single blink of light on the horizon (P54): one faint **cold white-blue** light on the ridge line, away from the sun and the station's red lights. It is added in the edit; no generated image contains it.
 - **Why Part 1's HALO said "We couldn't hear" (S25).** Strictly, it was true of Earth. HALO left the rest out. This is consistent with what P53 reveals: it knew since day 19.
 
 ## 3. The Ira revelation is fair: Part 1 clues
@@ -100,8 +100,8 @@ Attentive viewers can do the subtraction a beat before Ira does.
 - **Station:**
   - **Rooms:** Part 1 layout only: console nook with porthole, galley with chessboard, bunk room with the photo wall, airlock and suit locker.
   - **The one new object** is the mission recorder under the console desk.
-  - **The dish points up at Earth in every Part 2 exterior.** The horizon is clear except for the single blink in P54.
-- **Bunk wall:** beach photo (the sisters from behind), ultrasound, calendar with the red circle on day 20. From P17 onwards, the printed photo of Meera and the baby is pinned **over the red circle**.
+  - **The dish points up at Earth in every Part 2 exterior.** The flat ice plain ends in a low line of jagged ice ridges (Part 1 S03, REF_MERIDIAN). The horizon is clear except for the single cold white-blue blink in P54, composited in the edit.
+- **Bunk wall (canonical: Part 1 S14/S28, master REF_WALL):** left to right: ultrasound, beach photo (the sisters from behind), and a **printed white calendar grid with one red circle** on day 20. **No pencil crosses, no hanging pencil** (Part 1 S16's calendar is not used). From P17 onwards, the printed photo of Meera and the baby is pinned **over the red circle**.
 - **Meera:** about 30, dark hair loose, a faded cotton kurta. Shown only in the photo, face turned down to the baby and soft. Heard once (P26–P27).
 - **Baby Ira:** newborn, pale wrap, red-and-white thread on her wrist.
 - **Earth characters:**

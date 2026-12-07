@@ -273,7 +273,7 @@ def main(src_dir):
           ["Exactly the S14/S28 wall: same items, same order, same pins, same circle position.",
            "Panel A = before (as last seen on day 41). Panel B = after P17, the Meera photo pinned over the circle.",
            "Sisters in the beach photo seen from behind only. Calendar numbers small and soft, not legible.",
-           "Calendar style = S14/S28 printed grid (see the S16 decision in 06_reference_assets.md).",
+           "Calendar = S14/S28 printed white grid, ONE red circle. No pencil crosses, no hanging pencil.",
            "No hands, no people. Warm strip-lamp light, faint amber edge from HALO off-screen."])
     board("REF_HORIZON", "REF_HORIZON · Outpost Meridian to the horizon", common, SOURCES["REF_HORIZON"], src, guide_horizon,
           [((8, 9, 14), "airless sky"), (ICE, "blue-white ice"), ((214, 160, 110), "gas giant"), ((150, 200, 255), "Earth point"), ((220, 40, 40), "marker red")],

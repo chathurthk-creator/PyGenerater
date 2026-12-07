@@ -126,7 +126,7 @@ AVOID: No studio lighting, no posed portrait, no looking at the camera, no clear
 
 ![REF_WALL preview](previews/REF_WALL_preview.png)
 
-**Description:** one master for the wall. It ends Part 1's mismatch between S16 and S28.
+**Description:** one master for the wall. It ends Part 1's mismatch between S16 and S28. **Decided:** the S14/S28 version is canonical for Part 2: a printed white calendar grid, one red circle, no pencil crosses, no hanging pencil.
 - **Panel A** is the wall exactly as it appears on screen in Part 1 S14/S28, without Ira's hand. Left to right:
   - The black-and-white ultrasound.
   - The beach photo of the two sisters from behind, the largest item.
@@ -142,15 +142,15 @@ AVOID: No studio lighting, no posed portrait, no looking at the camera, no clear
 ```
 FORMAT: 16:9 landscape, 1920x1080, cinematic composition with clear negative space.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands.
-SUBJECT: An environment reference board with two photorealistic panels side by side, both showing the same section of Ira's personal wall beside her bunk inside Outpost Meridian, in a flat-on medium close view: a quilted, diamond-stitched, silver-grey padded insulation panel in a riveted metal frame, slightly worn, with a small warm strip lamp at the upper left and the curved metal edge of a round hatch at the far left. Pinned to the padded panel with small domed metal magnet pins, from left to right: (1) a black-and-white ultrasound printout with a white border, slightly tilted; (2) the largest item, a printed beach photograph with a white border: two South Asian women seen from behind, sitting close together on the sand at the shoreline at sunset, both with dark hair tied up in loose buns, the woman on the left in a dark maroon top with her arm around the shoulders of the woman on the right in a loose off-white top; (3) a printed white paper wall calendar with a grid of small numbered day squares, one square in the third row circled in red marker. Match the arrangement, proportions, pins and circle position in the attached Part 1 frames S28 and S14 exactly, but with no hand in the frame. LEFT PANEL ('before'): exactly that. RIGHT PANEL ('after'): the identical wall, plus one new item: a small printed copy of the attached photograph of Meera with her baby, pinned with one domed magnet pin directly over the red-circled square, covering the circle so that only a sliver of red shows at one edge. Soft warm light from the strip lamp, a faint amber edge from HALO off-screen to the right.
+SUBJECT: An environment reference board with two photorealistic panels side by side, both showing the same section of Ira's personal wall beside her bunk inside Outpost Meridian, in a flat-on medium close view: a quilted, diamond-stitched, silver-grey padded insulation panel in a riveted metal frame, slightly worn, with a small warm strip lamp at the upper left and the curved metal edge of a round hatch at the far left. Pinned to the padded panel with small domed metal magnet pins, from left to right: (1) a black-and-white ultrasound printout with a white border, slightly tilted; (2) the largest item, a printed beach photograph with a white border: two South Asian women seen from behind, sitting close together on the sand at the shoreline at sunset, both with dark hair tied up in loose buns, the woman on the left in a dark maroon top with her arm around the shoulders of the woman on the right in a loose off-white top; (3) a printed white paper wall calendar with a grid of small numbered day squares, one square in the third row circled in red marker; the calendar has no pencil marks and nothing hanging beside it. Match the arrangement, proportions, pins and circle position in the attached Part 1 frames S28 and S14 exactly, but with no hand in the frame. LEFT PANEL ('before'): exactly that. RIGHT PANEL ('after'): the identical wall, plus one new item: a small printed copy of the attached photograph of Meera with her baby, pinned with one domed magnet pin directly over the red-circled square, covering the circle so that only a sliver of red shows at one edge. Soft warm light from the strip lamp, a faint amber edge from HALO off-screen to the right.
 CONTINUITY: Match the attached Part 1 frames S28 and S14 exactly for every item on the wall, and REF_MERIDIAN and S19 for the bunk-room materials and light. The two women in the beach photo are seen from behind only; no faces. The calendar's numbers are small and soft, not legible.
-AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers. No hands or people in this board. No pencil X marks on the calendar, no other photos or landscape prints on the wall.
+AVOID: No readable text, letters or numbers anywhere (screens show only soft abstract glowing lines; all messages are added later in the edit). No logos, flags, watermarks or mission names. No robots, androids or humanoid AI. No aliens, monsters or weapons. No cartoon, anime or 3D-game look. No extra people. No distorted hands or fingers. No hands or people in this board. No pencil X marks or crosses on the calendar, no hanging pencil, no other photos or landscape prints on the wall.
 ```
 
 **Acceptance checklist:**
 - [ ] Same three items, same order, same domed pins as S14/S28.
 - [ ] The sisters are seen from behind: maroon top on the left, off-white on the right, hair in buns.
-- [ ] One red circle, third row.
+- [ ] Printed white calendar grid with one red circle in the third row. **No pencil crosses, no hanging pencil.**
 - [ ] No hand.
 - [ ] Panel B: Meera's photo pinned over the circle, with a sliver of red visible.
 - [ ] Calendar numbers not legible.
@@ -204,7 +204,7 @@ AVOID: No readable text, letters or numbers anywhere (screens show only soft abs
 | Scene | Use |
 |---|---|
 | P07 | Low angle from the ice: the dish, then a tilt down to the horizon. P07 is generated from this reference |
-| P54 | **The final shot:** through the galley window (framed as Part 1 S27), the mast, the dish and the horizon. The blink is composited in the edit inside the empty zone |
+| P54 | **The final shot:** through the galley window (framed as Part 1 S27), the mast, the dish and the horizon. The single faint **cold white-blue** blink is composited in the edit inside the empty zone, on the ridge line, away from the sun and the red lights. It is **not** part of REF_HORIZON |
 | P08, P25 | Background view through the console-nook porthole |
 
 ---
@@ -224,7 +224,7 @@ AVOID: No readable text, letters or numbers anywhere (screens show only soft abs
 
 ---
 
-## Continuity issues found: **waiting for your approval** (Stage 3 not changed)
+## Continuity issues found: **all resolved** (approved 7 Dec 2026, applied to Stage 3)
 
 Preparing these references meant checking every Part 1 image that Stage 3 cites against Part 1's actual scene list. I found these issues. **I have not edited any Stage 3 document.**
 
@@ -241,4 +241,9 @@ Preparing these references meant checking every Part 1 image that Stage 3 cites 
 - **The bracelet as Meera's gift:** Part 1's REF_IRA already describes the bracelet as "a gift from her sister", so P15 is consistent.
 - **The wall order:** Part 1's S14 *prompt* asked for beach photo, ultrasound, calendar, but the approved Part 1 *images* show ultrasound, beach photo, calendar. The film is canon, and REF_WALL follows the images.
 
-If you approve fixes 1–5, I'll apply them to `_build/story.py`, rebuild all three Stage 3 documents, and send you the diff. None of the fixes changes the story, the dialogue, the timings or the scene order.
+**Status:**
+- **Fixes 1–5:** approved and applied to `_build/story.py` and `_build/script_notes.md`, and all three Stage 3 documents were rebuilt.
+- **Only these changed:** the visual and image fields of P07, P15, P18 and P54, and three continuity notes.
+- **Unchanged:** dialogue, on-screen text, story, scene order and timings. The runtime is still 12:27.8.
+- **Issue 6 (the calendar):** decided as the S14/S28 version. That decision is applied to the REF_WALL prompt and checklist.
+- **The other three reference prompts are unchanged.**

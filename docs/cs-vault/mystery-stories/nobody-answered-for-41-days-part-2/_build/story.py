@@ -116,7 +116,8 @@ SCENES = [
     # ------------------------------------------------------------------ ACT 1 — DAY 42
     dict(id="P07", act="Act 1 — The consequence", day="Day 42", speed=1.0,
          visual="Exterior, low angle from the ice: the 30 m mast and the 4 m dish, now pointing up at a "
-                "pale blue point of light. Beyond, the flat ice runs to a sharp horizon.",
+                "pale blue point of light. Beyond, the flat ice plain runs to a low line of jagged ice ridges "
+                "on the horizon (as in Part 1 S03 and REF_MERIDIAN).",
          camera="Slow tilt from the dish down to the horizon line; hold on the horizon a beat too long.",
          image="NEW · P07",
          sound="Thin exterior wind tone (airless: felt rather than heard), the dish motor's faint settle. "
@@ -221,7 +222,7 @@ SCENES = [
                 "red-and-white thread. B: Ira's LEFT wrist on the desk, the same red-and-white thread, "
                 "worn and faded.",
          camera="A: slow push. Cross-dissolve on the matching threads into B: static.",
-         image="NEW · P15a (baby's wrist) + REUSE Part 1 REF_IRA wrist detail / S22 hand",
+         image="NEW · P15a (baby's wrist) + REUSE Part 1 REF_IRA wrist detail / S17 hand",
          sound="The piano holds one note through the dissolve.",
          events=[
              ("N", "Around the baby's wrist was a thread of red and white.",
@@ -255,9 +256,9 @@ SCENES = [
          ]),
     dict(id="P18", act="Act 1 — Meera", day="Day 43", speed=0.95,
          visual="Ira sitting on the bunk edge, back to camera, looking at the wall. The bunk-room HALO "
-                "ring glows on the left.",
+                "ring glows softly in frame; its side follows the camera angle.",
          camera="Static wide, very slow drift.",
-         image="NEW · P18 (match Part 1 S30 bunk-room layout)",
+         image="NEW · P18 (match Part 1 S19/S34 bunk room)",
          sound="HALO chime. Room tone. The piano motif's last two notes after HALO's line.",
          events=[
              ("IRA", "She's real.", "Barely above a whisper."),
@@ -725,12 +726,15 @@ SCENES = [
               "the repair: Part 1 S11–S13, S20–S21.)"),
          ]),
     dict(id="P54", act="Ending — The 312th message", day="", speed=0.90,
-         visual="Through the porthole (Part 1 porthole framing): the mast and the dish, aimed at Earth, "
-                "and beyond them the long flat ice to the horizon. On the horizon, far off, a single faint "
-                "light blinks once, then is gone.",
+         visual="Through the galley's small round window (Part 1 S27 framing): the mast and the dish, aimed "
+                "at Earth, and beyond them the long flat ice plain ending in a low line of jagged ice ridges "
+                "on the horizon. On the ridge line, far off, a single faint cold white-blue light (the colour "
+                "of the 312th message) blinks once, then is gone. It sits away from the sun and from the "
+                "station's red marker lights and mast beacon. The light is added in the edit; the generated "
+                "image and REF_HORIZON show an empty horizon.",
          camera="Very slow push towards the horizon through the glass. The light blinks once at about 70% "
                 "of the shot.",
-         image="NEW · P54 (match Part 1 S29 porthole)",
+         image="NEW · P54 (match Part 1 S27 galley window; REF_HORIZON; blink composited in the edit)",
          sound="Everything drops out but the station bed. On the blink: one faint, distant beat of the "
                "horizon carrier. Then the felt-piano motif's first two notes, unresolved.",
          events=[
