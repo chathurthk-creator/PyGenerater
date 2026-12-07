@@ -236,3 +236,26 @@ Saved for the record in `candidates/`: `REF_MEERA_PHOTO_gemini_v2.webp` (1920 ×
 
 ### Resolution
 Three candidates came in at 1672 × 941. That matches Part 1's frames, so it's consistent with the series, but it is below the 1920 × 1080 target. If Gemini's own download button gives you larger files, send those. Otherwise I'll scale to 1920 × 1080 in finishing, as Part 1's edit already did.
+
+---
+
+## Stage 4a approval status (7 Dec 2026)
+
+| Reference | Status | Final file | Original kept as backup |
+|---|---|---|---|
+| REF_MEERA_PHOTO | **Patched; awaiting your approval** | `references/REF_MEERA_PHOTO_v2_thread_patch.png` (1920 × 1080, lossless PNG) | `candidates/REF_MEERA_PHOTO_gemini_v1.webp`, `candidates/REF_MEERA_PHOTO_gemini_v2.webp` |
+| REF_WALL | **On hold** until REF_MEERA_PHOTO is approved | — | `candidates/REF_WALL_gemini_v1.webp` (panel B's invented photo will **not** be used) |
+| REF_RECORDER | ✅ **APPROVED** | `references/REF_RECORDER.webp` (1672 × 941, byte-identical to the candidate) | `candidates/REF_RECORDER_gemini_v1.webp` |
+| REF_HORIZON | ✅ **APPROVED** | `references/REF_HORIZON.webp` (1672 × 941, byte-identical to the candidate). The horizon stays empty; the P54 blink is added in the edit | `candidates/REF_HORIZON_gemini_v1.webp` |
+
+### How the REF_MEERA_PHOTO thread patch was made (option B)
+- **Source of the thread:** the first Gemini version (v1), whose twisted red-and-white cord matched S17.
+- **Method:** v1 was aligned to v2 with feature matching. The v1 cord was then reshaped to follow the exact path of v2's band, row by row, and blended in with a 1-pixel feathered edge. No colour correction, no generation.
+- **What changed:** only **820 pixels**, all inside a 28 × 51 pixel box at the baby's wrist (x 1018–1045, y 656–706). **Every other pixel is identical to v2.** Saved as lossless PNG so the rest of the image isn't re-compressed.
+- **Before/after:** `review/REF_MEERA_PHOTO_thread_patch_compare.png` (v2, patched, v1 source, S17).
+- **Still to do at finishing, after approval:** the Gemini watermark at the right edge of the bottom corner is unchanged, as you asked ("preserve everything else"). It is cropped out when P14 is finished.
+
+### REF_WALL plan (after REF_MEERA_PHOTO is approved)
+1. Correct panel A's red circle from the fourth row to the **third** row, matching S14/S28.
+2. Make panel B from the corrected panel A, with the **approved** REF_MEERA_PHOTO pinned over the circle (a sliver of red showing). Gemini's invented photo in candidate v1 is not used.
+3. Bring the result to you for approval.
