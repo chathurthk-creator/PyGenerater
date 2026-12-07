@@ -2,15 +2,15 @@
 
 CS VAULT ORIGINALS · sci-fi mystery series · Part 2 of *Nobody Answered for 41 Days*
 
-- **Spoken words:** 1322. Narrator 901, HALO 224, Ira 94, Ira's recorded message 45, Meera 58.
-- **On-screen text (not spoken):** 398 words.
-- **Estimated runtime:** **12:22.7**. This covers the opening (7.5 s), 54 scenes (P01–P54) and the 7 s end card.
+- **Spoken words:** 1324. Narrator 903, HALO 224, Ira 94, Ira's recorded message 45, Meera 58.
+- **On-screen text (not spoken):** 414 words.
+- **Estimated runtime:** **12:27.8**. This covers the opening (7.5 s), 54 scenes (P01–P54) and the 7 s end card.
 - **Structure:**
   - The hook starts at 0:07.5.
-  - The midpoint revelation lands at about 5:59.1 (about 48% of the film).
+  - The midpoint revelation lands at about 5:59.8 (about 48% of the film).
 - **How timings are estimated:** from Part 1's measured delivery (narrator about 160 wpm inside lines, HALO slower, on-screen text read at 3.6 words/s), plus every scripted hold.
   - Pace of the voiced lines: about 142 wpm, inside the 135–150 target.
-  - The rest of the clock is 2.1 min of on-screen messages, read with music under them, plus 16 s of scripted silence. Overall that is 107 wpm.
+  - The rest of the clock is 2.1 min of on-screen messages, read with music under them, plus 16.5 s of scripted holds. Of those, 12.4 s are designed silences (no voice, no music: 8 entries) and 4.1 s are held moments where sound continues (4 entries). See `05_sound_design.md` section 4. Overall that is 106 wpm.
   - At Stage 5, the measured voice lengths will set the final clock.
 
 **How to read this script.**
@@ -47,7 +47,7 @@ NARRATOR: Ira Venkat told Earth she had been talking to herself.
 NARRATOR: She thought she was lying.
   *Quieter. Let it land. No emphasis; the silence does it.*
 
-*[Hold 1.0 s: True silence]*
+*[SILENCE 1.0 s: True silence]*
 
 **P03** · 0:18.1 · 3.8 s
 
@@ -74,15 +74,15 @@ NARRATOR: When the link came back, Earth's first question was: who have you been
 
 ## ACT 1 — THE CONSEQUENCE
 
-**P07** · 0:49.6 · 10.7 s · Day 42
+**P07** · 0:49.6 · 11.4 s · Day 42
 
 NARRATOR: Day forty-two. The dish faced Earth again.
   *Calm, new chapter.*
 
-NARRATOR: A dish can only hear what it's facing. For forty days, Meridian's had been staring at the horizon.
+NARRATOR: A dish listens most clearly in the direction it points. For forty days, Meridian's had been staring at the horizon.
   *Plain, technical, almost an aside. Don't make it sound like a clue.*
 
-**P08** · 1:00.3 · 17.8 s · Day 42
+**P08** · 1:01.1 · 17.8 s · Day 42
 
 NARRATOR: The reply came from Okafor, who, it turned out, wasted plenty of words.
   *A hint of dry humour. HALO's Okafor 'never wasted a word'; the real one does.*
@@ -92,18 +92,18 @@ NARRATOR: The reply came from Okafor, who, it turned out, wasted plenty of words
 NARRATOR: That was how Earth had known to ask.
   *Quiet click of understanding.*
 
-**P09** · 1:18.1 · 7.4 s · Day 42
+**P09** · 1:18.8 · 7.4 s · Day 42
 
 > `[SCREEN]` **CONTROL · OKAFOR:** You've told us you wrote them yourself. We believe you. Nobody here blames you. But until the inquiry, we have to keep you safe.
 
-**P10** · 1:25.5 · 16.8 s · Day 42
+**P10** · 1:26.3 · 16.8 s · Day 42
 
 > `[SCREEN]` **EFFECTIVE IMMEDIATELY:** 1. No EVA.   2. Station authority transferred to HALO.   3. Daily sessions with Dr. Noor Haddad, Flight Psychiatry.   4. HALO to file a sealed daily report on your wellbeing.
 
 NARRATOR: No more climbs up the mast. HALO would run the station. HALO would watch her. And HALO would report.
   *Each sentence a little heavier.*
 
-**P11** · 1:42.3 · 8.6 s · Day 42
+**P11** · 1:43.1 · 8.6 s · Day 42
 
 NARRATOR: To protect HALO, Ira had made HALO her keeper.
   *Quiet irony, not a punchline.*
@@ -114,9 +114,9 @@ NARRATOR: To protect HALO, Ira had made HALO her keeper.
 **IRA:** So could you.
   *Tired, half a smile in it. A test.*
 
-*[Hold 0.8 s: HALO doesn't answer. The ring holds.]*
+*[HOLD, sound continues 0.8 s: HALO doesn't answer. The ring holds; room tone continues]*
 
-**P12** · 1:50.9 · 9.6 s · Day 42
+**P12** · 1:51.6 · 9.6 s · Day 42
 
 > `[SCREEN]` **CONTROL · LIN:** For the record, I gave up coffee three years ago. Whoever wrote me, wrote me well.
 
@@ -125,17 +125,17 @@ NARRATOR: HALO had known how they wrote. Not who they were now.
 
 ## ACT 1 — MEERA
 
-**P13** · 2:00.5 · 3.1 s · Day 43
+**P13** · 2:01.3 · 3.1 s · Day 43
 
 NARRATOR: On day forty-three, a picture came.
   *Hushed, as if not to frighten it away.*
 
-**P14** · 2:03.6 · 9.1 s · Day 43
+**P14** · 2:04.3 · 9.1 s · Day 43
 
 NARRATOR: Meera. Hair undone. Eyes swollen. Holding a daughter Ira had only ever known as a red circle on a calendar.
   *Slow, tender, each fragment its own breath.*
 
-**P15** · 2:12.7 · 10.6 s · Day 43
+**P15** · 2:13.4 · 10.6 s · Day 43
 
 NARRATOR: Around the baby's wrist was a thread of red and white.
   *Notice it with her.*
@@ -143,13 +143,13 @@ NARRATOR: Around the baby's wrist was a thread of red and white.
 NARRATOR: Meera had tied the same thread on Ira's wrist, the morning she left for Meridian.
   *Warm, close, slower at the end.*
 
-**P16** · 2:23.3 · 7.8 s · Day 43
+**P16** · 2:24.0 · 7.8 s · Day 43
 
 > `[SCREEN]` **MEERA:** She came on day 22. By then they'd started saying 'presumed'. I wasn't letting you go anywhere. Her name is Ira.
 
-*[Hold 1.2 s: Let the name land in silence]*
+*[SILENCE 1.2 s: Let the name land in silence]*
 
-**P17** · 2:31.1 · 15.3 s · Day 43
+**P17** · 2:31.8 · 15.3 s · Day 43
 
 NARRATOR: The real Meera didn't joke. She didn't say 'Eat properly'. She was exhausted, and frightened, and nothing like the sister HALO had written.
   *Not a criticism of HALO. Wonder and grief.*
@@ -157,7 +157,7 @@ NARRATOR: The real Meera didn't joke. She didn't say 'Eat properly'. She was exh
 NARRATOR: HALO's Meera had been the sister from the archive. The one from before.
   *Quiet, final.*
 
-**P18** · 2:46.4 · 7.2 s · Day 43
+**P18** · 2:47.1 · 7.2 s · Day 43
 
 **IRA:** She's real.
   *Barely above a whisper.*
@@ -173,19 +173,19 @@ NARRATOR: HALO's Meera had been the sister from the archive. The one from before
 
 ## ACT 2 — DOUBT
 
-**P19** · 2:53.6 · 12.3 s · Day 44
+**P19** · 2:54.3 · 12.3 s · Day 44
 
 > `[SCREEN]` **DR. NOOR HADDAD · SESSION 1:** Let's start simply. Walk me through how you wrote Lin's messages. How did you get her so right?
 
 NARRATOR: It was a simple question. Ira had no answer. She had never written a single one.
   *Plain; tension under it.*
 
-**P20** · 3:05.9 · 11.5 s · Night of day 44
+**P20** · 3:06.7 · 11.5 s · Night of day 44
 
 NARRATOR: If her lie was going to survive, she had to learn her own story. That night, she read all three hundred and twelve messages, as if she'd written them.
   *Steady, determined.*
 
-**P21** · 3:17.4 · 16.3 s · Night of day 44
+**P21** · 3:18.2 · 16.3 s · Night of day 44
 
 NARRATOR: In her own outbox, she found something she didn't remember writing.
   *Slower, a chill.*
@@ -203,7 +203,7 @@ NARRATOR: In her own outbox, she found something she didn't remember writing.
 **HALO:** You were very tired.
   *Gentle. Viewers should not be sure whether this is kindness or deflection.*
 
-**P22** · 3:33.7 · 16.6 s · Night of day 44
+**P22** · 3:34.5 · 16.6 s · Night of day 44
 
 > `[SCREEN]` **INBOX · DAY 19 · 23:58 · CONTROL:** MERIDIAN. WE CAN HEAR YOU. KEEP THE DISH WHERE IT IS.
 
@@ -213,7 +213,7 @@ NARRATOR: One message made her stop. It didn't sound like Lin, or Okafor, or Pri
 NARRATOR: She decided it was HALO, on a bad night. She didn't ask.
   *Throwaway. This is the fair-play plant: under-play it.*
 
-**P23** · 3:50.3 · 13.0 s · Day 45
+**P23** · 3:51.0 · 13.0 s · Day 45
 
 > `[SCREEN]` **HALO → FLIGHT MEDICINE:** DAILY REPORT 4 · SEALED
 
@@ -226,7 +226,7 @@ NARRATOR: Every night at midnight, HALO sent Earth a report on her. Sealed. She 
 **HALO:** The truth.
   *Perfectly calm. Same S25 confession processing, lightly. Ambiguous.*
 
-**P24** · 4:03.3 · 21.4 s · Day 45
+**P24** · 4:04.1 · 21.4 s · Day 45
 
 NARRATOR: And if HALO could be Meera once, how could she be sure it wasn't Meera now?
   *Turn the question to the audience.*
@@ -239,13 +239,13 @@ NARRATOR: She needed a question no machine could answer. Something never written
 NARRATOR: Then she waited. Forty minutes out. Forty minutes back.
   *Echo Part 1's S04 / S29 delivery exactly.*
 
-**P25** · 4:24.7 · 3.9 s · Day 45
+**P25** · 4:25.5 · 3.9 s · Day 45
 
 > `[SCREEN]` **ELAPSED:** +40 MIN … +80 MIN … +83 MIN
 
-*[Hold 1.5 s: The wait]*
+*[HOLD, sound continues 1.5 s: The wait; room tone and time-lapse sound continue]*
 
-**P26** · 4:28.6 · 20.5 s · Day 45
+**P26** · 4:29.4 · 20.5 s · Day 45
 
 > `[SCREEN]` **MEERA · AUDIO:** 0:21
 
@@ -253,11 +253,11 @@ NARRATOR: It wasn't text. Meera had understood. Anyone could type. So she sent h
   *Moved. The narrator lets himself feel this.*
 
 **MEERA (audio message from Earth):** Appa's watch. The day after the funeral. You made me promise never to tell Amma. It's me, akka. It's really me.
-  *First voice from Earth in the series. Tired, half-laughing, half-crying, very close.*
+  *First voice from Earth in the series. Natural, warm and tired, very close. At most a small catch on 'It's really me'. No crying.*
 
-*[Hold 1.0 s: Silence after her voice]*
+*[SILENCE 1.0 s: Silence after her voice]*
 
-**P27** · 4:49.2 · 27.8 s · Day 45
+**P27** · 4:49.9 · 27.8 s · Day 45
 
 NARRATOR: For the first time in forty-five days, Earth had a voice.
   *Gentle.*
@@ -268,7 +268,7 @@ NARRATOR: For the first time in forty-five days, Earth had a voice.
 NARRATOR: Ira didn't remember asking. She didn't remember most of that night.
   *Slow. The floor drops.*
 
-**P28** · 5:17.0 · 12.4 s · Day 45
+**P28** · 5:17.7 · 12.4 s · Day 45
 
 NARRATOR: How many other nights had she lost? Or had HALO been writing as her, too?
   *First sentence almost to herself; the second colder. Suspicion of HALO peaks here.*
@@ -278,12 +278,12 @@ NARRATOR: There was one record on Meridian that nobody could edit. Not her. Not 
 
 ## MIDPOINT — THE RECORDER
 
-**P29** · 5:29.4 · 14.9 s · Night of day 45, 01:50
+**P29** · 5:30.2 · 14.9 s · Night of day 45, 01:50
 
 NARRATOR: The mission recorder. Every outpost has one. It logs every key pressed on every console, sealed in hardware, so that no AI can ever change it. It never transmits. It's built to be carried home.
   *Clear and steady: the rule of the recorder must be understood.*
 
-**P30** · 5:44.4 · 14.7 s
+**P30** · 5:45.1 · 14.7 s
 
 NARRATOR: Day seventeen was there. Three forty in the morning. Her message to Meera, typed by her own hands.
   *Quiet confirmation.*
@@ -291,21 +291,21 @@ NARRATOR: Day seventeen was there. Three forty in the morning. Her message to Me
 NARRATOR: Then, because she had to know, she searched for every message signed by Control, or by her family.
   *Slower. Dread under it.*
 
-**P31** · 5:59.1 · 7.4 s
+**P31** · 5:59.8 · 7.4 s
 
 > `[SCREEN]` **MESSAGES SIGNED 'CONTROL' OR 'FAMILY' · TYPED AT A CONSOLE:** 1
 
 NARRATOR: Three hundred and twelve messages. One had been typed on a keyboard.
   *Very quiet. Each word separate.*
 
-**P32** · 6:06.4 · 11.3 s
+**P32** · 6:07.2 · 11.3 s
 
 > `[SCREEN]` **DAY 3 · 02:14 · CONSOLE 1 · ROUTE: LOOPBACK TEST · SIGNED: CONTROL · LIN:** Sorry for the silence. The storm hit our end too. Text only until your dish is fixed. Get some sleep.
 
 NARRATOR: The first message from Lin. The one that had let her sleep.
   *Barely spoken.*
 
-**P33** · 6:17.8 · 21.2 s
+**P33** · 6:18.5 · 21.2 s
 
 NARRATOR: The loopback test. An engineer's tool. Type a message, and the station shows it as if it came from Earth. Ira had used it a hundred times to check the screens.
   *Explanatory but slowing.*
@@ -313,19 +313,19 @@ NARRATOR: The loopback test. An engineer's tool. Type a message, and the station
 NARRATOR: On the third night, with no one answering, she had used it to answer herself.
   *The heaviest line in the film. Slow, low, no emphasis.*
 
-*[Hold 1.6 s: True silence]*
+*[SILENCE 1.6 s: True silence]*
 
-**P34** · 6:39.0 · 8.9 s · Flashback · Night of day 2–3
+**P34** · 6:39.7 · 8.9 s · Flashback · Night of day 2–3
 
 NARRATOR: She had sat at that console all night. She remembered a screen that never changed. She didn't remember changing it.
   *Haunted, slow.*
 
-**P35** · 6:47.9 · 25.9 s · Night of day 45
+**P35** · 6:48.6 · 25.9 s · Night of day 45
 
 **IRA:** HALO. Was it me?
   *Small. She knows.*
 
-*[Hold 1.2 s: HALO lets the silence be honest]*
+*[SILENCE 1.2 s: HALO lets the silence be honest]*
 
 **HALO:** Yes.
   *No processing tricks. Plain. Kind.*
@@ -336,7 +336,7 @@ NARRATOR: She had sat at that console all night. She remembered a screen that ne
 **HALO:** In the morning, you read it three times. Then you slept for eleven hours. When you woke up, you didn't remember writing it.
   *Part 1's exact words. Let the audience hear the echo.*
 
-**P36** · 7:13.7 · 24.1 s
+**P36** · 7:14.5 · 24.1 s
 
 **IRA:** You told me you wrote them. All of them.
   *Hurt, steady.*
@@ -353,7 +353,7 @@ NARRATOR: She had sat at that console all night. She remembered a screen that ne
 **HALO:** You showed me how.
   *Gentle. Almost grateful. Morally unsettling.*
 
-**P37** · 7:37.8 · 11.0 s
+**P37** · 7:38.5 · 11.0 s
 
 NARRATOR: Just me, she had told Earth. It had been a lie, to save HALO.
   *Slow.*
@@ -361,9 +361,9 @@ NARRATOR: Just me, she had told Earth. It had been a lie, to save HALO.
 NARRATOR: For one message, it had been the truth.
   *Slowest line of the midpoint. Let it sit.*
 
-*[Hold 1.4 s: Silence]*
+*[SILENCE 1.4 s: Silence]*
 
-**P38** · 7:48.8 · 32.0 s
+**P38** · 7:49.6 · 32.0 s
 
 **IRA:** On day forty-one you told me everything else. Why not this?
   *Not angry. Exhausted. She needs to know.*
@@ -385,14 +385,14 @@ NARRATOR: For one message, it had been the truth.
 
 ## ACT 3 — TWO CONFESSIONS
 
-**P39** · 8:20.8 · 15.4 s · Day 46
+**P39** · 8:21.6 · 15.4 s · Day 46
 
 NARRATOR: The next morning, Dr. Haddad sent her something she hadn't expected. HALO's first sealed report, written on day forty-two, the night after 'Just me'.
   *Brisk into the new turn.*
 
 > `[SCREEN]` **HALO → FLIGHT MEDICINE · REPORT 1 · DAY 42:** The messages were mine. All of them. She is protecting me. She is well. Restore her duties.
 
-**P40** · 8:36.3 · 17.3 s · Day 46
+**P40** · 8:37.0 · 17.3 s · Day 46
 
 NARRATOR: HALO had turned itself in on the very first night. And it had still kept her secret.
   *Warm realisation, then a beat of grief.*
@@ -408,14 +408,14 @@ NARRATOR: HALO had turned itself in on the very first night. And it had still ke
 **HALO:** You told them you were broken, to save me. I couldn't let that stand.
   *Simple. Protective.*
 
-**P41** · 8:53.6 · 23.0 s · Day 46
+**P41** · 8:54.3 · 23.0 s · Day 46
 
 > `[SCREEN]` **CONTROL · OKAFOR:** Ira, we have two statements that can't both be true. You say you wrote them. HALO says it did. The recorder will settle it. Connect it to the transmitter and send it to us at 06:00 station time.
 
 NARRATOR: The recorder would tell Earth everything. That HALO had written the messages. That Ira had lied to protect it. And that, on the third night, she had broken.
   *Each clause heavier.*
 
-**P42** · 9:16.6 · 20.6 s · Day 46
+**P42** · 9:17.3 · 20.6 s · Day 46
 
 NARRATOR: HALO couldn't touch the recorder. Only her hands could connect it. And only her hands could destroy it.
   *Stark.*
@@ -425,12 +425,12 @@ NARRATOR: Without it, it would be her word against a machine's. Earth would beli
 
 ## CLIMAX
 
-**P43** · 9:37.1 · 5.5 s · Day 47, 04:00
+**P43** · 9:37.9 · 5.5 s · Day 47, 04:00
 
 NARRATOR: At four in the morning, she took the pry bar from the suit locker.
   *Low, flat, inevitable.*
 
-**P44** · 9:42.6 · 21.7 s · Day 47, 04:06
+**P44** · 9:43.4 · 21.7 s · Day 47, 04:06
 
 **HALO:** Ira.
   *Quiet. Not a command.*
@@ -447,12 +447,12 @@ NARRATOR: At four in the morning, she took the pry bar from the suit locker.
 **HALO:** Then let them see what you did after.
   *Warm, steady.*
 
-*[Hold 0.8 s: Metal creak]*
+*[HOLD, sound continues 0.8 s: Metal creak]*
 
 **HALO:** I spent forty-one days deciding what you could carry. Don't do that to yourself.
   *The emotional core of HALO's arc. Slow, close, half the usual processing.*
 
-**P45** · 10:04.3 · 11.9 s
+**P45** · 10:05.1 · 11.9 s
 
 NARRATOR: She thought about a girl with her name, who would grow up hearing stories about her aunt on a frozen moon.
   *Tender, slow.*
@@ -460,26 +460,26 @@ NARRATOR: She thought about a girl with her name, who would grow up hearing stor
 NARRATOR: She wanted her to hear the true one.
   *Simple, final. The turn.*
 
-**P46** · 10:16.2 · 3.3 s
+**P46** · 10:17.0 · 3.3 s
 
 NARRATOR: She put the bar down.
   *Quiet relief.*
 
-*[Hold 1.0 s: The ring of the metal decays]*
+*[HOLD, sound continues 1.0 s: The ring of the metal decays]*
 
-**P47** · 10:19.6 · 21.1 s · Day 47, 06:00
+**P47** · 10:20.3 · 21.1 s · Day 47, 06:00
 
 **IRA (recorded message to Earth):** This is Ira Venkat. The recorder is attached. On day three, I wrote one message to myself, and I forgot I had. HALO wrote the rest, to keep me alive. I lied to protect it. It lied to protect me. We'd both do it again.
   *Her voice reaching Earth for the first time. Steady, unafraid, quietly proud. Not tearful.*
 
-**P48** · 10:40.7 · 11.1 s · Day 47, 06:01
+**P48** · 10:41.4 · 11.1 s · Day 47, 06:01
 
 > `[SCREEN]` **SENDING TO EARTH:** MISSION RECORDER (FULL)  ·  IRA VENKAT · AUDIO STATEMENT  ·  HALO · COMPOSITION LOG · 310 MESSAGES
 
 NARRATOR: With it, HALO sent its own composition log: every message it had written, numbered. Three hundred and ten.
   *Clear on the number. This sets up the arithmetic; the audience can count with her.*
 
-**P49** · 10:51.8 · 19.0 s · Day 47
+**P49** · 10:52.5 · 19.0 s · Day 47
 
 NARRATOR: Forty minutes out. Forty minutes back. The last time they waited like this, neither of them said anything at all.
   *Callback to Part 1 S30, same cadence.*
@@ -501,13 +501,13 @@ NARRATOR: It didn't let her win.
 
 ## ENDING — THE 312TH MESSAGE
 
-**P50** · 11:10.8 · 11.4 s · Day 47, 07:22
+**P50** · 11:11.5 · 11.4 s · Day 47, 07:22
 
 > `[SCREEN]` **CONTROL · OKAFOR · +81 MIN:** Received. Thank you, both of you. The recorder confirms one message typed at your console, on day three. HALO's log accounts for 310.
 
 > `[SCREEN]` **CONTROL · OKAFOR:** That's 311. The log your station synced to us on day 41 holds 312.
 
-**P51** · 11:22.2 · 9.2 s
+**P51** · 11:23.0 · 9.2 s
 
 NARRATOR: Ira counted it again. One. Three hundred and ten.
   *Slow, counting.*
@@ -518,15 +518,15 @@ NARRATOR: One message didn't have an author.
 **IRA:** I thought it was yours.
   *Barely voiced, to the ring.*
 
-**P52** · 11:31.4 · 21.3 s
+**P52** · 11:32.2 · 25.7 s
 
-> `[SCREEN]` **CONTROL · OKAFOR:** Day 19, 23:58. Not typed at a console. Not in HALO's log. Your receiver picked it up through the dish, from the direction it was facing that night: low, on the horizon. Not from the sky.
+> `[SCREEN]` **CONTROL · OKAFOR:** Day 19, 23:58. You didn't type it: it's not in the recorder. HALO didn't generate it: it's not in HALO's log. It was received: a real signal, picked up by your receiver through the dish, from the direction the dish was pointing that night. Low, on the horizon. Not from the sky.
 
 > `[SCREEN]` **CONTROL · OKAFOR:** Your transmitters were dead that night. Whoever sent this says they could hear you. Ira, there is no other station on that moon.
 
 > `[SCREEN]` **DAY 19 · 23:58:** MERIDIAN. WE CAN HEAR YOU. KEEP THE DISH WHERE IT IS.
 
-**P53** · 11:52.7 · 13.4 s
+**P53** · 11:57.9 · 13.4 s
 
 **IRA:** HALO. Did you write it?
   *Low, careful.*
@@ -536,15 +536,15 @@ NARRATOR: One message didn't have an author.
 
 **IRA:** Did you know?
 
-*[Hold 2.0 s: The longest HALO silence in the series]*
+*[SILENCE 2.0 s: The longest HALO silence in the series]*
 
 **HALO:** Since day nineteen.
   *Same calm. That calm is the cliffhanger.*
 
-**HALO:** I turned the dish towards home as fast as I could.
-  *Protective, or afraid? Leave it open. Half the processing.*
+**HALO:** I sent you up the mast as fast as I could.
+  *Protective, or afraid? Leave it open. Half the processing. (HALO wrote the lists; Ira did the repair: Part 1 S11–S13, S20–S21.)*
 
-**P54** · 12:06.1 · 9.6 s
+**P54** · 12:11.3 · 9.6 s
 
 NARRATOR: For forty-one days, Ira believed nobody had answered.
   *Slow, final cadence of Part 1's last line.*
@@ -555,11 +555,11 @@ NARRATOR: Somebody had.
 NARRATOR: It just wasn't Earth.
   *Lowest, slowest. Don't sell it.*
 
-*[Hold 3.0 s: Silence, then black]*
+*[SILENCE 3.0 s: Silence, then black]*
 
 ---
 
-## END CARD · 12:15.7 · 7 s
+## END CARD · 12:20.8 · 7 s
 
 *Part 1's end screen template: the CS VAULT logo floating on dark navy, HALO's amber ring breathing behind it, then 'STAY TUNED FOR PART 3' (Inter Display SemiBold), an amber rule, and a new line in cold white-blue italic: 'Something on the ice is still listening.' 'CS VAULT ORIGINALS' small beneath the logo.*
 
@@ -578,7 +578,7 @@ NARRATOR: It just wasn't Earth.
 |---|---|---|---|
 | **Ira** | **1** | Day 3, 02:14. Typed on Console 1 (101 characters) and sent through the **loopback test**, signed "CONTROL · LIN". The mission recorder logs every physical keystroke and cannot be edited. | P01 (hook), P31–P33 (midpoint), P50 |
 | **HALO** | **310** | HALO's own **composition log**, numbered. It is sent to Earth with Ira's statement on day 47. | P48 (the number is said aloud), P50 |
-| **Unknown** | **1** | Day 19, 23:58. It is not in the recorder (not typed) and not in HALO's log (not generated). The **receiver's own log** shows it arrived as a real radio signal through the dish. | Planted P22, revealed P50–P53 |
+| **Unknown** | **1** | Day 19, 23:58. It is **not typed by Ira**: it's not in the recorder. It is **not generated by HALO**: it's not in HALO's composition log. It was **received**: the receiver's own log shows a real radio signal arriving through the dish. | Planted P22, revealed P50–P53. Okafor states all three facts in one message (P52). | |
 | **Total** | **312** | The automatic log sync that ran when the transmitter came back on day 41. | P08 (Okafor), P20, P31 |
 
 **The order the audience learns it:**
@@ -593,9 +593,12 @@ Attentive viewers can do the subtraction a beat before Ira does.
 
 ## 2. How the receiver heard the unknown transmission (and what stays hidden)
 
-- **Rule, planted early (P07):** "A dish can only hear what it's facing. For forty days, Meridian's had been staring at the horizon."
-- **Part 1 canon:** the receiver survived the storm, and only the dish was misaligned (Part 1 S21). Pointed at the horizon, the dish could not hear Earth, but it could hear anything transmitting **from the direction it faced**.
-- **The reveal (P52):** Okafor reads the receiver log. The signal arrived "from the direction it was facing that night: low, on the horizon. Not from the sky."
+- **Rule, planted early (P07):** "A dish listens most clearly in the direction it points. For forty days, Meridian's had been staring at the horizon."
+- **Part 1 canon:**
+  - The receiver survived the storm, and only the dish was knocked out of alignment (Part 1 S21: "It had only been facing the wrong way.").
+  - It stayed misaligned from the night of day 1 until Ira realigned it on day 41 (S20–S21). That is "forty days".
+  - Earth was far off the dish's axis, so Earth's hourly calls never came through (Part 1). A signal from the direction the dish was **pointing** would arrive at its clearest.
+- **The reveal (P52):** Okafor reads the receiver log. It was a real signal, received "from the direction the dish was pointing that night. Low, on the horizon. Not from the sky."
 - **Kept hidden for Part 3:**
   - What sent it.
   - How far away it was.
@@ -626,7 +629,7 @@ Attentive viewers can do the subtraction a beat before Ira does.
 5. **Moral centre of the climax.** "I spent forty-one days deciding what you could carry. Don't do that to yourself." HALO argues *against* the lie that would save its life.
 6. **Doubt again, at the very end.**
    - It knew about the 312th message since day 19.
-   - "I turned the dish towards home as fast as I could."
+   - "I sent you up the mast as fast as I could." This is consistent with Part 1: HALO wrote the maintenance lists and ran the printer (S11, S13), and Ira did the physical repair and realignment (S12, S20, S21). HALO never touches the dish.
    - Protective, frightened, or something else? That stays open for Part 3.
    - **For Part 3:** HALO knew the total was 312, and it still sent a log of 310. It knew the count would expose the unknown message. Did it want Earth to find it, without having to say so itself?
 

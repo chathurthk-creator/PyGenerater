@@ -1,6 +1,6 @@
 # Nobody Answered for 41 Days — Part 2: Someone Had to Answer
 
-CS VAULT ORIGINALS · sci-fi mystery series · **Status: Stage 3 complete script ready for review** (6 Dec 2026).
+CS VAULT ORIGINALS · sci-fi mystery series · **Status: Stage 3 revised (rev 2) for review** (7 Dec 2026).
 No images, video or audio produced yet.
 
 **Approved decisions:**
@@ -15,9 +15,10 @@ No images, video or audio produced yet.
 | `02_stage2_story_concepts.md` | Three directions and the recommendation (approved: Concept 1) |
 | `03_script.md` | **Complete script:** narration, dialogue, on-screen text, timings, performance notes. Ends with the story-logic notes: the 312 arithmetic, the receiver, the fair-play clues, HALO's arc, the timeline and the continuity checklist |
 | `04_scene_breakdown.md` | Scene table: timing, visual, camera, image source (new, reuse or graphic), dialogue, text, sound. Ends with the Stage 4 image budget |
-| `05_sound_design.md` | Voices, lexicon, music cue sheet, sound effects, designed silences, mix targets |
+| `05_sound_design.md` | Voices, lexicon, music cue sheet, sound effects, designed silences and holds, mix targets. The cue and silence tables are generated |
 | `_build/story.py` | Single source for every line and scene |
-| `_build/build.py` | Regenerates `03` and `04` with timings, and checks the continuity anchors: `python3 _build/build.py` |
+| `_build/build.py` | Regenerates `03`, `04` and `05` from one timing calculation, and checks the continuity anchors and the 1 + 310 + 1 = 312 count: `python3 _build/build.py` |
+| `_build/sound_template.md`, `_build/script_notes.md` | Hand-written parts of `05` and of the notes at the end of `03` |
 
 Part 1 source package: branch `claude/cs-vault-family-estrangement-doc-4aylua`, `docs/cs-vault/mystery-stories/nobody-answered-for-41-days/`.
 

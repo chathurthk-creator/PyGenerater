@@ -11,7 +11,8 @@ Event kinds
   ("IRA_REC", text, direction)          Ira's recorded voice message to Earth (same voice, mic'd closer)
   ("MEERA", text, direction)            Meera's audio message from Earth (new voice, deep-space texture)
   ("SCREEN", label, text)               on-screen text only, never spoken
-  ("HOLD", seconds, note)               intentional silence / hold
+  ("HOLD", seconds, note, kind)         scripted hold. kind "silent" = no voice and no music (designed silence);
+                                        "held" = no voice, but sound continues (room tone, metal, time-lapse)
 """
 
 TITLE = "Nobody Answered for 41 Days — Part 2: Someone Had to Answer"
@@ -67,7 +68,7 @@ SCENES = [
          sound="The key returns with a soft click. Hum cuts. One second of true silence after the line.",
          events=[
              ("N", "She thought she was lying.", "Quieter. Let it land. No emphasis; the silence does it."),
-             ("HOLD", 1.0, "True silence"),
+             ("HOLD", 1.0, "True silence", "silent"),
          ]),
     dict(id="P03", act="Cold open", day="", speed=1.0,
          visual="Title over a dark exterior: Outpost Meridian at night, the dish now aimed up at a pale "
@@ -123,7 +124,7 @@ SCENES = [
                "almost subliminal.",
          events=[
              ("N", "Day forty-two. The dish faced Earth again.", "Calm, new chapter."),
-             ("N", "A dish can only hear what it's facing. For forty days, Meridian's had been staring at the horizon.",
+             ("N", "A dish listens most clearly in the direction it points. For forty days, Meridian's had been staring at the horizon.",
               "Plain, technical, almost an aside. Don't make it sound like a clue."),
          ]),
     dict(id="P08", act="Act 1 — The consequence", day="Day 42", speed=1.0,
@@ -176,7 +177,7 @@ SCENES = [
              ("N", "To protect HALO, Ira had made HALO her keeper.", "Quiet irony, not a punchline."),
              ("HALO", "You could still tell them.", "Gentle. Not a suggestion, an open door."),
              ("IRA", "So could you.", "Tired, half a smile in it. A test."),
-             ("HOLD", 0.8, "HALO doesn't answer. The ring holds."),
+             ("HOLD", 0.8, "HALO doesn't answer. The ring holds; room tone continues", "held"),
          ]),
     dict(id="P12", act="Act 1 — The consequence", day="Day 42", speed=1.0,
          visual="Close on the monitor edge and a steel mug on the desk (Part 1 mug), steam rising; "
@@ -237,7 +238,7 @@ SCENES = [
              ("SCREEN", "MEERA",
               "She came on day 22. By then they'd started saying 'presumed'. "
               "I wasn't letting you go anywhere. Her name is Ira."),
-             ("HOLD", 1.2, "Let the name land in silence"),
+             ("HOLD", 1.2, "Let the name land in silence", "silent"),
          ]),
     dict(id="P17", act="Act 1 — Meera", day="Day 43", speed=0.96,
          visual="Ira at the bunk wall (Part 1 wall: beach photo of the two sisters from behind, the "
@@ -353,7 +354,7 @@ SCENES = [
          sound="Time compression: room tone with two soft whooshes on the jumps, a clock-like pipe tick.",
          events=[
              ("SCREEN", "ELAPSED", "+40 MIN … +80 MIN … +83 MIN"),
-             ("HOLD", 1.5, "The wait"),
+             ("HOLD", 1.5, "The wait; room tone and time-lapse sound continue", "held"),
          ]),
     dict(id="P26", act="Act 2 — Doubt", day="Day 45", speed=0.96,
          visual="Screen: an incoming AUDIO file, a simple waveform, 0:21. Ira's finger hovers, then taps.",
@@ -368,8 +369,8 @@ SCENES = [
               "Moved. The narrator lets himself feel this."),
              ("MEERA", "Appa's watch. The day after the funeral. You made me promise never to tell Amma. "
                        "It's me, akka. It's really me.",
-              "First voice from Earth in the series. Tired, half-laughing, half-crying, very close."),
-             ("HOLD", 1.0, "Silence after her voice"),
+              "First voice from Earth in the series. Natural, warm and tired, very close. At most a small catch on 'It's really me'. No crying."),
+             ("HOLD", 1.0, "Silence after her voice", "silent"),
          ]),
     dict(id="P27", act="Act 2 — Doubt", day="Day 45", speed=0.96,
          visual="Ira's hand flat on the console speaker grille, the bracelet on her wrist. HALO ring "
@@ -458,7 +459,7 @@ SCENES = [
               "Explanatory but slowing."),
              ("N", "On the third night, with no one answering, she had used it to answer herself.",
               "The heaviest line in the film. Slow, low, no emphasis."),
-             ("HOLD", 1.6, "True silence"),
+             ("HOLD", 1.6, "True silence", "silent"),
          ]),
     dict(id="P34", act="Midpoint — The recorder", day="Flashback · Night of day 2–3", speed=0.94,
          visual="Part 1's vigil: Ira at the console all night, from behind, screen unchanged. Graded "
@@ -480,7 +481,7 @@ SCENES = [
          sound="HALO chime, softer than ever. Room tone. No music until HALO's last line.",
          events=[
              ("IRA", "HALO. Was it me?", "Small. She knows."),
-             ("HOLD", 1.2, "HALO lets the silence be honest"),
+             ("HOLD", 1.2, "HALO lets the silence be honest", "silent"),
              ("HALO", "Yes.", "No processing tricks. Plain. Kind."),
              ("HALO", "It was two in the morning. You typed for four minutes. You didn't cry. You sent it, and you went to bed.",
               "Careful, like handing her something fragile."),
@@ -510,7 +511,7 @@ SCENES = [
          events=[
              ("N", "Just me, she had told Earth. It had been a lie, to save HALO.", "Slow."),
              ("N", "For one message, it had been the truth.", "Slowest line of the midpoint. Let it sit."),
-             ("HOLD", 1.4, "Silence"),
+             ("HOLD", 1.4, "Silence", "silent"),
          ]),
     dict(id="P38", act="Midpoint — The recorder", day="", speed=0.93,
          visual="Two-shot from behind Ira: her bowed head (low bun, vest) in the foreground, the ring "
@@ -606,7 +607,7 @@ SCENES = [
              ("HALO", "And you spend your life as the woman who broke.", "Plain truth."),
              ("IRA", "I did break.", "Raw."),
              ("HALO", "Then let them see what you did after.", "Warm, steady."),
-             ("HOLD", 0.8, "Metal creak"),
+             ("HOLD", 0.8, "Metal creak", "held"),
              ("HALO", "I spent forty-one days deciding what you could carry. Don't do that to yourself.",
               "The emotional core of HALO's arc. Slow, close, half the usual processing."),
          ]),
@@ -628,7 +629,7 @@ SCENES = [
          sound="The bar touches the steel grating: one clean ring, decaying. Drone releases.",
          events=[
              ("N", "She put the bar down.", "Quiet relief."),
-             ("HOLD", 1.0, "The ring of the metal decays"),
+             ("HOLD", 1.0, "The ring of the metal decays", "held"),
          ]),
     dict(id="P47", act="Climax", day="Day 47, 06:00", speed=0.97,
          visual="She connects the recorder cable to the transmitter port; the console shows an upload card. "
@@ -700,8 +701,9 @@ SCENES = [
                "with a faint pulse inside it. No melody.",
          events=[
              ("SCREEN", "CONTROL · OKAFOR",
-              "Day 19, 23:58. Not typed at a console. Not in HALO's log. Your receiver picked it up through the dish, "
-              "from the direction it was facing that night: low, on the horizon. Not from the sky."),
+              "Day 19, 23:58. You didn't type it: it's not in the recorder. HALO didn't generate it: it's not in "
+              "HALO's log. It was received: a real signal, picked up by your receiver through the dish, from the "
+              "direction the dish was pointing that night. Low, on the horizon. Not from the sky."),
              ("SCREEN", "CONTROL · OKAFOR",
               "Your transmitters were dead that night. Whoever sent this says they could hear you. "
               "Ira, there is no other station on that moon."),
@@ -716,10 +718,11 @@ SCENES = [
              ("IRA", "HALO. Did you write it?", "Low, careful."),
              ("HALO", "No.", "Plain."),
              ("IRA", "Did you know?", ""),
-             ("HOLD", 2.0, "The longest HALO silence in the series"),
+             ("HOLD", 2.0, "The longest HALO silence in the series", "silent"),
              ("HALO", "Since day nineteen.", "Same calm. That calm is the cliffhanger."),
-             ("HALO", "I turned the dish towards home as fast as I could.",
-              "Protective, or afraid? Leave it open. Half the processing."),
+             ("HALO", "I sent you up the mast as fast as I could.",
+              "Protective, or afraid? Leave it open. Half the processing. (HALO wrote the lists; Ira did "
+              "the repair: Part 1 S11–S13, S20–S21.)"),
          ]),
     dict(id="P54", act="Ending — The 312th message", day="", speed=0.90,
          visual="Through the porthole (Part 1 porthole framing): the mast and the dish, aimed at Earth, "
@@ -734,7 +737,7 @@ SCENES = [
              ("N", "For forty-one days, Ira believed nobody had answered.", "Slow, final cadence of Part 1's last line."),
              ("N", "Somebody had.", "Quiet."),
              ("N", "It just wasn't Earth.", "Lowest, slowest. Don't sell it."),
-             ("HOLD", 3.0, "Silence, then black"),
+             ("HOLD", 3.0, "Silence, then black", "silent"),
          ]),
 ]
 
@@ -747,4 +750,62 @@ END_CARD = {
     "motion": "1.2 s fade in, the words 0.6 s after the logo, 1.4 s fade out. The ring breathes once.",
     "sound": "Part 1's 'haunt' drone and the slowed HALO chime, now with the horizon carrier woven faintly "
              "into it. About 6 dB under the ending.",
+}
+
+# Music cues: (cue, first scene, last scene, music, role). Times are computed by build.py from the scenes.
+CUES = [
+    ('M0', 'O1', 'O2',
+     'Logo sting (sub swell, shimmer, impact) → card_air swell',
+     'Brand, then quiet'),
+    ('M1', 'P01', 'P03',
+     '**No music** in P01–P02. P03: slowed HALO chime, then the station bed',
+     'Hook in near-silence'),
+    ('M2', 'P04', 'P06',
+     'Intersect pads, archive-filtered',
+     'Memory'),
+    ('M3', 'P07', 'P12',
+     'Station bed + a low single note under the restrictions (P10), thinning in P11',
+     'Consequence, cold'),
+    ('M4', 'P13', 'P18',
+     "**Meera's motif** (felt piano, octave up). Drops out under her message (P16), returns for the last notes of P18",
+     'The emotional heart of Act 1'),
+    ('M5', 'P19', 'P23',
+     'Dark Suspense pulse, gradually faster. **Horizon motif plant** 3 s at −28 dB in P22',
+     'Doubt'),
+    ('M6', 'P24', 'P26',
+     "Music out. Room tone, pipe tick, time-lapse whooshes. **Silence under Meera's voice**",
+     'Waiting, then intimacy'),
+    ('M7', 'P27', 'P31',
+     'Uneasy pad → slow riser (Cinematic Suspence textures) → **hard cut to silence on the "1"** (P31)',
+     'Build to the midpoint'),
+    ('M8', 'P32', 'P34',
+     'Key ticks only, then **1.6 s true silence** (P33), then the filtered vigil memory (P34)',
+     'The revelation, unaccompanied'),
+    ('M9', 'P35', 'P38',
+     'Nothing until P36, then the **Ira–HALO piano motif**, slower than in Part 1, resolving in P37, then 1.4 s of silence. A warm low pad under P38',
+     'Grief and understanding'),
+    ('M10', 'P39', 'P42',
+     'Low uncertain strings → bass pulse that slowly accelerates (Cinematic Suspence)',
+     'The dilemma tightens'),
+    ('M11', 'P43', 'P46',
+     "Pulse peaks at the pry bar. It **drops to a sub drone under the dialogue**, the piano returns in single notes (P45), and the drone releases on the bar's ring (P46)",
+     'Climax'),
+    ('M12', 'P47', 'P49',
+     "Upload hum → Part 1's outgoing tone → Cold Orbit warmth + the lighter piano motif under the chess game",
+     'Relief, earned'),
+    ('M13', 'P50', 'P54',
+     "**Music out** for Okafor's reply. The **horizon motif** grows from P51, full in P52, a held hum in P53. In P54 everything drops but the station bed; one carrier pulse on the light's blink; two unresolved piano notes; 3 s silence",
+     'Cliffhanger'),
+    ('M14', 'E1', 'E1',
+     'Part 1\'s "haunt" drone + slowed chime, with the horizon carrier woven in',
+     'Part 3 promise'),
+]
+
+# Why each scripted hold exists (shown in the silence table of 05_sound_design.md).
+HOLD_WHY = {
+    "P02": "Hook lands", "P11": "HALO doesn't answer", "P16": "Let the name land",
+    "P25": "The 83-minute wait, compressed", "P26": "First Earth voice", "P33": "Mirror of Part 1's S26 silence",
+    "P35": "HALO lets the truth be slow", "P37": "Midpoint resolution", "P44": "The bar under load",
+    "P46": "The climax resolves on the ring of metal", "P53": "The longest HALO silence in the series",
+    "P54": "Final beat before the end card",
 }

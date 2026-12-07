@@ -40,14 +40,21 @@ def event_len(ev, speed):
 SENT_PAUSE = S.SENT_PAUSE
 
 
-def scene_len(sc):
-    total, prev = 0.1, None
+def event_times(sc):
+    """(offset, length, event) for every event in a scene, using the same rules as scene_len."""
+    out, t, prev = [], 0.1, None
     for ev in sc["events"]:
         if prev and prev[0] in VOICED and ev[0] in VOICED and prev[0] != ev[0]:
-            total += S.TURN_GAP
-        total += event_len(ev, sc["speed"])
+            t += S.TURN_GAP
+        d = event_len(ev, sc["speed"])
+        out.append((t, d, ev))
+        t += d
         prev = ev
-    return total + S.SCENE_TAIL
+    return out, t
+
+
+def scene_len(sc):
+    return event_times(sc)[1] + S.SCENE_TAIL
 
 
 def ts(sec):
@@ -82,12 +89,23 @@ def main():
     for must in ["312", "310", "311", "Day 19, 23:58", "KEEP THE DISH WHERE IT IS", "LOOPBACK",
                  "Get some sleep.", "Her name is Ira."]:
         assert must in blob, f"missing continuity anchor: {must}"
+    assert "listens most clearly in the direction it points" in blob, "P07 wording"
+    assert "turned the dish" not in blob, "HALO must not realign the dish (Ira did, Part 1 S20-S21)"
+    assert "I sent you up the mast as fast as I could." in blob
+    assert 1 + 310 + 1 == 312
+    for sc in S.SCENES:
+        for e in sc["events"]:
+            if e[0] == "HOLD":
+                assert len(e) == 4 and e[3] in ("silent", "held"), (sc["id"], e)
     day3 = "Sorry for the silence. The storm hit our end too. Text only until your dish is fixed. Get some sleep."
     assert len(day3) == 101, "P01 says 101 characters"
 
     voiced_s = sum(event_len(e, sc["speed"]) for sc in S.SCENES for e in sc["events"] if e[0] in VOICED)
     screen_s = sum(event_len(e, sc["speed"]) for sc in S.SCENES for e in sc["events"] if e[0] == "SCREEN")
-    hold_s = sum(e[1] for sc in S.SCENES for e in sc["events"] if e[0] == "HOLD")
+    holds = [(sc["id"], e) for sc in S.SCENES for e in sc["events"] if e[0] == "HOLD"]
+    silent_s = round(sum(e[1] for _, e in holds if e[3] == "silent"), 1)
+    held_s = round(sum(e[1] for _, e in holds if e[3] == "held"), 1)
+    hold_s = round(silent_s + held_s, 1)
     pace = 60 * spoken / voiced_s
     hook_t = S.OPENING[0]["dur"] + S.OPENING[1]["dur"]
     mid = next(r for r in rows if r[0] == "scene" and r[1]["id"] == "P31")
@@ -104,7 +122,10 @@ def main():
              f"lines, HALO slower, on-screen text read at 3.6 words/s), plus every scripted hold.\n"
              f"  - Pace of the voiced lines: about {pace:.0f} wpm, inside the 135–150 target.\n"
              f"  - The rest of the clock is {screen_s/60:.1f} min of on-screen messages, read with music under them, "
-             f"plus {hold_s:.0f} s of scripted silence. Overall that is {60*spoken/total:.0f} wpm.\n"
+             f"plus {hold_s:.1f} s of scripted holds. Of those, {silent_s:.1f} s are designed silences "
+             f"(no voice, no music: {sum(1 for _, e in holds if e[3] == 'silent')} entries) and {held_s:.1f} s are held "
+             f"moments where sound continues ({sum(1 for _, e in holds if e[3] == 'held')} entries). "
+             f"See `05_sound_design.md` section 4. Overall that is {60*spoken/total:.0f} wpm.\n"
              f"  - At Stage 5, the measured voice lengths will set the final clock.")
 
     # ---------------- 03_script.md
@@ -148,7 +169,8 @@ def main():
             elif k == "SCREEN":
                 out += [f"> `[SCREEN]` **{ev[1]}:** {ev[2]}", ""]
             elif k == "HOLD":
-                out += [f"*[Hold {ev[1]:.1f} s: {ev[2]}]*", ""]
+                tag = "SILENCE" if ev[3] == "silent" else "HOLD, sound continues"
+                out += [f"*[{tag} {ev[1]:.1f} s: {ev[2]}]*", ""]
     out = [l for i, l in enumerate(out) if not (l == "" and i and out[i - 1] == "")]
     (ROOT / "03_script.md").write_text("\n".join(out) + "\n" + (ROOT / "_build" / "script_notes.md").read_text())
 
@@ -164,19 +186,19 @@ def main():
          "",
          "**Faceless rule (Part 1):** Ira's face is never shown clearly. She appears from behind, "
          "in shadow, via her hands, or as a visor reflection. The same goes for Meera.", "",
-         "| ID | Start | Length | Section | Visual | Camera / motion | Image | Spoken | On screen | Sound |",
-         "|---|---|---|---|---|---|---|---|---|---|"]
+         "| ID | Start | End | Length | Section | Visual | Camera / motion | Image | Spoken | On screen | Sound |",
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
     for kind, item, start, dur in rows:
         if kind in ("open", "end"):
-            b.append(f"| {item['id']} | {ts(start)} | {dur:.1f} s | {cell(item['name'])} | {cell(item['visual'])} | "
+            b.append(f"| {item['id']} | {ts(start)} | {ts(start + dur)} | {dur:.1f} s | {cell(item['name'])} | {cell(item['visual'])} | "
                      f"{cell(item['motion'])} | Built in render | — | — | {cell(item['sound'])} |")
             continue
         sc = item
         spoken = " ".join(f"**{LABEL[e[0]].split(' (')[0]}:** {e[1]}" for e in sc["events"] if e[0] in VOICED) or "—"
         screen = " ".join(f"**{e[1]}:** {e[2]}" for e in sc["events"] if e[0] == "SCREEN") or "—"
-        holds = " ".join(f"[hold {e[1]:.1f} s]" for e in sc["events"] if e[0] == "HOLD")
-        b.append(f"| {sc['id']} | {ts(start)} | {dur:.1f} s | {cell(sc['act'])}{' · ' + sc['day'] if sc['day'] else ''} | "
-                 f"{cell(sc['visual'])} | {cell(sc['camera'])} | {cell(sc['image'])} | {cell(spoken)} {holds} | "
+        hold_txt = " ".join(f"[{'silence' if e[3] == 'silent' else 'hold'} {e[1]:.1f} s]" for e in sc["events"] if e[0] == "HOLD")
+        b.append(f"| {sc['id']} | {ts(start)} | {ts(start + dur)} | {dur:.1f} s | {cell(sc['act'])}{' · ' + sc['day'] if sc['day'] else ''} | "
+                 f"{cell(sc['visual'])} | {cell(sc['camera'])} | {cell(sc['image'])} | {cell(spoken)} {hold_txt} | "
                  f"{cell(screen)} | {cell(sc['sound'])} |")
 
     new = sorted({sc["id"] for sc in S.SCENES if "NEW" in sc["image"]})
@@ -194,6 +216,41 @@ def main():
           "  - **REF_HORIZON:** the ice to the horizon, seen past the mast.",
           ""]
     (ROOT / "04_scene_breakdown.md").write_text("\n".join(b))
+    # ---------------- 05_sound_design.md (template + generated tables)
+    span = {r[1]["id"]: (r[2], r[2] + r[3]) for r in rows}
+    cue = ["| Cue | Start | End | Scenes | Music | Role |", "|---|---|---|---|---|---|"]
+    prev_end = 0.0
+    for c, a, z, music, role in S.CUES:
+        st, en = span[a][0], span[z][1]
+        assert abs(st - prev_end) < 1e-6, f"cue {c} does not start where the previous cue ended"
+        prev_end = en
+        rng = a if a == z else f"{a}–{z}"
+        cue.append(f"| {c} | {ts(st)} | {ts(en)} | {rng} | {cell(music)} | {cell(role)} |")
+    assert abs(prev_end - total) < 1e-6, "cues must cover the whole film"
+    cue.append("")
+    cue.append(f"The cues are contiguous from 0:00.0 to {ts(total)}, the same total as `04_scene_breakdown.md`.")
+
+    sil = ["Every scripted hold in the script, placed by time. **Silence** means no voice and no music: "
+           "only the faintest room tone, or nothing at all where the note says *true silence*. "
+           "**Held** means no voice, but sound continues.", "",
+           "| Scene | Starts | Length | Type | What you hear | Why |", "|---|---|---|---|---|---|"]
+    for kind, item, start, dur in rows:
+        if kind != "scene":
+            continue
+        for off, d, e in event_times(item)[0]:
+            if e[0] == "HOLD":
+                sil.append(f"| {item['id']} | {ts(start + off)} | {e[1]:.1f} s | "
+                           f"{'Silence' if e[3] == 'silent' else 'Held'} | {cell(e[2])} | {cell(S.HOLD_WHY[item['id']])} |")
+    sil += ["", f"**Totals (summed from the rows above):** {len(holds)} scripted holds, **{hold_s:.1f} s**. "
+            f"That is {silent_s:.1f} s of designed silence in {sum(1 for _, e in holds if e[3] == 'silent')} entries, "
+            f"plus {held_s:.1f} s of held moments in {sum(1 for _, e in holds if e[3] == 'held')} entries.", "",
+            f"**Not counted as a hold:** the hard cut to silence on the \"1\" at {ts(span['P31'][0])} (P31). "
+            "The riser stops dead under the on-screen number. It adds no time of its own.", "",
+            "Everywhere else, room tone, the bed or ambience keeps the soundtrack alive. Part 1's gap check "
+            "(no empty 0.4 s windows outside the silences listed here) applies."]
+    tpl = (HERE / "sound_template.md").read_text()
+    assert "{{CUES}}" in tpl and "{{SILENCES}}" in tpl
+    (ROOT / "05_sound_design.md").write_text(tpl.replace("{{CUES}}", "\n".join(cue)).replace("{{SILENCES}}", "\n".join(sil)))
     print(stats)
 
 
