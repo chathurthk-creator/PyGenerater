@@ -1,0 +1,81 @@
+# Part 2 · Stage 4b — Image generation checklist and tracker
+
+I review every frame you send against this list, its own checks in `07_scene_image_prompts.md`, and the Part 1 frames. **Only you approve a frame.**
+
+## Every frame
+
+**Format**
+- [ ] 16:9 landscape, 1920 × 1080 or larger (smaller is noted and scaled in finishing).
+- [ ] One image, no panels, no captions, labels or logos. (A visible generator watermark is cropped in finishing; report it.)
+
+**Text**
+- [ ] No readable letters or numbers anywhere: screens, tablets, keys, calendar. Abstract glowing lines only.
+
+**Ira**
+- [ ] Matches REF_IRA: short black hair in a small low bun, charcoal thermal, rust-orange vest, dark-grey cargo trousers.
+- [ ] Bracelet: thin **twisted** red-and-white cotton cord, on the **LEFT** wrist (S17). Not beads, not dots.
+- [ ] Face never clearly visible: from behind, in shadow, or out of frame. (P33: jaw and right-eyebrow scar only, no eyes.)
+- [ ] No EVA in Part 2: the suit appears only hanging in the locker (P43).
+- [ ] Hands natural: five fingers, believable joints.
+
+**HALO**
+- [ ] Amber ring in a matte black round housing at head height, tiny lens; steady; never red; no face, body or avatar.
+
+**Station**
+- [ ] Rooms match Part 1: console nook (S01/S10), galley (S05/S18), bunk room (S19/S34), suit locker (S08/S10).
+- [ ] Recorder identical to REF_RECORDER, under the console desk; seal intact in every frame.
+- [ ] Bunk wall identical to REF_WALL (right panel from P17 on); no pencil marks, one red circle.
+- [ ] Exteriors match REF_HORIZON: dish aimed up at Earth, jagged low ridges, red lights only at the station, **empty horizon**.
+
+**Look**
+- [ ] Part 1's grade: cold blue-black shadows, one warm amber accent; film grain; shallow depth of field.
+- [ ] No extra people, objects, lights or structures.
+
+**Meera**
+- [ ] Any view of the family photo matches the approved REF_MEERA_PHOTO; if a generator redraws it, I composite the exact photo (as done for REF_WALL).
+
+## Tracking table
+
+| # | Frame | Scene | Prompt completed | Generated | Reviewed | Approved | Final filename |
+|---|---|---|---|---|---|---|---|
+| 1 | P01 | P01 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P01.webp` |
+| 2 | P02 | P02 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P02.webp` |
+| 3 | P07 | P07 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P07.webp` |
+| 4 | P08 | P08 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P08.webp` |
+| 5 | P09 | P09 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P09.webp` |
+| 6 | P10 | P10 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P10.webp` |
+| 7 | P11 | P11 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P11.webp` |
+| 8 | P13 | P13 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P13.webp` |
+| — | P14 | P14 | n/a (approved reference) | n/a | n/a | ✅ (REF_MEERA_PHOTO, approved 7 Dec 2026) | `references/REF_MEERA_PHOTO_v2_thread_patch.webp` |
+| 9 | P15a | P15 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P15a.webp` |
+| 10 | P17 | P17 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P17.webp` |
+| 11 | P18 | P18 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P18.webp` |
+| 12 | P19 | P19 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P19.webp` |
+| 13 | P20 | P20 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P20.webp` |
+| 14 | P23 | P23 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P23.webp` |
+| 15 | P24 | P24 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P24.webp` |
+| 16 | P25a | P25 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P25a.webp` |
+| 17 | P25b | P25 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P25b.webp` |
+| 18 | P26 | P26 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P26.webp` |
+| 19 | P27 | P27 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P27.webp` |
+| 20 | P28 | P28 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P28.webp` |
+| 21 | P29 | P29 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P29.webp` |
+| 22 | P33 | P33 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P33.webp` |
+| 23 | P35 | P35 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P35.webp` |
+| 24 | P36 | P36 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P36.webp` |
+| 25 | P38 | P38 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P38.webp` |
+| 26 | P39 | P39 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P39.webp` |
+| 27 | P40 | P40 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P40.webp` |
+| 28 | P42 | P42 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P42.webp` |
+| 29 | P43 | P43 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P43.webp` |
+| 30 | P44 | P44 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P44.webp` |
+| 31 | P45 | P45 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P45.webp` |
+| 32 | P46 | P46 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P46.webp` |
+| 33 | P47 | P47 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P47.webp` |
+| 34 | P49 | P49 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P49.webp` |
+| 35 | P50 | P50 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P50.webp` |
+| 36 | P51 | P51 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P51.webp` |
+| 37 | P53 | P53 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P53.webp` |
+| 38 | P54 | P54 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P54.webp` |
+
+**Totals:** 38 frames to generate · 38 prompts completed · 0 generated · 0 reviewed · 0 approved.
