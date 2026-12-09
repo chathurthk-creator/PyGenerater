@@ -4,7 +4,7 @@
     "reviewed": true,
     "approved": true,
     "candidate": "candidates/P01_chatgpt_v1.webp",
-    "note": "ChatGPT v1, 1672x941. APPROVED 7 Dec 2026; final scenes/P01.webp is byte-identical to the candidate"
+    "note": "ChatGPT v1, 1672x941. APPROVED 7 Dec 2026. Final scenes/P01.webp = v1 upscaled (Lanczos) to 1920x1080 on 9 Dec 2026, no crop, no other change (before that it was byte-identical to the candidate)"
   },
   "P02": {
     "generated": true,

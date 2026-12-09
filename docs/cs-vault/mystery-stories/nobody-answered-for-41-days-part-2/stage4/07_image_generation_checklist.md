@@ -81,7 +81,7 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 **Totals:** 38 frames to generate · 38 prompts completed · 7 generated · 6 reviewed · 6 approved.
 
 **Review notes:**
-- **P01:** ChatGPT v1, 1672x941. APPROVED 7 Dec 2026; final scenes/P01.webp is byte-identical to the candidate. Candidate kept as `stage4/candidates/P01_chatgpt_v1.webp`.
+- **P01:** ChatGPT v1, 1672x941. APPROVED 7 Dec 2026. Final scenes/P01.webp = v1 upscaled (Lanczos) to 1920x1080 on 9 Dec 2026, no crop, no other change (before that it was byte-identical to the candidate). Candidate kept as `stage4/candidates/P01_chatgpt_v1.webp`.
 - **P02:** Keep the darkened scenes/P02.webp (grade of approved P01, _build/p02_grade.py). Decision 9 Dec 2026 (Option 3): the fingertip release and glow-down are animated in the Stage 5 edit from the approved P01; see 07_stage5_edit_notes.md. PENDING until the Stage 5 result is reviewed. Candidate kept as `stage4/scenes/P02.webp`.
 - **P07:** ChatGPT v1 kept as candidates/P07_chatgpt_v1.webp. v2 = retouch of v1, no generation: sun and glow replaced with the image's own starry sky; warm window, door and mast-platform lights turned faint cold blue-white; red beacon, Earth, mast, dish, gas giant, ice and horizon untouched (script _build/p07_retouch.py). 1672x941. APPROVED 9 Dec 2026; final scenes/P07.webp = v2 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P07_v2.webp`.
 - **P08:** ChatGPT v1, 1672x941. Continuity review 9 Dec 2026 against S01 and REF_IRA/REF_HALO/REF_MERIDIAN: passes (review/P08_v1_vs_S01.png). APPROVED 9 Dec 2026; final scenes/P08.webp = v1 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P08_chatgpt_v1.webp`.

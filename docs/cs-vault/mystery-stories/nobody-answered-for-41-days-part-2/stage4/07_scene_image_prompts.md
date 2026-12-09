@@ -10,6 +10,8 @@
 - **P15**'s new frame is P15a (the baby's wrist); its second half reuses Part 1.
 - **Edit frames** (made from an approved earlier frame, so they match): P02 from P01, P25b from P25a, P50 from P08. P09, P39, P45 and P46 also attach an approved earlier frame.
 
+**Superseded for the frames not yet generated:** use the session package `08_remaining_frames_prompts.md` (with `08_reference_attachment_guide.md`, `08_generation_checklist.md`, `08_generation_order.md`). This file stays as the record of the original prompts.
+
 **Files:** `07_reference_attachment_guide.md` (what to upload, in order), `07_image_generation_checklist.md` (quality checks and the tracking table).
 
 ## How to use
