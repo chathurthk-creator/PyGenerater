@@ -11,7 +11,7 @@
     "reviewed": false,
     "approved": false,
     "candidate": "scenes/P02.webp",
-    "note": "Graded duplicate of the approved P01, not generated: exposure -2.3 EV in linear light, blue x0.65, green x0.85, extra fall-off over the left side; same pixels positions and size (1672x941), lossless WebP; script _build/p02_grade.py; comparison review/P01_P02_compare.png. Awaiting your review"
+    "note": "Keep the darkened scenes/P02.webp (grade of approved P01, _build/p02_grade.py). Decision 9 Dec 2026 (Option 3): the fingertip release and glow-down are animated in the Stage 5 edit from the approved P01; see 07_stage5_edit_notes.md. PENDING until the Stage 5 result is reviewed"
   },
   "P07": {
     "generated": true,
