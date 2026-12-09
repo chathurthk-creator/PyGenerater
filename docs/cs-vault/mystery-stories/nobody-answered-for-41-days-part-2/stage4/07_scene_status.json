@@ -44,8 +44,8 @@
   "P50": {
     "generated": true,
     "reviewed": true,
-    "approved": false,
+    "approved": true,
     "candidate": "candidates/P50_chatgpt_v1.webp",
-    "note": "ChatGPT edit of approved P08, v1, 1672x941. Continuity review 9 Dec 2026 vs P08 and REF_IRA: framing, room, props, mug and ring match P08; light slightly cooler (porthole 90 vs 70, shadows cold blue-black); short message in the upper half; Ira leans forward (head lower, torso slightly smaller); no face, no text. Minor: three amber lines instead of four or five. See review/P50_v1_vs_P08.png. PENDING user decision"
+    "note": "ChatGPT edit of approved P08, v1, 1672x941. Continuity review 9 Dec 2026 vs P08 and REF_IRA: framing, room, props, mug and ring match P08; light slightly cooler (porthole 90 vs 70, shadows cold blue-black); short message in the upper half; Ira leans forward (head lower, torso slightly smaller); no face, no text. Minor: three amber lines instead of four or five. See review/P50_v1_vs_P08.png. APPROVED as is 9 Dec 2026 (three lines accepted; message text is added in the edit); final scenes/P50.webp = v1 upscaled (Lanczos) to 1920x1080, no crop, no other change"
   }
 }

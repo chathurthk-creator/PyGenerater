@@ -73,12 +73,12 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 | 32 | P46 | P46 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P46.webp` |
 | 33 | P47 | P47 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P47.webp` |
 | 34 | P49 | P49 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P49.webp` |
-| 35 | P50 | P50 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P50.webp` |
+| 35 | P50 | P50 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P50.webp` |
 | 36 | P51 | P51 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P51.webp` |
 | 37 | P53 | P53 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P53.webp` |
 | 38 | P54 | P54 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P54.webp` |
 
-**Totals:** 38 frames to generate · 38 prompts completed · 7 generated · 6 reviewed · 5 approved.
+**Totals:** 38 frames to generate · 38 prompts completed · 7 generated · 6 reviewed · 6 approved.
 
 **Review notes:**
 - **P01:** ChatGPT v1, 1672x941. APPROVED 7 Dec 2026; final scenes/P01.webp is byte-identical to the candidate. Candidate kept as `stage4/candidates/P01_chatgpt_v1.webp`.
@@ -87,4 +87,4 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 - **P08:** ChatGPT v1, 1672x941. Continuity review 9 Dec 2026 against S01 and REF_IRA/REF_HALO/REF_MERIDIAN: passes (review/P08_v1_vs_S01.png). APPROVED 9 Dec 2026; final scenes/P08.webp = v1 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P08_chatgpt_v1.webp`.
 - **P09:** ChatGPT v1 kept as candidates/P09_chatgpt_v1.webp (shadows warmer than P08). v2 = pixel colour grade of v1, no generation (_build/p09_grade.py): background shadows neutralised/cooled to P08's palette in a/b only, lightness unchanged; Ira (feathered mask), screen glow, ring and halo protected (bright pixels max change 5/255). 1672x941, no crop or resize. Before/after: review/P09_v1_v2_before_after.png. APPROVED 9 Dec 2026; final scenes/P09.webp = v2 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P09_v2.webp`.
 - **P39:** ChatGPT v1, 1672x941. Continuity review 9 Dec 2026 vs P08, S01, REF_IRA: room, ring, morning light, cold shadows and open-padlock card pass, no text, no face. Minor: Ira and chair sit about 150 px left of P08 and slightly nearer the camera; framing not closer than P08; mug moved left. See review/P39_v1_vs_P08.png. APPROVED as is 9 Dec 2026 (the left seat position is accepted: it keeps the padlock card clear for the push-in); final scenes/P39.webp = v1 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P39_chatgpt_v1.webp`.
-- **P50:** ChatGPT edit of approved P08, v1, 1672x941. Continuity review 9 Dec 2026 vs P08 and REF_IRA: framing, room, props, mug and ring match P08; light slightly cooler (porthole 90 vs 70, shadows cold blue-black); short message in the upper half; Ira leans forward (head lower, torso slightly smaller); no face, no text. Minor: three amber lines instead of four or five. See review/P50_v1_vs_P08.png. PENDING user decision. Candidate kept as `stage4/candidates/P50_chatgpt_v1.webp`.
+- **P50:** ChatGPT edit of approved P08, v1, 1672x941. Continuity review 9 Dec 2026 vs P08 and REF_IRA: framing, room, props, mug and ring match P08; light slightly cooler (porthole 90 vs 70, shadows cold blue-black); short message in the upper half; Ira leans forward (head lower, torso slightly smaller); no face, no text. Minor: three amber lines instead of four or five. See review/P50_v1_vs_P08.png. APPROVED as is 9 Dec 2026 (three lines accepted; message text is added in the edit); final scenes/P50.webp = v1 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P50_chatgpt_v1.webp`.
