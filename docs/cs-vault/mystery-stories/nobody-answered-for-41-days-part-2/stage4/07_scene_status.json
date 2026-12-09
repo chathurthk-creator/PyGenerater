@@ -31,7 +31,7 @@
     "generated": true,
     "reviewed": true,
     "approved": false,
-    "candidate": "candidates/P09_chatgpt_v1.webp",
-    "note": "ChatGPT v1, 1672x941. Continuity review 9 Dec 2026 vs P08, REF_IRA, REF_HALO: framing, hair, vest, ring and screen pass; no face. Shadows warmer than P08 (brown, not cold blue-black); see review/P09_v1_vs_P08.png. PENDING user decision"
+    "candidate": "candidates/P09_v2.webp",
+    "note": "ChatGPT v1 kept as candidates/P09_chatgpt_v1.webp (shadows warmer than P08). v2 = pixel colour grade of v1, no generation (_build/p09_grade.py): background shadows neutralised/cooled to P08's palette in a/b only, lightness unchanged; Ira (feathered mask), screen glow, ring and halo protected (bright pixels max change 5/255). 1672x941, no crop or resize. Before/after: review/P09_v1_v2_before_after.png. PENDING user review of v2"
   }
 }
