@@ -23,8 +23,8 @@
   "P08": {
     "generated": true,
     "reviewed": true,
-    "approved": false,
+    "approved": true,
     "candidate": "candidates/P08_chatgpt_v1.webp",
-    "note": "ChatGPT v1, 1672x941. Continuity review 9 Dec 2026 against S01 and REF_IRA/REF_HALO/REF_MERIDIAN: passes, no corrections needed (see review/P08_v1_vs_S01.png). PENDING user approval"
+    "note": "ChatGPT v1, 1672x941. Continuity review 9 Dec 2026 against S01 and REF_IRA/REF_HALO/REF_MERIDIAN: passes (review/P08_v1_vs_S01.png). APPROVED 9 Dec 2026; final scenes/P08.webp = v1 upscaled (Lanczos) to 1920x1080, no crop, no other change"
   }
 }
