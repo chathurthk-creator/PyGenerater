@@ -40,7 +40,7 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 |---|---|---|---|---|---|---|---|
 | 1 | P01 | P01 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P01.webp` |
 | 2 | P02 | P02 | ✅ | ✅ | ☐ | ☐ | `stage4/scenes/P02.webp` |
-| 3 | P07 | P07 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P07.webp` |
+| 3 | P07 | P07 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P07.webp` |
 | 4 | P08 | P08 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P08.webp` |
 | 5 | P09 | P09 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P09.webp` |
 | 6 | P10 | P10 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P10.webp` |
@@ -78,9 +78,9 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 | 37 | P53 | P53 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P53.webp` |
 | 38 | P54 | P54 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P54.webp` |
 
-**Totals:** 38 frames to generate · 38 prompts completed · 3 generated · 2 reviewed · 1 approved.
+**Totals:** 38 frames to generate · 38 prompts completed · 3 generated · 2 reviewed · 2 approved.
 
 **Review notes:**
 - **P01:** ChatGPT v1, 1672x941. APPROVED 7 Dec 2026; final scenes/P01.webp is byte-identical to the candidate. Candidate kept as `stage4/candidates/P01_chatgpt_v1.webp`.
 - **P02:** Graded duplicate of the approved P01, not generated: exposure -2.3 EV in linear light, blue x0.65, green x0.85, extra fall-off over the left side; same pixels positions and size (1672x941), lossless WebP; script _build/p02_grade.py; comparison review/P01_P02_compare.png. Awaiting your review. Candidate kept as `stage4/scenes/P02.webp`.
-- **P07:** ChatGPT v1 kept as candidates/P07_chatgpt_v1.webp. v2 = retouch of v1, no generation: sun and glow replaced with the image's own starry sky; warm window, door and mast-platform lights turned faint cold blue-white; red beacon, Earth, mast, dish, gas giant, ice and horizon untouched (script _build/p07_retouch.py). 1672x941. Awaiting your review. Candidate kept as `stage4/candidates/P07_v2.webp`.
+- **P07:** ChatGPT v1 kept as candidates/P07_chatgpt_v1.webp. v2 = retouch of v1, no generation: sun and glow replaced with the image's own starry sky; warm window, door and mast-platform lights turned faint cold blue-white; red beacon, Earth, mast, dish, gas giant, ice and horizon untouched (script _build/p07_retouch.py). 1672x941. APPROVED 9 Dec 2026; final scenes/P07.webp = v2 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P07_v2.webp`.
