@@ -37,8 +37,8 @@
   "P39": {
     "generated": true,
     "reviewed": true,
-    "approved": false,
+    "approved": true,
     "candidate": "candidates/P39_chatgpt_v1.webp",
-    "note": "ChatGPT v1, 1672x941. Continuity review 9 Dec 2026 vs P08, S01, REF_IRA: room, ring, morning light, cold shadows and open-padlock card pass, no text, no face. Minor: Ira and chair sit about 150 px left of P08 and slightly nearer the camera; framing not closer than P08; mug moved left. See review/P39_v1_vs_P08.png. PENDING user decision"
+    "note": "ChatGPT v1, 1672x941. Continuity review 9 Dec 2026 vs P08, S01, REF_IRA: room, ring, morning light, cold shadows and open-padlock card pass, no text, no face. Minor: Ira and chair sit about 150 px left of P08 and slightly nearer the camera; framing not closer than P08; mug moved left. See review/P39_v1_vs_P08.png. APPROVED as is 9 Dec 2026 (the left seat position is accepted: it keeps the padlock card clear for the push-in); final scenes/P39.webp = v1 upscaled (Lanczos) to 1920x1080, no crop, no other change"
   }
 }
