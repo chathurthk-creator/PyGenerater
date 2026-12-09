@@ -1,4 +1,23 @@
 {
-  "P01": {"generated": true, "reviewed": true, "approved": true, "candidate": "candidates/P01_chatgpt_v1.webp", "note": "ChatGPT v1, 1672x941. APPROVED 7 Dec 2026; final scenes/P01.webp is byte-identical to the candidate"},
-  "P02": {"generated": true, "reviewed": false, "approved": false, "candidate": "scenes/P02.webp", "note": "Graded duplicate of the approved P01, not generated: exposure -2.3 EV in linear light, blue x0.65, green x0.85, extra fall-off over the left side; same pixels positions and size (1672x941), lossless WebP; script _build/p02_grade.py; comparison review/P01_P02_compare.png. Awaiting your review"}
+  "P01": {
+    "generated": true,
+    "reviewed": true,
+    "approved": true,
+    "candidate": "candidates/P01_chatgpt_v1.webp",
+    "note": "ChatGPT v1, 1672x941. APPROVED 7 Dec 2026; final scenes/P01.webp is byte-identical to the candidate"
+  },
+  "P02": {
+    "generated": true,
+    "reviewed": false,
+    "approved": false,
+    "candidate": "scenes/P02.webp",
+    "note": "Graded duplicate of the approved P01, not generated: exposure -2.3 EV in linear light, blue x0.65, green x0.85, extra fall-off over the left side; same pixels positions and size (1672x941), lossless WebP; script _build/p02_grade.py; comparison review/P01_P02_compare.png. Awaiting your review"
+  },
+  "P07": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P07_v2.webp",
+    "note": "ChatGPT v1 kept as candidates/P07_chatgpt_v1.webp. v2 = retouch of v1, no generation: sun and glow replaced with the image's own starry sky; warm window, door and mast-platform lights turned faint cold blue-white; red beacon, Earth, mast, dish, gas giant, ice and horizon untouched (script _build/p07_retouch.py). 1672x941. Awaiting your review"
+  }
 }
