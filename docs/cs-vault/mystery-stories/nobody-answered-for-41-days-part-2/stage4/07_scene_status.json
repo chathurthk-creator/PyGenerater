@@ -80,8 +80,8 @@
     "generated": true,
     "reviewed": true,
     "approved": false,
-    "candidate": "candidates/P17_chatgpt_v1.webp",
-    "note": "ChatGPT v1, 1671x941. Review 11 Dec 2026 vs REF_WALL, S28, REF_MEERA_PHOTO: left hand, twisted bracelet, magnet pin, warm strip lamp pass. Fails: wall is not REF_WALL (square-quilted fabric instead of the diamond-quilted panel in a riveted steel frame; beach photo shows two women standing instead of the sisters sitting; item positions differ); the red circle is fully visible beside the print instead of covered with a sliver showing; the print is a redrawn close-up portrait, not the approved photo. See review/P17_P18_v1_vs_REF_WALL.png. PENDING: correction proposed"
+    "candidate": "candidates/P17_v3.webp",
+    "note": "v1 (candidates/P17_chatgpt_v1.webp) failed: wall not REF_WALL, red circle fully visible, print a redrawn portrait (review/P17_P18_v1_vs_REF_WALL.png). v2 (candidates/P17_chatgpt_v2.webp) = ChatGPT edit of v1, 1671x941: wall now matches REF_WALL (diamond-quilted panel in riveted steel frame; ultrasound left, sisters sitting on the beach centre, calendar right with no numbers, print over the red circle with a sliver showing); left hand, twisted bracelet, pin and warm strip lamp pass. The print was still a redrawn Meera (lamp on the right). v3 (candidates/P17_v3.webp) = pixel composite by _build/p17_composite.py, 11 Dec 2026: the exact approved REF_MEERA_PHOTO warped into the print's picture area, colour-matched to the print's warm light; only pixels inside the print's white border changed (bbox 1168,420-1454,620); thumb, pin, border and the rest of the frame untouched. Minor, not corrected: the beach print is a landscape sunset rather than REF_WALL's pale-sky portrait print (same pose and people). See review/P17_v2_v3_before_after.png. PENDING user decision"
   },
   "P18": {
     "generated": true,
