@@ -52,7 +52,7 @@
     "generated": true,
     "reviewed": true,
     "approved": false,
-    "candidate": "candidates/P10_chatgpt_v1.webp",
-    "note": "ChatGPT v1, 1672x941. Continuity review 11 Dec 2026 vs S11 and REF_HALO: ring, housing, lens and conduit match; no hand; five dot-lines, no text; shadows neutral-cool. Not matching S11: wall is dark navy quilted fabric (S11: light silver-grey quilted fabric with black webbing straps) and the tablet is redesigned (S11: rugged landscape tablet with bumper corners and an orange edge). See review/P10_v1_vs_S11.png. PENDING user decision"
+    "candidate": "candidates/P10_chatgpt_v2.webp",
+    "note": "v1 (candidates/P10_chatgpt_v1.webp): ring and list right, but dark navy wall and a redesigned tablet. v2 = ChatGPT edit of v1 in the same chat, 1672x941: light silver-grey quilted wall with black webbing straps and the rugged landscape tablet with bumper corners and orange edge, as S11; five dot-lines, no text, no hand; ring, housing, porthole and flat-on framing kept; shadows neutral-cool. Review 11 Dec 2026: passes; see review/P10_S11_v1_v2.png. PENDING user decision"
   }
 }
