@@ -32,6 +32,7 @@ Part 1 source package: branch `claude/cs-vault-family-estrangement-doc-4aylua`, 
 | `stage4/08_reference_attachment_guide.md` | Every reference for those frames, verified, with the upload order per session |
 | `stage4/08_generation_checklist.md` | Acceptance checklist per remaining frame and the tracker of all 38 frames |
 | `stage4/08_generation_order.md` | Sessions, dependencies and generation order |
+| `stage4/09_copy_paste_prompts.md` | Copy-paste ChatGPT prompts for every frame not yet approved, by session with upload order (`_build/stage4_copy_paste.py`) |
 | `stage4/candidates/` | Your original Gemini outputs, kept unchanged as backups |
 | `stage4/references/` | The four approved final references, plus the approved REF_WALL composite at its original size |
 | `stage4/review/` | Review aids, such as the thread-patch before/after |
