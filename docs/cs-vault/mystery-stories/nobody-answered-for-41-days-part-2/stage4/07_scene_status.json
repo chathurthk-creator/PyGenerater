@@ -87,7 +87,7 @@
     "generated": true,
     "reviewed": true,
     "approved": false,
-    "candidate": "candidates/P18_chatgpt_v1.webp",
-    "note": "ChatGPT v1, 1672x941. Review 11 Dec 2026 vs S19, REF_WALL, REF_IRA: Ira from behind on the bunk edge, hands in lap with bracelet, ring in frame, strip lamp, cool shadows: pass. Fails: the wall display is not REF_WALL (square-quilted fabric wall, different photo layout, print is a redrawn close-up portrait). Minor: room has a large porthole, S19's bunk room has none visible. See review/P17_P18_v1_vs_REF_WALL.png. PENDING: correction proposed"
+    "candidate": "candidates/P18_v3.webp",
+    "note": "v1 (candidates/P18_chatgpt_v1.webp) failed: wall not REF_WALL, print a redrawn portrait (review/P17_P18_v1_vs_REF_WALL.png). v2 (candidates/P18_chatgpt_v2.webp) = ChatGPT edit of v1, 1672x941: wall now matches REF_WALL and approved P17 (diamond-quilted panel in riveted steel frame under the warm strip lamp; ultrasound, sisters on the beach, calendar with no numbers, print over the red circle with a sliver showing); Ira from behind on the bunk edge, hands in lap, bracelet, ring in frame; shadows neutral blue-black (about 17/17/18 RGB), not brown. Print still the redrawn Meera. v3 (candidates/P18_v3.webp) = pixel composite by _build/p18_composite.py, 11 Dec 2026: the exact approved REF_MEERA_PHOTO in the print, as in approved P17; only pixels inside the print's white border changed (bbox 1133,275-1229,337); pin and border untouched. Minor, not corrected: large porthole with the gas giant at left (S19's bunk room shows only a small porthole at right); beach print landscape sunset as in P17. See review/P18_v1_v2_v3.png. PENDING user decision"
   }
 }
