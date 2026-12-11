@@ -354,7 +354,7 @@ I review each frame against its acceptance checklist below, the rules here and t
 | 3 | P07 | 0:49.6–1:01.1 | done | Done (07 prompt) | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P07.webp` |
 | 4 | P08 | 1:01.1–1:18.8 | done | Done (07 prompt) | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P08.webp` |
 | 5 | P09 | 1:18.8–1:26.3 | done | Done (07 prompt) | P08 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P09.webp` |
-| 6 | P10 | 1:26.3–1:43.1 | A | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P10.webp` |
+| 6 | P10 | 1:26.3–1:43.1 | A | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P10.webp` |
 | 7 | P11 | 1:43.1–1:51.6 | B | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P11.webp` |
 | 8 | P13 | 2:01.3–2:04.3 | C | New generation + video-edit addition | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P13.webp` |
 | — | P14 | 2:04.3–2:13.4 | — | Approved reference (no generation) | — | n/a | n/a | n/a | ✅ | `stage4/references/REF_MEERA_PHOTO_v2_thread_patch.webp` |
@@ -389,6 +389,6 @@ I review each frame against its acceptance checklist below, the rules here and t
 | 37 | P53 | 11:57.9–12:11.3 | I | Reuse (Stage 3 primary) or new generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P53.webp` |
 | 38 | P54 | 12:11.3–12:20.8 | L | New generation anchored on an approved frame + video-edit addition | P07 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P54.webp` |
 
-**Totals:** 38 frames to generate · 38 prompts completed · 8 generated · 7 reviewed · 6 approved · 1 pending (P02, Stage 5) · 30 not started. P14 is the approved REF_MEERA_PHOTO (no generation).
+**Totals:** 38 frames to generate · 38 prompts completed · 8 generated · 7 reviewed · 7 approved · 1 pending (P02, Stage 5) · 30 not started. P14 is the approved REF_MEERA_PHOTO (no generation).
 
-**Approved finals:** P01 (1920x1080), P07 (1920x1080), P08 (1920x1080), P09 (1920x1080), P39 (1920x1080), P50 (1920x1080).
+**Approved finals:** P01 (1920x1080), P07 (1920x1080), P08 (1920x1080), P09 (1920x1080), P10 (1920x1080), P39 (1920x1080), P50 (1920x1080).
