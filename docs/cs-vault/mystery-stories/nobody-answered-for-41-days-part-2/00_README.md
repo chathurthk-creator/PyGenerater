@@ -40,4 +40,4 @@ Part 1 source package: branch `claude/cs-vault-family-estrangement-doc-4aylua`, 
 | `stage4/part1_sources/` | The exact Part 1 frames to attach in ChatGPT |
 | `_build/stage4_boards.py` | Rebuilds the previews and copies the sources |
 
-**Stage 4b (in progress):** 9 of 38 frames approved (P01, P07, P08, P09, P10, P17, P18, P39, P50, all final at 1920×1080 in `stage4/scenes/`); P02 pending its Stage 5 animation; P14 is the approved REF_MEERA_PHOTO. The remaining 31 frames are packaged in `stage4/08_remaining_frames_prompts.md` (sessions A–L). You generate in ChatGPT; I review; only you approve.
+**Stage 4b (in progress):** 12 of 38 frames approved (P01, P07, P08, P09, P10, P11, P13, P15a, P17, P18, P39, P50, all final at 1920×1080 in `stage4/scenes/`); P02 pending its Stage 5 animation; P14 is the approved REF_MEERA_PHOTO. The remaining 31 frames are packaged in `stage4/08_remaining_frames_prompts.md` (sessions A–L). You generate in ChatGPT; I review; only you approve.

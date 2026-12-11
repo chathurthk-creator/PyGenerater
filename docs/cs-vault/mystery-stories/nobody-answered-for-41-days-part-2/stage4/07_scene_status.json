@@ -58,23 +58,23 @@
   "P11": {
     "generated": true,
     "reviewed": true,
-    "approved": false,
+    "approved": true,
     "candidate": "candidates/P11_chatgpt_v1.webp",
-    "note": "ChatGPT v1, 1672x941. Review 11 Dec 2026 vs S24, REF_IRA, REF_HALO and the approved P08/P10: Ira from behind, face in shadow, bun and rust vest match; ring = amber ring in black housing, brightest warm light; monitors dark; shadows neutral-cool like P08. The room is the P08 console nook (porthole left, three monitors, ring on the riveted metal wall at right), not S24's light quilted wall: consistent with P08/P39/P50. Minor: small amber desk indicator lights as in P08. See review/P11_v1_vs_S24_P08_P10.png. PENDING user decision"
+    "note": "ChatGPT v1, 1672x941. Review 11 Dec 2026 vs S24, REF_IRA, REF_HALO and the approved P08/P10: Ira from behind, face in shadow, bun and rust vest match; ring = amber ring in black housing, brightest warm light; monitors dark; shadows neutral-cool like P08. The room is the P08 console nook (porthole left, three monitors, ring on the riveted metal wall at right), not S24's light quilted wall: consistent with P08/P39/P50. Minor: small amber desk indicator lights as in P08. See review/P11_v1_vs_S24_P08_P10.png. APPROVED 11 Dec 2026 (v1). Final scenes/P11.webp = v1 1672x941 upscaled (Lanczos) to 1920x1080, no crop, no other change"
   },
   "P13": {
     "generated": true,
     "reviewed": true,
-    "approved": false,
+    "approved": true,
     "candidate": "candidates/P13_chatgpt_v1.webp",
-    "note": "ChatGPT v1, 1672x941. Review 11 Dec 2026 vs S10, S17, P08: P08-style nook (porthole, three monitors, mug); centre screen soft amber/maroon/cream bands in the upper part, rest dark, no recognisable picture; left hand with the twisted red-and-white bracelet frozen by the keyboard; shadows cool. Minor: a blurred display at far left, unreadable. Passes; see review/P13_v1_vs_S10_P08_S17.png. PENDING user decision"
+    "note": "ChatGPT v1, 1672x941. Review 11 Dec 2026 vs S10, S17, P08: P08-style nook (porthole, three monitors, mug); centre screen soft amber/maroon/cream bands in the upper part, rest dark, no recognisable picture; left hand with the twisted red-and-white bracelet frozen by the keyboard; shadows cool. Minor: a blurred display at far left, unreadable. Passes; see review/P13_v1_vs_S10_P08_S17.png. APPROVED 11 Dec 2026 (v1). Final scenes/P13.webp = v1 1672x941 upscaled (Lanczos) to 1920x1080, no crop, no other change"
   },
   "P15a": {
     "generated": true,
     "reviewed": true,
-    "approved": false,
+    "approved": true,
     "candidate": "candidates/P15a_chatgpt_v2.webp",
-    "note": "v1 (candidates/P15a_chatgpt_v1.webp): fabric saturated red-maroon with white floral embroidery, unlike the approved photo. v2 = ChatGPT edit of v1, 1671x941: plain muted plum fabric, no pattern, close to Meera's kurta in REF_MEERA_PHOTO (v2 about 116/54/48 vs photo 97/59/47 and 78/47/51); baby's hand, twisted red-and-white thread, cream wrap, warm light and framing unchanged. Review 11 Dec 2026: passes; see review/P15a_photo_v1_v2.png. PENDING user decision"
+    "note": "v1 (candidates/P15a_chatgpt_v1.webp): fabric saturated red-maroon with white floral embroidery, unlike the approved photo. v2 = ChatGPT edit of v1, 1671x941: plain muted plum fabric, no pattern, close to Meera's kurta in REF_MEERA_PHOTO (v2 about 116/54/48 vs photo 97/59/47 and 78/47/51); baby's hand, twisted red-and-white thread, cream wrap, warm light and framing unchanged. Review 11 Dec 2026: passes; see review/P15a_photo_v1_v2.png. APPROVED 11 Dec 2026 (v2). Final scenes/P15a.webp = v2 1671x941 upscaled (Lanczos) to 1920x1080, no crop, no other change"
   },
   "P17": {
     "generated": true,
