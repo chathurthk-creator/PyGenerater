@@ -45,11 +45,11 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 | 5 | P09 | P09 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P09.webp` |
 | 6 | P10 | P10 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P10.webp` |
 | 7 | P11 | P11 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P11.webp` |
-| 8 | P13 | P13 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P13.webp` |
+| 8 | P13 | P13 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P13.webp` |
 | — | P14 | P14 | n/a (approved reference) | n/a | n/a | ✅ (REF_MEERA_PHOTO, approved 7 Dec 2026) | `references/REF_MEERA_PHOTO_v2_thread_patch.webp` |
-| 9 | P15a | P15 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P15a.webp` |
-| 10 | P17 | P17 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P17.webp` |
-| 11 | P18 | P18 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P18.webp` |
+| 9 | P15a | P15 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P15a.webp` |
+| 10 | P17 | P17 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P17.webp` |
+| 11 | P18 | P18 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P18.webp` |
 | 12 | P19 | P19 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P19.webp` |
 | 13 | P20 | P20 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P20.webp` |
 | 14 | P23 | P23 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P23.webp` |
@@ -78,7 +78,7 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 | 37 | P53 | P53 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P53.webp` |
 | 38 | P54 | P54 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P54.webp` |
 
-**Totals:** 38 frames to generate · 38 prompts completed · 9 generated · 8 reviewed · 7 approved.
+**Totals:** 38 frames to generate · 38 prompts completed · 13 generated · 12 reviewed · 7 approved.
 
 **Review notes:**
 - **P01:** ChatGPT v1, 1672x941. APPROVED 7 Dec 2026. Final scenes/P01.webp = v1 upscaled (Lanczos) to 1920x1080 on 9 Dec 2026, no crop, no other change (before that it was byte-identical to the candidate). Candidate kept as `stage4/candidates/P01_chatgpt_v1.webp`.
@@ -90,3 +90,7 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 - **P50:** ChatGPT edit of approved P08, v1, 1672x941. Continuity review 9 Dec 2026 vs P08 and REF_IRA: framing, room, props, mug and ring match P08; light slightly cooler (porthole 90 vs 70, shadows cold blue-black); short message in the upper half; Ira leans forward (head lower, torso slightly smaller); no face, no text. Minor: three amber lines instead of four or five. See review/P50_v1_vs_P08.png. APPROVED as is 9 Dec 2026 (three lines accepted; message text is added in the edit); final scenes/P50.webp = v1 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P50_chatgpt_v1.webp`.
 - **P10:** v1 (candidates/P10_chatgpt_v1.webp): ring and list right, but dark navy wall and a redesigned tablet. v2 = ChatGPT edit of v1 in the same chat, 1672x941: light silver-grey quilted wall with black webbing straps and the rugged landscape tablet with bumper corners and orange edge, as S11; five dot-lines, no text, no hand; ring, housing, porthole and flat-on framing kept; shadows neutral-cool. Review 11 Dec 2026: passes; see review/P10_S11_v1_v2.png. APPROVED v2 11 Dec 2026; final scenes/P10.webp = v2 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P10_chatgpt_v2.webp`.
 - **P11:** ChatGPT v1, 1672x941. Review 11 Dec 2026 vs S24, REF_IRA, REF_HALO and the approved P08/P10: Ira from behind, face in shadow, bun and rust vest match; ring = amber ring in black housing, brightest warm light; monitors dark; shadows neutral-cool like P08. The room is the P08 console nook (porthole left, three monitors, ring on the riveted metal wall at right), not S24's light quilted wall: consistent with P08/P39/P50. Minor: small amber desk indicator lights as in P08. See review/P11_v1_vs_S24_P08_P10.png. PENDING user decision. Candidate kept as `stage4/candidates/P11_chatgpt_v1.webp`.
+- **P13:** ChatGPT v1, 1672x941. Review 11 Dec 2026 vs S10, S17, P08: P08-style nook (porthole, three monitors, mug); centre screen soft amber/maroon/cream bands in the upper part, rest dark, no recognisable picture; left hand with the twisted red-and-white bracelet frozen by the keyboard; shadows cool. Minor: a blurred display at far left, unreadable. Passes; see review/P13_v1_vs_S10_P08_S17.png. PENDING user decision. Candidate kept as `stage4/candidates/P13_chatgpt_v1.webp`.
+- **P15a:** ChatGPT v1, 1672x941. Review 11 Dec 2026 vs REF_MEERA_PHOTO and S17: newborn hand, twisted red-and-white cord, cream wrap, warm lamp light, no faces: pass. Mismatch: the fabric behind is saturated red-maroon with white floral embroidery; in the approved photo Meera's kurta is a plain muted plum-mauve (RGB about 97/59/47 vs 112/40/29). See review/P15a_v1_vs_REF_MEERA_PHOTO.png. PENDING: correction proposed. Candidate kept as `stage4/candidates/P15a_chatgpt_v1.webp`.
+- **P17:** ChatGPT v1, 1671x941. Review 11 Dec 2026 vs REF_WALL, S28, REF_MEERA_PHOTO: left hand, twisted bracelet, magnet pin, warm strip lamp pass. Fails: wall is not REF_WALL (square-quilted fabric instead of the diamond-quilted panel in a riveted steel frame; beach photo shows two women standing instead of the sisters sitting; item positions differ); the red circle is fully visible beside the print instead of covered with a sliver showing; the print is a redrawn close-up portrait, not the approved photo. See review/P17_P18_v1_vs_REF_WALL.png. PENDING: correction proposed. Candidate kept as `stage4/candidates/P17_chatgpt_v1.webp`.
+- **P18:** ChatGPT v1, 1672x941. Review 11 Dec 2026 vs S19, REF_WALL, REF_IRA: Ira from behind on the bunk edge, hands in lap with bracelet, ring in frame, strip lamp, cool shadows: pass. Fails: the wall display is not REF_WALL (square-quilted fabric wall, different photo layout, print is a redrawn close-up portrait). Minor: room has a large porthole, S19's bunk room has none visible. See review/P17_P18_v1_vs_REF_WALL.png. PENDING: correction proposed. Candidate kept as `stage4/candidates/P18_chatgpt_v1.webp`.

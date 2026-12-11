@@ -356,11 +356,11 @@ I review each frame against its acceptance checklist below, the rules here and t
 | 5 | P09 | 1:18.8–1:26.3 | done | Done (07 prompt) | P08 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P09.webp` |
 | 6 | P10 | 1:26.3–1:43.1 | A | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P10.webp` |
 | 7 | P11 | 1:43.1–1:51.6 | B | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P11.webp` |
-| 8 | P13 | 2:01.3–2:04.3 | C | New generation + video-edit addition | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P13.webp` |
+| 8 | P13 | 2:01.3–2:04.3 | C | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P13.webp` |
 | — | P14 | 2:04.3–2:13.4 | — | Approved reference (no generation) | — | n/a | n/a | n/a | ✅ | `stage4/references/REF_MEERA_PHOTO_v2_thread_patch.webp` |
-| 9 | P15a | 2:13.4–2:24.0 | D | New generation + reuse | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P15a.webp` |
-| 10 | P17 | 2:31.8–2:47.1 | D | New generation + possible pixel composite | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P17.webp` |
-| 11 | P18 | 2:47.1–2:54.3 | D | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P18.webp` |
+| 9 | P15a | 2:13.4–2:24.0 | D | New generation + reuse | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P15a.webp` |
+| 10 | P17 | 2:31.8–2:47.1 | D | New generation + possible pixel composite | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P17.webp` |
+| 11 | P18 | 2:47.1–2:54.3 | D | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P18.webp` |
 | 12 | P19 | 2:54.3–3:06.7 | C | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P19.webp` |
 | 13 | P20 | 3:06.7–3:18.2 | B | New generation + video-edit addition | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P20.webp` |
 | 14 | P23 | 3:51.0–4:04.1 | C | New generation + video-edit addition | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P23.webp` |
@@ -389,6 +389,6 @@ I review each frame against its acceptance checklist below, the rules here and t
 | 37 | P53 | 11:57.9–12:11.3 | I | Reuse (Stage 3 primary) or new generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P53.webp` |
 | 38 | P54 | 12:11.3–12:20.8 | L | New generation anchored on an approved frame + video-edit addition | P07 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P54.webp` |
 
-**Totals:** 38 frames to generate · 38 prompts completed · 9 generated · 8 reviewed · 7 approved · 1 pending (P02, Stage 5) · 29 not started. P14 is the approved REF_MEERA_PHOTO (no generation).
+**Totals:** 38 frames to generate · 38 prompts completed · 13 generated · 12 reviewed · 7 approved · 1 pending (P02, Stage 5) · 25 not started. P14 is the approved REF_MEERA_PHOTO (no generation).
 
 **Approved finals:** P01 (1920x1080), P07 (1920x1080), P08 (1920x1080), P09 (1920x1080), P10 (1920x1080), P39 (1920x1080), P50 (1920x1080).
