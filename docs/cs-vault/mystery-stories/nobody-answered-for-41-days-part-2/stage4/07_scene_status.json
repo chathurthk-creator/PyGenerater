@@ -54,5 +54,12 @@
     "approved": true,
     "candidate": "candidates/P10_chatgpt_v2.webp",
     "note": "v1 (candidates/P10_chatgpt_v1.webp): ring and list right, but dark navy wall and a redesigned tablet. v2 = ChatGPT edit of v1 in the same chat, 1672x941: light silver-grey quilted wall with black webbing straps and the rugged landscape tablet with bumper corners and orange edge, as S11; five dot-lines, no text, no hand; ring, housing, porthole and flat-on framing kept; shadows neutral-cool. Review 11 Dec 2026: passes; see review/P10_S11_v1_v2.png. APPROVED v2 11 Dec 2026; final scenes/P10.webp = v2 upscaled (Lanczos) to 1920x1080, no crop, no other change"
+  },
+  "P11": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P11_chatgpt_v1.webp",
+    "note": "ChatGPT v1, 1672x941. Review 11 Dec 2026 vs S24, REF_IRA, REF_HALO and the approved P08/P10: Ira from behind, face in shadow, bun and rust vest match; ring = amber ring in black housing, brightest warm light; monitors dark; shadows neutral-cool like P08. The room is the P08 console nook (porthole left, three monitors, ring on the riveted metal wall at right), not S24's light quilted wall: consistent with P08/P39/P50. Minor: small amber desk indicator lights as in P08. See review/P11_v1_vs_S24_P08_P10.png. PENDING user decision"
   }
 }
