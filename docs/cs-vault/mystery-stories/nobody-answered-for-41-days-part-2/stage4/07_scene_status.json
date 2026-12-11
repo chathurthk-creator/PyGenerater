@@ -73,8 +73,8 @@
     "generated": true,
     "reviewed": true,
     "approved": false,
-    "candidate": "candidates/P15a_chatgpt_v1.webp",
-    "note": "ChatGPT v1, 1672x941. Review 11 Dec 2026 vs REF_MEERA_PHOTO and S17: newborn hand, twisted red-and-white cord, cream wrap, warm lamp light, no faces: pass. Mismatch: the fabric behind is saturated red-maroon with white floral embroidery; in the approved photo Meera's kurta is a plain muted plum-mauve (RGB about 97/59/47 vs 112/40/29). See review/P15a_v1_vs_REF_MEERA_PHOTO.png. PENDING: correction proposed"
+    "candidate": "candidates/P15a_chatgpt_v2.webp",
+    "note": "v1 (candidates/P15a_chatgpt_v1.webp): fabric saturated red-maroon with white floral embroidery, unlike the approved photo. v2 = ChatGPT edit of v1, 1671x941: plain muted plum fabric, no pattern, close to Meera's kurta in REF_MEERA_PHOTO (v2 about 116/54/48 vs photo 97/59/47 and 78/47/51); baby's hand, twisted red-and-white thread, cream wrap, warm light and framing unchanged. Review 11 Dec 2026: passes; see review/P15a_photo_v1_v2.png. PENDING user decision"
   },
   "P17": {
     "generated": true,
