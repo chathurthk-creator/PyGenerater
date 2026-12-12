@@ -1,0 +1,5 @@
+# Pixabay audio: kept locally, never committed (repo is public; the licence forbids standalone redistribution)
+*.mp3
+*.wav
+*.txt
+!.gitignore

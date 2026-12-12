@@ -1,0 +1,1521 @@
+{
+ "slug": "the_eighth_name_v2",
+ "title": "THE EIGHTH NAME",
+ "tagline": "Seven identities. Three cities. One woman who never existed.",
+ "brand": "CS VAULT",
+ "series": "DARK FILES",
+ "disclaimer": "A work of fiction. All characters, companies and events are invented. Any resemblance to real persons or cases is coincidental.",
+ "voice": "en-IN-PrabhatNeural",
+ "voice_rate": "+2%",
+ "voice_pitch": "-2Hz",
+ "default_pause": 0.45,
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "THE PACKAGE",
+   "cue": "opening",
+   "shots": [
+    {
+     "visual": {
+      "kind": "package",
+      "clock": "2:17 AM"
+     },
+     "lines": [
+      {
+       "text": "At 2:17 in the morning, a detective received a package containing a hotel register.",
+       "say": "At two seventeen in the morning, a detective received a package containing a hotel register.",
+       "sfx": [
+        {
+         "name": "tick_burst",
+         "at": "start"
+        }
+       ],
+       "pause": 0.8
+      },
+      {
+       "text": "There was no return address. No letter. No explanation.",
+       "pause": 0.7
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "none",
+      "hotel": "HOTEL ASTORIA  ·  GUEST REGISTER",
+      "closed": true
+     },
+     "lines": [
+      {
+       "text": "Just an old leather-bound register from a hotel closed for nearly twenty years.",
+       "sfx": [
+        {
+         "name": "impact_low",
+         "at": "start"
+        }
+       ],
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "progressive"
+     },
+     "lines": [
+      {
+       "text": "On one page, seven names in neat handwriting.",
+       "sfx": [
+        {
+         "name": "paper",
+         "at": "start"
+        }
+       ]
+      },
+      {
+       "text": "Seven different women.",
+       "pause": 0.35
+      },
+      {
+       "text": "Seven different dates.",
+       "pause": 0.35
+      },
+      {
+       "text": "Three different cities.",
+       "pause": 0.7
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "all",
+      "focus": "handwriting"
+     },
+     "lines": [
+      {
+       "text": "Every name had been written with the same pen pressure, the same slant, the same unusual crossed T.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "all",
+      "note": "If you find the eighth, do not let her leave."
+     },
+     "lines": [
+      {
+       "text": "And beside the seventh name, someone had written a sentence:",
+       "pause": 0.6
+      },
+      {
+       "text": "\"If you find the eighth, do not let her leave.\"",
+       "sfx": [
+        {
+         "name": "impact",
+         "at": "start"
+        }
+       ],
+       "pause": 1.4
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "dossier",
+      "title": "DET. KABIR SEN",
+      "subtitle": "CRIME BRANCH · BENGALURU",
+      "fields": [
+       [
+        "Service",
+        "14 years"
+       ],
+       [
+        "Divisions",
+        "Homicide · Missing persons"
+       ],
+       [
+        "New file",
+        "Unknown female · 7 aliases"
+       ]
+      ]
+     },
+     "lines": [
+      {
+       "text": "Detective Kabir Sen had spent fourteen years on murders and disappearances."
+      },
+      {
+       "text": "He had never investigated a woman with seven identities.",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "dossier",
+      "title": "IDENTITY SEARCH",
+      "subtitle": "NATIONAL RECORDS QUERY",
+      "fields": [
+       [
+        "Birth record",
+        "—"
+       ],
+       [
+        "Passport",
+        "—"
+       ],
+       [
+        "Tax record",
+        "—"
+       ],
+       [
+        "Address history",
+        "—"
+       ]
+      ],
+      "stamp": "NO RECORD"
+     },
+     "lines": [
+      {
+       "text": "And according to every official record…",
+       "pause": 1.0
+      },
+      {
+       "text": "She had never existed at all.",
+       "sfx": [
+        {
+         "name": "impact_low",
+         "at": "start"
+        }
+       ],
+       "pause": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "SEVEN NAMES",
+   "cue": "names",
+   "shots": [
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "all",
+      "focus": "rows"
+     },
+     "lines": [
+      {
+       "text": "Kabir began with the register.",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "highlight": [
+       "Bengaluru",
+       "Kolkata",
+       "Prague"
+      ],
+      "counts": {
+       "Bengaluru": 3,
+       "Kolkata": 2,
+       "Prague": 2
+      }
+     },
+     "lines": [
+      {
+       "text": "Three entries came from a Bengaluru hotel, two from a Kolkata guesthouse, two from a small hotel in Prague.",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "namelist"
+     },
+     "lines": [
+      {
+       "text": "Anika Roy.",
+       "pause": 0.35
+      },
+      {
+       "text": "Maya Fernandes.",
+       "pause": 0.35
+      },
+      {
+       "text": "Sara Thomas.",
+       "pause": 0.35
+      },
+      {
+       "text": "Nisha Kapoor.",
+       "pause": 0.35
+      },
+      {
+       "text": "Elena Varga.",
+       "pause": 0.35
+      },
+      {
+       "text": "Rhea Dutta.",
+       "pause": 0.5
+      },
+      {
+       "text": "And finally, Isabel Novak.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "all",
+      "focus": "signature"
+     },
+     "lines": [
+      {
+       "text": "Different nationalities. Different professions. Different passport numbers."
+      },
+      {
+       "text": "Yet all seven entries carried the same signature.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "dossier",
+      "title": "DATABASE CROSS-CHECK",
+      "subtitle": "7 NAMES · 3 CITIES",
+      "fields": [
+       [
+        "Anika Roy",
+        "MATCH — unverified"
+       ],
+       [
+        "Maya Fernandes",
+        "NO TRACE"
+       ],
+       [
+        "Sara Thomas",
+        "MATCH — unverified"
+       ],
+       [
+        "Nisha Kapoor",
+        "NO TRACE"
+       ],
+       [
+        "Elena Varga",
+        "MATCH — unverified"
+       ],
+       [
+        "Rhea Dutta",
+        "NO TRACE"
+       ],
+       [
+        "Isabel Novak",
+        "NO TRACE"
+       ]
+      ]
+     },
+     "lines": [
+      {
+       "text": "Some names belonged to real people. Others had no traceable identity.",
+       "pause": 0.7
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "timeline"
+     },
+     "lines": [
+      {
+       "text": "But the strangest discovery came when he compared the dates.",
+       "pause": 0.6
+      },
+      {
+       "text": "Every time one of these women checked into a hotel, someone connected to a financial fraud investigation vanished within forty-eight hours.",
+       "pause": 0.8
+      },
+      {
+       "text": "Not murdered.",
+       "pause": 0.4
+      },
+      {
+       "text": "Not officially reported missing.",
+       "pause": 0.5
+      },
+      {
+       "text": "Simply gone.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "board",
+      "cards": [
+       "BANKER\nBengaluru",
+       "ACCOUNTANT\nKolkata",
+       "CONSULTANT\nPrague"
+      ],
+      "center": "COLLAPSED COMPANY\nbillions missing"
+     },
+     "lines": [
+      {
+       "text": "A banker in Bengaluru.",
+       "pause": 0.35
+      },
+      {
+       "text": "An accountant in Kolkata.",
+       "pause": 0.35
+      },
+      {
+       "text": "A financial consultant in Prague.",
+       "pause": 0.5
+      },
+      {
+       "text": "Three people connected to a company that had collapsed after billions disappeared.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "quote",
+      "text": "Someone had been moving people."
+     },
+     "lines": [
+      {
+       "text": "Kabir realised this was not a missing-person case.",
+       "pause": 0.6
+      },
+      {
+       "text": "Someone had been moving people.",
+       "sfx": [
+        {
+         "name": "impact_low",
+         "at": "start"
+        }
+       ],
+       "pause": 0.9
+      },
+      {
+       "text": "And the seven names were the only trail left behind.",
+       "pause": 1.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "THE HOTEL ROOM",
+   "cue": "kolkata",
+   "shots": [
+    {
+     "visual": {
+      "kind": "location",
+      "city": "KOLKATA",
+      "sub": "WEST BENGAL, INDIA",
+      "coords": "22.5726° N, 88.3639° E",
+      "rain": true
+     },
+     "lines": [
+      {
+       "text": "Kabir travelled to Kolkata.",
+       "sfx": [
+        {
+         "name": "train",
+         "at": "start"
+        }
+       ],
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "interior",
+      "variant": "storage",
+      "label": "FORMER GUESTHOUSE · NOW STORAGE",
+      "rain": true
+     },
+     "lines": [
+      {
+       "text": "The guesthouse was now a storage building. Its owner, Joseph D'Costa, refused to speak at first."
+      },
+      {
+       "text": "But when Kabir showed him the register, Joseph went silent.",
+       "pause": 0.6
+      },
+      {
+       "text": "He recognised the handwriting.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "interior",
+      "variant": "guesthouse",
+      "label": "ROOM 4 · STREET-FACING",
+      "rain": true,
+      "figure": "window"
+     },
+     "lines": [
+      {
+       "text": "\"She always came alone,\" he said. \"Never used the same name twice. Never stayed more than one night.\"",
+       "pause": 0.7
+      },
+      {
+       "text": "\"Did you ever see her face?\" Kabir asked.",
+       "pause": 0.6
+      },
+      {
+       "text": "Joseph hesitated.",
+       "pause": 0.8
+      },
+      {
+       "text": "\"Yes. But I don't think I saw the same face every time.\"",
+       "sfx": [
+        {
+         "name": "impact_low",
+         "at": "end"
+        }
+       ],
+       "pause": 1.2
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "interior",
+      "variant": "guesthouse",
+      "label": "ROOM 4 · STREET-FACING",
+      "rain": true
+     },
+     "lines": [
+      {
+       "text": "She always asked for a room facing the street. She never ordered food, never made calls from the lobby.",
+       "pause": 0.6
+      },
+      {
+       "text": "Before leaving, she always asked the same question:",
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "quote",
+      "text": "\"Has anyone come looking for me?\"",
+      "rain": true
+     },
+     "lines": [
+      {
+       "text": "\"Has anyone come looking for me?\"",
+       "pause": 1.3
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "envelope"
+     },
+     "lines": [
+      {
+       "text": "On her final visit, she left an envelope behind the mirror.",
+       "sfx": [
+        {
+         "name": "paper",
+         "at": "start"
+        }
+       ]
+      },
+      {
+       "text": "Joseph had kept it ever since.",
+       "pause": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3b",
+   "title": null,
+   "cue": "photo",
+   "shots": [
+    {
+     "visual": {
+      "kind": "photo",
+      "side": "front"
+     },
+     "lines": [
+      {
+       "text": "Inside was a photograph.",
+       "pause": 1.0,
+       "sfx": [
+        {
+         "name": "silence_hit",
+         "at": "start"
+        }
+       ]
+      },
+      {
+       "text": "It showed seven women standing outside a railway station.",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "photo",
+      "side": "back",
+      "text": "Seven names. Seven lives.\nNobody gets to choose\nwho remembers them."
+     },
+     "lines": [
+      {
+       "text": "On the back, someone had written:",
+       "sfx": [
+        {
+         "name": "paper",
+         "at": "start"
+        }
+       ],
+       "pause": 0.6
+      },
+      {
+       "text": "\"Seven names. Seven lives. Nobody gets to choose who remembers them.\"",
+       "pause": 1.3
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "photo",
+      "side": "front",
+      "focus": "apart"
+     },
+     "lines": [
+      {
+       "text": "One woman stood slightly apart from the others.",
+       "pause": 0.6
+      },
+      {
+       "text": "Her face was partially hidden.",
+       "pause": 0.7
+      },
+      {
+       "text": "But she was holding the same leather register.",
+       "sfx": [
+        {
+         "name": "impact",
+         "at": "start"
+        }
+       ],
+       "pause": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "THE CONNECTION",
+   "cue": "meridian",
+   "shots": [
+    {
+     "visual": {
+      "kind": "location",
+      "city": "BENGALURU",
+      "sub": "FORENSIC DOCUMENT LAB",
+      "coords": "12.9716° N, 77.5946° E"
+     },
+     "lines": [
+      {
+       "text": "Back in Bengaluru, a forensic analyst examined the photograph.",
+       "pause": 0.5
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "dossier",
+      "title": "FORENSIC REPORT",
+      "subtitle": "PHOTOGRAPH & REGISTER ANALYSIS",
+      "fields": [
+       [
+        "Subjects in photograph",
+        "7 distinct individuals"
+       ],
+       [
+        "Facial match between subjects",
+        "NONE"
+       ],
+       [
+        "Register handwriting",
+        "1 writer — all 7 entries"
+       ],
+       [
+        "Conclusion",
+        "Constructed trail"
+       ]
+      ],
+      "stamp": "7 ≠ 1"
+     },
+     "lines": [
+      {
+       "text": "The seven women were not the same person.",
+       "pause": 0.5
+      },
+      {
+       "text": "They were seven different people.",
+       "pause": 0.7
+      },
+      {
+       "text": "But one person had written every entry."
+      },
+      {
+       "text": "Someone had made seven women look like one.",
+       "pause": 0.7
+      },
+      {
+       "text": "Why?",
+       "pause": 1.2
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "dossier",
+      "title": "MERIDIAN GLOBAL",
+      "subtitle": "FINANCIAL FRAUD INVESTIGATION · CLOSED",
+      "fields": [
+       [
+        "Scheme",
+        "Shell companies · multiple countries"
+       ],
+       [
+        "Missing staff",
+        "Banker · Accountant · Consultant"
+       ],
+       [
+        "Director",
+        "Vikram Sethi — whereabouts unknown"
+       ],
+       [
+        "Status",
+        "Collapsed before trial"
+       ]
+      ],
+      "stamp": "CASE CLOSED"
+     },
+     "lines": [
+      {
+       "text": "The three missing staff had all worked for Meridian Global, a company accused of moving money through shell companies abroad."
+      },
+      {
+       "text": "Its director, Vikram Sethi, had disappeared before the investigation reached court.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "dossier",
+      "title": "LEENA VARMA",
+      "subtitle": "JUNIOR RECORDS OFFICER · MERIDIAN GLOBAL",
+      "fields": [
+       [
+        "Internal complaint",
+        "FILED — irregularities"
+       ],
+       [
+        "Complaint status",
+        "MISSING"
+       ],
+       [
+        "Employment record",
+        "DELETED"
+       ],
+       [
+        "Residence",
+        "CLEARED"
+       ],
+       [
+        "Family informed",
+        "\"Moved abroad\""
+       ]
+      ],
+      "stamp": "RECORD DELETED"
+     },
+     "lines": [
+      {
+       "text": "But the files contained one overlooked detail.",
+       "pause": 0.6
+      },
+      {
+       "text": "A junior records officer, Leena Varma, had reported irregularities months before the collapse.",
+       "pause": 0.6
+      },
+      {
+       "text": "Her complaint had vanished.",
+       "pause": 0.35
+      },
+      {
+       "text": "Her employment record had been deleted.",
+       "pause": 0.35
+      },
+      {
+       "text": "Her apartment had been cleared.",
+       "pause": 0.35
+      },
+      {
+       "text": "And her family had been told she had moved abroad.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "dossier",
+      "title": "SUBJECT TRACE: L. VARMA",
+      "subtitle": "LAST 11 YEARS",
+      "fields": [
+       [
+        "Passport activity",
+        "NONE"
+       ],
+       [
+        "Bank activity",
+        "NONE"
+       ],
+       [
+        "Confirmed sightings",
+        "NONE"
+       ]
+      ]
+     },
+     "lines": [
+      {
+       "text": "Kabir searched for her. No passport record, no bank activity, no confirmed sighting in eleven years.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "photo",
+      "side": "front",
+      "focus": "apart",
+      "label": "LEENA VARMA"
+     },
+     "lines": [
+      {
+       "text": "But one old photograph from her employment file looked familiar.",
+       "pause": 0.6
+      },
+      {
+       "text": "It was the woman standing apart in the railway-station photograph.",
+       "pause": 0.8
+      },
+      {
+       "text": "Leena Varma.",
+       "sfx": [
+        {
+         "name": "impact",
+         "at": "start"
+        }
+       ],
+       "pause": 1.2
+      },
+      {
+       "text": "The woman who had never existed was beginning to take shape.",
+       "pause": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "THE EIGHTH NAME",
+   "cue": "reveal",
+   "shots": [
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "all",
+      "light": "angled"
+     },
+     "lines": [
+      {
+       "text": "Kabir returned to the register.",
+       "sfx": [
+        {
+         "name": "paper",
+         "at": "start"
+        }
+       ],
+       "pause": 0.5
+      },
+      {
+       "text": "He examined the page under angled light.",
+       "pause": 0.7
+      },
+      {
+       "text": "Beneath the seventh entry was a faint indentation, left by writing on a page that had since been removed.",
+       "pause": 0.7
+      },
+      {
+       "text": "A forensic technician recovered the marks.",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "all",
+      "light": "angled",
+      "eighth": "Leena Varma"
+     },
+     "lines": [
+      {
+       "text": "An eighth name appeared.",
+       "pause": 1.1
+      },
+      {
+       "text": "Leena Varma.",
+       "sfx": [
+        {
+         "name": "impact",
+         "at": "start"
+        }
+       ],
+       "pause": 1.4
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "all",
+      "light": "angled",
+      "eighth": "Leena Varma",
+      "eighth_date": "+3 DAYS"
+     },
+     "lines": [
+      {
+       "text": "But beside it was a date.",
+       "pause": 0.6
+      },
+      {
+       "text": "A date from three days in the future.",
+       "sfx": [
+        {
+         "name": "impact_low",
+         "at": "start"
+        }
+       ],
+       "pause": 1.3
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "interior",
+      "variant": "storage",
+      "label": "UNIT 117 · RENTER: DECEASED (6 YRS)"
+     },
+     "lines": [
+      {
+       "text": "The package had come from an abandoned storage unit, rented under the name of a man who had died six years earlier.",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "accesslog"
+     },
+     "lines": [
+      {
+       "text": "He traced the storage unit's access records.",
+       "pause": 0.5
+      },
+      {
+       "text": "One person had entered it repeatedly over the previous month.",
+       "pause": 0.7
+      },
+      {
+       "text": "A retired police officer.",
+       "pause": 0.7
+      },
+      {
+       "text": "Inspector Dev Malik.",
+       "sfx": [
+        {
+         "name": "impact_low",
+         "at": "start"
+        }
+       ],
+       "pause": 1.1
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "dossier",
+      "title": "INSP. DEV MALIK (RETD.)",
+      "subtitle": "LEAD OFFICER · MERIDIAN GLOBAL INQUIRY",
+      "fields": [
+       [
+        "Case led",
+        "Meridian Global — 11 years ago"
+       ],
+       [
+        "Outcome",
+        "Investigation collapsed"
+       ],
+       [
+        "Retired",
+        "Shortly after closure"
+       ]
+      ]
+     },
+     "lines": [
+      {
+       "text": "Kabir knew the name.",
+       "pause": 0.5
+      },
+      {
+       "text": "Malik had led the original Meridian investigation eleven years earlier, and retired soon after it collapsed.",
+       "pause": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5b",
+   "title": null,
+   "cue": "malik",
+   "shots": [
+    {
+     "visual": {
+      "kind": "interior",
+      "variant": "malik",
+      "label": "MALIK RESIDENCE · EVENING",
+      "tea": true
+     },
+     "lines": [
+      {
+       "text": "That evening, Malik did not deny knowing Leena.",
+       "pause": 0.5
+      },
+      {
+       "text": "He poured two cups of tea and said:",
+       "sfx": [
+        {
+         "name": "pour",
+         "at": "start"
+        }
+       ],
+       "pause": 0.6
+      },
+      {
+       "text": "\"She wasn't a criminal, Kabir. She was a witness. She discovered that Meridian was using stolen identities to move money and hide the people who controlled it.\"",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "photo",
+      "side": "front"
+     },
+     "lines": [
+      {
+       "text": "\"Why seven names?\"",
+       "pause": 0.6
+      },
+      {
+       "text": "\"Because seven people agreed to testify. Their real identities were compromised. Leena helped them disappear before they could be silenced.\"",
+       "pause": 0.8
+      },
+      {
+       "text": "Kabir looked at the photograph.",
+       "pause": 0.4
+      },
+      {
+       "text": "\"So the woman in the register wasn't one woman.\"",
+       "pause": 0.6
+      },
+      {
+       "text": "Malik nodded.",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "all",
+      "focus": "handwriting"
+     },
+     "lines": [
+      {
+       "text": "\"She was a name they all used when they needed to communicate without exposing themselves. The face changed. The name changed. The handwriting didn't.\"",
+       "pause": 0.8
+      },
+      {
+       "text": "\"Who wrote it?\"",
+       "pause": 0.6
+      },
+      {
+       "text": "\"Leena.\"",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "interior",
+      "variant": "malik",
+      "label": "MALIK RESIDENCE · EVENING",
+      "tea": true
+     },
+     "lines": [
+      {
+       "text": "Kabir asked why the register had been sent now.",
+       "pause": 0.6
+      },
+      {
+       "text": "Malik looked away.",
+       "pause": 1.0
+      },
+      {
+       "text": "\"Because someone has found her.\"",
+       "sfx": [
+        {
+         "name": "impact_low",
+         "at": "start"
+        }
+       ],
+       "pause": 1.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "THE FINAL ADDRESS",
+   "cue": "malik",
+   "shots": [
+    {
+     "visual": {
+      "kind": "location",
+      "city": "BENGALURU",
+      "sub": "OUTSKIRTS · 11:52 PM",
+      "coords": "13.0827° N, 77.4823° E"
+     },
+     "lines": [
+      {
+       "text": "Malik gave him an address on the edge of Bengaluru.",
+       "pause": 0.4
+      },
+      {
+       "text": "Kabir arrived just before midnight.",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "interior",
+      "variant": "apartment",
+      "label": "",
+      "figure": "window"
+     },
+     "lines": [
+      {
+       "text": "The door was unlocked.",
+       "sfx": [
+        {
+         "name": "door",
+         "at": "start"
+        }
+       ],
+       "pause": 0.8
+      },
+      {
+       "text": "Inside, the apartment was almost empty.",
+       "pause": 0.5
+      },
+      {
+       "text": "A table. A chair. A desk lamp.",
+       "pause": 0.7
+      },
+      {
+       "text": "And a woman standing beside the window.",
+       "pause": 1.0
+      },
+      {
+       "text": "She was older than the photograph, her hair shorter, her face worn by years of watching every passing car.",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "interior",
+      "variant": "apartment",
+      "label": "",
+      "figure": "turned"
+     },
+     "lines": [
+      {
+       "text": "\"Leena Varma?\" Kabir asked.",
+       "pause": 0.7
+      },
+      {
+       "text": "She turned.",
+       "pause": 0.7
+      },
+      {
+       "text": "\"I haven't used that name in eleven years.\"",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "photo",
+      "side": "front"
+     },
+     "lines": [
+      {
+       "text": "Kabir placed the photograph on the table.",
+       "sfx": [
+        {
+         "name": "paper",
+         "at": "start"
+        }
+       ],
+       "pause": 0.5
+      },
+      {
+       "text": "\"Seven identities. Seven people. Why send me the register?\"",
+       "pause": 0.7
+      },
+      {
+       "text": "Leena looked at him.",
+       "pause": 0.7
+      },
+      {
+       "text": "\"Because the eighth name wasn't mine.\"",
+       "sfx": [
+        {
+         "name": "impact",
+         "at": "start"
+        }
+       ],
+       "pause": 1.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6b",
+   "title": null,
+   "cue": "final",
+   "shots": [
+    {
+     "visual": {
+      "kind": "photo2",
+      "side": "front"
+     },
+     "lines": [
+      {
+       "text": "She opened a drawer and removed a second photograph.",
+       "sfx": [
+        {
+         "name": "drawer",
+         "at": "start"
+        }
+       ],
+       "pause": 0.5
+      },
+      {
+       "text": "It showed Dev Malik beside Vikram Sethi, Meridian's missing director.",
+       "pause": 0.8
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "photo2",
+      "side": "back",
+      "text": "Case closed —\nthe very same day."
+     },
+     "lines": [
+      {
+       "text": "On the back was a date.",
+       "pause": 0.5
+      },
+      {
+       "text": "The day the original investigation had been closed.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "board",
+      "cards": [
+       "7 WITNESSES\nnew identities",
+       "THE REGISTER\nkept by Leena",
+       "STOLEN COPY\nDev Malik"
+      ],
+      "center": "MERIDIAN\nVikram Sethi"
+     },
+     "lines": [
+      {
+       "text": "Kabir understood.",
+       "pause": 0.7
+      },
+      {
+       "text": "Malik had not merely protected the witnesses.",
+       "pause": 0.4
+      },
+      {
+       "text": "He had helped the people behind the fraud identify them.",
+       "pause": 0.9
+      },
+      {
+       "text": "Leena had created the register to keep the seven witnesses' new identities safe. Malik had stolen a copy.",
+       "pause": 0.6
+      },
+      {
+       "text": "Now he had sent it to Kabir, knowing Leena was about to expose him.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "all",
+      "light": "angled",
+      "eighth": "Dev Malik"
+     },
+     "lines": [
+      {
+       "text": "The eighth name was not a new identity.",
+       "pause": 0.6
+      },
+      {
+       "text": "It was the name of the person who had betrayed all seven.",
+       "pause": 1.3,
+       "sfx": [
+        {
+         "name": "drop",
+         "at": "end"
+        }
+       ]
+      },
+      {
+       "text": "Dev Malik.",
+       "sfx": [
+        {
+         "name": "impact",
+         "at": "start"
+        }
+       ],
+       "pause": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "THE LAST ENTRY",
+   "cue": "ending",
+   "shots": [
+    {
+     "visual": {
+      "kind": "memory"
+     },
+     "lines": [
+      {
+       "text": "Kabir called for backup.",
+       "pause": 0.5
+      },
+      {
+       "text": "But before the officers arrived, Leena handed him a small memory card.",
+       "pause": 0.5
+      },
+      {
+       "text": "It held the Meridian records, payment trails and recordings linking Malik to the cover-up.",
+       "pause": 0.6
+      },
+      {
+       "text": "The evidence was enough to reopen the investigation.",
+       "pause": 0.9
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "photo",
+      "side": "front",
+      "dim": true
+     },
+     "lines": [
+      {
+       "text": "\"Why didn't you come forward earlier?\" Kabir asked.",
+       "pause": 0.7
+      },
+      {
+       "text": "Leena looked at the photograph of the seven women.",
+       "pause": 0.8
+      },
+      {
+       "text": "\"Because every time I gave them a name, someone used it to find another person.\"",
+       "pause": 1.3
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "interior",
+      "variant": "apartment",
+      "label": "",
+      "sirens": true
+     },
+     "lines": [
+      {
+       "text": "Outside, police sirens approached.",
+       "sfx": [
+        {
+         "name": "sirens",
+         "at": "start"
+        }
+       ],
+       "pause": 0.8
+      },
+      {
+       "text": "Kabir looked down at the register one final time.",
+       "pause": 0.6
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "register",
+      "reveal": "all",
+      "eighth": "Dev Malik"
+     },
+     "lines": [
+      {
+       "text": "Seven names had been used to protect seven lives.",
+       "pause": 0.6
+      },
+      {
+       "text": "The eighth had been used to expose the man who tried to erase them.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "headlines",
+      "items": [
+       "FORMER INSPECTOR TAKEN INTO CUSTODY",
+       "MERIDIAN GLOBAL PROBE REOPENED",
+       "KEY WITNESS GIVES STATEMENT UNDER OWN NAME"
+      ]
+     },
+     "lines": [
+      {
+       "text": "By morning, Malik was in custody, the Meridian case was reopened, and Leena Varma gave a statement under her real name.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "map",
+      "highlight": [
+       "Bengaluru",
+       "Kolkata",
+       "Prague"
+      ],
+      "dim": true
+     },
+     "lines": [
+      {
+       "text": "For eleven years, investigators had searched for a woman who never existed.",
+       "pause": 0.5
+      },
+      {
+       "text": "They had followed seven identities across three cities.",
+       "pause": 1.0
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "quote",
+      "text": "The woman was never the mystery."
+     },
+     "lines": [
+      {
+       "text": "But the truth was simpler.",
+       "pause": 0.8
+      },
+      {
+       "text": "The woman was never the mystery.",
+       "pause": 0.8
+      },
+      {
+       "text": "The mystery was who had been writing her name.",
+       "pause": 1.6,
+       "sfx": [
+        {
+         "name": "drop",
+         "at": "end"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "visual": {
+      "kind": "quote",
+      "text": "And the eighth name was the one they should have investigated first.",
+      "final": true
+     },
+     "lines": [
+      {
+       "text": "And the eighth name was the one they should have investigated first.",
+       "pause": 3.5
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pause_scale": 0.58
+}
