@@ -364,7 +364,7 @@ I review each frame against its acceptance checklist below, the rules here and t
 | 12 | P19 | 2:54.3–3:06.7 | C | New generation | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P19.webp` |
 | 13 | P20 | 3:06.7–3:18.2 | B | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P20.webp` |
 | 14 | P23 | 3:51.0–4:04.1 | C | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P23.webp` |
-| 15 | P24 | 4:04.1–4:25.5 | E | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P24.webp` |
+| 15 | P24 | 4:04.1–4:25.5 | E | New generation | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P24.webp` |
 | 16 | P25a | 4:25.5–4:29.4 | B | New generation | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P25a.webp` |
 | 17 | P25b | 4:25.5–4:29.4 | G | Edit of an approved frame | P25a | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P25b.webp` |
 | 18 | P26 | 4:29.4–4:49.9 | C | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P26.webp` |
@@ -389,6 +389,6 @@ I review each frame against its acceptance checklist below, the rules here and t
 | 37 | P53 | 11:57.9–12:11.3 | I | Reuse (Stage 3 primary) or new generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P53.webp` |
 | 38 | P54 | 12:11.3–12:20.8 | L | New generation anchored on an approved frame + video-edit addition | P07 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P54.webp` |
 
-**Totals:** 38 frames to generate · 38 prompts completed · 32 generated · 31 reviewed · 29 approved · 1 pending (P02, Stage 5) · 6 not started. P14 is the approved REF_MEERA_PHOTO (no generation).
+**Totals:** 38 frames to generate · 38 prompts completed · 32 generated · 31 reviewed · 30 approved · 1 pending (P02, Stage 5) · 6 not started. P14 is the approved REF_MEERA_PHOTO (no generation).
 
-**Approved finals:** P01 (1920x1080), P07 (1920x1080), P08 (1920x1080), P09 (1920x1080), P10 (1920x1080), P11 (1920x1080), P13 (1920x1080), P15a (1920x1080), P17 (1920x1080), P18 (1920x1080), P19 (1920x1080), P20 (1920x1080), P23 (1920x1080), P25a (1920x1080), P26 (1920x1080), P27 (1920x1080), P28 (1920x1080), P29 (1920x1080), P35 (1920x1080), P38 (1920x1080), P39 (1920x1080), P40 (1920x1080), P42 (1920x1080), P44 (1920x1080), P45 (1920x1080), P46 (1920x1080), P47 (1920x1080), P50 (1920x1080), P51 (1920x1080).
+**Approved finals:** P01 (1920x1080), P07 (1920x1080), P08 (1920x1080), P09 (1920x1080), P10 (1920x1080), P11 (1920x1080), P13 (1920x1080), P15a (1920x1080), P17 (1920x1080), P18 (1920x1080), P19 (1920x1080), P20 (1920x1080), P23 (1920x1080), P24 (1920x1080), P25a (1920x1080), P26 (1920x1080), P27 (1920x1080), P28 (1920x1080), P29 (1920x1080), P35 (1920x1080), P38 (1920x1080), P39 (1920x1080), P40 (1920x1080), P42 (1920x1080), P44 (1920x1080), P45 (1920x1080), P46 (1920x1080), P47 (1920x1080), P50 (1920x1080), P51 (1920x1080).
