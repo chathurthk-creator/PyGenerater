@@ -232,5 +232,40 @@
     "approved": true,
     "candidate": "candidates/P25b_chatgpt_v2.webp",
     "note": "ChatGPT edit of the approved P25a, 1672x941 (Session G). Review 12 Dec 2026: camera and room match P25a (console, monitors, drawers, ring, porthole frame aligned within 1 px); posture changed as asked (head back against the cabinet, one leg stretched out, hands loose in her lap, looking up); porthole light warmer, gas giant turned. FAILS: her face is in clear profile (eye, nose, lips, ear) - the rule is that her face is never clearly visible. Also the whole room turned warmer than P25a (shadows about 25/18/14 RGB vs P25a's cooler ones), not just the porthole light. See review/P25b_v1_vs_P25a.png. v2 (candidates/P25b_chatgpt_v2.webp, 1671x941) = ChatGPT edit of v1, reviewed 12 Dec 2026: passes - her head turned away towards the porthole and screen, only hair, bun, ear and the edge of the cheek and jaw visible; posture and warmer porthole light kept; room shadows back to neutral (18/18/18 RGB, as P25a); console, monitors, drawers and ring aligned with P25a within about 1 px, so the jump cut holds. See review/P25b_v1_v2_vs_P25a.png. APPROVED 12 Dec 2026 (v2). Final scenes/P25b.webp = v2 1671x941 upscaled (Lanczos) to 1920x1080, no crop, no other change"
+  },
+  "P33": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P33_chatgpt_v1.webp",
+    "note": "ChatGPT v1, 1672x941 (Session H). Review 12 Dec 2026: pass, pending your approval. Near-total darkness (96% of pixels dark, shadows neutral blue-black about 5/5/6 RGB); her head turned away to frame right, so the visible side is her RIGHT side; the thin pale scar crosses the RIGHT eyebrow; cold blue under-light on jaw and neck; eye area in shadow with only the closed lid and lashes faintly readable (no eye visible); loose strands, rust vest barely visible. Minor: the scar is longer and runs down into the upper lid (Part 1 S09 shows a shorter mark above the brow); the top edge of the handheld device is in frame at bottom right (no screen content). See review/H_session_v1_P33.png"
+  },
+  "P36": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P36_chatgpt_v1.webp",
+    "note": "ChatGPT v1, 1672x941 (Session I). Review 12 Dec 2026: pass, pending your approval. HALO's amber ring in the matte black housing, four-segment ring as in S25, slightly off-axis; in the dark lens a small silhouette seated on the floor with knees up (no face, no detail); no eye/avatar, not red; cool walls at left (shadows about 16/16/15 RGB, slight amber spill near the ring). See review/I_session_v1_P36_P53.png"
+  },
+  "P43": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P43_chatgpt_v1.webp",
+    "note": "ChatGPT v1, 1672x941 (Session J). Review 12 Dec 2026: pass, pending your approval. Suit locker by a corridor: off-white EVA suit with burnt-orange panels and harness, no helmet; wall tool rack with spanner and screwdrivers; her LEFT hand (back of hand to camera, arm from her left side, charcoal sleeve) grips a heavy dark steel bar with a claw end; thin twisted red-and-white cord bracelet on the wrist; distant amber HALO ring as the only warm light; cool shadows (about 12/19/21 RGB); no face, no text. Minor: the bar's head looks part spanner, part crowbar claw; the bracelet sits a little above the wrist bone (as in P45). See review/J_session_v1_P43.png"
+  },
+  "P53": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P53_chatgpt_v1.webp",
+    "note": "ChatGPT v1, 1672x941 (Session I). Review 12 Dec 2026: pass, pending your approval. HALO's ring front-on and centred, four-segment amber ring, steady, matte black housing on a dark riveted panel; shadows neutral (about 16/18/18 RGB); no eye, face or symbol. Minor: the ring fills about 65% of frame height (prompt: about half); the lens holds a faint corridor reflection with a very faint standing silhouette, only visible when brightened. Alternative per Stage 3: reuse Part 1 S25 (warmer, with her reflection). See review/I_session_v1_P36_P53.png"
+  },
+  "P54": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P54_chatgpt_v1.webp",
+    "note": "ChatGPT v1, 1672x941 (Session L). Review 12 Dec 2026: changes recommended, pending your decision. Round galley window; outside the lattice mast with red beacon and white dish, tiny pale-blue Earth, banded gas giant low right, cracked ice plain and jagged ridge line; the stretch between mast and gas giant is empty (no light on the horizon), shadows cool (about 14/19/20 RGB). Problem: the habitat is redrawn as a domed building with low blocks on a rocky mound; the approved P07, REF_HORIZON and S27 show long white cylindrical modules with burnt-orange bands. Minor: ice greyer and darker than P07. See review/L_session_v1_P54.png"
   }
 }
