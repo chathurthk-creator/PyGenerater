@@ -53,7 +53,7 @@ CHARACTERS = {
     ),
     "MALIK_2014": (
         "Dev Malik eleven years earlier: the SAME man as REF_MALIK_NOW at 52 — same face, moustache shape and "
-        "gold ring — hair dark grey rather than silver, moustache mostly black, smoother skin, slightly leaner, no glasses. Wardrobe: plain khaki police-style "
+        "gold ring — hair and moustache near-black rather than silver, same gold-rimmed glasses. Wardrobe: plain khaki police-style "
         "shirt with NO badges, insignia or name tag, or (off duty) a dark-brown leather jacket."
     ),
     "JOSEPH": (
@@ -108,9 +108,8 @@ REFERENCES = [
      "clothing — saree, salwar kameez, jeans and kurta, a cardigan, a formal blouse — standing in a loose "
      "line outside the arched red-brick facade of a Victorian-era Indian railway station on an overcast "
      "afternoon, nobody smiling. None of the six wears a white shirt. Six stand close together; the seventh woman (Leena, from the reference) "
-     "stands a step apart on the right, half-turned, head turned slightly away and eyes lowered; the "
-     "shadow of the brick pillar and the end of her dark dupatta hide the right side of her face (viewer's "
-     "left), while the other side with the small mole above her lip stays just visible; holding a thick oxblood leather register against her chest. Natural 2010s "
+     "stands a step apart on the right, half-turned, a dark navy dupatta drawn over her "
+     "head and across the lower half of her face, only her eyes and brow clearly visible, looking at the camera; holding a thick oxblood leather register against her chest. Natural 2010s "
      "consumer-camera look: slightly soft focus, muted faded colours, mild grain, no studio polish, no station signs or text."),
     ("REF_APARTMENT", "Location reference — Leena's safe-house apartment", [],
      "A bare one-room apartment on the edge of Bengaluru at night: grey-washed walls with paler rectangles "

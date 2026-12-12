@@ -77,3 +77,15 @@ Edit the attached image only. Keep everything exactly the same — the six women
 Hiding the right side and keeping the mole side visible lets the 5:12 match-cut with her ID photo work, while the 3:58 line stays true.
 
 All three round-2 images still carry the Gemini sparkle (checker scores 0.73–0.91). That's fine for references. The scene images used in the film must be clean exports.
+
+---
+
+# Round 3 — all ten references approved
+
+| Reference | Verdict | Notes |
+|---|---|---|
+| REF_MALIK_2014 v3 | **Approved** | The edit darkened his hair and moustache but left the wrinkles and glasses unchanged. Two edits have now failed to de-age the face, and each attempt risks losing the likeness. The old photo with Sethi appears in the film as a small print, so the near-black hair against his present-day silver hair is the age cue the audience will read. The description now matches this sheet (near-black hair, same glasses), so scene prompts won't contradict it. |
+| REF_STATION_PHOTO v3 | **Approved** | Only Leena changed; the other six women are untouched (pixel difference 2.6 on the left versus 15.6 on her side). A dark dupatta drawn across the lower half of her face hides it, which makes the 3:58.8 narration true. Her eyes, brow, braid, shirt and lanyard stay clear for the 5:12 match with her ID photo. The faded-2014 look will be a light grade in the edit. The description now matches this version. |
+
+**Final reference set:** `REF_KABIR_v1`, `REF_LEENA_NOW_v2`, `REF_LEENA_2014_v1`, `REF_MALIK_NOW_v1`, `REF_MALIK_2014_v3`, `REF_JOSEPH_v1`, `REF_SETHI_v1`, `REF_REGISTER_v1`, `REF_STATION_PHOTO_v3`, `REF_APARTMENT_v1`.
+For scene prompts, attach these versions.
