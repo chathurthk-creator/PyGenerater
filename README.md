@@ -114,6 +114,34 @@ persisted, so a crashed run resumes instead of restarting.
 
 ---
 
+## 🎞️ Long-form stories (16:9, CS VAULT · DARK FILES)
+
+A separate renderer turns a scripted story into a ~10–13 minute **1920×1080 / 30 fps**
+narrated film: 20 s brand intro → chaptered story → 15 s outro.
+
+```bash
+python generate_story.py stories/the_eighth_name.json                  # full render
+python generate_story.py stories/the_eighth_name.json --preview 0 60   # quick check of a range
+python generate_story.py stories/the_eighth_name.json --audio-only     # mix only
+```
+
+Output in `generated/longform/<slug>/`: `<slug>.mp4`, `<slug>.srt`, `<slug>_mix.wav`,
+`report.json` (runtime, loudness, wpm) and `youtube_description.txt` (with chapters).
+
+| Stage | How |
+|---|---|
+| Story | `stories/<slug>.json` — scenes → shots (visual direction) → narration lines (pauses, SFX cues) |
+| Voice | edge-tts per line (cached), word timings → subtitle chunks |
+| Score | Original procedural cues per section (drone, pulse, piano, cello, rain, strings, toms) crossfaded; drop your own licensed track at `assets/music/<cue>.mp3` to override a cue |
+| Sound design | Impacts, paper, clock, train, door, drawer, pour, sirens; music "drops" before key reveals |
+| Mix | Narration-keyed ducking, two-pass loudnorm to **-14 LUFS / -1 dBTP** |
+| Picture | Noir motion-graphic plates drawn in PIL (ledger, dossiers, maps, evidence board, photos, interiors) — faceless silhouettes only; camera moves, crossfades/dips, grain, vignette, grade, rain/siren light, chapter cards, burned-in subtitles |
+| Fiction labelling | Disclaimer card in intro, persistent "FICTION" tag, credits and description text |
+
+Fonts in `assets/fonts/` are Google Fonts under the OFL / Apache licences (included).
+
+---
+
 ## ⏱️ Automatic uploads (the 24h rule)
 
 - **Manual** uploads (dashboard, or `generate_kids.py` without `--auto`) are

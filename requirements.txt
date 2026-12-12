@@ -24,6 +24,10 @@ gTTS>=2.5.1
 Pillow>=10.3.0
 numpy>=1.26.4
 
+# Long-form story renderer (generate_story.py): DSP score + fast frame compositing
+scipy>=1.11
+opencv-python-headless>=4.9
+
 # Database
 sqlalchemy>=2.0.30
 alembic>=1.13.0
