@@ -211,5 +211,12 @@
   },
   "_decisions": {
     "recorder_design_2026-12-12": "Approved by the user: the recorder generated in P28, P29, P35, P44 and P47 (black armoured box, domed amber seal on top, two fans, small display, burnt-orange stripes) is the canonical Part 2 design and replaces REF_RECORDER for all later Part 2 frames, including P45 and P46. REF_RECORDER itself is kept unchanged as history. The five frames are not regenerated."
+  },
+  "P45": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P45_chatgpt_v1.webp",
+    "note": "ChatGPT v1, 1672x941 (Session K, anchored on approved P44). Review 12 Dec 2026: pass. Her LEFT wrist (thumb side wrapped under the bar) with the thin twisted red-and-white cord bracelet, matching S17 and P44; fingers wrapped round the same rough dark steel bar as P44; HALO's ring as amber bokeh above, cool shadows (about 13/15/14 RGB); no face, no text. Minor: the bracelet sits just above the bar rather than pressed flat against the shaft; the wrist reads slightly heavier than Ira's slim build (as in P44). See review/P45_v1_vs_P44_S17.png. PENDING user decision"
   }
 }
