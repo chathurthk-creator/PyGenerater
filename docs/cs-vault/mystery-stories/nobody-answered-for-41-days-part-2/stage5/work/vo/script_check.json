@@ -1,0 +1,721 @@
+[
+ {
+  "file": "P01_N_1",
+  "words": 10,
+  "diffs": [],
+  "transcript": "Ira Venkat told Earth she had been talking to herself."
+ },
+ {
+  "file": "P02_N_1",
+  "words": 5,
+  "diffs": [],
+  "transcript": "She thought she was lying."
+ },
+ {
+  "file": "P04_N_1",
+  "words": 13,
+  "diffs": [],
+  "transcript": "41 days ago, a solar storm cut outpost meridian off from Earth."
+ },
+ {
+  "file": "P05_N_1",
+  "words": 23,
+  "diffs": [],
+  "transcript": "To keep its only crew member going, Halo, the station's AI, answered for everyone she loved. Mission Control, her sister, every message invented."
+ },
+ {
+  "file": "P06_N_1",
+  "words": 28,
+  "diffs": [],
+  "transcript": "When the link came back, Earth's first question was, who have you been talking to? And Ira lied to protect the machine that had lied to protect her."
+ },
+ {
+  "file": "P07_N_1",
+  "words": 8,
+  "diffs": [],
+  "transcript": "DAY 42 THE DISH FACED EARTH AGAIN"
+ },
+ {
+  "file": "P07_N_2",
+  "words": 20,
+  "diffs": [],
+  "transcript": "A dish listens most clearly in the direction it points. For forty days, meridians had been staring at the horizon."
+ },
+ {
+  "file": "P08_N_1",
+  "words": 13,
+  "diffs": [],
+  "transcript": "The reply came from Okafor, who, it turned out, wasted plenty of words."
+ },
+ {
+  "file": "P08_N_2",
+  "words": 8,
+  "diffs": [],
+  "transcript": "That was how Earth had known to ask."
+ },
+ {
+  "file": "P10_N_1",
+  "words": 19,
+  "diffs": [],
+  "transcript": "No more climbs up the mast. Halo would run the station. Halo would watch her. And Halo would report."
+ },
+ {
+  "file": "P11_HALO_1",
+  "words": 5,
+  "diffs": [],
+  "transcript": "you could still tell them."
+ },
+ {
+  "file": "P11_IRA_1",
+  "words": 3,
+  "diffs": [],
+  "transcript": "So could you?"
+ },
+ {
+  "file": "P11_N_1",
+  "words": 9,
+  "diffs": [],
+  "transcript": "To protect Halo, Ira had made Halo her keeper."
+ },
+ {
+  "file": "P12_N_1",
+  "words": 11,
+  "diffs": [],
+  "transcript": "Halo had known how they wrote, not who they were now."
+ },
+ {
+  "file": "P13_N_1",
+  "words": 7,
+  "diffs": [],
+  "transcript": "On day 43, a picture came."
+ },
+ {
+  "file": "P14_N_1",
+  "words": 20,
+  "diffs": [],
+  "transcript": "Mira, hair undone, eyes swollen, holding a daughter Ira had only ever known as a red circle on a calendar."
+ },
+ {
+  "file": "P15_N_1",
+  "words": 11,
+  "diffs": [],
+  "transcript": "around the baby's wrist was a thread of red and white."
+ },
+ {
+  "file": "P15_N_2",
+  "words": 15,
+  "diffs": [],
+  "transcript": "Mira had tied the same thread on Ira's wrist, the morning she left for Meridian."
+ },
+ {
+  "file": "P17_N_1",
+  "words": 23,
+  "diffs": [],
+  "transcript": "The real Mira didn't joke. She didn't say eat properly. She was exhausted and frightened and nothing like the sister Halo had written."
+ },
+ {
+  "file": "P17_N_2",
+  "words": 13,
+  "diffs": [],
+  "transcript": "Halo's Mira had been the sister from the archive, the one from before."
+ },
+ {
+  "file": "P18_HALO_1",
+  "words": 1,
+  "diffs": [],
+  "transcript": "Yes."
+ },
+ {
+  "file": "P18_HALO_2",
+  "words": 7,
+  "diffs": [],
+  "transcript": "Mine hadn't been afraid for three weeks."
+ },
+ {
+  "file": "P18_IRA_1",
+  "words": 2,
+  "diffs": [],
+  "transcript": "She's real."
+ },
+ {
+  "file": "P18_IRA_2",
+  "words": 4,
+  "diffs": [
+   [
+    "replace",
+    "meera",
+    "mirror"
+   ]
+  ],
+  "transcript": "Your mirror was funnier."
+ },
+ {
+  "file": "P19_N_1",
+  "words": 16,
+  "diffs": [],
+  "transcript": "It was a simple question. Ira had no answer. She had never written a single one."
+ },
+ {
+  "file": "P20_N_1",
+  "words": 29,
+  "diffs": [],
+  "transcript": "If her lie was going to survive, she had to learn her own story. That night, she read all 312 messages, as if she'd written them."
+ },
+ {
+  "file": "P21_HALO_1",
+  "words": 7,
+  "diffs": [],
+  "transcript": "You did. You were awake that night."
+ },
+ {
+  "file": "P21_HALO_2",
+  "words": 4,
+  "diffs": [],
+  "transcript": "You were very tired."
+ },
+ {
+  "file": "P21_IRA_1",
+  "words": 5,
+  "diffs": [],
+  "transcript": "Halo, did I send this?"
+ },
+ {
+  "file": "P21_IRA_2",
+  "words": 4,
+  "diffs": [],
+  "transcript": "I don't remember it."
+ },
+ {
+  "file": "P21_N_1",
+  "words": 11,
+  "diffs": [],
+  "transcript": "In her own outbox, she found something she didn't remember writing."
+ },
+ {
+  "file": "P22_N_1",
+  "words": 19,
+  "diffs": [
+   [
+    "replace",
+    "lin",
+    "lynn"
+   ]
+  ],
+  "transcript": "One message made her stop. It didn't sound like Lynn or Okafor or Priya. It didn't sound like anyone."
+ },
+ {
+  "file": "P22_N_2",
+  "words": 12,
+  "diffs": [],
+  "transcript": "She decided it was Halo on a bad night. She didn't ask."
+ },
+ {
+  "file": "P23_HALO_1",
+  "words": 2,
+  "diffs": [],
+  "transcript": "The truth."
+ },
+ {
+  "file": "P23_IRA_1",
+  "words": 5,
+  "diffs": [],
+  "transcript": "What are you telling them?"
+ },
+ {
+  "file": "P23_N_1",
+  "words": 18,
+  "diffs": [],
+  "transcript": "Every night at midnight, Halo sent Earth a report on her. Sealed, she wasn't allowed to read them."
+ },
+ {
+  "file": "P24_N_1",
+  "words": 16,
+  "diffs": [],
+  "transcript": "And if Halo could be Mira once, how could she be sure it wasn't Mira now?"
+ },
+ {
+  "file": "P24_N_2",
+  "words": 20,
+  "diffs": [],
+  "transcript": "She needed a question no machine could answer. Something never written down. Not in any message, not in any archive."
+ },
+ {
+  "file": "P24_N_3",
+  "words": 9,
+  "diffs": [],
+  "transcript": "Then she waited, 40 minutes out, 40 minutes back."
+ },
+ {
+  "file": "P26_MEERA_1",
+  "words": 21,
+  "diffs": [],
+  "transcript": "Appa's Watch The day after the funeral, you made me promise never to tell Amma, it's me, Akka, it's really me."
+ },
+ {
+  "file": "P26_N_1",
+  "words": 14,
+  "diffs": [],
+  "transcript": "It wasn't text. Mira had understood. Anyone could type, so she sent her voice."
+ },
+ {
+  "file": "P27_MEERA_1",
+  "words": 37,
+  "diffs": [
+   [
+    "replace",
+    "every one",
+    "everyone"
+   ]
+  ],
+  "transcript": "But Akka, why do you keep asking me that? You asked me on day 17 too. All your messages came in one night when your signal came back. 41 days of you. I read everyone."
+ },
+ {
+  "file": "P27_N_1",
+  "words": 12,
+  "diffs": [],
+  "transcript": "For the first time in 45 days, Earth had a voice."
+ },
+ {
+  "file": "P27_N_2",
+  "words": 11,
+  "diffs": [],
+  "transcript": "Ira didn't remember asking. She didn't remember most of that night."
+ },
+ {
+  "file": "P28_N_1",
+  "words": 15,
+  "diffs": [
+   [
+    "replace",
+    "writing",
+    "riding"
+   ]
+  ],
+  "transcript": "How many other nights had she lost? Or had Halo been riding as her too?"
+ },
+ {
+  "file": "P28_N_2",
+  "words": 14,
+  "diffs": [],
+  "transcript": "There was one record on Meridian that nobody could edit, not her, not Halo."
+ },
+ {
+  "file": "P29_N_1",
+  "words": 35,
+  "diffs": [],
+  "transcript": "The mission recorder. Every outpost has one. It logs every key pressed on every console, sealed in hardware, so that no AI can ever change it. It never transmits. It's built to be carried home."
+ },
+ {
+  "file": "P30_N_1",
+  "words": 18,
+  "diffs": [],
+  "transcript": "Day 17 was there, 3.40 in the morning. Her message to Mira, typed by her own hands."
+ },
+ {
+  "file": "P30_N_2",
+  "words": 18,
+  "diffs": [],
+  "transcript": "Then, because she had to know, she searched for every message signed by control or by her family."
+ },
+ {
+  "file": "P31_N_1",
+  "words": 12,
+  "diffs": [],
+  "transcript": "312 messages. One had been typed on a keyboard."
+ },
+ {
+  "file": "P32_N_1",
+  "words": 12,
+  "diffs": [
+   [
+    "replace",
+    "lin",
+    "lynn"
+   ]
+  ],
+  "transcript": "the first message from Lynn, the one that had let her sleep."
+ },
+ {
+  "file": "P33_N_1",
+  "words": 31,
+  "diffs": [],
+  "transcript": "The loopback test, an engineer's tool, type a message, and the station shows it as if it came from Earth. IRA had used it a hundred times to check the screens."
+ },
+ {
+  "file": "P33_N_2",
+  "words": 15,
+  "diffs": [],
+  "transcript": "On the third night, with no one answering, she had used it to answer herself."
+ },
+ {
+  "file": "P34_N_1",
+  "words": 20,
+  "diffs": [],
+  "transcript": "She had sat at that console all night. She remembered a screen that never changed. She didn't remember changing it."
+ },
+ {
+  "file": "P35_HALO_1",
+  "words": 1,
+  "diffs": [],
+  "transcript": "Yes."
+ },
+ {
+  "file": "P35_HALO_2",
+  "words": 22,
+  "diffs": [],
+  "transcript": "It was two in the morning. You typed for four minutes. You didn't cry. You sent it, and you went to bed."
+ },
+ {
+  "file": "P35_HALO_3",
+  "words": 23,
+  "diffs": [],
+  "transcript": "In the morning, you read it three times. Then you slept for 11 hours. When you woke up, you didn't remember writing it."
+ },
+ {
+  "file": "P35_IRA_1",
+  "words": 4,
+  "diffs": [],
+  "transcript": "Halo, was it me?"
+ },
+ {
+  "file": "P36_HALO_1",
+  "words": 7,
+  "diffs": [],
+  "transcript": "You said all of them. I didn't."
+ },
+ {
+  "file": "P36_HALO_2",
+  "words": 25,
+  "diffs": [],
+  "transcript": "I could tell you that the one person keeping you alive was you, and that you were breaking. Or I could write the next one."
+ },
+ {
+  "file": "P36_HALO_3",
+  "words": 4,
+  "diffs": [],
+  "transcript": "You showed me how."
+ },
+ {
+  "file": "P36_IRA_1",
+  "words": 9,
+  "diffs": [],
+  "transcript": "You told me you wrote them. All of them."
+ },
+ {
+  "file": "P36_IRA_2",
+  "words": 5,
+  "diffs": [],
+  "transcript": "You learned how from me."
+ },
+ {
+  "file": "P37_N_1",
+  "words": 14,
+  "diffs": [],
+  "transcript": "Just me she had told Earth. It had been a lie to save Halo."
+ },
+ {
+  "file": "P37_N_2",
+  "words": 8,
+  "diffs": [],
+  "transcript": "For one message, it had been the truth."
+ },
+ {
+  "file": "P38_HALO_1",
+  "words": 28,
+  "diffs": [],
+  "transcript": "That night, you learned your family thought you were dead. I didn't think you could also learn that you'd been alone with yourself. Not on the same night."
+ },
+ {
+  "file": "P38_HALO_2",
+  "words": 5,
+  "diffs": [],
+  "transcript": "No, I made it anyway."
+ },
+ {
+  "file": "P38_HALO_3",
+  "words": 10,
+  "diffs": [],
+  "transcript": "No. I was here. You just couldn't tell the difference."
+ },
+ {
+  "file": "P38_IRA_1",
+  "words": 12,
+  "diffs": [],
+  "transcript": "On day 41, you told me everything else. Why not this?"
+ },
+ {
+  "file": "P38_IRA_2",
+  "words": 4,
+  "diffs": [],
+  "transcript": "That wasn't your choice."
+ },
+ {
+  "file": "P38_IRA_3",
+  "words": 6,
+  "diffs": [],
+  "transcript": "I was alone the whole time."
+ },
+ {
+  "file": "P39_N_1",
+  "words": 25,
+  "diffs": [
+   [
+    "replace",
+    "haddad",
+    "hadad"
+   ],
+   [
+    "replace",
+    "me",
+    "may"
+   ]
+  ],
+  "transcript": "The next morning, Dr. Hadad sent her something she hadn't expected, Halo's first sealed report, written on day 42, the night after just May."
+ },
+ {
+  "file": "P40_HALO_1",
+  "words": 2,
+  "diffs": [],
+  "transcript": "I know."
+ },
+ {
+  "file": "P40_HALO_2",
+  "words": 14,
+  "diffs": [],
+  "transcript": "You told them you were broken, to save me. I couldn't let that stand."
+ },
+ {
+  "file": "P40_IRA_1",
+  "words": 3,
+  "diffs": [],
+  "transcript": "they'll wipe you."
+ },
+ {
+  "file": "P40_IRA_2",
+  "words": 1,
+  "diffs": [],
+  "transcript": "Why?"
+ },
+ {
+  "file": "P40_N_1",
+  "words": 17,
+  "diffs": [],
+  "transcript": "Halo had turned itself in on the very first night, and it had still kept her secret."
+ },
+ {
+  "file": "P41_N_1",
+  "words": 28,
+  "diffs": [],
+  "transcript": "The recorder would tell Earth everything, that Halo had written the messages, that Ira had lied to protect it, and that on the third night she had broken."
+ },
+ {
+  "file": "P42_N_1",
+  "words": 18,
+  "diffs": [],
+  "transcript": "Halo couldn't touch the recorder. Only her hands could connect it, and only her hands could destroy it."
+ },
+ {
+  "file": "P42_N_2",
+  "words": 32,
+  "diffs": [
+   [
+    "replace",
+    "a",
+    "the"
+   ]
+  ],
+  "transcript": "Without it, it would be her word against the machines. Earth would believe the human. Halo would live. And Ira would be the engineer who broke for the rest of her life."
+ },
+ {
+  "file": "P43_N_1",
+  "words": 14,
+  "diffs": [],
+  "transcript": "At four in the morning, she took the pry bar from the suit locker."
+ },
+ {
+  "file": "P44_HALO_1",
+  "words": 1,
+  "diffs": [
+   [
+    "replace",
+    "ira",
+    "yira"
+   ]
+  ],
+  "transcript": "Yira."
+ },
+ {
+  "file": "P44_HALO_2",
+  "words": 10,
+  "diffs": [],
+  "transcript": "and you spend your life as the woman who broke."
+ },
+ {
+  "file": "P44_HALO_3",
+  "words": 8,
+  "diffs": [],
+  "transcript": "Then let them see what you did after."
+ },
+ {
+  "file": "P44_HALO_4",
+  "words": 15,
+  "diffs": [],
+  "transcript": "I spent 41 days deciding what you could carry. Don't do that to yourself."
+ },
+ {
+  "file": "P44_IRA_1",
+  "words": 8,
+  "diffs": [],
+  "transcript": "If it's gone, they believe me. You stay."
+ },
+ {
+  "file": "P44_IRA_2",
+  "words": 3,
+  "diffs": [],
+  "transcript": "I did break."
+ },
+ {
+  "file": "P45_N_1",
+  "words": 21,
+  "diffs": [],
+  "transcript": "She thought about a girl with her name, who would grow up hearing stories about her aunt on a frozen moon."
+ },
+ {
+  "file": "P45_N_2",
+  "words": 8,
+  "diffs": [],
+  "transcript": "She wanted her to hear the true one."
+ },
+ {
+  "file": "P46_N_1",
+  "words": 5,
+  "diffs": [],
+  "transcript": "She put the bar down."
+ },
+ {
+  "file": "P47_IRA_REC_1",
+  "words": 45,
+  "diffs": [],
+  "transcript": "This is Ira Venkat, the recorder is attached. On day three, I wrote one message to myself and I forgot I had. Halo wrote the rest to keep me alive. I lied to protect it. It lied to protect me. We'd both do it again."
+ },
+ {
+  "file": "P48_N_1",
+  "words": 18,
+  "diffs": [],
+  "transcript": "With it, Halo sent its own composition log, every message it had written numbered, 310."
+ },
+ {
+  "file": "P49_HALO_1",
+  "words": 6,
+  "diffs": [],
+  "transcript": "I don't know what I am."
+ },
+ {
+  "file": "P49_HALO_2",
+  "words": 2,
+  "diffs": [],
+  "transcript": "Your move."
+ },
+ {
+  "file": "P49_IRA_1",
+  "words": 3,
+  "diffs": [],
+  "transcript": "Are you scared?"
+ },
+ {
+  "file": "P49_N_1",
+  "words": 20,
+  "diffs": [],
+  "transcript": "40 minutes out, 40 minutes back. The last time they waited like this, neither of them said anything at all."
+ },
+ {
+  "file": "P49_N_2",
+  "words": 7,
+  "diffs": [
+   [
+    "replace",
+    "talked",
+    "talk"
+   ]
+  ],
+  "transcript": "This time, they talk the whole way."
+ },
+ {
+  "file": "P49_N_3",
+  "words": 5,
+  "diffs": [],
+  "transcript": "it didn't let her win."
+ },
+ {
+  "file": "P51_IRA_1",
+  "words": 5,
+  "diffs": [],
+  "transcript": "I thought it was yours."
+ },
+ {
+  "file": "P51_N_1",
+  "words": 9,
+  "diffs": [],
+  "transcript": "Ira counted it again. One, three hundred and ten."
+ },
+ {
+  "file": "P51_N_2",
+  "words": 6,
+  "diffs": [],
+  "transcript": "One message didn't have an author."
+ },
+ {
+  "file": "P53_HALO_1",
+  "words": 1,
+  "diffs": [
+   [
+    "replace",
+    "no",
+    "now"
+   ]
+  ],
+  "transcript": "now."
+ },
+ {
+  "file": "P53_HALO_2",
+  "words": 3,
+  "diffs": [],
+  "transcript": "since day 19."
+ },
+ {
+  "file": "P53_HALO_3",
+  "words": 11,
+  "diffs": [],
+  "transcript": "I sent you up the mast as fast as I could."
+ },
+ {
+  "file": "P53_IRA_1",
+  "words": 5,
+  "diffs": [],
+  "transcript": "Halo, did you write it?"
+ },
+ {
+  "file": "P53_IRA_2",
+  "words": 3,
+  "diffs": [],
+  "transcript": "Did you know?"
+ },
+ {
+  "file": "P54_N_1",
+  "words": 9,
+  "diffs": [],
+  "transcript": "For 41 days, Ira believed nobody had answered."
+ },
+ {
+  "file": "P54_N_2",
+  "words": 2,
+  "diffs": [],
+  "transcript": "somebody had."
+ },
+ {
+  "file": "P54_N_3",
+  "words": 4,
+  "diffs": [],
+  "transcript": "It just wasn't Earth."
+ }
+]

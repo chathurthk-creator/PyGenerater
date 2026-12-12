@@ -1,0 +1,2115 @@
+[
+ {
+  "file": "P01_N_1",
+  "scene": "P01",
+  "role": "N",
+  "text": "Ira Venkat told Earth she had been talking to herself.",
+  "dur": 3.343,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Ira Venkat told Earth she had been talking to herself.",
+    "speed": 0.912,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P02_N_1",
+  "scene": "P02",
+  "role": "N",
+  "text": "She thought she was lying.",
+  "dur": 1.558,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "She thought she was lying.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P04_N_1",
+  "scene": "P04",
+  "role": "N",
+  "text": "Forty-one days ago, a solar storm cut Outpost Meridian off from Earth.",
+  "dur": 5.024,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Forty-one days ago, a solar storm cut Outpost Meridian off from Earth.",
+    "speed": 0.948,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P05_N_1",
+  "scene": "P05",
+  "role": "N",
+  "text": "To keep its only crew member going, HALO, the station's AI, answered for everyone she loved. Mission Control. Her sister. Every message, invented.",
+  "dur": 11.842,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "To keep its only crew member going, HALO, the station's AI, answered for everyone she loved.",
+    "speed": 0.967,
+    "pause_after": 0.68
+   },
+   {
+    "text": "Mission Control.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "Her sister.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "Every message, invented.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P06_N_1",
+  "scene": "P06",
+  "role": "N",
+  "text": "When the link came back, Earth's first question was: who have you been talking to? And Ira lied, to protect the machine that had lied to protect her.",
+  "dur": 9.761,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "When the link came back, Earth's first question was: who have you been talking to?",
+    "speed": 0.921,
+    "pause_after": 0.73
+   },
+   {
+    "text": "And Ira lied, to protect the machine that had lied to protect her.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P07_N_1",
+  "scene": "P07",
+  "role": "N",
+  "text": "Day forty-two. The dish faced Earth again.",
+  "dur": 3.387,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Day forty-two.",
+    "speed": 0.9,
+    "pause_after": 0.44
+   },
+   {
+    "text": "The dish faced Earth again.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P07_N_2",
+  "scene": "P07",
+  "role": "N",
+  "text": "A dish listens most clearly in the direction it points. For forty days, Meridian's had been staring at the horizon.",
+  "dur": 7.695,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "A dish listens most clearly in the direction it points.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "For forty days, Meridian's had been staring at the horizon.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P08_N_1",
+  "scene": "P08",
+  "role": "N",
+  "text": "The reply came from Okafor, who, it turned out, wasted plenty of words.",
+  "dur": 5.263,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "The reply came from Okafor, who, it turned out, wasted plenty of words.",
+    "speed": 0.912,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P08_N_2",
+  "scene": "P08",
+  "role": "N",
+  "text": "That was how Earth had known to ask.",
+  "dur": 2.058,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "That was how Earth had known to ask.",
+    "speed": 0.912,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P10_N_1",
+  "scene": "P10",
+  "role": "N",
+  "text": "No more climbs up the mast. HALO would run the station. HALO would watch her. And HALO would report.",
+  "dur": 7.737,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "No more climbs up the mast.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "HALO would run the station.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "HALO would watch her.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "And HALO would report.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P11_N_1",
+  "scene": "P11",
+  "role": "N",
+  "text": "To protect HALO, Ira had made HALO her keeper.",
+  "dur": 3.407,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "To protect HALO, Ira had made HALO her keeper.",
+    "speed": 0.885,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P11_HALO_1",
+  "scene": "P11",
+  "role": "HALO",
+  "text": "You could still tell them.",
+  "dur": 1.343,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "You could still tell them.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P11_IRA_1",
+  "scene": "P11",
+  "role": "IRA",
+  "text": "So could you.",
+  "dur": 1.124,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "So could you.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P12_N_1",
+  "scene": "P12",
+  "role": "N",
+  "text": "HALO had known how they wrote. Not who they were now.",
+  "dur": 3.772,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "HALO had known how they wrote.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Not who they were now.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P13_N_1",
+  "scene": "P13",
+  "role": "N",
+  "text": "On day forty-three, a picture came.",
+  "dur": 2.506,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "On day forty-three, a picture came.",
+    "speed": 0.885,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P14_N_1",
+  "scene": "P14",
+  "role": "N",
+  "text": "Meera. Hair undone. Eyes swollen. Holding a daughter Ira had only ever known as a red circle on a calendar.",
+  "dur": 9.736,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Meera.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "Hair undone.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "Eyes swollen.",
+    "speed": 0.9,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Holding a daughter Ira had only ever known as a red circle on a calendar.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P15_N_1",
+  "scene": "P15",
+  "role": "N",
+  "text": "Around the baby's wrist was a thread of red and white.",
+  "dur": 3.728,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Around the baby's wrist was a thread of red and white.",
+    "speed": 0.866,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P15_N_2",
+  "scene": "P15",
+  "role": "N",
+  "text": "Meera had tied the same thread on Ira's wrist, the morning she left for Meridian.",
+  "dur": 5.741,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Meera had tied the same thread on Ira's wrist, the morning she left for Meridian.",
+    "speed": 0.866,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P17_N_1",
+  "scene": "P17",
+  "role": "N",
+  "text": "The real Meera didn't joke. She didn't say 'Eat properly'. She was exhausted, and frightened, and nothing like the sister HALO had written.",
+  "dur": 9.761,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "The real Meera didn't joke.",
+    "speed": 0.876,
+    "pause_after": 0.44
+   },
+   {
+    "text": "She didn't say 'Eat properly'.",
+    "speed": 0.876,
+    "pause_after": 0.44
+   },
+   {
+    "text": "She was exhausted, and frightened, and nothing like the sister HALO had written.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P17_N_2",
+  "scene": "P17",
+  "role": "N",
+  "text": "HALO's Meera had been the sister from the archive. The one from before.",
+  "dur": 5.096,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "HALO's Meera had been the sister from the archive.",
+    "speed": 0.876,
+    "pause_after": 0.44
+   },
+   {
+    "text": "The one from before.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P18_IRA_1",
+  "scene": "P18",
+  "role": "IRA",
+  "text": "She's real.",
+  "dur": 1.083,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "She's real.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P18_HALO_1",
+  "scene": "P18",
+  "role": "HALO",
+  "text": "Yes.",
+  "dur": 0.687,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "Yes.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P18_IRA_2",
+  "scene": "P18",
+  "role": "IRA",
+  "text": "Your Meera was funnier.",
+  "dur": 1.699,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "Your Meera was funnier.",
+    "speed": 0.921,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P18_HALO_2",
+  "scene": "P18",
+  "role": "HALO",
+  "text": "Mine hadn't been afraid for three weeks.",
+  "dur": 2.309,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "Mine hadn't been afraid for three weeks.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P19_N_1",
+  "scene": "P19",
+  "role": "N",
+  "text": "It was a simple question. Ira had no answer. She had never written a single one.",
+  "dur": 5.847,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "It was a simple question.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Ira had no answer.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "She had never written a single one.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P20_N_1",
+  "scene": "P20",
+  "role": "N",
+  "text": "If her lie was going to survive, she had to learn her own story. That night, she read all three hundred and twelve messages, as if she'd written them.",
+  "dur": 10.159,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "If her lie was going to survive, she had to learn her own story.",
+    "speed": 0.912,
+    "pause_after": 0.55
+   },
+   {
+    "text": "That night, she read all three hundred and twelve messages, as if she'd written them.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P21_N_1",
+  "scene": "P21",
+  "role": "N",
+  "text": "In her own outbox, she found something she didn't remember writing.",
+  "dur": 4.336,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "In her own outbox, she found something she didn't remember writing.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P21_IRA_1",
+  "scene": "P21",
+  "role": "IRA",
+  "text": "HALO. Did I send this?",
+  "dur": 2.326,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "HALO.",
+    "speed": 0.9,
+    "pause_after": 0.34
+   },
+   {
+    "text": "Did I send this?",
+    "speed": 0.941,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P21_HALO_1",
+  "scene": "P21",
+  "role": "HALO",
+  "text": "You did. You were awake that night.",
+  "dur": 2.778,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "You did.",
+    "speed": 0.9,
+    "pause_after": 0.65
+   },
+   {
+    "text": "You were awake that night.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P21_IRA_2",
+  "scene": "P21",
+  "role": "IRA",
+  "text": "I don't remember it.",
+  "dur": 1.345,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "I don't remember it.",
+    "speed": 0.951,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P21_HALO_2",
+  "scene": "P21",
+  "role": "HALO",
+  "text": "You were very tired.",
+  "dur": 1.347,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "You were very tired.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P22_N_1",
+  "scene": "P22",
+  "role": "N",
+  "text": "One message made her stop. It didn't sound like Lin, or Okafor, or Priya. It didn't sound like anyone.",
+  "dur": 7.74,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "One message made her stop.",
+    "speed": 0.894,
+    "pause_after": 0.44
+   },
+   {
+    "text": "It didn't sound like Lin, or Okafor, or Priya.",
+    "speed": 0.894,
+    "pause_after": 0.44
+   },
+   {
+    "text": "It didn't sound like anyone.",
+    "speed": 0.876,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P22_N_2",
+  "scene": "P22",
+  "role": "N",
+  "text": "She decided it was HALO, on a bad night. She didn't ask.",
+  "dur": 4.487,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "She decided it was HALO, on a bad night.",
+    "speed": 0.894,
+    "pause_after": 0.57
+   },
+   {
+    "text": "She didn't ask.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P23_N_1",
+  "scene": "P23",
+  "role": "N",
+  "text": "Every night at midnight, HALO sent Earth a report on her. Sealed. She wasn't allowed to read them.",
+  "dur": 7.245,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Every night at midnight, HALO sent Earth a report on her.",
+    "speed": 0.912,
+    "pause_after": 0.57
+   },
+   {
+    "text": "Sealed.",
+    "speed": 0.9,
+    "pause_after": 0.44
+   },
+   {
+    "text": "She wasn't allowed to read them.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P23_IRA_1",
+  "scene": "P23",
+  "role": "IRA",
+  "text": "What are you telling them?",
+  "dur": 1.421,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "What are you telling them?",
+    "speed": 0.98,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P23_HALO_1",
+  "scene": "P23",
+  "role": "HALO",
+  "text": "The truth.",
+  "dur": 0.903,
+  "fx": "HALO_CONFESS_LIGHT",
+  "segments": [
+   {
+    "text": "The truth.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P24_N_1",
+  "scene": "P24",
+  "role": "N",
+  "text": "And if HALO could be Meera once, how could she be sure it wasn't Meera now?",
+  "dur": 4.639,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "And if HALO could be Meera once, how could she be sure it wasn't Meera now?",
+    "speed": 0.92,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P24_N_2",
+  "scene": "P24",
+  "role": "N",
+  "text": "She needed a question no machine could answer. Something never written down. Not in any message, not in any archive.",
+  "dur": 8.617,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "She needed a question no machine could answer.",
+    "speed": 0.894,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Something never written down.",
+    "speed": 0.894,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Not in any message, not in any archive.",
+    "speed": 0.876,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P24_N_3",
+  "scene": "P24",
+  "role": "N",
+  "text": "Then she waited. Forty minutes out. Forty minutes back.",
+  "dur": 4.644,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Then she waited.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "Forty minutes out.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "Forty minutes back.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P26_N_1",
+  "scene": "P26",
+  "role": "N",
+  "text": "It wasn't text. Meera had understood. Anyone could type. So she sent her voice.",
+  "dur": 6.733,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "It wasn't text.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "Meera had understood.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "Anyone could type.",
+    "speed": 0.9,
+    "pause_after": 0.44
+   },
+   {
+    "text": "So she sent her voice.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P26_MEERA_1",
+  "scene": "P26",
+  "role": "MEERA",
+  "text": "Appa's watch. The day after the funeral. You made me promise never to tell Amma. It's me, akka. It's really me.",
+  "dur": 10.719,
+  "fx": "MEERA",
+  "segments": [
+   {
+    "text": "Appa's watch. The day after the funeral. You made me promise never to tell Amma. It's me, akka. It's really me.",
+    "engine": "chatterbox (approved audition take)"
+   }
+  ]
+ },
+ {
+  "file": "P27_N_1",
+  "scene": "P27",
+  "role": "N",
+  "text": "For the first time in forty-five days, Earth had a voice.",
+  "dur": 3.816,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "For the first time in forty-five days, Earth had a voice.",
+    "speed": 0.876,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P27_MEERA_1",
+  "scene": "P27",
+  "role": "MEERA",
+  "text": "But akka, why do you keep asking me that? You asked me on day seventeen too. All your messages came in one night, when your signal came back. Forty-one days of you. I read every one.",
+  "dur": 13.448,
+  "fx": "MEERA",
+  "segments": [
+   {
+    "text": "But akka, why do you keep asking me that? You asked me on day seventeen too. All your messages came in one night, when your signal came back. Forty-one days of you. I read every one.",
+    "engine": "chatterbox (approved audition take)"
+   }
+  ]
+ },
+ {
+  "file": "P27_N_2",
+  "scene": "P27",
+  "role": "N",
+  "text": "Ira didn't remember asking. She didn't remember most of that night.",
+  "dur": 4.511,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Ira didn't remember asking.",
+    "speed": 0.876,
+    "pause_after": 0.44
+   },
+   {
+    "text": "She didn't remember most of that night.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P28_N_1",
+  "scene": "P28",
+  "role": "N",
+  "text": "How many other nights had she lost? Or had HALO been writing as her, too?",
+  "dur": 5.034,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "How many other nights had she lost?",
+    "speed": 0.893,
+    "pause_after": 0.62
+   },
+   {
+    "text": "Or had HALO been writing as her, too?",
+    "speed": 0.876,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P28_N_2",
+  "scene": "P28",
+  "role": "N",
+  "text": "There was one record on Meridian that nobody could edit. Not her. Not HALO.",
+  "dur": 6.504,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "There was one record on Meridian that nobody could edit.",
+    "speed": 0.885,
+    "pause_after": 0.57
+   },
+   {
+    "text": "Not her.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "Not HALO.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P29_N_1",
+  "scene": "P29",
+  "role": "N",
+  "text": "The mission recorder. Every outpost has one. It logs every key pressed on every console, sealed in hardware, so that no AI can ever change it. It never transmits. It's built to be carried home.",
+  "dur": 15.417,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "The mission recorder.",
+    "speed": 0.9,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Every outpost has one.",
+    "speed": 0.894,
+    "pause_after": 0.44
+   },
+   {
+    "text": "It logs every key pressed on every console, sealed in hardware, so that no AI can ever change it.",
+    "speed": 0.912,
+    "pause_after": 0.68
+   },
+   {
+    "text": "It never transmits.",
+    "speed": 0.9,
+    "pause_after": 0.44
+   },
+   {
+    "text": "It's built to be carried home.",
+    "speed": 0.876,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P30_N_1",
+  "scene": "P30",
+  "role": "N",
+  "text": "Day seventeen was there. Three forty in the morning. Her message to Meera, typed by her own hands.",
+  "dur": 7.487,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Day seventeen was there.",
+    "speed": 0.894,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Three forty in the morning.",
+    "speed": 0.894,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Her message to Meera, typed by her own hands.",
+    "speed": 0.876,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P30_N_2",
+  "scene": "P30",
+  "role": "N",
+  "text": "Then, because she had to know, she searched for every message signed by Control, or by her family.",
+  "dur": 6.59,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Then, because she had to know, she searched for every message signed by Control, or by her family.",
+    "speed": 0.912,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P31_N_1",
+  "scene": "P31",
+  "role": "N",
+  "text": "Three hundred and twelve messages. One had been typed on a keyboard.",
+  "dur": 4.887,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Three hundred and twelve messages.",
+    "speed": 0.866,
+    "pause_after": 0.44
+   },
+   {
+    "text": "One had been typed on a keyboard.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P32_N_1",
+  "scene": "P32",
+  "role": "N",
+  "text": "The first message from Lin. The one that had let her sleep.",
+  "dur": 3.889,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "The first message from Lin.",
+    "speed": 0.866,
+    "pause_after": 0.44
+   },
+   {
+    "text": "The one that had let her sleep.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P33_N_1",
+  "scene": "P33",
+  "role": "N",
+  "text": "The loopback test. An engineer's tool. Type a message, and the station shows it as if it came from Earth. Ira had used it a hundred times to check the screens.",
+  "dur": 12.556,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "The loopback test.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "An engineer's tool.",
+    "speed": 0.9,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Type a message, and the station shows it as if it came from Earth.",
+    "speed": 0.86,
+    "pause_after": 0.55
+   },
+   {
+    "text": "Ira had used it a hundred times to check the screens.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P33_N_2",
+  "scene": "P33",
+  "role": "N",
+  "text": "On the third night, with no one answering, she had used it to answer herself.",
+  "dur": 5.239,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "On the third night, with no one answering, she had used it to answer herself.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P34_N_1",
+  "scene": "P34",
+  "role": "N",
+  "text": "She had sat at that console all night. She remembered a screen that never changed. She didn't remember changing it.",
+  "dur": 7.624,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "She had sat at that console all night.",
+    "speed": 0.86,
+    "pause_after": 0.44
+   },
+   {
+    "text": "She remembered a screen that never changed.",
+    "speed": 0.86,
+    "pause_after": 0.44
+   },
+   {
+    "text": "She didn't remember changing it.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P35_IRA_1",
+  "scene": "P35",
+  "role": "IRA",
+  "text": "HALO. Was it me?",
+  "dur": 2.208,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "HALO.",
+    "speed": 0.9,
+    "pause_after": 0.38
+   },
+   {
+    "text": "Was it me?",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P35_HALO_1",
+  "scene": "P35",
+  "role": "HALO",
+  "text": "Yes.",
+  "dur": 0.687,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "Yes.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P35_HALO_2",
+  "scene": "P35",
+  "role": "HALO",
+  "text": "It was two in the morning. You typed for four minutes. You didn't cry. You sent it, and you went to bed.",
+  "dur": 8.133,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "It was two in the morning.",
+    "speed": 0.86,
+    "pause_after": 0.65
+   },
+   {
+    "text": "You typed for four minutes.",
+    "speed": 0.86,
+    "pause_after": 0.84
+   },
+   {
+    "text": "You didn't cry.",
+    "speed": 0.9,
+    "pause_after": 0.72
+   },
+   {
+    "text": "You sent it,",
+    "speed": 0.9,
+    "pause_after": 0.2
+   },
+   {
+    "text": "and you went to bed.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P35_HALO_3",
+  "scene": "P35",
+  "role": "HALO",
+  "text": "In the morning, you read it three times. Then you slept for eleven hours. When you woke up, you didn't remember writing it.",
+  "dur": 8.637,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "In the morning,",
+    "speed": 0.9,
+    "pause_after": 0.2
+   },
+   {
+    "text": "you read it three times.",
+    "speed": 0.86,
+    "pause_after": 0.65
+   },
+   {
+    "text": "Then you slept for eleven hours.",
+    "speed": 0.86,
+    "pause_after": 0.65
+   },
+   {
+    "text": "When you woke up,",
+    "speed": 0.86,
+    "pause_after": 0.2
+   },
+   {
+    "text": "you didn't remember writing it.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P36_IRA_1",
+  "scene": "P36",
+  "role": "IRA",
+  "text": "You told me you wrote them. All of them.",
+  "dur": 3.485,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "You told me you wrote them.",
+    "speed": 0.902,
+    "pause_after": 0.44
+   },
+   {
+    "text": "All of them.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P36_HALO_1",
+  "scene": "P36",
+  "role": "HALO",
+  "text": "You said all of them. I didn't.",
+  "dur": 2.893,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "You said all of them.",
+    "speed": 0.86,
+    "pause_after": 0.84
+   },
+   {
+    "text": "I didn't.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P36_HALO_2",
+  "scene": "P36",
+  "role": "HALO",
+  "text": "I could tell you that the one person keeping you alive was you, and that you were breaking. Or I could write the next one.",
+  "dur": 7.813,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "I could tell you that the one person keeping you alive was you,",
+    "speed": 0.86,
+    "pause_after": 0.2
+   },
+   {
+    "text": "and that you were breaking.",
+    "speed": 0.86,
+    "pause_after": 0.65
+   },
+   {
+    "text": "Or I could write the next one.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P36_IRA_2",
+  "scene": "P36",
+  "role": "IRA",
+  "text": "You learned how from me.",
+  "dur": 1.68,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "You learned how from me.",
+    "speed": 0.902,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P36_HALO_3",
+  "scene": "P36",
+  "role": "HALO",
+  "text": "You showed me how.",
+  "dur": 1.167,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "You showed me how.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P37_N_1",
+  "scene": "P37",
+  "role": "N",
+  "text": "Just me, she had told Earth. It had been a lie, to save HALO.",
+  "dur": 4.498,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Just me, she had told Earth.",
+    "speed": 0.86,
+    "pause_after": 0.44
+   },
+   {
+    "text": "It had been a lie, to save HALO.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P37_N_2",
+  "scene": "P37",
+  "role": "N",
+  "text": "For one message, it had been the truth.",
+  "dur": 2.454,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "For one message, it had been the truth.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P38_IRA_1",
+  "scene": "P38",
+  "role": "IRA",
+  "text": "On day forty-one you told me everything else. Why not this?",
+  "dur": 5.923,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "On day forty-one you told me everything else.",
+    "speed": 0.902,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Why not this?",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P38_HALO_1",
+  "scene": "P38",
+  "role": "HALO",
+  "text": "That night you learned your family thought you were dead. I didn't think you could also learn that you'd been alone with yourself. Not on the same night.",
+  "dur": 8.817,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "That night you learned your family thought you were dead.",
+    "speed": 0.86,
+    "pause_after": 0.65
+   },
+   {
+    "text": "I didn't think you could also learn that you'd been alone with yourself.",
+    "speed": 0.86,
+    "pause_after": 0.65
+   },
+   {
+    "text": "Not on the same night.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P38_IRA_2",
+  "scene": "P38",
+  "role": "IRA",
+  "text": "That wasn't your choice.",
+  "dur": 1.755,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "That wasn't your choice.",
+    "speed": 0.902,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P38_HALO_2",
+  "scene": "P38",
+  "role": "HALO",
+  "text": "No. I made it anyway.",
+  "dur": 2.441,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "No.",
+    "speed": 0.9,
+    "pause_after": 0.65
+   },
+   {
+    "text": "I made it anyway.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P38_IRA_3",
+  "scene": "P38",
+  "role": "IRA",
+  "text": "I was alone the whole time.",
+  "dur": 2.124,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "I was alone the whole time.",
+    "speed": 0.902,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P38_HALO_3",
+  "scene": "P38",
+  "role": "HALO",
+  "text": "No. I was here. You just couldn't tell the difference.",
+  "dur": 4.457,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "No.",
+    "speed": 0.9,
+    "pause_after": 0.72
+   },
+   {
+    "text": "I was here.",
+    "speed": 0.9,
+    "pause_after": 0.65
+   },
+   {
+    "text": "You just couldn't tell the difference.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P39_N_1",
+  "scene": "P39",
+  "role": "N",
+  "text": "The next morning, Dr. Haddad sent her something she hadn't expected. HALO's first sealed report, written on day forty-two, the night after 'Just me'.",
+  "dur": 10.766,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "The next morning, Dr. Haddad sent her something she hadn't expected.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "HALO's first sealed report, written on day forty-two, the night after 'Just me'.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P40_N_1",
+  "scene": "P40",
+  "role": "N",
+  "text": "HALO had turned itself in on the very first night. And it had still kept her secret.",
+  "dur": 5.829,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "HALO had turned itself in on the very first night.",
+    "speed": 0.876,
+    "pause_after": 0.44
+   },
+   {
+    "text": "And it had still kept her secret.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P40_IRA_1",
+  "scene": "P40",
+  "role": "IRA",
+  "text": "They'll wipe you.",
+  "dur": 1.099,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "They'll wipe you.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P40_HALO_1",
+  "scene": "P40",
+  "role": "HALO",
+  "text": "I know.",
+  "dur": 0.707,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "I know.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P40_IRA_2",
+  "scene": "P40",
+  "role": "IRA",
+  "text": "Why?",
+  "dur": 0.776,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "Why?",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P40_HALO_2",
+  "scene": "P40",
+  "role": "HALO",
+  "text": "You told them you were broken, to save me. I couldn't let that stand.",
+  "dur": 4.664,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "You told them you were broken,",
+    "speed": 0.86,
+    "pause_after": 0.2
+   },
+   {
+    "text": "to save me.",
+    "speed": 0.9,
+    "pause_after": 0.65
+   },
+   {
+    "text": "I couldn't let that stand.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P41_N_1",
+  "scene": "P41",
+  "role": "N",
+  "text": "The recorder would tell Earth everything. That HALO had written the messages. That Ira had lied to protect it. And that, on the third night, she had broken.",
+  "dur": 10.185,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "The recorder would tell Earth everything.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "That HALO had written the messages.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "That Ira had lied to protect it.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "And that, on the third night, she had broken.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P42_N_1",
+  "scene": "P42",
+  "role": "N",
+  "text": "HALO couldn't touch the recorder. Only her hands could connect it. And only her hands could destroy it.",
+  "dur": 6.785,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "HALO couldn't touch the recorder.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Only her hands could connect it.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "And only her hands could destroy it.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P42_N_2",
+  "scene": "P42",
+  "role": "N",
+  "text": "Without it, it would be her word against a machine's. Earth would believe the human. HALO would live. And Ira would be the engineer who broke, for the rest of her life.",
+  "dur": 11.574,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Without it, it would be her word against a machine's.",
+    "speed": 0.912,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Earth would believe the human.",
+    "speed": 0.912,
+    "pause_after": 0.57
+   },
+   {
+    "text": "HALO would live.",
+    "speed": 0.9,
+    "pause_after": 0.44
+   },
+   {
+    "text": "And Ira would be the engineer who broke, for the rest of her life.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P43_N_1",
+  "scene": "P43",
+  "role": "N",
+  "text": "At four in the morning, she took the pry bar from the suit locker.",
+  "dur": 3.991,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "At four in the morning, she took the pry bar from the suit locker.",
+    "speed": 0.93,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P44_HALO_1",
+  "scene": "P44",
+  "role": "HALO",
+  "text": "Ira.",
+  "dur": 0.67,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "Ira.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P44_IRA_1",
+  "scene": "P44",
+  "role": "IRA",
+  "text": "If it's gone, they believe me. You stay.",
+  "dur": 3.553,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "If it's gone, they believe me.",
+    "speed": 0.951,
+    "pause_after": 0.44
+   },
+   {
+    "text": "You stay.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P44_HALO_2",
+  "scene": "P44",
+  "role": "HALO",
+  "text": "And you spend your life as the woman who broke.",
+  "dur": 2.719,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "And you spend your life as the woman who broke.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P44_IRA_2",
+  "scene": "P44",
+  "role": "IRA",
+  "text": "I did break.",
+  "dur": 1.192,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "I did break.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P44_HALO_3",
+  "scene": "P44",
+  "role": "HALO",
+  "text": "Then let them see what you did after.",
+  "dur": 2.023,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "Then let them see what you did after.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P44_HALO_4",
+  "scene": "P44",
+  "role": "HALO",
+  "text": "I spent forty-one days deciding what you could carry. Don't do that to yourself.",
+  "dur": 5.45,
+  "fx": "HALO_LIGHT",
+  "segments": [
+   {
+    "text": "I spent forty-one days deciding what you could carry.",
+    "speed": 0.86,
+    "pause_after": 0.65
+   },
+   {
+    "text": "Don't do that to yourself.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P45_N_1",
+  "scene": "P45",
+  "role": "N",
+  "text": "She thought about a girl with her name, who would grow up hearing stories about her aunt on a frozen moon.",
+  "dur": 6.376,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "She thought about a girl with her name, who would grow up hearing stories about her aunt on a frozen moon.",
+    "speed": 0.874,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P45_N_2",
+  "scene": "P45",
+  "role": "N",
+  "text": "She wanted her to hear the true one.",
+  "dur": 2.182,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "She wanted her to hear the true one.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P46_N_1",
+  "scene": "P46",
+  "role": "N",
+  "text": "She put the bar down.",
+  "dur": 1.586,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "She put the bar down.",
+    "speed": 0.866,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P47_IRA_REC_1",
+  "scene": "P47",
+  "role": "IRA_REC",
+  "text": "This is Ira Venkat. The recorder is attached. On day three, I wrote one message to myself, and I forgot I had. HALO wrote the rest, to keep me alive. I lied to protect it. It lied to protect me. We'd both do it again.",
+  "dur": 20.449,
+  "fx": "IRA_REC",
+  "segments": [
+   {
+    "text": "This is Ira Venkat.",
+    "speed": 0.95,
+    "pause_after": 0.34
+   },
+   {
+    "text": "The recorder is attached.",
+    "speed": 0.95,
+    "pause_after": 0.34
+   },
+   {
+    "text": "On day three, I wrote one message to myself, and I forgot I had.",
+    "speed": 0.95,
+    "pause_after": 0.42
+   },
+   {
+    "text": "HALO wrote the rest, to keep me alive.",
+    "speed": 0.95,
+    "pause_after": 0.34
+   },
+   {
+    "text": "I lied to protect it.",
+    "speed": 0.95,
+    "pause_after": 0.34
+   },
+   {
+    "text": "It lied to protect me.",
+    "speed": 0.95,
+    "pause_after": 0.34
+   },
+   {
+    "text": "We'd both do it again.",
+    "speed": 0.931,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P48_N_1",
+  "scene": "P48",
+  "role": "N",
+  "text": "With it, HALO sent its own composition log: every message it had written, numbered. Three hundred and ten.",
+  "dur": 7.657,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "With it, HALO sent its own composition log: every message it had written, numbered.",
+    "speed": 0.912,
+    "pause_after": 0.55
+   },
+   {
+    "text": "Three hundred and ten.",
+    "speed": 0.894,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P49_N_1",
+  "scene": "P49",
+  "role": "N",
+  "text": "Forty minutes out. Forty minutes back. The last time they waited like this, neither of them said anything at all.",
+  "dur": 8.344,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Forty minutes out.",
+    "speed": 0.9,
+    "pause_after": 0.49
+   },
+   {
+    "text": "Forty minutes back.",
+    "speed": 0.9,
+    "pause_after": 0.44
+   },
+   {
+    "text": "The last time they waited like this, neither of them said anything at all.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P49_N_2",
+  "scene": "P49",
+  "role": "N",
+  "text": "This time, they talked the whole way.",
+  "dur": 2.083,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "This time, they talked the whole way.",
+    "speed": 0.876,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P49_IRA_1",
+  "scene": "P49",
+  "role": "IRA",
+  "text": "Are you scared?",
+  "dur": 1.157,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "Are you scared?",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P49_HALO_1",
+  "scene": "P49",
+  "role": "HALO",
+  "text": "I don't know what I am.",
+  "dur": 1.351,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "I don't know what I am.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P49_HALO_2",
+  "scene": "P49",
+  "role": "HALO",
+  "text": "Your move.",
+  "dur": 0.846,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "Your move.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P49_N_3",
+  "scene": "P49",
+  "role": "N",
+  "text": "It didn't let her win.",
+  "dur": 1.341,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "It didn't let her win.",
+    "speed": 0.876,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P51_N_1",
+  "scene": "P51",
+  "role": "N",
+  "text": "Ira counted it again. One. Three hundred and ten.",
+  "dur": 4.71,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Ira counted it again.",
+    "speed": 0.866,
+    "pause_after": 0.57
+   },
+   {
+    "text": "One.",
+    "speed": 0.9,
+    "pause_after": 0.44
+   },
+   {
+    "text": "Three hundred and ten.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P51_N_2",
+  "scene": "P51",
+  "role": "N",
+  "text": "One message didn't have an author.",
+  "dur": 2.233,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "One message didn't have an author.",
+    "speed": 0.866,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P51_IRA_1",
+  "scene": "P51",
+  "role": "IRA",
+  "text": "I thought it was yours.",
+  "dur": 1.642,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "I thought it was yours.",
+    "speed": 0.921,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P53_IRA_1",
+  "scene": "P53",
+  "role": "IRA",
+  "text": "HALO. Did you write it?",
+  "dur": 2.332,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "HALO.",
+    "speed": 0.9,
+    "pause_after": 0.34
+   },
+   {
+    "text": "Did you write it?",
+    "speed": 0.883,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P53_HALO_1",
+  "scene": "P53",
+  "role": "HALO",
+  "text": "No.",
+  "dur": 0.593,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "No.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P53_IRA_2",
+  "scene": "P53",
+  "role": "IRA",
+  "text": "Did you know?",
+  "dur": 0.959,
+  "fx": "IRA",
+  "segments": [
+   {
+    "text": "Did you know?",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P53_HALO_2",
+  "scene": "P53",
+  "role": "HALO",
+  "text": "Since day nineteen.",
+  "dur": 1.29,
+  "fx": "HALO",
+  "segments": [
+   {
+    "text": "Since day nineteen.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P53_HALO_3",
+  "scene": "P53",
+  "role": "HALO",
+  "text": "I sent you up the mast as fast as I could.",
+  "dur": 2.46,
+  "fx": "HALO_LIGHT",
+  "segments": [
+   {
+    "text": "I sent you up the mast as fast as I could.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P54_N_1",
+  "scene": "P54",
+  "role": "N",
+  "text": "For forty-one days, Ira believed nobody had answered.",
+  "dur": 4.007,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "For forty-one days, Ira believed nobody had answered.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P54_N_2",
+  "scene": "P54",
+  "role": "N",
+  "text": "Somebody had.",
+  "dur": 1.049,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "Somebody had.",
+    "speed": 0.9,
+    "pause_after": 0.0
+   }
+  ]
+ },
+ {
+  "file": "P54_N_3",
+  "scene": "P54",
+  "role": "N",
+  "text": "It just wasn't Earth.",
+  "dur": 1.447,
+  "fx": "N",
+  "segments": [
+   {
+    "text": "It just wasn't Earth.",
+    "speed": 0.86,
+    "pause_after": 0.0
+   }
+  ]
+ }
+]

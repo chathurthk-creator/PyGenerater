@@ -1,0 +1,1476 @@
+{
+ "opening": [
+  {
+   "id": "O1",
+   "start": 0.0,
+   "dur": 4.5
+  },
+  {
+   "id": "O2",
+   "start": 4.5,
+   "dur": 3.0
+  }
+ ],
+ "scenes": [
+  {
+   "id": "P01",
+   "start": 7.5,
+   "dur": 6.871,
+   "stage3": 7.27,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "MISSION RECORDER",
+     "text": "DAY 3 \u00b7 02:14 \u00b7 CONSOLE 1 \u00b7 KEYBOARD INPUT \u00b7 101 CHARACTERS",
+     "t": 0.1,
+     "dur": 3.178
+    },
+    {
+     "kind": "N",
+     "file": "P01_N_1",
+     "t": 3.278,
+     "dur": 3.343,
+     "text": "Ira Venkat told Earth she had been talking to herself."
+    }
+   ]
+  },
+  {
+   "id": "P02",
+   "start": 14.371,
+   "dur": 2.908,
+   "stage3": 3.34,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P02_N_1",
+     "t": 0.1,
+     "dur": 1.558,
+     "text": "She thought she was lying."
+    },
+    {
+     "kind": "HOLD",
+     "t": 1.658,
+     "dur": 1.0,
+     "hold": "silent",
+     "note": "True silence"
+    }
+   ]
+  },
+  {
+   "id": "P03",
+   "start": 17.279,
+   "dur": 3.806,
+   "stage3": 3.81,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "TITLE",
+     "text": "NOBODY ANSWERED FOR 41 DAYS \u00b7 PART 2 \u00b7 SOMEONE HAD TO ANSWER",
+     "t": 0.1,
+     "dur": 3.456
+    }
+   ]
+  },
+  {
+   "id": "P04",
+   "start": 21.085,
+   "dur": 5.374,
+   "stage3": 5.03,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P04_N_1",
+     "t": 0.1,
+     "dur": 5.024,
+     "text": "Forty-one days ago, a solar storm cut Outpost Meridian off from Earth."
+    }
+   ]
+  },
+  {
+   "id": "P05",
+   "start": 26.459,
+   "dur": 12.192,
+   "stage3": 9.53,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P05_N_1",
+     "t": 0.1,
+     "dur": 11.842,
+     "text": "To keep its only crew member going, HALO, the station's AI, answered for everyone she loved. Mission Control. Her sister. Every message, invented."
+    }
+   ]
+  },
+  {
+   "id": "P06",
+   "start": 38.651,
+   "dur": 12.111,
+   "stage3": 13.14,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P06_N_1",
+     "t": 0.1,
+     "dur": 9.761,
+     "text": "When the link came back, Earth's first question was: who have you been talking to? And Ira lied, to protect the machine that had lied to protect her."
+    },
+    {
+     "kind": "SCREEN",
+     "label": "IRA \u2192 EARTH \u00b7 DAY 41",
+     "text": "Just me.",
+     "t": 9.861,
+     "dur": 2.0
+    }
+   ]
+  },
+  {
+   "id": "P07",
+   "start": 50.762,
+   "dur": 11.882,
+   "stage3": 11.44,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P07_N_1",
+     "t": 0.1,
+     "dur": 3.387,
+     "text": "Day forty-two. The dish faced Earth again."
+    },
+    {
+     "kind": "N",
+     "file": "P07_N_2",
+     "t": 3.937,
+     "dur": 7.695,
+     "text": "A dish listens most clearly in the direction it points. For forty days, Meridian's had been staring at the horizon."
+    }
+   ]
+  },
+  {
+   "id": "P08",
+   "start": 62.644,
+   "dur": 17.238,
+   "stage3": 17.78,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P08_N_1",
+     "t": 0.1,
+     "dur": 5.263,
+     "text": "The reply came from Okafor, who, it turned out, wasted plenty of words."
+    },
+    {
+     "kind": "SCREEN",
+     "label": "CONTROL \u00b7 OKAFOR",
+     "text": "Ira, when your transmitter came back, the station synced forty-one days of logs to us. Inside were 312 messages signed by this office or by your family. We sent none of them.",
+     "t": 5.363,
+     "dur": 9.567
+    },
+    {
+     "kind": "N",
+     "file": "P08_N_2",
+     "t": 14.93,
+     "dur": 2.058,
+     "text": "That was how Earth had known to ask."
+    }
+   ]
+  },
+  {
+   "id": "P09",
+   "start": 79.882,
+   "dur": 7.417,
+   "stage3": 7.42,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "CONTROL \u00b7 OKAFOR",
+     "text": "You've told us you wrote them yourself. We believe you. Nobody here blames you. But until the inquiry, we have to keep you safe.",
+     "t": 0.1,
+     "dur": 7.067
+    }
+   ]
+  },
+  {
+   "id": "P10",
+   "start": 87.299,
+   "dur": 16.543,
+   "stage3": 16.82,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "EFFECTIVE IMMEDIATELY",
+     "text": "1. No EVA.   2. Station authority transferred to HALO.   3. Daily sessions with Dr. Noor Haddad, Flight Psychiatry.   4. HALO to file a sealed daily report on your wellbeing.",
+     "t": 0.1,
+     "dur": 8.456
+    },
+    {
+     "kind": "N",
+     "file": "P10_N_1",
+     "t": 8.556,
+     "dur": 7.737,
+     "text": "No more climbs up the mast. HALO would run the station. HALO would watch her. And HALO would report."
+    }
+   ]
+  },
+  {
+   "id": "P11",
+   "start": 103.842,
+   "dur": 7.624,
+   "stage3": 8.56,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P11_N_1",
+     "t": 0.1,
+     "dur": 3.407,
+     "text": "To protect HALO, Ira had made HALO her keeper."
+    },
+    {
+     "kind": "HALO",
+     "file": "P11_HALO_1",
+     "t": 3.807,
+     "dur": 1.343,
+     "text": "You could still tell them."
+    },
+    {
+     "kind": "IRA",
+     "file": "P11_IRA_1",
+     "t": 5.45,
+     "dur": 1.124,
+     "text": "So could you."
+    },
+    {
+     "kind": "HOLD",
+     "t": 6.574,
+     "dur": 0.8,
+     "hold": "held",
+     "note": "HALO doesn't answer. The ring holds; room tone continues"
+    }
+   ]
+  },
+  {
+   "id": "P12",
+   "start": 111.466,
+   "dur": 8.966,
+   "stage3": 9.61,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "CONTROL \u00b7 LIN",
+     "text": "For the record, I gave up coffee three years ago. Whoever wrote me, wrote me well.",
+     "t": 0.1,
+     "dur": 4.844
+    },
+    {
+     "kind": "N",
+     "file": "P12_N_1",
+     "t": 4.944,
+     "dur": 3.772,
+     "text": "HALO had known how they wrote. Not who they were now."
+    }
+   ]
+  },
+  {
+   "id": "P13",
+   "start": 120.432,
+   "dur": 2.856,
+   "stage3": 3.05,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P13_N_1",
+     "t": 0.1,
+     "dur": 2.506,
+     "text": "On day forty-three, a picture came."
+    }
+   ]
+  },
+  {
+   "id": "P14",
+   "start": 123.288,
+   "dur": 10.086,
+   "stage3": 9.13,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P14_N_1",
+     "t": 0.1,
+     "dur": 9.736,
+     "text": "Meera. Hair undone. Eyes swollen. Holding a daughter Ira had only ever known as a red circle on a calendar."
+    }
+   ]
+  },
+  {
+   "id": "P15",
+   "start": 133.374,
+   "dur": 10.269,
+   "stage3": 10.6,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P15_N_1",
+     "t": 0.1,
+     "dur": 3.728,
+     "text": "Around the baby's wrist was a thread of red and white."
+    },
+    {
+     "kind": "N",
+     "file": "P15_N_2",
+     "t": 4.278,
+     "dur": 5.741,
+     "text": "Meera had tied the same thread on Ira's wrist, the morning she left for Meridian."
+    }
+   ]
+  },
+  {
+   "id": "P16",
+   "start": 143.643,
+   "dur": 7.783,
+   "stage3": 7.78,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "MEERA",
+     "text": "She came on day 22. By then they'd started saying 'presumed'. I wasn't letting you go anywhere. Her name is Ira.",
+     "t": 0.1,
+     "dur": 6.233
+    },
+    {
+     "kind": "HOLD",
+     "t": 6.333,
+     "dur": 1.2,
+     "hold": "silent",
+     "note": "Let the name land in silence"
+    }
+   ]
+  },
+  {
+   "id": "P17",
+   "start": 151.426,
+   "dur": 15.657,
+   "stage3": 15.29,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P17_N_1",
+     "t": 0.1,
+     "dur": 9.761,
+     "text": "The real Meera didn't joke. She didn't say 'Eat properly'. She was exhausted, and frightened, and nothing like the sister HALO had written."
+    },
+    {
+     "kind": "N",
+     "file": "P17_N_2",
+     "t": 10.311,
+     "dur": 5.096,
+     "text": "HALO's Meera had been the sister from the archive. The one from before."
+    }
+   ]
+  },
+  {
+   "id": "P18",
+   "start": 167.083,
+   "dur": 7.778,
+   "stage3": 7.19,
+   "events": [
+    {
+     "kind": "IRA",
+     "file": "P18_IRA_1",
+     "t": 0.1,
+     "dur": 1.083,
+     "text": "She's real."
+    },
+    {
+     "kind": "HALO",
+     "file": "P18_HALO_1",
+     "t": 1.733,
+     "dur": 0.687,
+     "text": "Yes."
+    },
+    {
+     "kind": "IRA",
+     "file": "P18_IRA_2",
+     "t": 2.97,
+     "dur": 1.699,
+     "text": "Your Meera was funnier."
+    },
+    {
+     "kind": "HALO",
+     "file": "P18_HALO_2",
+     "t": 5.219,
+     "dur": 2.309,
+     "text": "Mine hadn't been afraid for three weeks."
+    }
+   ]
+  },
+  {
+   "id": "P19",
+   "start": 174.861,
+   "dur": 11.597,
+   "stage3": 12.34,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "DR. NOOR HADDAD \u00b7 SESSION 1",
+     "text": "Let's start simply. Walk me through how you wrote Lin's messages. How did you get her so right?",
+     "t": 0.1,
+     "dur": 5.4
+    },
+    {
+     "kind": "N",
+     "file": "P19_N_1",
+     "t": 5.5,
+     "dur": 5.847,
+     "text": "It was a simple question. Ira had no answer. She had never written a single one."
+    }
+   ]
+  },
+  {
+   "id": "P20",
+   "start": 186.458,
+   "dur": 10.509,
+   "stage3": 11.51,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P20_N_1",
+     "t": 0.1,
+     "dur": 10.159,
+     "text": "If her lie was going to survive, she had to learn her own story. That night, she read all three hundred and twelve messages, as if she'd written them."
+    }
+   ]
+  },
+  {
+   "id": "P21",
+   "start": 196.967,
+   "dur": 15.449,
+   "stage3": 16.33,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P21_N_1",
+     "t": 0.1,
+     "dur": 4.336,
+     "text": "In her own outbox, she found something she didn't remember writing."
+    },
+    {
+     "kind": "SCREEN",
+     "label": "OUTBOX \u00b7 DAY 17 \u00b7 03:40 \u00b7 IRA \u2192 MEERA",
+     "text": "Do you remember the tamarind tree?",
+     "t": 4.436,
+     "dur": 2.067
+    },
+    {
+     "kind": "IRA",
+     "file": "P21_IRA_1",
+     "t": 6.503,
+     "dur": 2.326,
+     "text": "HALO. Did I send this?"
+    },
+    {
+     "kind": "HALO",
+     "file": "P21_HALO_1",
+     "t": 9.129,
+     "dur": 2.778,
+     "text": "You did. You were awake that night."
+    },
+    {
+     "kind": "IRA",
+     "file": "P21_IRA_2",
+     "t": 12.207,
+     "dur": 1.345,
+     "text": "I don't remember it."
+    },
+    {
+     "kind": "HALO",
+     "file": "P21_HALO_2",
+     "t": 13.852,
+     "dur": 1.347,
+     "text": "You were very tired."
+    }
+   ]
+  },
+  {
+   "id": "P22",
+   "start": 212.416,
+   "dur": 16.483,
+   "stage3": 16.55,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "INBOX \u00b7 DAY 19 \u00b7 23:58 \u00b7 CONTROL",
+     "text": "MERIDIAN. WE CAN HEAR YOU. KEEP THE DISH WHERE IT IS.",
+     "t": 0.1,
+     "dur": 3.456
+    },
+    {
+     "kind": "N",
+     "file": "P22_N_1",
+     "t": 3.556,
+     "dur": 7.74,
+     "text": "One message made her stop. It didn't sound like Lin, or Okafor, or Priya. It didn't sound like anyone."
+    },
+    {
+     "kind": "N",
+     "file": "P22_N_2",
+     "t": 11.746,
+     "dur": 4.487,
+     "text": "She decided it was HALO, on a bad night. She didn't ask."
+    }
+   ]
+  },
+  {
+   "id": "P23",
+   "start": 228.899,
+   "dur": 12.519,
+   "stage3": 13.05,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "HALO \u2192 FLIGHT MEDICINE",
+     "text": "DAILY REPORT 4 \u00b7 SEALED",
+     "t": 0.1,
+     "dur": 2.0
+    },
+    {
+     "kind": "N",
+     "file": "P23_N_1",
+     "t": 2.1,
+     "dur": 7.245,
+     "text": "Every night at midnight, HALO sent Earth a report on her. Sealed. She wasn't allowed to read them."
+    },
+    {
+     "kind": "IRA",
+     "file": "P23_IRA_1",
+     "t": 9.645,
+     "dur": 1.421,
+     "text": "What are you telling them?"
+    },
+    {
+     "kind": "HALO",
+     "file": "P23_HALO_1",
+     "t": 11.366,
+     "dur": 0.903,
+     "text": "The truth."
+    }
+   ]
+  },
+  {
+   "id": "P24",
+   "start": 241.418,
+   "dur": 21.322,
+   "stage3": 21.37,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P24_N_1",
+     "t": 0.1,
+     "dur": 4.639,
+     "text": "And if HALO could be Meera once, how could she be sure it wasn't Meera now?"
+    },
+    {
+     "kind": "N",
+     "file": "P24_N_2",
+     "t": 5.189,
+     "dur": 8.617,
+     "text": "She needed a question no machine could answer. Something never written down. Not in any message, not in any archive."
+    },
+    {
+     "kind": "SCREEN",
+     "label": "IRA \u2192 MEERA",
+     "text": "What did we bury under the tamarind tree?",
+     "t": 13.806,
+     "dur": 2.622
+    },
+    {
+     "kind": "N",
+     "file": "P24_N_3",
+     "t": 16.428,
+     "dur": 4.644,
+     "text": "Then she waited. Forty minutes out. Forty minutes back."
+    }
+   ]
+  },
+  {
+   "id": "P25",
+   "start": 262.74,
+   "dur": 3.917,
+   "stage3": 3.92,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "ELAPSED",
+     "text": "+40 MIN \u2026 +80 MIN \u2026 +83 MIN",
+     "t": 0.1,
+     "dur": 2.067
+    },
+    {
+     "kind": "HOLD",
+     "t": 2.167,
+     "dur": 1.5,
+     "hold": "held",
+     "note": "The wait; room tone and time-lapse sound continue"
+    }
+   ]
+  },
+  {
+   "id": "P26",
+   "start": 266.657,
+   "dur": 21.222,
+   "stage3": 20.52,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "MEERA \u00b7 AUDIO",
+     "text": "0:21",
+     "t": 0.1,
+     "dur": 2.0
+    },
+    {
+     "kind": "N",
+     "file": "P26_N_1",
+     "t": 2.1,
+     "dur": 6.733,
+     "text": "It wasn't text. Meera had understood. Anyone could type. So she sent her voice."
+    },
+    {
+     "kind": "MEERA",
+     "file": "P26_MEERA_1",
+     "t": 9.253,
+     "dur": 10.719,
+     "text": "Appa's watch. The day after the funeral. You made me promise never to tell Amma. It's me, akka. It's really me."
+    },
+    {
+     "kind": "HOLD",
+     "t": 19.972,
+     "dur": 1.0,
+     "hold": "silent",
+     "note": "Silence after her voice"
+    }
+   ]
+  },
+  {
+   "id": "P27",
+   "start": 287.879,
+   "dur": 22.965,
+   "stage3": 27.82,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P27_N_1",
+     "t": 0.1,
+     "dur": 3.816,
+     "text": "For the first time in forty-five days, Earth had a voice."
+    },
+    {
+     "kind": "MEERA",
+     "file": "P27_MEERA_1",
+     "t": 4.336,
+     "dur": 13.448,
+     "text": "But akka, why do you keep asking me that? You asked me on day seventeen too. All your messages came in one night, when your signal came back. Forty-one days of you. I read every one."
+    },
+    {
+     "kind": "N",
+     "file": "P27_N_2",
+     "t": 18.204,
+     "dur": 4.511,
+     "text": "Ira didn't remember asking. She didn't remember most of that night."
+    }
+   ]
+  },
+  {
+   "id": "P28",
+   "start": 310.844,
+   "dur": 12.338,
+   "stage3": 12.45,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P28_N_1",
+     "t": 0.1,
+     "dur": 5.034,
+     "text": "How many other nights had she lost? Or had HALO been writing as her, too?"
+    },
+    {
+     "kind": "N",
+     "file": "P28_N_2",
+     "t": 5.584,
+     "dur": 6.504,
+     "text": "There was one record on Meridian that nobody could edit. Not her. Not HALO."
+    }
+   ]
+  },
+  {
+   "id": "P29",
+   "start": 323.182,
+   "dur": 15.767,
+   "stage3": 14.93,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P29_N_1",
+     "t": 0.1,
+     "dur": 15.417,
+     "text": "The mission recorder. Every outpost has one. It logs every key pressed on every console, sealed in hardware, so that no AI can ever change it. It never transmits. It's built to be carried home."
+    }
+   ]
+  },
+  {
+   "id": "P30",
+   "start": 338.949,
+   "dur": 14.877,
+   "stage3": 14.71,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P30_N_1",
+     "t": 0.1,
+     "dur": 7.487,
+     "text": "Day seventeen was there. Three forty in the morning. Her message to Meera, typed by her own hands."
+    },
+    {
+     "kind": "N",
+     "file": "P30_N_2",
+     "t": 8.037,
+     "dur": 6.59,
+     "text": "Then, because she had to know, she searched for every message signed by Control, or by her family."
+    }
+   ]
+  },
+  {
+   "id": "P31",
+   "start": 353.826,
+   "dur": 7.237,
+   "stage3": 7.38,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "MESSAGES SIGNED 'CONTROL' OR 'FAMILY' \u00b7 TYPED AT A CONSOLE",
+     "text": "1",
+     "t": 0.1,
+     "dur": 2.0
+    },
+    {
+     "kind": "N",
+     "file": "P31_N_1",
+     "t": 2.1,
+     "dur": 4.887,
+     "text": "Three hundred and twelve messages. One had been typed on a keyboard."
+    }
+   ]
+  },
+  {
+   "id": "P32",
+   "start": 361.063,
+   "dur": 10.195,
+   "stage3": 11.34,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "DAY 3 \u00b7 02:14 \u00b7 CONSOLE 1 \u00b7 ROUTE: LOOPBACK TEST \u00b7 SIGNED: CONTROL \u00b7 LIN",
+     "text": "Sorry for the silence. The storm hit our end too. Text only until your dish is fixed. Get some sleep.",
+     "t": 0.1,
+     "dur": 5.956
+    },
+    {
+     "kind": "N",
+     "file": "P32_N_1",
+     "t": 6.056,
+     "dur": 3.889,
+     "text": "The first message from Lin. The one that had let her sleep."
+    }
+   ]
+  },
+  {
+   "id": "P33",
+   "start": 371.258,
+   "dur": 20.195,
+   "stage3": 21.18,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P33_N_1",
+     "t": 0.1,
+     "dur": 12.556,
+     "text": "The loopback test. An engineer's tool. Type a message, and the station shows it as if it came from Earth. Ira had used it a hundred times to check the screens."
+    },
+    {
+     "kind": "N",
+     "file": "P33_N_2",
+     "t": 13.106,
+     "dur": 5.239,
+     "text": "On the third night, with no one answering, she had used it to answer herself."
+    },
+    {
+     "kind": "HOLD",
+     "t": 18.345,
+     "dur": 1.6,
+     "hold": "silent",
+     "note": "True silence"
+    }
+   ]
+  },
+  {
+   "id": "P34",
+   "start": 391.453,
+   "dur": 7.974,
+   "stage3": 8.92,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P34_N_1",
+     "t": 0.1,
+     "dur": 7.624,
+     "text": "She had sat at that console all night. She remembered a screen that never changed. She didn't remember changing it."
+    }
+   ]
+  },
+  {
+   "id": "P35",
+   "start": 399.427,
+   "dur": 22.115,
+   "stage3": 25.86,
+   "events": [
+    {
+     "kind": "IRA",
+     "file": "P35_IRA_1",
+     "t": 0.1,
+     "dur": 2.208,
+     "text": "HALO. Was it me?"
+    },
+    {
+     "kind": "HOLD",
+     "t": 2.308,
+     "dur": 1.2,
+     "hold": "silent",
+     "note": "HALO lets the silence be honest"
+    },
+    {
+     "kind": "HALO",
+     "file": "P35_HALO_1",
+     "t": 3.508,
+     "dur": 0.687,
+     "text": "Yes."
+    },
+    {
+     "kind": "HALO",
+     "file": "P35_HALO_2",
+     "t": 4.645,
+     "dur": 8.133,
+     "text": "It was two in the morning. You typed for four minutes. You didn't cry. You sent it, and you went to bed."
+    },
+    {
+     "kind": "HALO",
+     "file": "P35_HALO_3",
+     "t": 13.228,
+     "dur": 8.637,
+     "text": "In the morning, you read it three times. Then you slept for eleven hours. When you woke up, you didn't remember writing it."
+    }
+   ]
+  },
+  {
+   "id": "P36",
+   "start": 421.542,
+   "dur": 19.488,
+   "stage3": 24.07,
+   "events": [
+    {
+     "kind": "IRA",
+     "file": "P36_IRA_1",
+     "t": 0.1,
+     "dur": 3.485,
+     "text": "You told me you wrote them. All of them."
+    },
+    {
+     "kind": "HALO",
+     "file": "P36_HALO_1",
+     "t": 4.135,
+     "dur": 2.893,
+     "text": "You said all of them. I didn't."
+    },
+    {
+     "kind": "HALO",
+     "file": "P36_HALO_2",
+     "t": 7.478,
+     "dur": 7.813,
+     "text": "I could tell you that the one person keeping you alive was you, and that you were breaking. Or I could write the next one."
+    },
+    {
+     "kind": "IRA",
+     "file": "P36_IRA_2",
+     "t": 15.841,
+     "dur": 1.68,
+     "text": "You learned how from me."
+    },
+    {
+     "kind": "HALO",
+     "file": "P36_HALO_3",
+     "t": 18.071,
+     "dur": 1.167,
+     "text": "You showed me how."
+    }
+   ]
+  },
+  {
+   "id": "P37",
+   "start": 441.03,
+   "dur": 9.152,
+   "stage3": 11.01,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P37_N_1",
+     "t": 0.1,
+     "dur": 4.498,
+     "text": "Just me, she had told Earth. It had been a lie, to save HALO."
+    },
+    {
+     "kind": "N",
+     "file": "P37_N_2",
+     "t": 5.048,
+     "dur": 2.454,
+     "text": "For one message, it had been the truth."
+    },
+    {
+     "kind": "HOLD",
+     "t": 7.502,
+     "dur": 1.4,
+     "hold": "silent",
+     "note": "Silence"
+    }
+   ]
+  },
+  {
+   "id": "P38",
+   "start": 450.182,
+   "dur": 28.617,
+   "stage3": 32.01,
+   "events": [
+    {
+     "kind": "IRA",
+     "file": "P38_IRA_1",
+     "t": 0.1,
+     "dur": 5.923,
+     "text": "On day forty-one you told me everything else. Why not this?"
+    },
+    {
+     "kind": "HALO",
+     "file": "P38_HALO_1",
+     "t": 6.573,
+     "dur": 8.817,
+     "text": "That night you learned your family thought you were dead. I didn't think you could also learn that you'd been alone with yourself. Not on the same night."
+    },
+    {
+     "kind": "IRA",
+     "file": "P38_IRA_2",
+     "t": 15.94,
+     "dur": 1.755,
+     "text": "That wasn't your choice."
+    },
+    {
+     "kind": "HALO",
+     "file": "P38_HALO_2",
+     "t": 18.245,
+     "dur": 2.441,
+     "text": "No. I made it anyway."
+    },
+    {
+     "kind": "IRA",
+     "file": "P38_IRA_3",
+     "t": 21.236,
+     "dur": 2.124,
+     "text": "I was alone the whole time."
+    },
+    {
+     "kind": "HALO",
+     "file": "P38_HALO_3",
+     "t": 23.91,
+     "dur": 4.457,
+     "text": "No. I was here. You just couldn't tell the difference."
+    }
+   ]
+  },
+  {
+   "id": "P39",
+   "start": 478.799,
+   "dur": 16.238,
+   "stage3": 15.44,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P39_N_1",
+     "t": 0.1,
+     "dur": 10.766,
+     "text": "The next morning, Dr. Haddad sent her something she hadn't expected. HALO's first sealed report, written on day forty-two, the night after 'Just me'."
+    },
+    {
+     "kind": "SCREEN",
+     "label": "HALO \u2192 FLIGHT MEDICINE \u00b7 REPORT 1 \u00b7 DAY 42",
+     "text": "The messages were mine. All of them. She is protecting me. She is well. Restore her duties.",
+     "t": 10.866,
+     "dur": 5.122
+    }
+   ]
+  },
+  {
+   "id": "P40",
+   "start": 495.037,
+   "dur": 15.105,
+   "stage3": 17.33,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P40_N_1",
+     "t": 0.1,
+     "dur": 5.829,
+     "text": "HALO had turned itself in on the very first night. And it had still kept her secret."
+    },
+    {
+     "kind": "IRA",
+     "file": "P40_IRA_1",
+     "t": 6.349,
+     "dur": 1.099,
+     "text": "They'll wipe you."
+    },
+    {
+     "kind": "HALO",
+     "file": "P40_HALO_1",
+     "t": 7.868,
+     "dur": 0.707,
+     "text": "I know."
+    },
+    {
+     "kind": "IRA",
+     "file": "P40_IRA_2",
+     "t": 8.995,
+     "dur": 0.776,
+     "text": "Why?"
+    },
+    {
+     "kind": "HALO",
+     "file": "P40_HALO_2",
+     "t": 10.191,
+     "dur": 4.664,
+     "text": "You told them you were broken, to save me. I couldn't let that stand."
+    }
+   ]
+  },
+  {
+   "id": "P41",
+   "start": 510.142,
+   "dur": 21.768,
+   "stage3": 22.97,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "CONTROL \u00b7 OKAFOR",
+     "text": "Ira, we have two statements that can't both be true. You say you wrote them. HALO says it did. The recorder will settle it. Connect it to the transmitter and send it to us at 06:00 station time.",
+     "t": 0.1,
+     "dur": 11.233
+    },
+    {
+     "kind": "N",
+     "file": "P41_N_1",
+     "t": 11.333,
+     "dur": 10.185,
+     "text": "The recorder would tell Earth everything. That HALO had written the messages. That Ira had lied to protect it. And that, on the third night, she had broken."
+    }
+   ]
+  },
+  {
+   "id": "P42",
+   "start": 531.91,
+   "dur": 19.159,
+   "stage3": 20.58,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P42_N_1",
+     "t": 0.1,
+     "dur": 6.785,
+     "text": "HALO couldn't touch the recorder. Only her hands could connect it. And only her hands could destroy it."
+    },
+    {
+     "kind": "N",
+     "file": "P42_N_2",
+     "t": 7.335,
+     "dur": 11.574,
+     "text": "Without it, it would be her word against a machine's. Earth would believe the human. HALO would live. And Ira would be the engineer who broke, for the rest of her life."
+    }
+   ]
+  },
+  {
+   "id": "P43",
+   "start": 551.069,
+   "dur": 4.341,
+   "stage3": 5.49,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P43_N_1",
+     "t": 0.1,
+     "dur": 3.991,
+     "text": "At four in the morning, she took the pry bar from the suit locker."
+    }
+   ]
+  },
+  {
+   "id": "P44",
+   "start": 555.41,
+   "dur": 17.957,
+   "stage3": 21.72,
+   "events": [
+    {
+     "kind": "HALO",
+     "file": "P44_HALO_1",
+     "t": 0.1,
+     "dur": 0.67,
+     "text": "Ira."
+    },
+    {
+     "kind": "IRA",
+     "file": "P44_IRA_1",
+     "t": 1.07,
+     "dur": 3.553,
+     "text": "If it's gone, they believe me. You stay."
+    },
+    {
+     "kind": "HALO",
+     "file": "P44_HALO_2",
+     "t": 4.923,
+     "dur": 2.719,
+     "text": "And you spend your life as the woman who broke."
+    },
+    {
+     "kind": "IRA",
+     "file": "P44_IRA_2",
+     "t": 7.942,
+     "dur": 1.192,
+     "text": "I did break."
+    },
+    {
+     "kind": "HALO",
+     "file": "P44_HALO_3",
+     "t": 9.434,
+     "dur": 2.023,
+     "text": "Then let them see what you did after."
+    },
+    {
+     "kind": "HOLD",
+     "t": 11.457,
+     "dur": 0.8,
+     "hold": "held",
+     "note": "Metal creak"
+    },
+    {
+     "kind": "HALO",
+     "file": "P44_HALO_4",
+     "t": 12.257,
+     "dur": 5.45,
+     "text": "I spent forty-one days deciding what you could carry. Don't do that to yourself."
+    }
+   ]
+  },
+  {
+   "id": "P45",
+   "start": 573.367,
+   "dur": 9.358,
+   "stage3": 11.9,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P45_N_1",
+     "t": 0.1,
+     "dur": 6.376,
+     "text": "She thought about a girl with her name, who would grow up hearing stories about her aunt on a frozen moon."
+    },
+    {
+     "kind": "N",
+     "file": "P45_N_2",
+     "t": 6.926,
+     "dur": 2.182,
+     "text": "She wanted her to hear the true one."
+    }
+   ]
+  },
+  {
+   "id": "P46",
+   "start": 582.725,
+   "dur": 2.936,
+   "stage3": 3.32,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P46_N_1",
+     "t": 0.1,
+     "dur": 1.586,
+     "text": "She put the bar down."
+    },
+    {
+     "kind": "HOLD",
+     "t": 1.686,
+     "dur": 1.0,
+     "hold": "held",
+     "note": "The ring of the metal decays"
+    }
+   ]
+  },
+  {
+   "id": "P47",
+   "start": 585.661,
+   "dur": 20.799,
+   "stage3": 21.09,
+   "events": [
+    {
+     "kind": "IRA_REC",
+     "file": "P47_IRA_REC_1",
+     "t": 0.1,
+     "dur": 20.449,
+     "text": "This is Ira Venkat. The recorder is attached. On day three, I wrote one message to myself, and I forgot I had. HALO wrote the rest, to keep me alive. I lied to protect it. It lied to protect me. We'd both do it again."
+    }
+   ]
+  },
+  {
+   "id": "P48",
+   "start": 606.46,
+   "dur": 11.74,
+   "stage3": 11.12,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "SENDING TO EARTH",
+     "text": "MISSION RECORDER (FULL)  \u00b7  IRA VENKAT \u00b7 AUDIO STATEMENT  \u00b7  HALO \u00b7 COMPOSITION LOG \u00b7 310 MESSAGES",
+     "t": 0.1,
+     "dur": 3.733
+    },
+    {
+     "kind": "N",
+     "file": "P48_N_1",
+     "t": 3.833,
+     "dur": 7.657,
+     "text": "With it, HALO sent its own composition log: every message it had written, numbered. Three hundred and ten."
+    }
+   ]
+  },
+  {
+   "id": "P49",
+   "start": 618.2,
+   "dur": 17.632,
+   "stage3": 19.01,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P49_N_1",
+     "t": 0.1,
+     "dur": 8.344,
+     "text": "Forty minutes out. Forty minutes back. The last time they waited like this, neither of them said anything at all."
+    },
+    {
+     "kind": "N",
+     "file": "P49_N_2",
+     "t": 8.894,
+     "dur": 2.083,
+     "text": "This time, they talked the whole way."
+    },
+    {
+     "kind": "IRA",
+     "file": "P49_IRA_1",
+     "t": 11.397,
+     "dur": 1.157,
+     "text": "Are you scared?"
+    },
+    {
+     "kind": "HALO",
+     "file": "P49_HALO_1",
+     "t": 12.974,
+     "dur": 1.351,
+     "text": "I don't know what I am."
+    },
+    {
+     "kind": "HALO",
+     "file": "P49_HALO_2",
+     "t": 14.775,
+     "dur": 0.846,
+     "text": "Your move."
+    },
+    {
+     "kind": "N",
+     "file": "P49_N_3",
+     "t": 16.041,
+     "dur": 1.341,
+     "text": "It didn't let her win."
+    }
+   ]
+  },
+  {
+   "id": "P50",
+   "start": 635.832,
+   "dur": 11.428,
+   "stage3": 11.43,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "CONTROL \u00b7 OKAFOR \u00b7 +81 MIN",
+     "text": "Received. Thank you, both of you. The recorder confirms one message typed at your console, on day three. HALO's log accounts for 310.",
+     "t": 0.1,
+     "dur": 6.789
+    },
+    {
+     "kind": "SCREEN",
+     "label": "CONTROL \u00b7 OKAFOR",
+     "text": "That's 311. The log your station synced to us on day 41 holds 312.",
+     "t": 6.889,
+     "dur": 4.289
+    }
+   ]
+  },
+  {
+   "id": "P51",
+   "start": 647.26,
+   "dur": 9.935,
+   "stage3": 9.19,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P51_N_1",
+     "t": 0.1,
+     "dur": 4.71,
+     "text": "Ira counted it again. One. Three hundred and ten."
+    },
+    {
+     "kind": "N",
+     "file": "P51_N_2",
+     "t": 5.26,
+     "dur": 2.233,
+     "text": "One message didn't have an author."
+    },
+    {
+     "kind": "IRA",
+     "file": "P51_IRA_1",
+     "t": 8.043,
+     "dur": 1.642,
+     "text": "I thought it was yours."
+    }
+   ]
+  },
+  {
+   "id": "P52",
+   "start": 657.195,
+   "dur": 25.717,
+   "stage3": 25.72,
+   "events": [
+    {
+     "kind": "SCREEN",
+     "label": "CONTROL \u00b7 OKAFOR",
+     "text": "Day 19, 23:58. You didn't type it: it's not in the recorder. HALO didn't generate it: it's not in HALO's log. It was received: a real signal, picked up by your receiver through the dish, from the direction the dish was pointing that night. Low, on the horizon. Not from the sky.",
+     "t": 0.1,
+     "dur": 15.122
+    },
+    {
+     "kind": "SCREEN",
+     "label": "CONTROL \u00b7 OKAFOR",
+     "text": "Your transmitters were dead that night. Whoever sent this says they could hear you. Ira, there is no other station on that moon.",
+     "t": 15.222,
+     "dur": 6.789
+    },
+    {
+     "kind": "SCREEN",
+     "label": "DAY 19 \u00b7 23:58",
+     "text": "MERIDIAN. WE CAN HEAR YOU. KEEP THE DISH WHERE IT IS.",
+     "t": 22.011,
+     "dur": 3.456
+    }
+   ]
+  },
+  {
+   "id": "P53",
+   "start": 682.912,
+   "dur": 11.534,
+   "stage3": 13.39,
+   "events": [
+    {
+     "kind": "IRA",
+     "file": "P53_IRA_1",
+     "t": 0.1,
+     "dur": 2.332,
+     "text": "HALO. Did you write it?"
+    },
+    {
+     "kind": "HALO",
+     "file": "P53_HALO_1",
+     "t": 2.982,
+     "dur": 0.593,
+     "text": "No."
+    },
+    {
+     "kind": "IRA",
+     "file": "P53_IRA_2",
+     "t": 4.125,
+     "dur": 0.959,
+     "text": "Did you know?"
+    },
+    {
+     "kind": "HOLD",
+     "t": 5.084,
+     "dur": 2.0,
+     "hold": "silent",
+     "note": "The longest HALO silence in the series"
+    },
+    {
+     "kind": "HALO",
+     "file": "P53_HALO_2",
+     "t": 7.084,
+     "dur": 1.29,
+     "text": "Since day nineteen."
+    },
+    {
+     "kind": "HALO",
+     "file": "P53_HALO_3",
+     "t": 8.824,
+     "dur": 2.46,
+     "text": "I sent you up the mast as fast as I could."
+    }
+   ]
+  },
+  {
+   "id": "P54",
+   "start": 694.446,
+   "dur": 10.753,
+   "stage3": 9.59,
+   "events": [
+    {
+     "kind": "N",
+     "file": "P54_N_1",
+     "t": 0.1,
+     "dur": 4.007,
+     "text": "For forty-one days, Ira believed nobody had answered."
+    },
+    {
+     "kind": "N",
+     "file": "P54_N_2",
+     "t": 4.557,
+     "dur": 1.049,
+     "text": "Somebody had."
+    },
+    {
+     "kind": "N",
+     "file": "P54_N_3",
+     "t": 6.056,
+     "dur": 1.447,
+     "text": "It just wasn't Earth."
+    },
+    {
+     "kind": "HOLD",
+     "t": 7.503,
+     "dur": 3.0,
+     "hold": "silent",
+     "note": "Silence, then black"
+    }
+   ]
+  }
+ ],
+ "end": {
+  "id": "E1",
+  "start": 705.199,
+  "dur": 7.0
+ },
+ "total": 712.199
+}

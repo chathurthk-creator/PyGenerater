@@ -1,0 +1,1237 @@
+{
+ "total": 712.199,
+ "gain_db": 4.9,
+ "lufs": -14.3,
+ "true_peak": -1.4,
+ "music_cues": [
+  {
+   "cue": "M0",
+   "src": "synth",
+   "film_in": 0.0,
+   "film_out": 4.5,
+   "gain_db": -6,
+   "note": "logo sting: sub swell, shimmer, soft impact as the logo locks"
+  },
+  {
+   "cue": "M0",
+   "src": "synth",
+   "film_in": 4.5,
+   "film_out": 7.5,
+   "gain_db": -15,
+   "note": "Part 1 card_air"
+  },
+  {
+   "cue": "M1",
+   "src": "synth",
+   "film_in": 17.48,
+   "film_out": 19.53,
+   "gain_db": -12,
+   "note": "HALO chime slowed, distant"
+  },
+  {
+   "cue": "BED",
+   "src": "synth",
+   "film_in": 18.08,
+   "film_out": 701.95,
+   "gain_db": -19,
+   "note": "Part 1 station bed, under the whole story"
+  },
+  {
+   "cue": "M2",
+   "src": "C_fuzzydrawing-intersect-639976.mp3",
+   "film_in": 21.09,
+   "film_out": 50.76,
+   "file_offset": 0.0,
+   "gain_db": -2.5,
+   "note": "memory: Intersect's quiet opening, low-passed"
+  },
+  {
+   "cue": "M3",
+   "src": "synth",
+   "film_in": 60.59,
+   "film_out": 62.59,
+   "gain_db": -32,
+   "note": "horizon motif PLANT under 'staring at the horizon'"
+  },
+  {
+   "cue": "M3",
+   "src": "synth",
+   "film_in": 87.6,
+   "film_out": 105.64,
+   "gain_db": -19,
+   "note": "low single cello-like note (Eb)"
+  },
+  {
+   "cue": "M3",
+   "src": "synth",
+   "film_in": 103.84,
+   "film_out": 111.97,
+   "gain_db": -21,
+   "note": "held pad, thinning"
+  },
+  {
+   "cue": "M4",
+   "src": "synth",
+   "film_in": 120.43,
+   "film_out": 144.44,
+   "gain_db": -19,
+   "note": "Meera's motif (Part 1 motif, octave up, slower); drops out under her message (P16)"
+  },
+  {
+   "cue": "M4",
+   "src": "synth",
+   "film_in": 174.91,
+   "film_out": 179.91,
+   "gain_db": -18,
+   "note": "last two notes after HALO's line"
+  },
+  {
+   "cue": "M5",
+   "src": "A_universfield-dark-suspense-atmosphere-460220.mp3",
+   "film_in": 174.86,
+   "film_out": 241.42,
+   "file_offset": 8.0,
+   "gain_db": -2.5,
+   "note": "Dark Suspense pulse"
+  },
+  {
+   "cue": "M5",
+   "src": "synth",
+   "film_in": 176.86,
+   "film_out": 240.42,
+   "gain_db": -17,
+   "note": "bass pulses accelerating 2.6 s to 1.35 s"
+  },
+  {
+   "cue": "M5",
+   "src": "synth",
+   "film_in": 212.82,
+   "film_out": 215.82,
+   "gain_db": -28,
+   "note": "horizon motif PLANT, 3 s, while the message is on screen"
+  },
+  {
+   "cue": "M7",
+   "src": "synth",
+   "film_in": 305.58,
+   "film_out": 353.83,
+   "gain_db": -20,
+   "note": "uneasy pad under P27's last sentence"
+  },
+  {
+   "cue": "M7",
+   "src": "D_arctsound-cinematic-suspence-209667.mp3",
+   "film_in": 310.84,
+   "film_out": 353.83,
+   "file_offset": 15.0,
+   "gain_db": -8.5,
+   "note": "Cinematic Suspence textures, low-passed, building"
+  },
+  {
+   "cue": "M7",
+   "src": "synth",
+   "film_in": 310.84,
+   "film_out": 353.83,
+   "gain_db": -17,
+   "note": "slow riser (riser 1)"
+  },
+  {
+   "cue": "M9",
+   "src": "synth",
+   "film_in": 422.14,
+   "film_out": 448.53,
+   "gain_db": -19,
+   "note": "Ira-HALO motif (Part 1 ending motif, slower), resolving into P37's silence"
+  },
+  {
+   "cue": "M9",
+   "src": "synth",
+   "film_in": 470.42,
+   "film_out": 479.8,
+   "gain_db": -22,
+   "note": "very low warm pad (Eb major)"
+  },
+  {
+   "cue": "M10",
+   "src": "C_fuzzydrawing-intersect-639976.mp3",
+   "film_in": 478.8,
+   "film_out": 510.14,
+   "file_offset": 56.0,
+   "gain_db": -6.5,
+   "note": "low uncertain strings (Intersect, low-passed)"
+  },
+  {
+   "cue": "M10",
+   "src": "D_arctsound-cinematic-suspence-209667.mp3",
+   "film_in": 510.14,
+   "film_out": 555.41,
+   "file_offset": 15.0,
+   "gain_db": -8.5,
+   "note": "Cinematic Suspence ostinato, building"
+  },
+  {
+   "cue": "M10-M11",
+   "src": "synth",
+   "film_in": 511.14,
+   "film_out": 555.41,
+   "gain_db": -16,
+   "note": "bass pulse accelerating 2.4 s to 0.85 s, peaking at the pry bar"
+  },
+  {
+   "cue": "M11",
+   "src": "synth",
+   "film_in": 555.41,
+   "film_out": 586.16,
+   "gain_db": -14,
+   "note": "sub drone under the dialogue, releases on the bar's ring"
+  },
+  {
+   "cue": "M11",
+   "src": "synth",
+   "film_in": 573.87,
+   "film_out": 584.72,
+   "gain_db": -23,
+   "note": "piano: single notes"
+  },
+  {
+   "cue": "M12",
+   "src": "B_alexgrohl-cold-orbit-dark-mystery-atmosphere-465797.mp3",
+   "film_in": 607.26,
+   "film_out": 635.83,
+   "file_offset": 0.0,
+   "gain_db": -6.2,
+   "note": "Cold Orbit warmth"
+  },
+  {
+   "cue": "M12",
+   "src": "synth",
+   "film_in": 618.6,
+   "film_out": 636.23,
+   "gain_db": -21,
+   "note": "lighter piano motif"
+  },
+  {
+   "cue": "M13",
+   "src": "synth",
+   "film_in": 648.26,
+   "film_out": 659.19,
+   "gain_db": -32,
+   "note": "horizon motif begins, very faint"
+  },
+  {
+   "cue": "M13",
+   "src": "synth",
+   "film_in": 657.2,
+   "film_out": 682.91,
+   "gain_db": -24,
+   "note": "horizon motif full (below the on-screen reading, no voice here)"
+  },
+  {
+   "cue": "M13",
+   "src": "synth",
+   "film_in": 682.91,
+   "film_out": 694.45,
+   "gain_db": -33,
+   "note": "held hum"
+  },
+  {
+   "cue": "M13",
+   "src": "synth",
+   "film_in": 699.45,
+   "film_out": 701.95,
+   "gain_db": -24,
+   "note": "one carrier pulse on the blink"
+  },
+  {
+   "cue": "M13",
+   "src": "synth",
+   "film_in": 702.15,
+   "film_out": 706.15,
+   "gain_db": -17,
+   "note": "first two notes, unresolved"
+  },
+  {
+   "cue": "M14",
+   "src": "synth",
+   "film_in": 705.2,
+   "film_out": 712.2,
+   "gain_db": -9,
+   "note": "Part 1 haunt"
+  },
+  {
+   "cue": "M14",
+   "src": "synth",
+   "film_in": 705.7,
+   "film_out": 711.7,
+   "gain_db": -34,
+   "note": "horizon carrier, faint"
+  },
+  {
+   "cue": "M14",
+   "src": "synth",
+   "film_in": 706.6,
+   "film_out": 709.74,
+   "gain_db": -13,
+   "note": "slowed HALO chime"
+  }
+ ],
+ "sfx": [
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 26.46,
+   "t_out": 50.76,
+   "gain_db": -24
+  },
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 62.64,
+   "t_out": 123.29,
+   "gain_db": -24
+  },
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 133.37,
+   "t_out": 143.64,
+   "gain_db": -24
+  },
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 151.43,
+   "t_out": 353.83,
+   "gain_db": -24
+  },
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 391.45,
+   "t_out": 657.19,
+   "gain_db": -24
+  },
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 682.91,
+   "t_out": 705.2,
+   "gain_db": -24
+  },
+  {
+   "sfx": "room_tone_loop (falls away) (bed)",
+   "t": 123.29,
+   "t_out": 125.29,
+   "gain_db": -24
+  },
+  {
+   "sfx": "room_tone_loop (near silence) (bed)",
+   "t": 143.64,
+   "t_out": 151.43,
+   "gain_db": -34
+  },
+  {
+   "sfx": "room_tone_loop (very low) (bed)",
+   "t": 353.83,
+   "t_out": 391.45,
+   "gain_db": -30
+  },
+  {
+   "sfx": "key_press_single",
+   "t": 7.85,
+   "gain_db": -8
+  },
+  {
+   "sfx": "50 Hz console hum",
+   "t": 8.1,
+   "gain_db": -24
+  },
+  {
+   "sfx": "key release",
+   "t": 14.42,
+   "gain_db": -12
+  },
+  {
+   "sfx": "airless exterior wind (bed)",
+   "t": 17.28,
+   "t_out": 21.09,
+   "gain_db": -26
+  },
+  {
+   "sfx": "storm_ambience (bed)",
+   "t": 21.09,
+   "t_out": 26.86,
+   "gain_db": -18
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 27.06,
+   "gain_db": -26
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 27.96,
+   "gain_db": -28
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 28.56,
+   "gain_db": -30
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 29.76,
+   "gain_db": -26
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 30.46,
+   "gain_db": -28
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 31.86,
+   "gain_db": -30
+  },
+  {
+   "sfx": "key_press_single",
+   "t": 48.26,
+   "gain_db": -12
+  },
+  {
+   "sfx": "msg_outgoing",
+   "t": 48.51,
+   "gain_db": -14
+  },
+  {
+   "sfx": "airless exterior wind (bed)",
+   "t": 50.76,
+   "t_out": 62.64,
+   "gain_db": -24
+  },
+  {
+   "sfx": "dish_motor_whine",
+   "t": 51.36,
+   "gain_db": -26
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 67.81,
+   "gain_db": -14
+  },
+  {
+   "sfx": "console fan (bed)",
+   "t": 62.64,
+   "t_out": 120.43,
+   "gain_db": -33
+  },
+  {
+   "sfx": "halo_chime",
+   "t": 107.15,
+   "gain_db": -12
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 111.42,
+   "gain_db": -14
+  },
+  {
+   "sfx": "exhale",
+   "t": 115.51,
+   "gain_db": -22
+  },
+  {
+   "sfx": "image-receive warble",
+   "t": 120.63,
+   "gain_db": -22
+  },
+  {
+   "sfx": "pin into cork",
+   "t": 152.03,
+   "gain_db": -14
+  },
+  {
+   "sfx": "halo_chime",
+   "t": 168.32,
+   "gain_db": -13
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 174.81,
+   "gain_db": -14
+  },
+  {
+   "sfx": "scroll_ticks",
+   "t": 186.86,
+   "gain_db": -18
+  },
+  {
+   "sfx": "scroll_ticks",
+   "t": 189.66,
+   "gain_db": -18
+  },
+  {
+   "sfx": "scroll_ticks",
+   "t": 193.06,
+   "gain_db": -18
+  },
+  {
+   "sfx": "static_bed (bed)",
+   "t": 186.46,
+   "t_out": 196.97,
+   "gain_db": -36
+  },
+  {
+   "sfx": "tablet_tap",
+   "t": 197.27,
+   "gain_db": -18
+  },
+  {
+   "sfx": "halo_chime_soft",
+   "t": 205.6,
+   "gain_db": -14
+  },
+  {
+   "sfx": "automatic transmission chirp",
+   "t": 229.3,
+   "gain_db": -20
+  },
+  {
+   "sfx": "pipe tick (pattern)",
+   "t": 242.22,
+   "t_out": 266.66,
+   "gain_db": -26
+  },
+  {
+   "sfx": "time-lapse whoosh 1",
+   "t": 262.92,
+   "gain_db": -18
+  },
+  {
+   "sfx": "time-lapse whoosh 2",
+   "t": 263.6,
+   "gain_db": -18
+  },
+  {
+   "sfx": "audio-message tone",
+   "t": 266.66,
+   "gain_db": -16
+  },
+  {
+   "sfx": "newborn murmur (very faint)",
+   "t": 286.43,
+   "gain_db": -34
+  },
+  {
+   "sfx": "cable click",
+   "t": 323.98,
+   "gain_db": -14
+  },
+  {
+   "sfx": "recorder fan spin-up",
+   "t": 324.48,
+   "gain_db": -26
+  },
+  {
+   "sfx": "data ticks (bed)",
+   "t": 338.95,
+   "t_out": 353.83,
+   "gain_db": -28
+  },
+  {
+   "sfx": "key_press_single (replay ticks, per character)",
+   "t": 361.16,
+   "t_out": 367.12,
+   "gain_db": -24
+  },
+  {
+   "sfx": "room tone, low-passed (memory) (bed)",
+   "t": 391.45,
+   "t_out": 399.43,
+   "gain_db": -22
+  },
+  {
+   "sfx": "halo_chime_soft",
+   "t": 402.33,
+   "gain_db": -19
+  },
+  {
+   "sfx": "unlock tone",
+   "t": 479.2,
+   "gain_db": -18
+  },
+  {
+   "sfx": "halo_chime",
+   "t": 502.4,
+   "gain_db": -14
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 510.09,
+   "gain_db": -14
+  },
+  {
+   "sfx": "pry bar scraped off the rack",
+   "t": 551.07,
+   "gain_db": -19
+  },
+  {
+   "sfx": "exhale",
+   "t": 553.47,
+   "gain_db": -22
+  },
+  {
+   "sfx": "metal creak under load",
+   "t": 566.87,
+   "gain_db": -16
+  },
+  {
+   "sfx": "metal creak (faint)",
+   "t": 556.41,
+   "gain_db": -24
+  },
+  {
+   "sfx": "bar ring on the grating",
+   "t": 584.56,
+   "gain_db": -13
+  },
+  {
+   "sfx": "connector latch",
+   "t": 585.41,
+   "gain_db": -19
+  },
+  {
+   "sfx": "upload hum (bed)",
+   "t": 586.26,
+   "t_out": 606.86,
+   "gain_db": -30
+  },
+  {
+   "sfx": "msg_outgoing",
+   "t": 606.76,
+   "gain_db": -14
+  },
+  {
+   "sfx": "chess_piece",
+   "t": 619.4,
+   "gain_db": -14
+  },
+  {
+   "sfx": "chess_piece",
+   "t": 624.2,
+   "gain_db": -14
+  },
+  {
+   "sfx": "chess_piece",
+   "t": 629.7,
+   "gain_db": -14
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 635.78,
+   "gain_db": -14
+  },
+  {
+   "sfx": "console fan (bed)",
+   "t": 635.83,
+   "t_out": 657.19,
+   "gain_db": -31
+  },
+  {
+   "sfx": "HALO chime, slowed, ends before No.",
+   "t": 685.37,
+   "gain_db": -19
+  }
+ ],
+ "voice": [
+  {
+   "file": "P01_N_1",
+   "t": 10.778,
+   "dur": 3.343
+  },
+  {
+   "file": "P02_N_1",
+   "t": 14.471,
+   "dur": 1.558
+  },
+  {
+   "file": "P04_N_1",
+   "t": 21.185,
+   "dur": 5.024
+  },
+  {
+   "file": "P05_N_1",
+   "t": 26.559,
+   "dur": 11.842
+  },
+  {
+   "file": "P06_N_1",
+   "t": 38.751,
+   "dur": 9.761
+  },
+  {
+   "file": "P07_N_1",
+   "t": 50.862,
+   "dur": 3.387
+  },
+  {
+   "file": "P07_N_2",
+   "t": 54.699,
+   "dur": 7.695
+  },
+  {
+   "file": "P08_N_1",
+   "t": 62.744,
+   "dur": 5.263
+  },
+  {
+   "file": "P08_N_2",
+   "t": 77.574,
+   "dur": 2.058
+  },
+  {
+   "file": "P10_N_1",
+   "t": 95.855,
+   "dur": 7.737
+  },
+  {
+   "file": "P11_N_1",
+   "t": 103.942,
+   "dur": 3.407
+  },
+  {
+   "file": "P11_HALO_1",
+   "t": 107.649,
+   "dur": 1.343
+  },
+  {
+   "file": "P11_IRA_1",
+   "t": 109.292,
+   "dur": 1.124
+  },
+  {
+   "file": "P12_N_1",
+   "t": 116.41,
+   "dur": 3.772
+  },
+  {
+   "file": "P13_N_1",
+   "t": 120.532,
+   "dur": 2.506
+  },
+  {
+   "file": "P14_N_1",
+   "t": 123.388,
+   "dur": 9.736
+  },
+  {
+   "file": "P15_N_1",
+   "t": 133.474,
+   "dur": 3.728
+  },
+  {
+   "file": "P15_N_2",
+   "t": 137.652,
+   "dur": 5.741
+  },
+  {
+   "file": "P17_N_1",
+   "t": 151.526,
+   "dur": 9.761
+  },
+  {
+   "file": "P17_N_2",
+   "t": 161.737,
+   "dur": 5.096
+  },
+  {
+   "file": "P18_IRA_1",
+   "t": 167.183,
+   "dur": 1.083
+  },
+  {
+   "file": "P18_HALO_1",
+   "t": 168.816,
+   "dur": 0.687
+  },
+  {
+   "file": "P18_IRA_2",
+   "t": 170.053,
+   "dur": 1.699
+  },
+  {
+   "file": "P18_HALO_2",
+   "t": 172.302,
+   "dur": 2.309
+  },
+  {
+   "file": "P19_N_1",
+   "t": 180.361,
+   "dur": 5.847
+  },
+  {
+   "file": "P20_N_1",
+   "t": 186.558,
+   "dur": 10.159
+  },
+  {
+   "file": "P21_N_1",
+   "t": 197.067,
+   "dur": 4.336
+  },
+  {
+   "file": "P21_IRA_1",
+   "t": 203.47,
+   "dur": 2.326
+  },
+  {
+   "file": "P21_HALO_1",
+   "t": 206.096,
+   "dur": 2.778
+  },
+  {
+   "file": "P21_IRA_2",
+   "t": 209.174,
+   "dur": 1.345
+  },
+  {
+   "file": "P21_HALO_2",
+   "t": 210.819,
+   "dur": 1.347
+  },
+  {
+   "file": "P22_N_1",
+   "t": 215.972,
+   "dur": 7.74
+  },
+  {
+   "file": "P22_N_2",
+   "t": 224.162,
+   "dur": 4.487
+  },
+  {
+   "file": "P23_N_1",
+   "t": 230.999,
+   "dur": 7.245
+  },
+  {
+   "file": "P23_IRA_1",
+   "t": 238.544,
+   "dur": 1.421
+  },
+  {
+   "file": "P23_HALO_1",
+   "t": 240.265,
+   "dur": 0.903
+  },
+  {
+   "file": "P24_N_1",
+   "t": 241.518,
+   "dur": 4.639
+  },
+  {
+   "file": "P24_N_2",
+   "t": 246.607,
+   "dur": 8.617
+  },
+  {
+   "file": "P24_N_3",
+   "t": 257.846,
+   "dur": 4.644
+  },
+  {
+   "file": "P26_N_1",
+   "t": 268.757,
+   "dur": 6.733
+  },
+  {
+   "file": "P26_MEERA_1",
+   "t": 275.91,
+   "dur": 10.719
+  },
+  {
+   "file": "P27_N_1",
+   "t": 287.979,
+   "dur": 3.816
+  },
+  {
+   "file": "P27_MEERA_1",
+   "t": 292.215,
+   "dur": 13.448
+  },
+  {
+   "file": "P27_N_2",
+   "t": 306.083,
+   "dur": 4.511
+  },
+  {
+   "file": "P28_N_1",
+   "t": 310.944,
+   "dur": 5.034
+  },
+  {
+   "file": "P28_N_2",
+   "t": 316.428,
+   "dur": 6.504
+  },
+  {
+   "file": "P29_N_1",
+   "t": 323.282,
+   "dur": 15.417
+  },
+  {
+   "file": "P30_N_1",
+   "t": 339.049,
+   "dur": 7.487
+  },
+  {
+   "file": "P30_N_2",
+   "t": 346.986,
+   "dur": 6.59
+  },
+  {
+   "file": "P31_N_1",
+   "t": 355.926,
+   "dur": 4.887
+  },
+  {
+   "file": "P32_N_1",
+   "t": 367.119,
+   "dur": 3.889
+  },
+  {
+   "file": "P33_N_1",
+   "t": 371.358,
+   "dur": 12.556
+  },
+  {
+   "file": "P33_N_2",
+   "t": 384.364,
+   "dur": 5.239
+  },
+  {
+   "file": "P34_N_1",
+   "t": 391.553,
+   "dur": 7.624
+  },
+  {
+   "file": "P35_IRA_1",
+   "t": 399.527,
+   "dur": 2.208
+  },
+  {
+   "file": "P35_HALO_1",
+   "t": 402.935,
+   "dur": 0.687
+  },
+  {
+   "file": "P35_HALO_2",
+   "t": 404.072,
+   "dur": 8.133
+  },
+  {
+   "file": "P35_HALO_3",
+   "t": 412.655,
+   "dur": 8.637
+  },
+  {
+   "file": "P36_IRA_1",
+   "t": 421.642,
+   "dur": 3.485
+  },
+  {
+   "file": "P36_HALO_1",
+   "t": 425.677,
+   "dur": 2.893
+  },
+  {
+   "file": "P36_HALO_2",
+   "t": 429.02,
+   "dur": 7.813
+  },
+  {
+   "file": "P36_IRA_2",
+   "t": 437.383,
+   "dur": 1.68
+  },
+  {
+   "file": "P36_HALO_3",
+   "t": 439.613,
+   "dur": 1.167
+  },
+  {
+   "file": "P37_N_1",
+   "t": 441.13,
+   "dur": 4.498
+  },
+  {
+   "file": "P37_N_2",
+   "t": 446.078,
+   "dur": 2.454
+  },
+  {
+   "file": "P38_IRA_1",
+   "t": 450.282,
+   "dur": 5.923
+  },
+  {
+   "file": "P38_HALO_1",
+   "t": 456.755,
+   "dur": 8.817
+  },
+  {
+   "file": "P38_IRA_2",
+   "t": 466.122,
+   "dur": 1.755
+  },
+  {
+   "file": "P38_HALO_2",
+   "t": 468.427,
+   "dur": 2.441
+  },
+  {
+   "file": "P38_IRA_3",
+   "t": 471.418,
+   "dur": 2.124
+  },
+  {
+   "file": "P38_HALO_3",
+   "t": 474.092,
+   "dur": 4.457
+  },
+  {
+   "file": "P39_N_1",
+   "t": 478.899,
+   "dur": 10.766
+  },
+  {
+   "file": "P40_N_1",
+   "t": 495.137,
+   "dur": 5.829
+  },
+  {
+   "file": "P40_IRA_1",
+   "t": 501.386,
+   "dur": 1.099
+  },
+  {
+   "file": "P40_HALO_1",
+   "t": 502.905,
+   "dur": 0.707
+  },
+  {
+   "file": "P40_IRA_2",
+   "t": 504.032,
+   "dur": 0.776
+  },
+  {
+   "file": "P40_HALO_2",
+   "t": 505.228,
+   "dur": 4.664
+  },
+  {
+   "file": "P41_N_1",
+   "t": 521.475,
+   "dur": 10.185
+  },
+  {
+   "file": "P42_N_1",
+   "t": 532.01,
+   "dur": 6.785
+  },
+  {
+   "file": "P42_N_2",
+   "t": 539.245,
+   "dur": 11.574
+  },
+  {
+   "file": "P43_N_1",
+   "t": 551.169,
+   "dur": 3.991
+  },
+  {
+   "file": "P44_HALO_1",
+   "t": 555.51,
+   "dur": 0.67
+  },
+  {
+   "file": "P44_IRA_1",
+   "t": 556.48,
+   "dur": 3.553
+  },
+  {
+   "file": "P44_HALO_2",
+   "t": 560.333,
+   "dur": 2.719
+  },
+  {
+   "file": "P44_IRA_2",
+   "t": 563.352,
+   "dur": 1.192
+  },
+  {
+   "file": "P44_HALO_3",
+   "t": 564.844,
+   "dur": 2.023
+  },
+  {
+   "file": "P44_HALO_4",
+   "t": 567.667,
+   "dur": 5.45
+  },
+  {
+   "file": "P45_N_1",
+   "t": 573.467,
+   "dur": 6.376
+  },
+  {
+   "file": "P45_N_2",
+   "t": 580.293,
+   "dur": 2.182
+  },
+  {
+   "file": "P46_N_1",
+   "t": 582.825,
+   "dur": 1.586
+  },
+  {
+   "file": "P47_IRA_REC_1",
+   "t": 585.761,
+   "dur": 20.449
+  },
+  {
+   "file": "P48_N_1",
+   "t": 610.293,
+   "dur": 7.657
+  },
+  {
+   "file": "P49_N_1",
+   "t": 618.3,
+   "dur": 8.344
+  },
+  {
+   "file": "P49_N_2",
+   "t": 627.094,
+   "dur": 2.083
+  },
+  {
+   "file": "P49_IRA_1",
+   "t": 629.597,
+   "dur": 1.157
+  },
+  {
+   "file": "P49_HALO_1",
+   "t": 631.174,
+   "dur": 1.351
+  },
+  {
+   "file": "P49_HALO_2",
+   "t": 632.975,
+   "dur": 0.846
+  },
+  {
+   "file": "P49_N_3",
+   "t": 634.241,
+   "dur": 1.341
+  },
+  {
+   "file": "P51_N_1",
+   "t": 647.36,
+   "dur": 4.71
+  },
+  {
+   "file": "P51_N_2",
+   "t": 652.52,
+   "dur": 2.233
+  },
+  {
+   "file": "P51_IRA_1",
+   "t": 655.303,
+   "dur": 1.642
+  },
+  {
+   "file": "P53_IRA_1",
+   "t": 683.012,
+   "dur": 2.332
+  },
+  {
+   "file": "P53_HALO_1",
+   "t": 685.894,
+   "dur": 0.593
+  },
+  {
+   "file": "P53_IRA_2",
+   "t": 687.037,
+   "dur": 0.959
+  },
+  {
+   "file": "P53_HALO_2",
+   "t": 689.996,
+   "dur": 1.29
+  },
+  {
+   "file": "P53_HALO_3",
+   "t": 691.736,
+   "dur": 2.46
+  },
+  {
+   "file": "P54_N_1",
+   "t": 694.546,
+   "dur": 4.007
+  },
+  {
+   "file": "P54_N_2",
+   "t": 699.003,
+   "dur": 1.049
+  },
+  {
+   "file": "P54_N_3",
+   "t": 700.502,
+   "dur": 1.447
+  }
+ ],
+ "silences": [
+  {
+   "scene": "P02",
+   "start": 16.03,
+   "end": 17.03,
+   "kind": "true"
+  },
+  {
+   "scene": "P16",
+   "start": 149.98,
+   "end": 151.18,
+   "kind": "faint room tone"
+  },
+  {
+   "scene": "P26",
+   "start": 286.63,
+   "end": 287.63,
+   "kind": "faint room tone"
+  },
+  {
+   "scene": "P33",
+   "start": 389.6,
+   "end": 391.2,
+   "kind": "true"
+  },
+  {
+   "scene": "P35",
+   "start": 401.74,
+   "end": 402.94,
+   "kind": "faint room tone"
+  },
+  {
+   "scene": "P37",
+   "start": 448.53,
+   "end": 449.93,
+   "kind": "faint room tone"
+  },
+  {
+   "scene": "P53",
+   "start": 688.0,
+   "end": 690.0,
+   "kind": "faint room tone"
+  },
+  {
+   "scene": "P54",
+   "start": 701.95,
+   "end": 704.95,
+   "kind": "true"
+  }
+ ]
+}

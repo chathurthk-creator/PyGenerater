@@ -1,0 +1,122 @@
+{
+ "master": {
+  "lufs": -14.3,
+  "true_peak_dbtp": -1.4,
+  "sample_peak_dbfs": -2.049999952316284,
+  "clipped_samples": 0
+ },
+ "voice_over_music_sfx_speech_band_db": {
+  "median": 22.6,
+  "p5": 7.5,
+  "windows_under_10db": 87,
+  "windows_with_voice": 1185,
+  "worst": [
+   {
+    "t": 321.6,
+    "margin": -14.5
+   },
+   {
+    "t": 579.6,
+    "margin": -12.1
+   },
+   {
+    "t": 174.4,
+    "margin": -9.5
+   },
+   {
+    "t": 122.8,
+    "margin": -5.0
+   },
+   {
+    "t": 182.0,
+    "margin": -4.9
+   },
+   {
+    "t": 480.8,
+    "margin": -3.5
+   },
+   {
+    "t": 169.2,
+    "margin": -2.1
+   },
+   {
+    "t": 624.0,
+    "margin": -1.5
+   }
+  ]
+ },
+ "music_rms_dbfs_premaster": {
+  "under_voice_median": -42.7,
+  "in_voice_gaps_median": -39.8
+ },
+ "empty_windows_outside_designed_silences": [
+  354.0,
+  354.4
+ ],
+ "designed_silences": [
+  {
+   "scene": "P02",
+   "kind": "true",
+   "start": 16.03,
+   "length": 1.0,
+   "level_dbfs": -240.0,
+   "voice": false
+  },
+  {
+   "scene": "P16",
+   "kind": "faint room tone",
+   "start": 149.98,
+   "length": 1.2,
+   "level_dbfs": -69.5,
+   "voice": false
+  },
+  {
+   "scene": "P26",
+   "kind": "faint room tone",
+   "start": 286.63,
+   "length": 1.0,
+   "level_dbfs": -53.099998474121094,
+   "voice": false
+  },
+  {
+   "scene": "P33",
+   "kind": "true",
+   "start": 389.6,
+   "length": 1.6,
+   "level_dbfs": -240.0,
+   "voice": false
+  },
+  {
+   "scene": "P35",
+   "kind": "faint room tone",
+   "start": 401.74,
+   "length": 1.2,
+   "level_dbfs": -53.599998474121094,
+   "voice": false
+  },
+  {
+   "scene": "P37",
+   "kind": "faint room tone",
+   "start": 448.53,
+   "length": 1.4,
+   "level_dbfs": -58.900001525878906,
+   "voice": false
+  },
+  {
+   "scene": "P53",
+   "kind": "faint room tone",
+   "start": 688.0,
+   "length": 2.0,
+   "level_dbfs": -59.0,
+   "voice": false
+  },
+  {
+   "scene": "P54",
+   "kind": "true",
+   "start": 701.95,
+   "length": 3.0,
+   "level_dbfs": -240.0,
+   "voice": false
+  }
+ ]
+}
