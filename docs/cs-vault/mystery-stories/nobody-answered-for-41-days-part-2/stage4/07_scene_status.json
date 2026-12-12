@@ -172,7 +172,7 @@
     "reviewed": true,
     "approved": false,
     "candidate": "candidates/P24_chatgpt_v1.webp",
-    "note": "ChatGPT v1. Review 12 Dec 2026: galley matches S05/S18 (shadow tone matches S05's warm galley). FAILS continuity: the bracelet is on her RIGHT wrist (canon: LEFT). Fix by ChatGPT edit. Desk keyboard rather than a small handheld one - minor. See review/P24_P49_v1_bracelet_wrist.png. Edit requested 12 Dec 2026 (Session E chat): \"Move the thin twisted red-and-white bracelet from her right wrist to her LEFT wrist. Change nothing else.\" PENDING: waiting for the edited version"
+    "note": "ChatGPT v1. Review 12 Dec 2026: galley matches S05/S18 (shadow tone matches S05's warm galley). FAILS continuity: the bracelet is on her RIGHT wrist (canon: LEFT). Fix by ChatGPT edit. Desk keyboard rather than a small handheld one - minor. See review/P24_P49_v1_bracelet_wrist.png. Edit requested 12 Dec 2026 (Session E chat): \"Move the thin twisted red-and-white bracelet from her right wrist to her LEFT wrist. Change nothing else.\" v2 (candidates/P24_chatgpt_v2.webp, 1670x941) = ChatGPT edit of v1, reviewed 12 Dec 2026: FAILS - the bracelet is still on her RIGHT wrist (thinner and fainter); her left wrist is bare; the rest of the frame is re-rendered with small shifts (mean difference about 4 levels). See review/P24_v1_v2_wrists.png. PENDING: next attempt"
   },
   "P49": {
     "generated": true,

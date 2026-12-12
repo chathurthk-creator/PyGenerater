@@ -32,7 +32,7 @@ Everything below is copied unchanged from `08_remaining_frames_prompts.md` (no s
 
 ### P24 — The tamarind question (galley)
 
-**v1 generated; edit pending.** Do not paste the prompt again: in the same chat, paste this edit, then send me the result as P24 v2: "Move the thin twisted red-and-white bracelet from her right wrist to her LEFT wrist. Change nothing else."
+**v1 generated; edit pending.** Do not paste the prompt again: in the same chat, paste this edit, then send me the result as P24 v2: "Move the thin twisted red-and-white bracelet from her right wrist to her LEFT wrist. Change nothing else." v2 (candidates/P24_chatgpt_v2.webp, 1670x941) = ChatGPT edit of v1, reviewed 12 Dec 2026: FAILS - the bracelet is still on her RIGHT wrist (thinner and fainter); her left wrist is bare; the rest of the frame is re-rendered with small shifts (mean difference about 4 levels). See review/P24_v1_v2_wrists.png.
 
 ### P49 — Chess, facing HALO
 
