@@ -49,3 +49,31 @@ Use the updated REF_STATION_PHOTO block in `02b_gemini_prompts_plain.txt`. What 
 ## Next
 
 Once the three fixes are approved, start the scene images from P01 and attach the references each prompt lists. Send them in batches, ideally one chapter at a time, and I'll review each batch the same way before the edit.
+
+---
+
+# Round 2
+
+Review copies: `references/REF_LEENA_NOW_v2.webp`, `REF_MALIK_2014_v2.webp`, `REF_STATION_PHOTO_v2.webp`.
+
+| Reference | Verdict | Notes |
+|---|---|---|
+| REF_LEENA_NOW v2 | **Approved** | The mole now sits just above the left corner of her lip (viewer's right) in the front view, and it shows in the profile. It matches REF_LEENA_2014 and the Leena in the station photo. Nothing else changed. |
+| REF_MALIK_2014 v2 | **Face approved, one edit** | He is now clearly the same man as REF_MALIK_NOW. However, he also looks the same **age**: same wrinkles, grey moustache and reading glasses. At 8:15 the photo beside Sethi has to read as eleven years old. Use the edit prompt below on this image. Editing keeps the face, where a fresh generation might lose it again. |
+| REF_STATION_PHOTO v2 | **Nearly there, one edit** | Fixed: nobody else wears a white shirt; she stands a step apart; her mole matches. Still wrong: her face is fully visible and front-on, but the narration at 3:58.8 says *"Her face was partially hidden"*. Use the edit prompt below on this image. The faded 2014 look will be done as a gentle colour grade in the edit; the picture itself is not altered. |
+
+### REF_MALIK_2014 — edit (attach REF_MALIK_2014_v2)
+
+```
+Edit the attached image only. Keep exactly the same man — the same face shape, nose, eyes, ears, build, moustache shape, khaki shirt, leather jacket, gold ring, grey backdrop, lighting and all three views. One change only: make him look about eleven years younger, early fifties. Smoother skin with fewer and shallower wrinkles, firmer jaw, slightly leaner face, dark-grey hair, moustache mostly black with a little grey, and no glasses. He must still be instantly recognisable as the same man. No text, no watermark.
+```
+
+### REF_STATION_PHOTO — edit (attach REF_STATION_PHOTO_v2)
+
+```
+Edit the attached image only. Keep everything exactly the same — the six women on the left, their faces, clothes and poses, the station, the light, the framing. Change only the young woman standing apart on the far right holding the leather register. Turn her head slightly away to her left with her eyes lowered. The shadow of the brick pillar and the loose end of her dark dupatta, lifted over her shoulder, now hide the right side of her face (viewer's left) so it cannot be clearly seen. The other side of her face, with the small mole above her lip, stays just visible. Same woman, same braid, white shirt, lanyard and register. No text, no watermark.
+```
+
+Hiding the right side and keeping the mole side visible lets the 5:12 match-cut with her ID photo work, while the 3:58 line stays true.
+
+All three round-2 images still carry the Gemini sparkle (checker scores 0.73–0.91). That's fine for references. The scene images used in the film must be clean exports.
