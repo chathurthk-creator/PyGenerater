@@ -62,10 +62,11 @@ def main() -> int:
 
     t0 = time.time()
     story = json.loads(args.story.read_text(encoding="utf-8"))
-    if story.get("narration") == "recorded":
-        # Human-narrated production: never render the film with synthetic narration.
-        print("This story is narrated by human recordings (\"narration\": \"recorded\"). "
-              "Rendering waits for the voice takes to be integrated; TTS is not used for the film.")
+    if story.get("narration") in ("recorded", "ai_takes"):
+        # Narration comes from separate per-take files (human or approved AI takes), never from the
+        # built-in timing-guide voice.
+        print(f"This story uses per-take narration files (\"narration\": \"{story['narration']}\"). "
+              "Rendering waits for the takes to be integrated; the timing-guide voice is never used for the film.")
         return 2
     out = args.out / story["slug"]
     out.mkdir(parents=True, exist_ok=True)
