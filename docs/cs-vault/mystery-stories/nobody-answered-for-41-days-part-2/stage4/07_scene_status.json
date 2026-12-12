@@ -218,5 +218,12 @@
     "approved": true,
     "candidate": "candidates/P45_chatgpt_v1.webp",
     "note": "ChatGPT v1, 1672x941 (Session K, anchored on approved P44). Review 12 Dec 2026: pass. Her LEFT wrist (thumb side wrapped under the bar) with the thin twisted red-and-white cord bracelet, matching S17 and P44; fingers wrapped round the same rough dark steel bar as P44; HALO's ring as amber bokeh above, cool shadows (about 13/15/14 RGB); no face, no text. Minor: the bracelet sits just above the bar rather than pressed flat against the shaft; the wrist reads slightly heavier than Ira's slim build (as in P44). See review/P45_v1_vs_P44_S17.png. APPROVED 12 Dec 2026 (v1). Final scenes/P45.webp = v1 1672x941 upscaled (Lanczos) to 1920x1080, no crop, no other change"
+  },
+  "P46": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P46_chatgpt_v1.webp",
+    "note": "ChatGPT v1, 1672x941 (Session K, anchored on approved P44). Review 12 Dec 2026: pass. Floor-level view: the pry bar (same dark steel and chisel tip as P44/P45) lies diagonally across the grating in the foreground; her LEFT hand with the thin twisted red-and-white bracelet rests with the fingertips lightly on the bar's edge, about to let go; behind, the recorder in the canonical Part 2 design (domed amber seal on top, intact; two fans; display with abstract bars; burnt-orange stripes; hasp), HALO's ring amber upper left; cool shadows (about 12/13/12 RGB); no face, no text. Minor: the recorder is fairly sharp rather than out of focus; the hand touches the bar only at the fingertips. See review/P46_v1_vs_P44_P45.png. PENDING user decision"
   }
 }

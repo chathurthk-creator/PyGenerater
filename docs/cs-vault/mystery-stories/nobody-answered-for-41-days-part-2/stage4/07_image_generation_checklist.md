@@ -70,7 +70,7 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 | 29 | P43 | P43 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P43.webp` |
 | 30 | P44 | P44 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P44.webp` |
 | 31 | P45 | P45 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P45.webp` |
-| 32 | P46 | P46 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P46.webp` |
+| 32 | P46 | P46 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P46.webp` |
 | 33 | P47 | P47 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P47.webp` |
 | 34 | P49 | P49 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P49.webp` |
 | 35 | P50 | P50 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P50.webp` |
@@ -78,7 +78,7 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 | 37 | P53 | P53 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P53.webp` |
 | 38 | P54 | P54 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P54.webp` |
 
-**Totals:** 38 frames to generate · 38 prompts completed · 31 generated · 30 reviewed · 28 approved.
+**Totals:** 38 frames to generate · 38 prompts completed · 32 generated · 31 reviewed · 28 approved.
 
 **Review notes:**
 - **P01:** ChatGPT v1, 1672x941. APPROVED 7 Dec 2026. Final scenes/P01.webp = v1 upscaled (Lanczos) to 1920x1080 on 9 Dec 2026, no crop, no other change (before that it was byte-identical to the candidate). Candidate kept as `stage4/candidates/P01_chatgpt_v1.webp`.
@@ -112,3 +112,4 @@ I review every frame you send against this list, its own checks in `07_scene_ima
 - **P44:** ChatGPT v1. Review 12 Dec 2026: pass on staging: low angle, pry-bar chisel tip against the intact seal, her LEFT wrist with the bracelet taut, face out of frame, ring above, grating. Design note for P28/P29/P35/P44/P47: the recorder here has its domed seal on top and two fans, while REF_RECORDER has the guarded seal on the front face beside the display and one fan; the five Part 2 frames agree with each other. Decide before approving: accept this design (then K anchors on it) or correct REF-style. APPROVED 12 Dec 2026 (v1). Recorder design accepted as Part 2 canon (domed seal on top, two fans); Session K anchors on this frame. Final scenes/P44.webp = v1 1672x941 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P44_chatgpt_v1.webp`.
 - **P47:** ChatGPT v1. Review 12 Dec 2026: pass: cable from the recorder up to the console side port, Ira from behind leaning to a microphone, centre monitor with a thin amber progress bar, ring; nook as P08. Darker than the 'early-morning cool light' asked - minor. APPROVED 12 Dec 2026 (v1). Final scenes/P47.webp = v1 1671x941 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P47_chatgpt_v1.webp`.
 - **P45:** ChatGPT v1, 1672x941 (Session K, anchored on approved P44). Review 12 Dec 2026: pass. Her LEFT wrist (thumb side wrapped under the bar) with the thin twisted red-and-white cord bracelet, matching S17 and P44; fingers wrapped round the same rough dark steel bar as P44; HALO's ring as amber bokeh above, cool shadows (about 13/15/14 RGB); no face, no text. Minor: the bracelet sits just above the bar rather than pressed flat against the shaft; the wrist reads slightly heavier than Ira's slim build (as in P44). See review/P45_v1_vs_P44_S17.png. APPROVED 12 Dec 2026 (v1). Final scenes/P45.webp = v1 1672x941 upscaled (Lanczos) to 1920x1080, no crop, no other change. Candidate kept as `stage4/candidates/P45_chatgpt_v1.webp`.
+- **P46:** ChatGPT v1, 1672x941 (Session K, anchored on approved P44). Review 12 Dec 2026: pass. Floor-level view: the pry bar (same dark steel and chisel tip as P44/P45) lies diagonally across the grating in the foreground; her LEFT hand with the thin twisted red-and-white bracelet rests with the fingertips lightly on the bar's edge, about to let go; behind, the recorder in the canonical Part 2 design (domed amber seal on top, intact; two fans; display with abstract bars; burnt-orange stripes; hasp), HALO's ring amber upper left; cool shadows (about 12/13/12 RGB); no face, no text. Minor: the recorder is fairly sharp rather than out of focus; the hand touches the bar only at the fingertips. See review/P46_v1_vs_P44_P45.png. PENDING user decision. Candidate kept as `stage4/candidates/P46_chatgpt_v1.webp`.
