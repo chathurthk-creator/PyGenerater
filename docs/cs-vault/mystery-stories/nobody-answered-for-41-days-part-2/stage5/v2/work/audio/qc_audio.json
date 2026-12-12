@@ -1,0 +1,122 @@
+{
+ "master": {
+  "lufs": -14.3,
+  "true_peak_dbtp": -1.4,
+  "sample_peak_dbfs": -2.049999952316284,
+  "clipped_samples": 0
+ },
+ "voice_over_music_sfx_speech_band_db": {
+  "median": 23.4,
+  "p5": 5.9,
+  "windows_under_10db": 52,
+  "windows_with_voice": 698,
+  "full_speech_windows": {
+   "count": 490,
+   "median": 25.1,
+   "p5": 13.7,
+   "min": 7.3,
+   "under_10db": 2,
+   "under_10db_at": [
+    56.4,
+    282.0
+   ]
+  },
+  "worst": [
+   {
+    "t": 352.0,
+    "margin": -11.5
+   },
+   {
+    "t": 58.0,
+    "margin": -9.7
+   },
+   {
+    "t": 409.6,
+    "margin": -5.9
+   },
+   {
+    "t": 324.0,
+    "margin": -5.8
+   },
+   {
+    "t": 396.4,
+    "margin": -3.4
+   },
+   {
+    "t": 85.2,
+    "margin": -3.1
+   },
+   {
+    "t": 102.0,
+    "margin": -3.0
+   },
+   {
+    "t": 138.0,
+    "margin": -2.1
+   }
+  ]
+ },
+ "music_rms_dbfs_premaster": {
+  "under_voice_median": -37.9,
+  "in_voice_gaps_median": -31.7
+ },
+ "empty_windows_outside_designed_silences": [],
+ "designed_silences": [
+  {
+   "scene": "P02",
+   "kind": "true",
+   "start": 5.55,
+   "length": 0.8,
+   "level_dbfs": -240.0,
+   "voice": false
+  },
+  {
+   "scene": "P16",
+   "kind": "faint room tone",
+   "start": 83.2,
+   "length": 0.6,
+   "level_dbfs": -71.0,
+   "voice": false
+  },
+  {
+   "scene": "P26",
+   "kind": "faint room tone",
+   "start": 156.69,
+   "length": 0.81,
+   "level_dbfs": -52.400001525878906,
+   "voice": false
+  },
+  {
+   "scene": "P33",
+   "kind": "true",
+   "start": 214.54,
+   "length": 1.0,
+   "level_dbfs": -240.0,
+   "voice": false
+  },
+  {
+   "scene": "P37",
+   "kind": "faint room tone",
+   "start": 246.76,
+   "length": 0.8,
+   "level_dbfs": -59.70000076293945,
+   "voice": false
+  },
+  {
+   "scene": "P53",
+   "kind": "true",
+   "start": 398.62,
+   "length": 1.5,
+   "level_dbfs": -240.0,
+   "voice": false
+  },
+  {
+   "scene": "P54",
+   "kind": "true",
+   "start": 411.58,
+   "length": 1.5,
+   "level_dbfs": -48.20000076293945,
+   "voice": false
+  }
+ ]
+}
