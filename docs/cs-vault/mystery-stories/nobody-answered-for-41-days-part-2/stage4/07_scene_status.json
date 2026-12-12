@@ -230,7 +230,7 @@
     "generated": true,
     "reviewed": true,
     "approved": false,
-    "candidate": "candidates/P25b_chatgpt_v1.webp",
-    "note": "ChatGPT edit of the approved P25a, 1672x941 (Session G). Review 12 Dec 2026: camera and room match P25a (console, monitors, drawers, ring, porthole frame aligned within 1 px); posture changed as asked (head back against the cabinet, one leg stretched out, hands loose in her lap, looking up); porthole light warmer, gas giant turned. FAILS: her face is in clear profile (eye, nose, lips, ear) - the rule is that her face is never clearly visible. Also the whole room turned warmer than P25a (shadows about 25/18/14 RGB vs P25a's cooler ones), not just the porthole light. See review/P25b_v1_vs_P25a.png. PENDING: edit requested"
+    "candidate": "candidates/P25b_chatgpt_v2.webp",
+    "note": "ChatGPT edit of the approved P25a, 1672x941 (Session G). Review 12 Dec 2026: camera and room match P25a (console, monitors, drawers, ring, porthole frame aligned within 1 px); posture changed as asked (head back against the cabinet, one leg stretched out, hands loose in her lap, looking up); porthole light warmer, gas giant turned. FAILS: her face is in clear profile (eye, nose, lips, ear) - the rule is that her face is never clearly visible. Also the whole room turned warmer than P25a (shadows about 25/18/14 RGB vs P25a's cooler ones), not just the porthole light. See review/P25b_v1_vs_P25a.png. v2 (candidates/P25b_chatgpt_v2.webp, 1671x941) = ChatGPT edit of v1, reviewed 12 Dec 2026: passes - her head turned away towards the porthole and screen, only hair, bun, ear and the edge of the cheek and jaw visible; posture and warmer porthole light kept; room shadows back to neutral (18/18/18 RGB, as P25a); console, monitors, drawers and ring aligned with P25a within about 1 px, so the jump cut holds. See review/P25b_v1_v2_vs_P25a.png. PENDING user decision"
   }
 }
