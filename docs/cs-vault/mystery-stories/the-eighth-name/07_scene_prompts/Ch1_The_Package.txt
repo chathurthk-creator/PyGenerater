@@ -1,0 +1,114 @@
+THE EIGHTH NAME — Gemini scene prompts (ready to paste)
+
+HOW TO USE
+1. One Gemini chat per chapter. Before the first prompt of a chat, attach the reference files that prompt lists.
+   Re-attach them for every prompt that lists them: Gemini forgets faces between turns.
+2. Paste everything between the "copy from here" and "to here" lines as one message.
+3. Choose 16:9 and the highest resolution offered (2K/4K; at least 1920x1080).
+4. Export the ORIGINAL file WITHOUT the visible Gemini watermark (use your plan's clean download/export option).
+   Images with a watermark cannot be used in the film and will be sent back for re-export. Nothing is cropped or covered.
+5. Save each result under the name given in SAVE AS (e.g. P02.png) and send me one chapter at a time.
+6. If a face or costume drifts, reply in the same chat:
+   "Same image, but match the attached reference exactly for the face, hair and clothes."
+7. Shots marked NO IMAGE NEEDED reuse an approved reference; all names, dates, notes and screens are added in the edit.
+
+========================================================================
+CHAPTER I — THE PACKAGE
+========================================================================
+
+------------------------------------------------------------------------
+P01 · Chapter I · 0:20.0 · on screen 7.2 s · Extreme close-up
+ATTACH:  nothing
+SAVE AS: P01.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Extreme close-up.
+CAMERA: Locked-off, low angle across the desk surface; slow push-in in edit.
+SUBJECT: A brown-paper parcel tied with coarse jute twine on a dark wooden desk in a small apartment at night. Behind it, out of focus, a bedside digital clock glowing red (digits unreadable).
+LIGHTING & ATMOSPHERE: Single cold streetlight through blinds striping the parcel; red clock glow; deep shadow.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P02 · Chapter I · 0:27.2 · on screen 5.9 s · Medium shot
+ATTACH:  REF_KABIR_v1.webp
+SAVE AS: P02.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Medium shot.
+CAMERA: Side-on at chest height; Kabir in the left third, doorway behind.
+SUBJECT: Kabir stands in his dim apartment doorway in his field jacket, rain-damp, holding the parcel and turning it over, looking for a sender's address that is not there.
+LIGHTING & ATMOSPHERE: Stairwell tungsten spill behind him, cold blue room light on his face, rain on the window.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P03 · Chapter I · 0:33.0 · on screen 6.1 s · Close-up, top-down
+ATTACH:  REF_KABIR_v1.webp, REF_REGISTER_v1.webp
+SAVE AS: P03.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up, top-down.
+CAMERA: Overhead, his hands entering frame.
+SUBJECT: Kabir's hands peel back the brown paper to reveal the closed oxblood leather hotel register.
+LIGHTING & ATMOSPHERE: Warm desk-lamp pool, everything outside it black; dust in the beam.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+--- P04 · 0:39.2 · NO IMAGE NEEDED (reuses REF_REGISTER (open view)) ---
+
+------------------------------------------------------------------------
+P05 · Chapter I · 0:48.2 · on screen 6.9 s · Macro
+ATTACH:  nothing
+SAVE AS: P05.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Macro.
+CAMERA: Extreme macro, raking light, very shallow focus.
+SUBJECT: Macro of dark-blue fountain-pen ink strokes pressed deep into aged cream paper, showing the groove and pressure of the nib; the writing itself is unreadable, abstract curves.
+LIGHTING & ATMOSPHERE: Low raking tungsten light from the left so every groove casts a shadow.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+--- P06 · 0:55.1 · NO IMAGE NEEDED (reuses REF_REGISTER (open view, low angle crop)) ---
+
+------------------------------------------------------------------------
+P07 · Chapter I · 1:03.3 · on screen 9.9 s · Medium close-up
+ATTACH:  REF_KABIR_v1.webp, REF_REGISTER_v1.webp
+SAVE AS: P07.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Medium close-up.
+CAMERA: Eye level across the desk, lamp in the foreground out of focus.
+SUBJECT: Kabir sits at his desk at night, the open register before him, reading glasses pushed up into his hair, very still, studying the page.
+LIGHTING & ATMOSPHERE: Warm lamp from below-left, cold window light rim from behind.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P08 · Chapter I · 1:13.2 · on screen 7.4 s · Close-up
+ATTACH:  REF_KABIR_v1.webp
+SAVE AS: P08.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Three-quarter on his face, monitor in the foreground out of focus.
+SUBJECT: Kabir in a dark police records room, his face lit by a computer monitor (screen not visible), expression hardening.
+LIGHTING & ATMOSPHERE: Blue monitor light only; the room behind falls to black.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+

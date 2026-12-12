@@ -1,0 +1,210 @@
+THE EIGHTH NAME — Gemini scene prompts (ready to paste)
+
+HOW TO USE
+1. One Gemini chat per chapter. Before the first prompt of a chat, attach the reference files that prompt lists.
+   Re-attach them for every prompt that lists them: Gemini forgets faces between turns.
+2. Paste everything between the "copy from here" and "to here" lines as one message.
+3. Choose 16:9 and the highest resolution offered (2K/4K; at least 1920x1080).
+4. Export the ORIGINAL file WITHOUT the visible Gemini watermark (use your plan's clean download/export option).
+   Images with a watermark cannot be used in the film and will be sent back for re-export. Nothing is cropped or covered.
+5. Save each result under the name given in SAVE AS (e.g. P02.png) and send me one chapter at a time.
+6. If a face or costume drifts, reply in the same chat:
+   "Same image, but match the attached reference exactly for the face, hair and clothes."
+7. Shots marked NO IMAGE NEEDED reuse an approved reference; all names, dates, notes and screens are added in the edit.
+
+========================================================================
+CHAPTER VII — THE LAST ENTRY
+========================================================================
+
+------------------------------------------------------------------------
+P80 · Chapter VII · 8:58.9 · on screen 1.8 s · Medium
+ATTACH:  REF_KABIR_v1.webp, REF_LEENA_NOW_v2.webp, REF_APARTMENT_v1.webp
+SAVE AS: P80.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_LEENA_NOW, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Medium.
+CAMERA: At the window.
+SUBJECT: Kabir on his phone by the apartment window, Leena blurred at the table behind him.
+LIGHTING & ATMOSPHERE: Cold window light.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+CHARACTER (LEENA_NOW): Leena Varma today: an original fictional Indian woman, 38, slim, medium height, wheatish-brown skin, sharp cheekbones, dark-brown watchful eyes with faint shadows under them, a small dark mole just above the LEFT corner of her lip (viewer's right in a front view), chin-length black bob. Wardrobe (always): faded olive-green cotton kurta, dark-grey wool shawl, thin black-thread bracelet on the right wrist. Composed, exhausted, alert.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P81 · Chapter VII · 9:00.7 · on screen 5.2 s · Extreme close-up
+ATTACH:  REF_LEENA_NOW_v2.webp, REF_KABIR_v1.webp, REF_APARTMENT_v1.webp
+SAVE AS: P81.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_KABIR, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Extreme close-up.
+CAMERA: Hands only.
+SUBJECT: Leena's hand placing a small black microSD card into Kabir's open palm.
+LIGHTING & ATMOSPHERE: Lamp light glinting on the card's gold contacts.
+CHARACTER (LEENA_NOW): Leena Varma today: an original fictional Indian woman, 38, slim, medium height, wheatish-brown skin, sharp cheekbones, dark-brown watchful eyes with faint shadows under them, a small dark mole just above the LEFT corner of her lip (viewer's right in a front view), chin-length black bob. Wardrobe (always): faded olive-green cotton kurta, dark-grey wool shawl, thin black-thread bracelet on the right wrist. Composed, exhausted, alert.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P81b · Chapter VII · 9:05.9 · on screen 10.2 s · Close-up
+ATTACH:  REF_KABIR_v1.webp
+SAVE AS: P81b.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Laptop screen soft, Kabir's reflection in it.
+SUBJECT: A laptop in a dark room showing soft, unreadable rows of spreadsheet data and an audio waveform; Kabir's face faintly reflected in the screen.
+LIGHTING & ATMOSPHERE: Screen glow only.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P82 · Chapter VII · 9:16.1 · on screen 4.4 s · Two-shot
+ATTACH:  REF_LEENA_NOW_v2.webp, REF_KABIR_v1.webp, REF_APARTMENT_v1.webp
+SAVE AS: P82.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_KABIR, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Two-shot.
+CAMERA: Across the table, lamp between them.
+SUBJECT: Leena and Kabir seated opposite each other at the bare table, the railway photograph between them.
+LIGHTING & ATMOSPHERE: Lamp light only.
+CHARACTER (LEENA_NOW): Leena Varma today: an original fictional Indian woman, 38, slim, medium height, wheatish-brown skin, sharp cheekbones, dark-brown watchful eyes with faint shadows under them, a small dark mole just above the LEFT corner of her lip (viewer's right in a front view), chin-length black bob. Wardrobe (always): faded olive-green cotton kurta, dark-grey wool shawl, thin black-thread bracelet on the right wrist. Composed, exhausted, alert.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P82b · Chapter VII · 9:20.4 · on screen 9.8 s · Close-up
+ATTACH:  REF_LEENA_NOW_v2.webp, REF_STATION_PHOTO_v3.webp, REF_APARTMENT_v1.webp
+SAVE AS: P82b.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_STATION_PHOTO, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Over the table onto the photograph.
+SUBJECT: Leena's fingertips resting on the railway-station photograph on the table, her face soft and downcast at the top of frame.
+LIGHTING & ATMOSPHERE: Lamp light.
+CHARACTER (LEENA_NOW): Leena Varma today: an original fictional Indian woman, 38, slim, medium height, wheatish-brown skin, sharp cheekbones, dark-brown watchful eyes with faint shadows under them, a small dark mole just above the LEFT corner of her lip (viewer's right in a front view), chin-length black bob. Wardrobe (always): faded olive-green cotton kurta, dark-grey wool shawl, thin black-thread bracelet on the right wrist. Composed, exhausted, alert.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P83 · Chapter VII · 9:30.2 · on screen 3.0 s · Wide, high angle
+ATTACH:  nothing
+SAVE AS: P83.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Wide, high angle.
+CAMERA: From the apartment window looking down.
+SUBJECT: Police SUVs with red-and-blue lights pulling up on the wet street below, officers getting out (no markings legible).
+LIGHTING & ATMOSPHERE: Red-blue strobes on wet tarmac, fog.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P84 · Chapter VII · 9:33.2 · on screen 3.7 s · Close-up
+ATTACH:  REF_KABIR_v1.webp, REF_REGISTER_v1.webp, REF_APARTMENT_v1.webp
+SAVE AS: P84.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Over Kabir's shoulder onto the register.
+SUBJECT: Kabir looking down at the open register on the table, red-blue light washing across the page.
+LIGHTING & ATMOSPHERE: Lamp plus police light through the window.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+--- P84b · 9:36.9 · NO IMAGE NEEDED (reuses REF_REGISTER + entries) ---
+
+------------------------------------------------------------------------
+P85 · Chapter VII · 9:45.8 · on screen 8.9 s · Wide
+ATTACH:  REF_MALIK_NOW_v1.webp
+SAVE AS: P85.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Wide.
+CAMERA: Long lens across a compound.
+SUBJECT: Dawn: Malik led out of his bungalow gate by two plain-clothes officers, morning mist, neighbours watching from balconies.
+LIGHTING & ATMOSPHERE: Cold dawn light.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P86 · Chapter VII · 9:54.6 · on screen 5.8 s · Wide
+ATTACH:  nothing
+SAVE AS: P86.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Wide.
+CAMERA: Static.
+SUBJECT: The empty Kolkata guesthouse window from P28, at dawn, curtain still.
+LIGHTING & ATMOSPHERE: Pale dawn.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P87 · Chapter VII · 10:00.4 · on screen 4.3 s · Wide
+ATTACH:  nothing
+SAVE AS: P87.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Wide.
+CAMERA: Static.
+SUBJECT: A quiet Prague street at dawn, the small hotel from P10c, cobbles wet.
+LIGHTING & ATMOSPHERE: Pale dawn.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P88 · Chapter VII · 10:04.7 · on screen 4.9 s · Medium wide
+ATTACH:  REF_LEENA_NOW_v2.webp
+SAVE AS: P88.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Medium wide.
+CAMERA: From behind.
+SUBJECT: Leena walking out of a police station gate into bright morning sun, shawl around her shoulders, unhurried.
+LIGHTING & ATMOSPHERE: Warm sunrise, first warm grade of the film.
+CHARACTER (LEENA_NOW): Leena Varma today: an original fictional Indian woman, 38, slim, medium height, wheatish-brown skin, sharp cheekbones, dark-brown watchful eyes with faint shadows under them, a small dark mole just above the LEFT corner of her lip (viewer's right in a front view), chin-length black bob. Wardrobe (always): faded olive-green cotton kurta, dark-grey wool shawl, thin black-thread bracelet on the right wrist. Composed, exhausted, alert.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P89 · Chapter VII · 10:09.6 · on screen 3.8 s · Close-up
+ATTACH:  REF_REGISTER_v1.webp
+SAVE AS: P89.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Slow push.
+SUBJECT: The register closed on a desk in morning light, dust floating.
+LIGHTING & ATMOSPHERE: Soft window daylight.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+--- P90 · 10:13.4 · NO IMAGE NEEDED (reuses REF_REGISTER + entries) ---
+

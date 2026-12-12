@@ -1,0 +1,190 @@
+THE EIGHTH NAME — Gemini scene prompts (ready to paste)
+
+HOW TO USE
+1. One Gemini chat per chapter. Before the first prompt of a chat, attach the reference files that prompt lists.
+   Re-attach them for every prompt that lists them: Gemini forgets faces between turns.
+2. Paste everything between the "copy from here" and "to here" lines as one message.
+3. Choose 16:9 and the highest resolution offered (2K/4K; at least 1920x1080).
+4. Export the ORIGINAL file WITHOUT the visible Gemini watermark (use your plan's clean download/export option).
+   Images with a watermark cannot be used in the film and will be sent back for re-export. Nothing is cropped or covered.
+5. Save each result under the name given in SAVE AS (e.g. P02.png) and send me one chapter at a time.
+6. If a face or costume drifts, reply in the same chat:
+   "Same image, but match the attached reference exactly for the face, hair and clothes."
+7. Shots marked NO IMAGE NEEDED reuse an approved reference; all names, dates, notes and screens are added in the edit.
+
+========================================================================
+CHAPTER III — THE HOTEL ROOM
+========================================================================
+
+------------------------------------------------------------------------
+P22 · Chapter III · 2:39.1 · on screen 2.3 s · Wide establishing
+ATTACH:  nothing
+SAVE AS: P22.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Wide establishing.
+CAMERA: Street level, long lens compression.
+SUBJECT: A rainy North Kolkata street at night: yellow Ambassador taxis, tram lines shining, hand-pulled rickshaw, old balconied buildings, steam from a tea stall.
+LIGHTING & ATMOSPHERE: Sodium streetlights, wet reflections, light mist.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P23 · Chapter III · 2:41.4 · on screen 7.8 s · Medium wide
+ATTACH:  REF_JOSEPH_v1.webp
+SAVE AS: P23.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_JOSEPH. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Medium wide.
+CAMERA: From the doorway into a dim hall.
+SUBJECT: The interior of the old guesthouse, now a storage godown: a colonial hall with a chequered tile floor, cardboard boxes and covered furniture stacked to the cornices, a wooden reception counter half buried. Joseph stands among the boxes, arms folded, unwelcoming.
+LIGHTING & ATMOSPHERE: One bare tungsten bulb, grey daylight through high shutters.
+CHARACTER (JOSEPH): Joseph D'Costa: an original fictional Anglo-Indian man, 70, thin and slightly stooped, fair-olive skin with age spots, receding white hair, clean-shaven, round wire-framed glasses, large knuckled hands. Wardrobe (always): faded blue checked shirt, grey wool cardigan, a thin gold chain with a small cross. Guarded, kind, haunted.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P24 · Chapter III · 2:49.2 · on screen 6.9 s · Over-the-shoulder
+ATTACH:  REF_JOSEPH_v1.webp, REF_KABIR_v1.webp, REF_REGISTER_v1.webp
+SAVE AS: P24.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_JOSEPH, REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Over-the-shoulder.
+CAMERA: Over Kabir's shoulder (back of head only) onto Joseph.
+SUBJECT: Joseph holds the open register in both hands, staring at the page, all resistance gone from his face.
+LIGHTING & ATMOSPHERE: Tungsten bulb above, soft falloff.
+CHARACTER (JOSEPH): Joseph D'Costa: an original fictional Anglo-Indian man, 70, thin and slightly stooped, fair-olive skin with age spots, receding white hair, clean-shaven, round wire-framed glasses, large knuckled hands. Wardrobe (always): faded blue checked shirt, grey wool cardigan, a thin gold chain with a small cross. Guarded, kind, haunted.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P25 · Chapter III · 2:56.1 · on screen 9.0 s · Close-up
+ATTACH:  REF_JOSEPH_v1.webp
+SAVE AS: P25.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_JOSEPH. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Eye level, 85 mm feel.
+SUBJECT: Joseph speaking quietly, looking past camera into memory.
+LIGHTING & ATMOSPHERE: Warm bulb from above-right, cool shutter light from the left.
+CHARACTER (JOSEPH): Joseph D'Costa: an original fictional Anglo-Indian man, 70, thin and slightly stooped, fair-olive skin with age spots, receding white hair, clean-shaven, round wire-framed glasses, large knuckled hands. Wardrobe (always): faded blue checked shirt, grey wool cardigan, a thin gold chain with a small cross. Guarded, kind, haunted.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P26 · Chapter III · 3:05.1 · on screen 3.8 s · Close-up
+ATTACH:  REF_KABIR_v1.webp
+SAVE AS: P26.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Reverse angle.
+SUBJECT: Kabir listening, asking a careful question.
+LIGHTING & ATMOSPHERE: Same light setup, reversed.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P27 · Chapter III · 3:08.9 · on screen 7.3 s · Extreme close-up
+ATTACH:  REF_JOSEPH_v1.webp
+SAVE AS: P27.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_JOSEPH. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Extreme close-up.
+CAMERA: Tight on eyes and glasses.
+SUBJECT: Joseph hesitates, eyes lowering behind his round glasses, unsettled.
+LIGHTING & ATMOSPHERE: Bulb reflection in the lenses.
+CHARACTER (JOSEPH): Joseph D'Costa: an original fictional Anglo-Indian man, 70, thin and slightly stooped, fair-olive skin with age spots, receding white hair, clean-shaven, round wire-framed glasses, large knuckled hands. Wardrobe (always): faded blue checked shirt, grey wool cardigan, a thin gold chain with a small cross. Guarded, kind, haunted.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P28 · Chapter III · 3:16.2 · on screen 8.1 s · Medium (flashback)
+ATTACH:  nothing
+SAVE AS: P28.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Medium (flashback).
+CAMERA: From inside a guesthouse room toward the window.
+SUBJECT: Flashback: a woman seen from behind (face never visible) standing at a street-facing window of an old guesthouse room, one hand on the curtain, watching the rainy lane below.
+LIGHTING & ATMOSPHERE: Desaturated, softer grade; streetlight through rain.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P29 · Chapter III · 3:24.4 · on screen 6.5 s · Close-up (flashback)
+ATTACH:  nothing
+SAVE AS: P29.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Close-up (flashback).
+CAMERA: At counter height.
+SUBJECT: Flashback: a woman's hand (no face) on the worn wooden reception counter beside a brass bell and an old wall rack of room keys; her shoulder and dark shawl at the frame edge.
+LIGHTING & ATMOSPHERE: Warm reception lamp, darkness beyond.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P30 · Chapter III · 3:30.9 · on screen 4.6 s · Extreme close-up (flashback)
+ATTACH:  nothing
+SAVE AS: P30.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Extreme close-up (flashback).
+CAMERA: Side angle at the mirror edge.
+SUBJECT: A woman's fingers sliding a yellowed envelope behind the frame of an old wall mirror; the mirror reflects only the dim room.
+LIGHTING & ATMOSPHERE: Single lamp, soft.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P31 · Chapter III · 3:35.5 · on screen 3.6 s · Close-up
+ATTACH:  REF_JOSEPH_v1.webp, REF_KABIR_v1.webp
+SAVE AS: P31.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_JOSEPH, REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Hands only.
+SUBJECT: Joseph's knuckled hands passing the same yellowed envelope to Kabir's hands.
+LIGHTING & ATMOSPHERE: Tungsten bulb, dust in the air.
+CHARACTER (JOSEPH): Joseph D'Costa: an original fictional Anglo-Indian man, 70, thin and slightly stooped, fair-olive skin with age spots, receding white hair, clean-shaven, round wire-framed glasses, large knuckled hands. Wardrobe (always): faded blue checked shirt, grey wool cardigan, a thin gold chain with a small cross. Guarded, kind, haunted.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+--- P32 · 3:39.1 · NO IMAGE NEEDED (reuses REF_STATION_PHOTO) ---
+
+------------------------------------------------------------------------
+P33 · Chapter III · 3:45.6 · on screen 9.3 s · Insert
+ATTACH:  nothing
+SAVE AS: P33.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Insert.
+CAMERA: Top-down.
+SUBJECT: The back of an old photographic print, aged cream paper with faint brown foxing, completely blank.
+LIGHTING & ATMOSPHERE: Tungsten bulb.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+--- P34 · 3:54.9 · NO IMAGE NEEDED (reuses REF_STATION_PHOTO (crop)) ---
+

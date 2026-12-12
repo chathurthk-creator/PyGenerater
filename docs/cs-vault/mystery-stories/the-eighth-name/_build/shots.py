@@ -394,22 +394,22 @@ shot("P67", 109, "Wide", "From the doorway",
      "with her back to camera.", "Lamp and streetlight.", refs=["REF_APARTMENT", "REF_LEENA_NOW"])
 shot("P68", 112, "Medium close-up", "Profile at the window",
      "Leena in profile at the window, the city's lights reflected on the glass, watching the street.",
-     "Cold streetlight on her face, warm lamp rim behind.", refs=["REF_LEENA_NOW"])
+     "Cold streetlight on her face, warm lamp rim behind.", refs=["REF_LEENA_NOW", "REF_APARTMENT"])
 shot("P69", 113, "Medium", "From inside the room toward the door",
      "Kabir standing just inside the doorway, careful, hands visible.", "Lamp light.",
      refs=["REF_KABIR", "REF_APARTMENT"])
 shot("P70", 114, "Close-up", "Eye level",
      "Leena turning from the window to face camera, steady, unafraid.",
-     "Warm lamp key, cool window fill.", refs=["REF_LEENA_NOW"])
+     "Warm lamp key, cool window fill.", refs=["REF_LEENA_NOW", "REF_APARTMENT"])
 shot("P71", 116, "Insert", "Top-down",
      "Kabir's hand placing the railway-station photograph on the bare wooden table under the lamp.",
      "Lamp pool.", refs=["REF_KABIR", "REF_STATION_PHOTO", "REF_APARTMENT"])
 shot("P72", 118, "Close-up", "Slightly low",
-     "Leena looking at Kabir, about to tell the truth.", "Lamp key.", refs=["REF_LEENA_NOW"])
+     "Leena looking at Kabir, about to tell the truth.", "Lamp key.", refs=["REF_LEENA_NOW", "REF_APARTMENT"])
 
 shot("P73", 120, "Extreme close-up", "Side angle",
      "Leena's hand (black-thread bracelet) pulling a photograph from a wooden table drawer.",
-     "Lamp light.", refs=["REF_LEENA_NOW"])
+     "Lamp light.", refs=["REF_LEENA_NOW", "REF_APARTMENT"])
 shot("P74", 121, "Full frame (2014)", "Candid long-lens photograph",
      "Eleven years ago, at night outside a hotel entrance: Malik in the brown leather jacket shaking hands "
      "with Vikram Sethi in a navy suit, both glancing sideways, a dark car waiting. Candid surveillance-"
@@ -420,7 +420,7 @@ shot("P75", 122, "Insert", "Top-down",
      edit="A handwritten date is added in the edit; caption: 'the day the case was closed'.")
 shot("P76", 124, "Close-up", "Slow push",
      "Kabir's face as he understands, eyes moving from the photograph to Leena.",
-     "Lamp key, darkness behind.", refs=["REF_KABIR"])
+     "Lamp key, darkness behind.", refs=["REF_KABIR", "REF_APARTMENT"])
 shot("P77", 127, "Close-up (2014 flashback)", "Over her shoulder",
      "Eleven years ago: young Leena writing carefully in the oxblood register by lamp light in a small "
      "room, her hand and the page sharp (writing unreadable).", "Single lamp, warm.",
@@ -438,7 +438,7 @@ shot("P80", 132, "Medium", "At the window",
      "Cold window light.", refs=["REF_KABIR", "REF_LEENA_NOW", "REF_APARTMENT"])
 shot("P81", 133, "Extreme close-up", "Hands only",
      "Leena's hand placing a small black microSD card into Kabir's open palm.",
-     "Lamp light glinting on the card's gold contacts.", refs=["REF_LEENA_NOW", "REF_KABIR"])
+     "Lamp light glinting on the card's gold contacts.", refs=["REF_LEENA_NOW", "REF_KABIR", "REF_APARTMENT"])
 shot("P81b", 134, "Close-up", "Laptop screen soft, Kabir's reflection in it",
      "A laptop in a dark room showing soft, unreadable rows of spreadsheet data and an audio waveform; "
      "Kabir's face faintly reflected in the screen.", "Screen glow only.", refs=["REF_KABIR"])
@@ -447,13 +447,13 @@ shot("P82", 136, "Two-shot", "Across the table, lamp between them",
      "Lamp light only.", refs=["REF_LEENA_NOW", "REF_KABIR", "REF_APARTMENT"])
 shot("P82b", 137, "Close-up", "Over the table onto the photograph",
      "Leena's fingertips resting on the railway-station photograph on the table, her face soft and "
-     "downcast at the top of frame.", "Lamp light.", refs=["REF_LEENA_NOW", "REF_STATION_PHOTO"])
+     "downcast at the top of frame.", "Lamp light.", refs=["REF_LEENA_NOW", "REF_STATION_PHOTO", "REF_APARTMENT"])
 shot("P83", 139, "Wide, high angle", "From the apartment window looking down",
      "Police SUVs with red-and-blue lights pulling up on the wet street below, officers getting out "
      "(no markings legible).", "Red-blue strobes on wet tarmac, fog.")
 shot("P84", 140, "Close-up", "Over Kabir's shoulder onto the register",
      "Kabir looking down at the open register on the table, red-blue light washing across the page.",
-     "Lamp plus police light through the window.", refs=["REF_KABIR", "REF_REGISTER"])
+     "Lamp plus police light through the window.", refs=["REF_KABIR", "REF_REGISTER", "REF_APARTMENT"])
 shot("P84b", 141, "Insert", "(Plate) the page, police light sweeping",
      "(Plate) REF_REGISTER open page with all seven names; red-blue light sweeps added in the edit.",
      "Red-blue wash.", refs=["REF_REGISTER"], plate="REF_REGISTER + entries")

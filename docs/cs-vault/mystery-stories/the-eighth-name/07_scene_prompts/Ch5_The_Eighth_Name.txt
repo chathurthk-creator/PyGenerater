@@ -1,0 +1,308 @@
+THE EIGHTH NAME — Gemini scene prompts (ready to paste)
+
+HOW TO USE
+1. One Gemini chat per chapter. Before the first prompt of a chat, attach the reference files that prompt lists.
+   Re-attach them for every prompt that lists them: Gemini forgets faces between turns.
+2. Paste everything between the "copy from here" and "to here" lines as one message.
+3. Choose 16:9 and the highest resolution offered (2K/4K; at least 1920x1080).
+4. Export the ORIGINAL file WITHOUT the visible Gemini watermark (use your plan's clean download/export option).
+   Images with a watermark cannot be used in the film and will be sent back for re-export. Nothing is cropped or covered.
+5. Save each result under the name given in SAVE AS (e.g. P02.png) and send me one chapter at a time.
+6. If a face or costume drifts, reply in the same chat:
+   "Same image, but match the attached reference exactly for the face, hair and clothes."
+7. Shots marked NO IMAGE NEEDED reuse an approved reference; all names, dates, notes and screens are added in the edit.
+
+========================================================================
+CHAPTER V — THE EIGHTH NAME
+========================================================================
+
+------------------------------------------------------------------------
+P47 · Chapter V · 5:23.9 · on screen 2.2 s · Medium wide
+ATTACH:  REF_KABIR_v1.webp, REF_REGISTER_v1.webp
+SAVE AS: P47.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Medium wide.
+CAMERA: Eye level, lamp in the foreground.
+SUBJECT: Kabir alone in his apartment at night, the register open on the desk, rain on the window.
+LIGHTING & ATMOSPHERE: One lamp, deep blacks.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P48 · Chapter V · 5:26.1 · on screen 10.9 s · Macro, raking light
+ATTACH:  REF_REGISTER_v1.webp
+SAVE AS: P48.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Macro, raking light.
+CAMERA: Lens nearly flat to the page.
+SUBJECT: The register page under a torch held almost flat to the paper: faint embossed grooves of earlier handwriting catch the light as tiny shadows (unreadable).
+LIGHTING & ATMOSPHERE: Hard low torchlight from one side, everything else black.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P49 · Chapter V · 5:37.0 · on screen 2.9 s · Close-up
+ATTACH:  nothing
+SAVE AS: P49.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Close-up.
+CAMERA: Over gloved hands.
+SUBJECT: A forensic technician's gloved hands passing a pale grey electrostatic film and fine dark toner over the page in a lab.
+LIGHTING & ATMOSPHERE: Cool lab light.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+--- P50 · 5:39.9 · NO IMAGE NEEDED (reuses P48) ---
+
+------------------------------------------------------------------------
+P51 · Chapter V · 5:49.5 · on screen 8.2 s · Wide establishing
+ATTACH:  nothing
+SAVE AS: P51.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Wide establishing.
+CAMERA: Long lens down a corridor of units.
+SUBJECT: A run-down self-storage yard on the outskirts of Bengaluru at night: rows of rusted roll-up shutter units, one shutter half open, weeds through cracked concrete.
+LIGHTING & ATMOSPHERE: Sodium floodlights, mist, long shadows.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P52 · Chapter V · 5:57.7 · on screen 7.9 s · Close-up
+ATTACH:  nothing
+SAVE AS: P52.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+SHOT TYPE: Close-up.
+CAMERA: Static, CCTV-high angle.
+SUBJECT: A gloved hand at a scratched keypad beside a storage-unit shutter, seen from a high security-camera angle.
+LIGHTING & ATMOSPHERE: Harsh single floodlight, slight green CCTV tint.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P53 · Chapter V · 6:05.5 · on screen 4.3 s · Wide
+ATTACH:  REF_MALIK_NOW_v1.webp
+SAVE AS: P53.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Wide.
+CAMERA: High CCTV angle.
+SUBJECT: A heavyset older man in a brown sweater vest walking away from an open storage unit at night, carrying a wrapped parcel, his face turned away.
+LIGHTING & ATMOSPHERE: Sodium light, grainy.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P54 · Chapter V · 6:09.8 · on screen 1.6 s · Close-up
+ATTACH:  REF_KABIR_v1.webp
+SAVE AS: P54.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Through a rain-streaked windscreen.
+SUBJECT: Kabir in his parked car at night, recognising the name, jaw tight.
+LIGHTING & ATMOSPHERE: Streetlight through rain, dashboard glow.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P55 · Chapter V · 6:11.4 · on screen 9.0 s · Medium (2014)
+ATTACH:  REF_MALIK_2014_v3.webp
+SAVE AS: P55.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_MALIK_2014. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Medium (2014).
+CAMERA: Press-photo style.
+SUBJECT: Eleven years ago: Malik in a plain khaki shirt standing at a wooden table of microphones at an indoor press briefing, camera flashes, papers in hand.
+LIGHTING & ATMOSPHERE: Flash-lit, slightly overexposed 2014 look.
+CHARACTER (MALIK_2014): Dev Malik eleven years earlier: the SAME man as REF_MALIK_NOW at 52 — same face, moustache shape and gold ring — hair and moustache near-black rather than silver, same gold-rimmed glasses. Wardrobe: plain khaki police-style shirt with NO badges, insignia or name tag, or (off duty) a dark-brown leather jacket.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P56 · Chapter V · 6:20.4 · on screen 3.6 s · Wide establishing
+ATTACH:  REF_MALIK_NOW_v1.webp, REF_KABIR_v1.webp
+SAVE AS: P56.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW, REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Wide establishing.
+CAMERA: From the doorway.
+SUBJECT: An old Bengaluru bungalow sitting room in the evening: carved wooden furniture, framed photographs (contents unreadable), Malik settled in an armchair, Kabir on the sofa opposite.
+LIGHTING & ATMOSPHERE: Warm table lamps, dusk blue through the windows.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P57 · Chapter V · 6:24.0 · on screen 2.7 s · Extreme close-up
+ATTACH:  REF_MALIK_NOW_v1.webp
+SAVE AS: P57.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Extreme close-up.
+CAMERA: Side angle.
+SUBJECT: Malik's hand with the gold ring pouring tea from a steel kettle into two small glasses on a brass tray, steam rising.
+LIGHTING & ATMOSPHERE: Warm lamp, steam backlit.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P58 · Chapter V · 6:26.6 · on screen 6.4 s · Close-up
+ATTACH:  REF_MALIK_NOW_v1.webp
+SAVE AS: P58.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Eye level.
+SUBJECT: Malik speaking, measured, glasses low on his nose.
+LIGHTING & ATMOSPHERE: Warm key, dark background.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P58b · Chapter V · 6:33.0 · on screen 6.3 s · Close-up (reaction)
+ATTACH:  REF_KABIR_v1.webp, REF_MALIK_NOW_v1.webp
+SAVE AS: P58b.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up (reaction).
+CAMERA: Over Malik's shoulder onto Kabir.
+SUBJECT: Kabir listening to Malik, unreadable expression, tea glass untouched in his hand.
+LIGHTING & ATMOSPHERE: Warm lamp key from the left.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P59 · Chapter V · 6:39.3 · on screen 1.6 s · Close-up
+ATTACH:  REF_KABIR_v1.webp
+SAVE AS: P59.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Reverse.
+SUBJECT: Kabir, sceptical, asking.
+LIGHTING & ATMOSPHERE: Warm key from the lamp side.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P60 · Chapter V · 6:40.9 · on screen 10.9 s · Medium close-up
+ATTACH:  REF_MALIK_NOW_v1.webp
+SAVE AS: P60.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Medium close-up.
+CAMERA: Slightly low.
+SUBJECT: Malik leaning forward, elbows on knees, tea glass in hand, persuasive.
+LIGHTING & ATMOSPHERE: Lamp light.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P61 · Chapter V · 6:51.9 · on screen 6.8 s · Close-up
+ATTACH:  REF_KABIR_v1.webp, REF_STATION_PHOTO_v3.webp, REF_MALIK_NOW_v1.webp
+SAVE AS: P61.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_STATION_PHOTO, REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Over Kabir's hands.
+SUBJECT: Kabir's hands holding the railway-station photograph; Malik soft in the background.
+LIGHTING & ATMOSPHERE: Lamp light.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P62 · Chapter V · 6:58.6 · on screen 6.4 s · Close-up
+ATTACH:  REF_MALIK_NOW_v1.webp
+SAVE AS: P62.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Close-up.
+CAMERA: Tighter than P58.
+SUBJECT: Malik looking down into his tea, choosing his words.
+LIGHTING & ATMOSPHERE: Lamp light, more shadow.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+--- P62b · 7:05.0 · NO IMAGE NEEDED (reuses REF_REGISTER + entries) ---
+
+------------------------------------------------------------------------
+P63 · Chapter V · 7:10.7 · on screen 2.2 s · Two-shot
+ATTACH:  REF_KABIR_v1.webp, REF_MALIK_NOW_v1.webp
+SAVE AS: P63.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Two-shot.
+CAMERA: Profile across the low table.
+SUBJECT: Kabir and Malik facing each other in profile across the brass tray, silence between them.
+LIGHTING & ATMOSPHERE: Lamp between them, faces half lit.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+
+------------------------------------------------------------------------
+P64 · Chapter V · 7:12.9 · on screen 9.3 s · Medium
+ATTACH:  REF_MALIK_NOW_v1.webp, REF_KABIR_v1.webp
+SAVE AS: P64.png
+──── copy from here ────
+FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
+VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW, REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
+SHOT TYPE: Medium.
+CAMERA: Kabir soft in the foreground.
+SUBJECT: Malik turning his face to the dark window, avoiding Kabir's eyes.
+LIGHTING & ATMOSPHERE: Cold window light on Malik, warm lamp on Kabir's blurred shoulder.
+CHARACTER (MALIK_NOW): Inspector Dev Malik (retired): an original fictional Indian man, 63, heavyset with broad shoulders, light-brown skin, thick silver hair combed straight back, thick grey moustache and no beard, heavy-lidded eyes, deep nasolabial lines, thin gold-rimmed reading glasses. Wardrobe (always): cream half-sleeve cotton shirt under a brown knitted sleeveless sweater vest, dark trousers, a heavy gold ring on the right hand. Warm manner that does not reach the eyes.
+CHARACTER (KABIR): Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10", medium-brown skin, short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown eyes with a permanent faint crease between the brows. Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired.
+AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere — all writing is added later in the edit; any paper, screen or sign must be blank or unreadably out of focus. No cartoon, illustration, comic, anime, painting or 3D-render look. No plastic, waxy or airbrushed skin, no generic 'AI face'. No distorted hands or extra fingers. Must not resemble any real or famous person. No police badges, insignia, name tags or flags. No extra people unless described.
+──── to here ────
+

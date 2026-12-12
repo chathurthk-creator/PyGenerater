@@ -77,7 +77,7 @@ def full_prompt(subject, refs, chars, camera="", light="", kind=""):
     parts = [f"FORMAT: {SH.FORMAT}", f"VISUAL STYLE: {SH.STYLE}"]
     if refs:
         parts.append("REFERENCES: Use the attached approved reference images " + ", ".join(refs) +
-                     ". Keep every face, hairstyle, age, build and costume exactly as in the references.")
+                     ". Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.")
     if kind:
         parts.append(f"SHOT TYPE: {kind}.")
     if camera:
@@ -343,9 +343,73 @@ def readme():
     (DOC / "00_README.md").write_text("\n".join(o) + "\n")
 
 
+# ── 07 ready-to-paste scene prompts ─────────────────────────────────────────
+APPROVED = {"REF_KABIR": "REF_KABIR_v1", "REF_LEENA_NOW": "REF_LEENA_NOW_v2",
+            "REF_LEENA_2014": "REF_LEENA_2014_v1", "REF_MALIK_NOW": "REF_MALIK_NOW_v1",
+            "REF_MALIK_2014": "REF_MALIK_2014_v3", "REF_JOSEPH": "REF_JOSEPH_v1",
+            "REF_SETHI": "REF_SETHI_v1", "REF_REGISTER": "REF_REGISTER_v1",
+            "REF_STATION_PHOTO": "REF_STATION_PHOTO_v3", "REF_APARTMENT": "REF_APARTMENT_v1"}
+
+P10_SPLIT = [
+    ("P10a", "The facade of an ageing three-storey hotel on a tree-lined Bengaluru street at dusk, light trails "
+             "from passing traffic, no readable signage."),
+    ("P10b", "A narrow North Kolkata lane with a faded colonial guesthouse: green wooden shutters, wrought-iron "
+             "balconies, wet street, a yellow taxi parked at the kerb, no readable signage."),
+    ("P10c", "A small hotel entrance on a cobbled Prague street with old stone facades and a gas-style street lamp, "
+             "evening drizzle, no readable signage."),
+]
+
+HOW_TO = """HOW TO USE
+1. One Gemini chat per chapter. Before the first prompt of a chat, attach the reference files that prompt lists.
+   Re-attach them for every prompt that lists them: Gemini forgets faces between turns.
+2. Paste everything between the "copy from here" and "to here" lines as one message.
+3. Choose 16:9 and the highest resolution offered (2K/4K; at least 1920x1080).
+4. Export the ORIGINAL file WITHOUT the visible Gemini watermark (use your plan's clean download/export option).
+   Images with a watermark cannot be used in the film and will be sent back for re-export. Nothing is cropped or covered.
+5. Save each result under the name given in SAVE AS (e.g. P02.png) and send me one chapter at a time.
+6. If a face or costume drifts, reply in the same chat:
+   "Same image, but match the attached reference exactly for the face, hair and clothes."
+7. Shots marked NO IMAGE NEEDED reuse an approved reference; all names, dates, notes and screens are added in the edit.
+"""
+
+
+def scene_prompts():
+    out_dir = DOC / "07_scene_prompts"
+    out_dir.mkdir(exist_ok=True)
+    allp, n_img = [], 0
+    head = ["THE EIGHTH NAME — Gemini scene prompts (ready to paste)", "", HOW_TO]
+    for k, (num, title, first) in enumerate(CH):
+        last = CH[k + 1][2] if k + 1 < len(CH) else len(L)
+        ch = [f"{'=' * 72}", f"CHAPTER {num} — {title}", f"{'=' * 72}", ""]
+        for s in shots:
+            if not (first <= s["L"] < last):
+                continue
+            att = [APPROVED[r] + ".webp" for r in s["refs"] if r in APPROVED]
+            if s["plate"]:
+                ch += [f"--- {s['id']} · {ts(s['t0'], True)} · NO IMAGE NEEDED (reuses {s['plate']}) ---", ""]
+                continue
+            chars = [REF_CHAR[r] for r in s["refs"] if r in REF_CHAR]
+            items = ([(sid, subj, "Establishing") for sid, subj in P10_SPLIT] if s["id"] == "P10"
+                     else [(s["id"], s["subject"], s["kind"])])
+            for sid, subj, kind in items:
+                n_img += 1
+                p = full_prompt(subj, s["refs"], chars, s["camera"], s["light"], kind)
+                ch += [f"{'-' * 72}",
+                       f"{sid} · Chapter {num} · {ts(s['t0'], True)} · on screen {s['dur'] / len(items):.1f} s · {kind}",
+                       f"ATTACH:  {', '.join(att) if att else 'nothing'}",
+                       f"SAVE AS: {sid}.png",
+                       "──── copy from here ────", p, "──── to here ────", ""]
+        fn = f"Ch{k + 1}_{title.title().replace(' ', '_')}.txt"
+        (out_dir / fn).write_text("\n".join(head + ch) + "\n")
+        allp += ch
+    (DOC / "07_gemini_scene_prompts.txt").write_text("\n".join(head + [f"{n_img} images to generate.", ""] + allp) + "\n")
+    return n_img
+
+
 if __name__ == "__main__":
     screenplay()
     prompts()
     soundtrack()
     readme()
+    print('scene images', scene_prompts())
     print(f"story {ts(STORY, True)} total {ts(TOTAL, True)} words {WORDS} wpm {WORDS / SPEECH * 60:.1f} shots {len(shots)}")

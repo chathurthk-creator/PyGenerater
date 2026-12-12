@@ -173,7 +173,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium shot.
 CAMERA: Side-on at chest height; Kabir in the left third, doorway behind.
 SUBJECT: Kabir stands in his dim apartment doorway in his field jacket, rain-damp, holding the parcel and turning it over, looking for a sender's address that is not there.
@@ -195,7 +195,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up, top-down.
 CAMERA: Overhead, his hands entering frame.
 SUBJECT: Kabir's hands peel back the brown paper to reveal the closed oxblood leather hotel register.
@@ -258,7 +258,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium close-up.
 CAMERA: Eye level across the desk, lamp in the foreground out of focus.
 SUBJECT: Kabir sits at his desk at night, the open register before him, reading glasses pushed up into his hair, very still, studying the page.
@@ -280,7 +280,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Three-quarter on his face, monitor in the foreground out of focus.
 SUBJECT: Kabir in a dark police records room, his face lit by a computer monitor (screen not visible), expression hardening.
@@ -303,7 +303,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Wide establishing.
 CAMERA: High corner angle, slow push in edit.
 SUBJECT: A Bengaluru police crime-branch office at night: rows of steel desks, ceiling fans, stacked case files tied with string; Kabir alone at the far desk under one lamp.
@@ -386,7 +386,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium shot.
 CAMERA: Over-the-shoulder from behind Kabir, screens soft.
 SUBJECT: Kabir at a records terminal with three monitors in a dim police data room, scrolling, one hand on his beard.
@@ -408,7 +408,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up, top-down.
 CAMERA: Overhead, slow rotate in edit.
 SUBJECT: Kabir's hands laying out hotel receipts, check-in cards and thin missing-persons folders in two neat rows on a desk, pairing them by date; all paper blank or unreadable.
@@ -535,7 +535,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Profile, window reflection doubling his face.
 SUBJECT: Kabir standing at the office window at night, the city's lights reflected over his face, realisation settling in.
@@ -578,7 +578,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_JOSEPH. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_JOSEPH. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium wide.
 CAMERA: From the doorway into a dim hall.
 SUBJECT: The interior of the old guesthouse, now a storage godown: a colonial hall with a chequered tile floor, cardboard boxes and covered furniture stacked to the cornices, a wooden reception counter half buried. Joseph stands among the boxes, arms folded, unwelcoming.
@@ -599,7 +599,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_JOSEPH, REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_JOSEPH, REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Over-the-shoulder.
 CAMERA: Over Kabir's shoulder (back of head only) onto Joseph.
 SUBJECT: Joseph holds the open register in both hands, staring at the page, all resistance gone from his face.
@@ -621,7 +621,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_JOSEPH. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_JOSEPH. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Eye level, 85 mm feel.
 SUBJECT: Joseph speaking quietly, looking past camera into memory.
@@ -642,7 +642,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Reverse angle.
 SUBJECT: Kabir listening, asking a careful question.
@@ -663,7 +663,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_JOSEPH. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_JOSEPH. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Extreme close-up.
 CAMERA: Tight on eyes and glasses.
 SUBJECT: Joseph hesitates, eyes lowering behind his round glasses, unsettled.
@@ -743,7 +743,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_JOSEPH, REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_JOSEPH, REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Hands only.
 SUBJECT: Joseph's knuckled hands passing the same yellowed envelope to Kabir's hands.
@@ -809,7 +809,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_STATION_PHOTO. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_STATION_PHOTO. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium.
 CAMERA: Across the bench.
 SUBJECT: A forensic document laboratory in Bengaluru: a woman analyst in a lab coat studies the railway photograph under an illuminated magnifier while Kabir stands behind her, arms folded.
@@ -830,7 +830,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_STATION_PHOTO. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_STATION_PHOTO. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Macro.
 CAMERA: Through a loupe.
 SUBJECT: Macro through a jeweller's loupe over the photograph, two of the women's faces sharp, clearly different people.
@@ -850,7 +850,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_REGISTER. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Over the analyst's shoulder at a comparison monitor.
 SUBJECT: A video comparison microscope over the open register; on the monitor, magnified ink strokes side by side (abstract, unreadable).
@@ -908,7 +908,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium.
 CAMERA: Down a narrow aisle.
 SUBJECT: Kabir in a police records archive lifting the lid of a dusty case-file box, steel racks receding.
@@ -929,7 +929,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_2014. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_2014. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium (2014).
 CAMERA: Across a cluttered desk.
 SUBJECT: Eleven years ago: Leena at a corporate records desk late at night, files stacked high, comparing two printouts, worried.
@@ -989,7 +989,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium close-up.
 CAMERA: Eye level.
 SUBJECT: Kabir at his desk late at night, files spread around him, rubbing his eyes.
@@ -1010,7 +1010,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_2014. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_2014. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Top-down on a file.
 SUBJECT: A small ID photograph of young Leena paper-clipped to the corner of a plain buff personnel file (no writing), neutral expression.
@@ -1044,7 +1044,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium wide.
 CAMERA: Eye level, lamp in the foreground.
 SUBJECT: Kabir alone in his apartment at night, the register open on the desk, rain on the window.
@@ -1065,7 +1065,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_REGISTER. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Macro, raking light.
 CAMERA: Lens nearly flat to the page.
 SUBJECT: The register page under a torch held almost flat to the paper: faint embossed grooves of earlier handwriting catch the light as tiny shadows (unreadable).
@@ -1154,7 +1154,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Wide.
 CAMERA: High CCTV angle.
 SUBJECT: A heavyset older man in a brown sweater vest walking away from an open storage unit at night, carrying a wrapped parcel, his face turned away.
@@ -1175,7 +1175,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Through a rain-streaked windscreen.
 SUBJECT: Kabir in his parked car at night, recognising the name, jaw tight.
@@ -1196,7 +1196,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_2014. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_2014. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium (2014).
 CAMERA: Press-photo style.
 SUBJECT: Eleven years ago: Malik in a plain khaki shirt standing at a wooden table of microphones at an indoor press briefing, camera flashes, papers in hand.
@@ -1217,7 +1217,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_NOW, REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW, REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Wide establishing.
 CAMERA: From the doorway.
 SUBJECT: An old Bengaluru bungalow sitting room in the evening: carved wooden furniture, framed photographs (contents unreadable), Malik settled in an armchair, Kabir on the sofa opposite.
@@ -1239,7 +1239,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Extreme close-up.
 CAMERA: Side angle.
 SUBJECT: Malik's hand with the gold ring pouring tea from a steel kettle into two small glasses on a brass tray, steam rising.
@@ -1260,7 +1260,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Eye level.
 SUBJECT: Malik speaking, measured, glasses low on his nose.
@@ -1281,7 +1281,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_MALIK_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up (reaction).
 CAMERA: Over Malik's shoulder onto Kabir.
 SUBJECT: Kabir listening to Malik, unreadable expression, tea glass untouched in his hand.
@@ -1303,7 +1303,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Reverse.
 SUBJECT: Kabir, sceptical, asking.
@@ -1324,7 +1324,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium close-up.
 CAMERA: Slightly low.
 SUBJECT: Malik leaning forward, elbows on knees, tea glass in hand, persuasive.
@@ -1345,7 +1345,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_STATION_PHOTO, REF_MALIK_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_STATION_PHOTO, REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Over Kabir's hands.
 SUBJECT: Kabir's hands holding the railway-station photograph; Malik soft in the background.
@@ -1367,7 +1367,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Tighter than P58.
 SUBJECT: Malik looking down into his tea, choosing his words.
@@ -1398,7 +1398,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_MALIK_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Two-shot.
 CAMERA: Profile across the low table.
 SUBJECT: Kabir and Malik facing each other in profile across the brass tray, silence between them.
@@ -1420,7 +1420,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_NOW, REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW, REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium.
 CAMERA: Kabir soft in the foreground.
 SUBJECT: Malik turning his face to the dark window, avoiding Kabir's eyes.
@@ -1464,7 +1464,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Low, at the door edge.
 SUBJECT: Kabir's hand pushing open an unlocked apartment door; darkness beyond, a thin bar of lamp light.
@@ -1485,7 +1485,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_APARTMENT, REF_LEENA_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_APARTMENT, REF_LEENA_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Wide.
 CAMERA: From the doorway.
 SUBJECT: (Use REF_APARTMENT) the bare room — table, chair, desk lamp — and a woman standing beside the window with her back to camera.
@@ -1500,13 +1500,13 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 - **Replaces (v1):** flat drawn interior / silhouette
 - **Shot type:** Medium close-up · **Camera:** Profile at the window
 - **Lighting / palette:** Cold streetlight on her face, warm lamp rim behind.
-- **References to attach:** REF_LEENA_NOW
+- **References to attach:** REF_LEENA_NOW, REF_APARTMENT
 - **Aspect / resolution:** 16:9, highest available (≥ 1920×1080)
 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium close-up.
 CAMERA: Profile at the window.
 SUBJECT: Leena in profile at the window, the city's lights reflected on the glass, watching the street.
@@ -1527,7 +1527,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_APARTMENT. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium.
 CAMERA: From inside the room toward the door.
 SUBJECT: Kabir standing just inside the doorway, careful, hands visible.
@@ -1542,13 +1542,13 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 - **Replaces (v1):** flat drawn interior / silhouette
 - **Shot type:** Close-up · **Camera:** Eye level
 - **Lighting / palette:** Warm lamp key, cool window fill.
-- **References to attach:** REF_LEENA_NOW
+- **References to attach:** REF_LEENA_NOW, REF_APARTMENT
 - **Aspect / resolution:** 16:9, highest available (≥ 1920×1080)
 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Eye level.
 SUBJECT: Leena turning from the window to face camera, steady, unafraid.
@@ -1569,7 +1569,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_STATION_PHOTO, REF_APARTMENT. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_STATION_PHOTO, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Insert.
 CAMERA: Top-down.
 SUBJECT: Kabir's hand placing the railway-station photograph on the bare wooden table under the lamp.
@@ -1584,13 +1584,13 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 - **Replaces (v1):** silhouette 'photo' plate
 - **Shot type:** Close-up · **Camera:** Slightly low
 - **Lighting / palette:** Lamp key.
-- **References to attach:** REF_LEENA_NOW
+- **References to attach:** REF_LEENA_NOW, REF_APARTMENT
 - **Aspect / resolution:** 16:9, highest available (≥ 1920×1080)
 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Slightly low.
 SUBJECT: Leena looking at Kabir, about to tell the truth.
@@ -1605,13 +1605,13 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 - **Replaces (v1):** silhouette photo
 - **Shot type:** Extreme close-up · **Camera:** Side angle
 - **Lighting / palette:** Lamp light.
-- **References to attach:** REF_LEENA_NOW
+- **References to attach:** REF_LEENA_NOW, REF_APARTMENT
 - **Aspect / resolution:** 16:9, highest available (≥ 1920×1080)
 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Extreme close-up.
 CAMERA: Side angle.
 SUBJECT: Leena's hand (black-thread bracelet) pulling a photograph from a wooden table drawer.
@@ -1632,7 +1632,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_2014, REF_SETHI. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_2014, REF_SETHI. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Full frame (2014).
 CAMERA: Candid long-lens photograph.
 SUBJECT: Eleven years ago, at night outside a hotel entrance: Malik in the brown leather jacket shaking hands with Vikram Sethi in a navy suit, both glancing sideways, a dark car waiting. Candid surveillance-style photo, slightly grainy.
@@ -1668,13 +1668,13 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 - **Replaces (v1):** drawn evidence board
 - **Shot type:** Close-up · **Camera:** Slow push
 - **Lighting / palette:** Lamp key, darkness behind.
-- **References to attach:** REF_KABIR
+- **References to attach:** REF_KABIR, REF_APARTMENT
 - **Aspect / resolution:** 16:9, highest available (≥ 1920×1080)
 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Slow push.
 SUBJECT: Kabir's face as he understands, eyes moving from the photograph to Leena.
@@ -1695,7 +1695,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_2014, REF_REGISTER. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_2014, REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up (2014 flashback).
 CAMERA: Over her shoulder.
 SUBJECT: Eleven years ago: young Leena writing carefully in the oxblood register by lamp light in a small room, her hand and the page sharp (writing unreadable).
@@ -1716,7 +1716,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Wide.
 CAMERA: From behind.
 SUBJECT: Malik at night carrying a parcel wrapped in brown paper toward the open storage unit, his back to camera.
@@ -1750,7 +1750,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_LEENA_NOW, REF_APARTMENT. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_LEENA_NOW, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium.
 CAMERA: At the window.
 SUBJECT: Kabir on his phone by the apartment window, Leena blurred at the table behind him.
@@ -1766,13 +1766,13 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 - **Replaces (v1):** drawn SD-card graphic
 - **Shot type:** Extreme close-up · **Camera:** Hands only
 - **Lighting / palette:** Lamp light glinting on the card's gold contacts.
-- **References to attach:** REF_LEENA_NOW, REF_KABIR
+- **References to attach:** REF_LEENA_NOW, REF_KABIR, REF_APARTMENT
 - **Aspect / resolution:** 16:9, highest available (≥ 1920×1080)
 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_KABIR, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Extreme close-up.
 CAMERA: Hands only.
 SUBJECT: Leena's hand placing a small black microSD card into Kabir's open palm.
@@ -1794,7 +1794,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Laptop screen soft, Kabir's reflection in it.
 SUBJECT: A laptop in a dark room showing soft, unreadable rows of spreadsheet data and an audio waveform; Kabir's face faintly reflected in the screen.
@@ -1815,7 +1815,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_KABIR, REF_APARTMENT. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_KABIR, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Two-shot.
 CAMERA: Across the table, lamp between them.
 SUBJECT: Leena and Kabir seated opposite each other at the bare table, the railway photograph between them.
@@ -1831,13 +1831,13 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 - **Replaces (v1):** silhouette 'photo' plate
 - **Shot type:** Close-up · **Camera:** Over the table onto the photograph
 - **Lighting / palette:** Lamp light.
-- **References to attach:** REF_LEENA_NOW, REF_STATION_PHOTO
+- **References to attach:** REF_LEENA_NOW, REF_STATION_PHOTO, REF_APARTMENT
 - **Aspect / resolution:** 16:9, highest available (≥ 1920×1080)
 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_STATION_PHOTO. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW, REF_STATION_PHOTO, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Over the table onto the photograph.
 SUBJECT: Leena's fingertips resting on the railway-station photograph on the table, her face soft and downcast at the top of frame.
@@ -1871,13 +1871,13 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 - **Replaces (v1):** flat drawn interior / silhouette
 - **Shot type:** Close-up · **Camera:** Over Kabir's shoulder onto the register
 - **Lighting / palette:** Lamp plus police light through the window.
-- **References to attach:** REF_KABIR, REF_REGISTER
+- **References to attach:** REF_KABIR, REF_REGISTER, REF_APARTMENT
 - **Aspect / resolution:** 16:9, highest available (≥ 1920×1080)
 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_KABIR, REF_REGISTER, REF_APARTMENT. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Over Kabir's shoulder onto the register.
 SUBJECT: Kabir looking down at the open register on the table, red-blue light washing across the page.
@@ -1908,7 +1908,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_MALIK_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Wide.
 CAMERA: Long lens across a compound.
 SUBJECT: Dawn: Malik led out of his bungalow gate by two plain-clothes officers, morning mist, neighbours watching from balconies.
@@ -1967,7 +1967,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_LEENA_NOW. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_LEENA_NOW. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Medium wide.
 CAMERA: From behind.
 SUBJECT: Leena walking out of a police station gate into bright morning sun, shawl around her shoulders, unhurried.
@@ -1988,7 +1988,7 @@ AVOID: No text, letters, numbers, signage, labels, logos or watermarks anywhere 
 ```
 FORMAT: 16:9 landscape. Generate at the highest resolution Gemini offers (2K or 4K if available); the final frame must be at least 1920x1080.
 VISUAL STYLE: Photorealistic cinematic film still from a modern Indian crime thriller. Shot on an ARRI Alexa 35 with anamorphic prime lenses, natural 35mm film grain, shallow depth of field, realistic skin texture with pores and fine imperfections, natural facial asymmetry, no beauty retouching. Colour grade: deep teal-blue shadows, warm sodium-amber and tungsten practical lights, desaturated mid-tones, rich blacks, gentle halation on highlights. Grounded, lived-in real Indian locations (unless stated otherwise).
-REFERENCES: Use the attached approved reference images REF_REGISTER. Keep every face, hairstyle, age, build and costume exactly as in the references.
+REFERENCES: Use the attached approved reference images REF_REGISTER. Keep every face, hairstyle, age, build, costume, prop and location exactly as in the references.
 SHOT TYPE: Close-up.
 CAMERA: Slow push.
 SUBJECT: The register closed on a desk in morning light, dust floating.
