@@ -361,34 +361,34 @@ I review each frame against its acceptance checklist below, the rules here and t
 | 9 | P15a | 2:13.4–2:24.0 | D | New generation + reuse | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P15a.webp` |
 | 10 | P17 | 2:31.8–2:47.1 | D | New generation + possible pixel composite | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P17.webp` |
 | 11 | P18 | 2:47.1–2:54.3 | D | New generation | — | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P18.webp` |
-| 12 | P19 | 2:54.3–3:06.7 | C | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P19.webp` |
-| 13 | P20 | 3:06.7–3:18.2 | B | New generation + video-edit addition | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P20.webp` |
-| 14 | P23 | 3:51.0–4:04.1 | C | New generation + video-edit addition | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P23.webp` |
-| 15 | P24 | 4:04.1–4:25.5 | E | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P24.webp` |
-| 16 | P25a | 4:25.5–4:29.4 | B | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P25a.webp` |
+| 12 | P19 | 2:54.3–3:06.7 | C | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P19.webp` |
+| 13 | P20 | 3:06.7–3:18.2 | B | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P20.webp` |
+| 14 | P23 | 3:51.0–4:04.1 | C | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P23.webp` |
+| 15 | P24 | 4:04.1–4:25.5 | E | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P24.webp` |
+| 16 | P25a | 4:25.5–4:29.4 | B | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P25a.webp` |
 | 17 | P25b | 4:25.5–4:29.4 | G | Edit of an approved frame | P25a | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P25b.webp` |
-| 18 | P26 | 4:29.4–4:49.9 | C | New generation + video-edit addition | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P26.webp` |
-| 19 | P27 | 4:49.9–5:17.7 | C | New generation + video-edit addition | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P27.webp` |
-| 20 | P28 | 5:17.7–5:30.2 | F | New generation anchored on an approved frame | P08 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P28.webp` |
-| 21 | P29 | 5:30.2–5:45.1 | F | New generation anchored on an approved frame | P08 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P29.webp` |
+| 18 | P26 | 4:29.4–4:49.9 | C | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P26.webp` |
+| 19 | P27 | 4:49.9–5:17.7 | C | New generation + video-edit addition | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P27.webp` |
+| 20 | P28 | 5:17.7–5:30.2 | F | New generation anchored on an approved frame | P08 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P28.webp` |
+| 21 | P29 | 5:30.2–5:45.1 | F | New generation anchored on an approved frame | P08 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P29.webp` |
 | 22 | P33 | 6:18.5–6:39.7 | H | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P33.webp` |
-| 23 | P35 | 6:48.6–7:14.5 | F | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P35.webp` |
+| 23 | P35 | 6:48.6–7:14.5 | F | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P35.webp` |
 | 24 | P36 | 7:14.5–7:38.5 | I | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P36.webp` |
-| 25 | P38 | 7:49.6–8:21.6 | B | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P38.webp` |
+| 25 | P38 | 7:49.6–8:21.6 | B | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P38.webp` |
 | 26 | P39 | 8:21.6–8:37.0 | done | Done (07 prompt) | P08 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P39.webp` |
-| 27 | P40 | 8:37.0–8:54.3 | B | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P40.webp` |
-| 28 | P42 | 9:17.3–9:37.9 | C | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P42.webp` |
+| 27 | P40 | 8:37.0–8:54.3 | B | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P40.webp` |
+| 28 | P42 | 9:17.3–9:37.9 | C | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P42.webp` |
 | 29 | P43 | 9:37.9–9:43.4 | J | New generation + video-edit addition | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P43.webp` |
-| 30 | P44 | 9:43.4–10:05.1 | F | New generation anchored on an approved frame | P08 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P44.webp` |
+| 30 | P44 | 9:43.4–10:05.1 | F | New generation anchored on an approved frame | P08 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P44.webp` |
 | 31 | P45 | 10:05.1–10:17.0 | K | New generation anchored on an approved frame + video-edit reuse | P44 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P45.webp` |
 | 32 | P46 | 10:17.0–10:20.3 | K | New generation anchored on an approved frame | P44 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P46.webp` |
-| 33 | P47 | 10:20.3–10:41.4 | F | New generation anchored on an approved frame + video-edit addition | P08 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P47.webp` |
-| 34 | P49 | 10:52.5–11:11.5 | E | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P49.webp` |
+| 33 | P47 | 10:20.3–10:41.4 | F | New generation anchored on an approved frame + video-edit addition | P08 | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P47.webp` |
+| 34 | P49 | 10:52.5–11:11.5 | E | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P49.webp` |
 | 35 | P50 | 11:11.5–11:23.0 | done | Done (07 prompt) | P08 | ✅ | ✅ | ✅ | ✅ | `stage4/scenes/P50.webp` |
-| 36 | P51 | 11:23.0–11:32.2 | C | New generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P51.webp` |
+| 36 | P51 | 11:23.0–11:32.2 | C | New generation | — | ✅ | ✅ | ✅ | ☐ | `stage4/scenes/P51.webp` |
 | 37 | P53 | 11:57.9–12:11.3 | I | Reuse (Stage 3 primary) or new generation | — | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P53.webp` |
 | 38 | P54 | 12:11.3–12:20.8 | L | New generation anchored on an approved frame + video-edit addition | P07 | ✅ | ☐ | ☐ | ☐ | `stage4/scenes/P54.webp` |
 
-**Totals:** 38 frames to generate · 38 prompts completed · 13 generated · 12 reviewed · 12 approved · 1 pending (P02, Stage 5) · 25 not started. P14 is the approved REF_MEERA_PHOTO (no generation).
+**Totals:** 38 frames to generate · 38 prompts completed · 30 generated · 29 reviewed · 12 approved · 1 pending (P02, Stage 5) · 8 not started. P14 is the approved REF_MEERA_PHOTO (no generation).
 
 **Approved finals:** P01 (1920x1080), P07 (1920x1080), P08 (1920x1080), P09 (1920x1080), P10 (1920x1080), P11 (1920x1080), P13 (1920x1080), P15a (1920x1080), P17 (1920x1080), P18 (1920x1080), P39 (1920x1080), P50 (1920x1080).

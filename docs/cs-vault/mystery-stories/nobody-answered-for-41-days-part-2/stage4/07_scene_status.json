@@ -89,5 +89,124 @@
     "approved": true,
     "candidate": "candidates/P18_v3.webp",
     "note": "v1 (candidates/P18_chatgpt_v1.webp) failed: wall not REF_WALL, print a redrawn portrait (review/P17_P18_v1_vs_REF_WALL.png). v2 (candidates/P18_chatgpt_v2.webp) = ChatGPT edit of v1, 1672x941: wall now matches REF_WALL and approved P17 (diamond-quilted panel in riveted steel frame under the warm strip lamp; ultrasound, sisters on the beach, calendar with no numbers, print over the red circle with a sliver showing); Ira from behind on the bunk edge, hands in lap, bracelet, ring in frame; shadows neutral blue-black (about 17/17/18 RGB), not brown. Print still the redrawn Meera. v3 (candidates/P18_v3.webp) = pixel composite by _build/p18_composite.py, 11 Dec 2026: the exact approved REF_MEERA_PHOTO in the print, as in approved P17; only pixels inside the print's white border changed (bbox 1133,275-1229,337); pin and border untouched. Minor, not corrected: large porthole with the gas giant at left (S19's bunk room shows only a small porthole at right); beach print landscape sunset as in P17. See review/P18_v1_v2_v3.png. APPROVED 11 Dec 2026 (v3). Final scenes/P18.webp = v3 upscaled (Lanczos) to 1920x1080, no crop, no other change"
+  },
+  "P20": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P20_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: blanket-wrapped Ira from behind at the nook console, three monitors of amber lines, porthole and ring as S31/P08; no face, no text, no helmet. Shadows (14,12,12). PENDING user decision"
+  },
+  "P25a": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P25a_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: Ira on the floor against the cabinet, knees up, arms round them, looking up at a dark screen; side-on from across the room, porthole with the gas giant, ring on the wall; nook matches S31/S26. Face turned away (only hair and the edge of the cheek). No helmet, no clock. PENDING user decision"
+  },
+  "P35": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P35_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: very dark wide, Ira small lower left on the floor beside the recorder, facing the ring; ring the only light, seal a tiny amber point; no face. PENDING user decision"
+  },
+  "P38": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P38_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: over the shoulder at sitting height, bowed head and bun soft in the foreground, ring sharp on the right; matches S24. Porthole adds some cool light (prompt: ring the only light) - minor. PENDING user decision"
+  },
+  "P40": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P40_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: over the shoulder in cool morning light, turning towards the ring (right third, sharp), only the back of her head and ear edge visible; matches S24. PENDING user decision"
+  },
+  "P19": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P19_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: side view at desk height, both hands still on the keyboard, bracelet on the LEFT wrist, cool morning light; the EVA suit in the locker at the back as in S10. Left monitor shows amber lines rather than a small session window - minor. PENDING user decision"
+  },
+  "P23": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P23_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: amber transfer card with padlock and thin progress line (no words); next monitor off with the reflected ring; mug, porthole. Tiny maker mark under the bezel only. PENDING user decision"
+  },
+  "P26": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P26_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass with a minor note: left-hand index finger over a glowing key, bracelet clear, cold light as S29. The fingertip looks as if it is touching the key rather than hovering a centimetre above it. Composition near-identical to P51 (both 'framed like S29'). PENDING user decision"
+  },
+  "P27": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P27_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: left hand flat on a perforated speaker grille, bracelet, ring soft upper right. PENDING user decision"
+  },
+  "P42": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P42_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: palms up in her lap on the dark trousers, bracelet on the left wrist, ring as amber bokeh; no objects in her hands. PENDING user decision"
+  },
+  "P51": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P51_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: left hand stopped above the keys, fingers curled, not touching; bracelet; cold light with amber key reflections. PENDING user decision"
+  },
+  "P24": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P24_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: galley matches S05/S18 (shadow tone matches S05's warm galley). FAILS continuity: the bracelet is on her RIGHT wrist (canon: LEFT). Fix by ChatGPT edit. Desk keyboard rather than a small handheld one - minor. See review/P24_P49_v1_bracelet_wrist.png. PENDING user decision"
+  },
+  "P49": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P49_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: galley and chessboard match S05/S18; ring centre, window right. FAILS continuity: the bracelet is on the RIGHT wrist of the hand at her chin (canon: LEFT). Fix by ChatGPT edit. See review/P24_P49_v1_bracelet_wrist.png. PENDING user decision"
+  },
+  "P28": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P28_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: low angle under the desk in the P08 nook, seal glint, grating. Deviates: the recorder is fully and clearly visible instead of half-hidden behind hanging cables (prompt: do not show it clearly). Recorder design as P29/P44/P47 (see note there). PENDING user decision"
+  },
+  "P29": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P29_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: over her right shoulder, kneeling, read-only cable with connector in her left hand, bracelet, not plugged in; seal intact, display abstract; ring far behind. Recorder design note as P44. PENDING user decision"
+  },
+  "P44": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P44_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass on staging: low angle, pry-bar chisel tip against the intact seal, her LEFT wrist with the bracelet taut, face out of frame, ring above, grating. Design note for P28/P29/P35/P44/P47: the recorder here has its domed seal on top and two fans, while REF_RECORDER has the guarded seal on the front face beside the display and one fan; the five Part 2 frames agree with each other. Decide before approving: accept this design (then K anchors on it) or correct REF-style. PENDING user decision"
+  },
+  "P47": {
+    "generated": true,
+    "reviewed": true,
+    "approved": false,
+    "candidate": "candidates/P47_chatgpt_v1.webp",
+    "note": "ChatGPT v1. Review 12 Dec 2026: pass: cable from the recorder up to the console side port, Ira from behind leaning to a microphone, centre monitor with a thin amber progress bar, ring; nook as P08. Darker than the 'early-morning cool light' asked - minor. PENDING user decision"
   }
 }
