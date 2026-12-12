@@ -18,11 +18,14 @@ These are the copies received in chat (2000×1125 WebP). For the edit, please al
 | REF_APARTMENT | **Approved** | — |
 | REF_STATION_PHOTO | **Regenerate** | Three problems. (1) The narration at 3:58.8 says *"Her face was partially hidden"*, but her face is fully visible. (2) The sixth woman wears a white shirt and black trousers, the same look as Leena, so viewers can't tell which woman is "apart". (3) It looks like a modern studio photo, not a faded 2014 snapshot. I can grade (3) in the edit, but not (1) or (2). The prompt has been updated. |
 
-**Watermark.** Every image carries the visible Gemini sparkle in the bottom-right corner, around x 1885–1935 and y 1015–1065 of 2000×1125. It doesn't matter on the reference sheets, but the QC calls for **no watermark** in the film. For the scene images, either:
-- (a) generate them through a Gemini/Google route that outputs without the visible mark on your plan; or
-- (b) let me reframe each shot so the bottom-right ~7% never enters the frame. To allow (b), keep important detail out of that corner.
+**Watermark: every image is checked, none may carry a mark.** All ten references carry the visible Gemini sparkle in the bottom-right corner. That is fine for references, which never appear in the film. The rule for anything that goes on screen:
 
-I will not paint the mark out. Separately, Gemini images also carry Google's invisible SynthID marker, and the film shows realistic people who don't exist. When you upload, switch on YouTube's **"Altered or synthetic content"** disclosure.
+- **Every** image used in the film (scene images, close-ups, inserts and background plates) must be a clean, watermark-free original export at full resolution and 16:9.
+- An image with a Gemini mark, logo or any AI-generated text is **regenerated or re-exported clean**. It is never cropped, blurred, covered or painted out. The original composition, quality and character consistency are kept.
+- On intake I run `_build/check_watermark.py` on every file. It searches the corner where Gemini places its mark. Tested on these ten references (all flagged, scores 0.69–1.00) and on ten known-clean CS VAULT frames (all passed, scores ≤ 0.36). After that, I visually inspect every image at full size, edges and backgrounds included, for stray text, letters, logos or signage. An image is cleared for the edit only when it passes both.
+- Any flagged image comes back to you on a list with its shot ID, for a clean regeneration.
+
+Google's invisible SynthID marker remains in Gemini images; it is not visible and doesn't affect the picture. Because the film shows realistic people who don't exist, switch on YouTube's **"Altered or synthetic content"** disclosure when you upload.
 
 ## Fix prompts
 

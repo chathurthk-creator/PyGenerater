@@ -59,4 +59,5 @@ Nothing below has been rendered. The final edit starts only after you approve th
 | Sync | Subtitles and graphics checked against the word timings; SRT regenerated from the final timeline |
 | Picture | Every shot is an approved image, no shot over 12 s, no visible AI artefacts (hands, text, faces) |
 | Export | 1920×1080, 16:9, 30 fps, H.264 High, AAC 48 kHz, no watermark; plus a 720p review copy |
+| Image intake | Every on-screen image passes `_build/check_watermark.py` and a full-size visual check for marks, text and logos; any Gemini watermark means a clean regeneration or re-export, never a crop or cover-up |
 | Delivery | Final MP4, 720p review, SRT, YouTube description with chapters, QC report, updated licence register |
