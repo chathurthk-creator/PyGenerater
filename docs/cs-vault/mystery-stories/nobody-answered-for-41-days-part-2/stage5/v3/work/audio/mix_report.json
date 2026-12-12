@@ -1,0 +1,1125 @@
+{
+ "total": 432.235,
+ "gain_db": 5.0,
+ "lufs": -14.3,
+ "true_peak": -1.4,
+ "licensed_tracks": [
+  "A_universfield-dark-suspense-atmosphere-460220.mp3",
+  "C_fuzzydrawing-intersect-639976.mp3"
+ ],
+ "automation": {
+  "duck_speech_db": -9.0,
+  "duck_low_db": -4.5,
+  "gap_swell_db": 4.5,
+  "swell_lookahead_s": 0.6
+ },
+ "music_cues": [
+  {
+   "cue": "MC1",
+   "src": "original synth",
+   "film_in": 0.0,
+   "film_out": 4.19,
+   "gain_db": -17,
+   "note": "sub drone under the hook"
+  },
+  {
+   "cue": "MC1",
+   "src": "original synth",
+   "film_in": 0.25,
+   "film_out": 4.84,
+   "gain_db": -24,
+   "note": "one cold glassy tone under the first key press"
+  },
+  {
+   "cue": "MC0",
+   "src": "original synth",
+   "film_in": 6.5,
+   "film_out": 21.5,
+   "gain_db": -13,
+   "note": "CS VAULT intro: build, impact as the shield locks, light sweep, chord, gold chimes on ORIGINALS"
+  },
+  {
+   "cue": "MC0",
+   "src": "original synth",
+   "film_in": 21.5,
+   "film_out": 26.5,
+   "gain_db": -19,
+   "note": "headphone card: wide air swell over a warm low tone"
+  },
+  {
+   "cue": "MC1",
+   "src": "original synth",
+   "film_in": 26.2,
+   "film_out": 29.4,
+   "gain_db": -16,
+   "note": "deep swell under the title"
+  },
+  {
+   "cue": "MC2",
+   "src": "A_universfield-dark-suspense-atmosphere-460220.mp3",
+   "film_in": 26.9,
+   "film_out": 52.41,
+   "file_offset": 4.0,
+   "gain_db": 1.5,
+   "note": "deep ambient, opening section, rising slowly"
+  },
+  {
+   "cue": "MC2",
+   "src": "original synth",
+   "film_in": 51.72,
+   "film_out": 59.79,
+   "gain_db": -15,
+   "note": "slow heartbeat pulse under Okafor; stops dead on 'We sent none of them.'"
+  },
+  {
+   "cue": "MC2",
+   "src": "C_fuzzydrawing-intersect-639976.mp3",
+   "film_in": 60.44,
+   "film_out": 74.07,
+   "file_offset": 0.0,
+   "gain_db": -8.5,
+   "note": "Intersect, quiet opening: the rules, the keeper"
+  },
+  {
+   "cue": "MC2",
+   "src": "original synth",
+   "film_in": 66.25,
+   "film_out": 74.07,
+   "gain_db": -23,
+   "note": "thin held pad under 'So could you.'"
+  },
+  {
+   "cue": "MC3",
+   "src": "original synth",
+   "film_in": 73.47,
+   "film_out": 101.2,
+   "gain_db": -17,
+   "note": "Meera's motif (Part 1 motif, octave up, slower)"
+  },
+  {
+   "cue": "MC3",
+   "src": "original synth",
+   "film_in": 73.97,
+   "film_out": 102.2,
+   "gain_db": -24,
+   "note": "warm pad (Eb major)"
+  },
+  {
+   "cue": "MC3",
+   "src": "original synth",
+   "film_in": 106.25,
+   "film_out": 110.71,
+   "gain_db": -20,
+   "note": "single held cello note under 'Mine hadn't been afraid\u2026'"
+  },
+  {
+   "cue": "MC4",
+   "src": "A_universfield-dark-suspense-atmosphere-460220.mp3",
+   "film_in": 109.11,
+   "film_out": 152.95,
+   "file_offset": 30.0,
+   "gain_db": -4.5,
+   "note": "darker middle section, evolving"
+  },
+  {
+   "cue": "MC4",
+   "src": "original synth",
+   "film_in": 123.96,
+   "film_out": 126.96,
+   "gain_db": -27,
+   "note": "horizon signal PLANT under the inbox message"
+  },
+  {
+   "cue": "MC4",
+   "src": "original synth",
+   "film_in": 142.2,
+   "film_out": 157.11,
+   "gain_db": -19,
+   "note": "ticking low pulse, tightening, under the wait"
+  },
+  {
+   "cue": "MC4",
+   "src": "original synth",
+   "film_in": 159.48,
+   "film_out": 171.19,
+   "gain_db": -28,
+   "note": "bare pad under Meera's voice"
+  },
+  {
+   "cue": "MC4",
+   "src": "original synth",
+   "film_in": 171.55,
+   "film_out": 180.55,
+   "gain_db": -21,
+   "note": "soft piano answer after her voice"
+  },
+  {
+   "cue": "MC5",
+   "src": "original synth",
+   "film_in": 182.82,
+   "film_out": 200.9,
+   "gain_db": -21,
+   "note": "uneasy pad (Eb-A tritone)"
+  },
+  {
+   "cue": "MC5",
+   "src": "original synth",
+   "film_in": 182.82,
+   "film_out": 200.9,
+   "gain_db": -16,
+   "note": "low pulse accelerating 2.0 s to 0.65 s"
+  },
+  {
+   "cue": "MC5",
+   "src": "original synth",
+   "film_in": 195.91,
+   "film_out": 200.9,
+   "gain_db": -16,
+   "note": "riser into the number"
+  },
+  {
+   "cue": "MC5",
+   "src": "original synth",
+   "film_in": 200.9,
+   "film_out": 202.3,
+   "gain_db": -8,
+   "note": "sub hit on the cut to the '1'"
+  },
+  {
+   "cue": "MC6",
+   "src": "original synth",
+   "film_in": 207.99,
+   "film_out": 229.69,
+   "gain_db": -22,
+   "note": "sub drone under the replay and the loopback"
+  },
+  {
+   "cue": "MC6",
+   "src": "original synth",
+   "film_in": 229.69,
+   "film_out": 254.94,
+   "gain_db": -22,
+   "note": "detuned tritone pad"
+  },
+  {
+   "cue": "MC6",
+   "src": "original synth",
+   "film_in": 230.19,
+   "film_out": 254.94,
+   "gain_db": -21,
+   "note": "sub drone (D)"
+  },
+  {
+   "cue": "MC6",
+   "src": "original synth",
+   "film_in": 230.69,
+   "film_out": 255.44,
+   "gain_db": -26,
+   "note": "sparse metallic overtones, far away"
+  },
+  {
+   "cue": "MC6",
+   "src": "original synth",
+   "film_in": 264.46,
+   "film_out": 271.46,
+   "gain_db": -18,
+   "note": "one low piano note under 'I was here.'"
+  },
+  {
+   "cue": "MC7",
+   "src": "C_fuzzydrawing-intersect-639976.mp3",
+   "film_in": 268.92,
+   "film_out": 327.25,
+   "file_offset": 30.0,
+   "gain_db": -8.5,
+   "note": "Intersect: build section, rising"
+  },
+  {
+   "cue": "MC7",
+   "src": "original synth",
+   "film_in": 304.55,
+   "film_out": 337.81,
+   "gain_db": -15,
+   "note": "sub drone under the climax, releases into silence on the bar"
+  },
+  {
+   "cue": "MC7",
+   "src": "original synth",
+   "film_in": 327.04,
+   "film_out": 335.77,
+   "gain_db": -22,
+   "note": "restrained piano: 'the true one'"
+  },
+  {
+   "cue": "MC7",
+   "src": "original synth",
+   "film_in": 338.51,
+   "film_out": 357.43,
+   "gain_db": -27,
+   "note": "quiet pad under her statement"
+  },
+  {
+   "cue": "MC7",
+   "src": "original synth",
+   "film_in": 338.21,
+   "film_out": 356.63,
+   "gain_db": -22,
+   "note": "sparse piano under the statement"
+  },
+  {
+   "cue": "MC8",
+   "src": "original synth",
+   "film_in": 356.63,
+   "film_out": 362.81,
+   "gain_db": -18,
+   "note": "pulse climbing over the send bar"
+  },
+  {
+   "cue": "MC8",
+   "src": "original synth",
+   "film_in": 356.83,
+   "film_out": 362.51,
+   "gain_db": -22,
+   "note": "small riser (anticipation)"
+  },
+  {
+   "cue": "MC8",
+   "src": "C_fuzzydrawing-intersect-639976.mp3",
+   "film_in": 362.81,
+   "film_out": 374.88,
+   "file_offset": 56.0,
+   "gain_db": -10.5,
+   "note": "Intersect: light section (warmth)"
+  },
+  {
+   "cue": "MC8",
+   "src": "original synth",
+   "film_in": 363.11,
+   "film_out": 374.78,
+   "gain_db": -21,
+   "note": "lighter piano motif"
+  },
+  {
+   "cue": "MC9",
+   "src": "original synth",
+   "film_in": 383.97,
+   "film_out": 404.47,
+   "gain_db": -24,
+   "note": "horizon signal returns faint and builds"
+  },
+  {
+   "cue": "MC9",
+   "src": "original synth",
+   "film_in": 404.07,
+   "film_out": 407.73,
+   "gain_db": -9,
+   "note": "THE 312th: carrier swell, reversed breath, sub drop"
+  },
+  {
+   "cue": "MC9",
+   "src": "original synth",
+   "film_in": 408.38,
+   "film_out": 412.92,
+   "gain_db": -35,
+   "note": "held hum, barely there"
+  },
+  {
+   "cue": "MC10",
+   "src": "original synth",
+   "film_in": 418.34,
+   "film_out": 425.58,
+   "gain_db": -34,
+   "note": "held hum"
+  },
+  {
+   "cue": "MC10",
+   "src": "original synth",
+   "film_in": 423.16,
+   "film_out": 425.66,
+   "gain_db": -22,
+   "note": "one carrier pulse on the blink"
+  },
+  {
+   "cue": "MC10",
+   "src": "original synth",
+   "film_in": 422.87,
+   "film_out": 426.87,
+   "gain_db": -23,
+   "note": "first two notes of the motif, unresolved"
+  },
+  {
+   "cue": "MC10",
+   "src": "original synth",
+   "film_in": 427.24,
+   "film_out": 432.24,
+   "gain_db": -11,
+   "note": "Part 1 haunt (end card)"
+  },
+  {
+   "cue": "MC10",
+   "src": "original synth",
+   "film_in": 427.74,
+   "film_out": 431.74,
+   "gain_db": -34,
+   "note": "horizon carrier, faint"
+  },
+  {
+   "cue": "MC10",
+   "src": "original synth",
+   "film_in": 428.24,
+   "film_out": 431.37,
+   "gain_db": -14,
+   "note": "slowed HALO chime"
+  }
+ ],
+ "sfx": [
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 36.36,
+   "t_out": 51.62,
+   "gain_db": -25
+  },
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 51.62,
+   "t_out": 76.23,
+   "gain_db": -25
+  },
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 86.06,
+   "t_out": 94.86,
+   "gain_db": -25
+  },
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 101.95,
+   "t_out": 200.9,
+   "gain_db": -25
+  },
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 229.69,
+   "t_out": 388.37,
+   "gain_db": -25
+  },
+  {
+   "sfx": "room_tone_loop (bed)",
+   "t": 407.88,
+   "t_out": 427.24,
+   "gain_db": -25
+  },
+  {
+   "sfx": "room_tone_loop (falls away) (bed)",
+   "t": 76.23,
+   "t_out": 78.23,
+   "gain_db": -25
+  },
+  {
+   "sfx": "room_tone_loop (near silence) (bed)",
+   "t": 94.86,
+   "t_out": 101.95,
+   "gain_db": -34
+  },
+  {
+   "sfx": "room_tone_loop (very low) (bed)",
+   "t": 200.9,
+   "t_out": 229.69,
+   "gain_db": -30
+  },
+  {
+   "sfx": "key_press_single",
+   "t": 0.05,
+   "gain_db": -8
+  },
+  {
+   "sfx": "50 Hz console hum",
+   "t": 0.3,
+   "gain_db": -24
+  },
+  {
+   "sfx": "key release",
+   "t": 3.94,
+   "gain_db": -12
+  },
+  {
+   "sfx": "airless exterior wind (bed)",
+   "t": 26.5,
+   "t_out": 29.35,
+   "gain_db": -26
+  },
+  {
+   "sfx": "storm_ambience (bed)",
+   "t": 29.35,
+   "t_out": 36.66,
+   "gain_db": -19
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 37.16,
+   "gain_db": -27
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 38.06,
+   "gain_db": -29
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 38.76,
+   "gain_db": -31
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 39.96,
+   "gain_db": -27
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 40.76,
+   "gain_db": -29
+  },
+  {
+   "sfx": "key_press_single",
+   "t": 49.22,
+   "gain_db": -12
+  },
+  {
+   "sfx": "msg_outgoing",
+   "t": 49.47,
+   "gain_db": -15
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 51.52,
+   "gain_db": -14
+  },
+  {
+   "sfx": "console fan (bed)",
+   "t": 51.62,
+   "t_out": 73.47,
+   "gain_db": -33
+  },
+  {
+   "sfx": "halo_chime",
+   "t": 69.56,
+   "gain_db": -12
+  },
+  {
+   "sfx": "image-receive warble",
+   "t": 73.67,
+   "gain_db": -27
+  },
+  {
+   "sfx": "pin into cork (P17 cutaway)",
+   "t": 102.3,
+   "gain_db": -15
+  },
+  {
+   "sfx": "halo_chime",
+   "t": 103.06,
+   "gain_db": -13
+  },
+  {
+   "sfx": "scroll_ticks",
+   "t": 109.41,
+   "gain_db": -19
+  },
+  {
+   "sfx": "scroll_ticks",
+   "t": 111.71,
+   "gain_db": -19
+  },
+  {
+   "sfx": "halo_chime_soft",
+   "t": 120.13,
+   "gain_db": -14
+  },
+  {
+   "sfx": "static_bed (bed)",
+   "t": 123.56,
+   "t_out": 135.08,
+   "gain_db": -37
+  },
+  {
+   "sfx": "automatic transmission chirp",
+   "t": 135.38,
+   "gain_db": -20
+  },
+  {
+   "sfx": "time-lapse whoosh 1",
+   "t": 152.63,
+   "gain_db": -19
+  },
+  {
+   "sfx": "time-lapse whoosh 2",
+   "t": 153.31,
+   "gain_db": -19
+  },
+  {
+   "sfx": "audio-message tone",
+   "t": 156.31,
+   "gain_db": -16
+  },
+  {
+   "sfx": "newborn murmur (very faint)",
+   "t": 170.5,
+   "gain_db": -34
+  },
+  {
+   "sfx": "cable click (recorder)",
+   "t": 188.94,
+   "gain_db": -15
+  },
+  {
+   "sfx": "recorder fan spin-up",
+   "t": 189.44,
+   "gain_db": -27
+  },
+  {
+   "sfx": "data ticks (bed)",
+   "t": 195.91,
+   "t_out": 200.9,
+   "gain_db": -28
+  },
+  {
+   "sfx": "key_press_single (replay ticks)",
+   "t": 208.09,
+   "t_out": 212.69,
+   "gain_db": -24
+  },
+  {
+   "sfx": "halo_chime_soft",
+   "t": 232.2,
+   "gain_db": -19
+  },
+  {
+   "sfx": "unlock tone",
+   "t": 273.23,
+   "gain_db": -18
+  },
+  {
+   "sfx": "halo_chime",
+   "t": 279.8,
+   "gain_db": -14
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 287.14,
+   "gain_db": -14
+  },
+  {
+   "sfx": "pry bar scraped off the rack",
+   "t": 304.55,
+   "gain_db": -21
+  },
+  {
+   "sfx": "metal creak under load",
+   "t": 320.25,
+   "gain_db": -16
+  },
+  {
+   "sfx": "metal creak (faint)",
+   "t": 309.66,
+   "gain_db": -25
+  },
+  {
+   "sfx": "bar ring on the grating",
+   "t": 337.61,
+   "gain_db": -13
+  },
+  {
+   "sfx": "connector latch",
+   "t": 337.96,
+   "gain_db": -19
+  },
+  {
+   "sfx": "upload hum (bed)",
+   "t": 338.81,
+   "t_out": 356.93,
+   "gain_db": -31
+  },
+  {
+   "sfx": "msg_outgoing",
+   "t": 356.93,
+   "gain_db": -15
+  },
+  {
+   "sfx": "chess_piece",
+   "t": 363.61,
+   "gain_db": -15
+  },
+  {
+   "sfx": "chess_piece",
+   "t": 367.31,
+   "gain_db": -15
+  },
+  {
+   "sfx": "chess_piece",
+   "t": 371.81,
+   "gain_db": -15
+  },
+  {
+   "sfx": "msg_incoming_station",
+   "t": 374.43,
+   "gain_db": -14
+  },
+  {
+   "sfx": "console fan (bed)",
+   "t": 374.48,
+   "t_out": 388.37,
+   "gain_db": -31
+  },
+  {
+   "sfx": "HALO chime, slowed",
+   "t": 410.34,
+   "gain_db": -19
+  }
+ ],
+ "voice": [
+  {
+   "file": "P01_N_1",
+   "t": 0.4,
+   "dur": 3.343
+  },
+  {
+   "file": "P02_N_1",
+   "t": 3.993,
+   "dur": 1.558
+  },
+  {
+   "file": "P04_N_1",
+   "t": 29.451,
+   "dur": 6.755
+  },
+  {
+   "file": "P05_N_1",
+   "t": 36.456,
+   "dur": 7.362
+  },
+  {
+   "file": "P06_N_1",
+   "t": 44.068,
+   "dur": 5.397
+  },
+  {
+   "file": "P11_N_1",
+   "t": 66.349,
+   "dur": 3.407
+  },
+  {
+   "file": "P11_HALO_1",
+   "t": 70.056,
+   "dur": 1.343
+  },
+  {
+   "file": "P11_IRA_1",
+   "t": 71.699,
+   "dur": 1.124
+  },
+  {
+   "file": "P13_N_1",
+   "t": 73.573,
+   "dur": 2.506
+  },
+  {
+   "file": "P14_N_1",
+   "t": 76.329,
+   "dur": 9.586
+  },
+  {
+   "file": "P15_N_1",
+   "t": 86.165,
+   "dur": 3.728
+  },
+  {
+   "file": "P15_N_2",
+   "t": 90.213,
+   "dur": 4.5
+  },
+  {
+   "file": "P18_IRA_1",
+   "t": 102.046,
+   "dur": 1.083
+  },
+  {
+   "file": "P18_HALO_1",
+   "t": 103.509,
+   "dur": 0.687
+  },
+  {
+   "file": "P18_IRA_2",
+   "t": 104.576,
+   "dur": 1.699
+  },
+  {
+   "file": "P18_HALO_2",
+   "t": 106.655,
+   "dur": 2.309
+  },
+  {
+   "file": "P21_N_1",
+   "t": 109.214,
+   "dur": 6.724
+  },
+  {
+   "file": "P21_IRA_1",
+   "t": 118.005,
+   "dur": 2.326
+  },
+  {
+   "file": "P21_HALO_1",
+   "t": 120.631,
+   "dur": 2.778
+  },
+  {
+   "file": "P22_N_1",
+   "t": 127.115,
+   "dur": 4.144
+  },
+  {
+   "file": "P22_N_2",
+   "t": 131.579,
+   "dur": 3.355
+  },
+  {
+   "file": "P23_N_1",
+   "t": 135.184,
+   "dur": 3.342
+  },
+  {
+   "file": "P23_IRA_1",
+   "t": 138.826,
+   "dur": 1.421
+  },
+  {
+   "file": "P23_HALO_1",
+   "t": 140.547,
+   "dur": 0.903
+  },
+  {
+   "file": "P24_N_1",
+   "t": 141.7,
+   "dur": 4.639
+  },
+  {
+   "file": "P24_N_2",
+   "t": 146.659,
+   "dur": 3.015
+  },
+  {
+   "file": "P25_N_1",
+   "t": 152.546,
+   "dur": 3.012
+  },
+  {
+   "file": "P26_N_1",
+   "t": 156.408,
+   "dur": 3.268
+  },
+  {
+   "file": "P26_MEERA_1",
+   "t": 159.976,
+   "dur": 10.719
+  },
+  {
+   "file": "P27_MEERA_1",
+   "t": 171.745,
+   "dur": 5.86
+  },
+  {
+   "file": "P27_N_1",
+   "t": 177.905,
+   "dur": 4.461
+  },
+  {
+   "file": "P28_N_1",
+   "t": 182.616,
+   "dur": 13.146
+  },
+  {
+   "file": "P30_N_1",
+   "t": 196.012,
+   "dur": 4.74
+  },
+  {
+   "file": "P31_N_1",
+   "t": 203.002,
+   "dur": 4.837
+  },
+  {
+   "file": "P32_N_1",
+   "t": 212.689,
+   "dur": 3.839
+  },
+  {
+   "file": "P33_N_1",
+   "t": 216.778,
+   "dur": 6.202
+  },
+  {
+   "file": "P33_N_2",
+   "t": 223.3,
+   "dur": 5.239
+  },
+  {
+   "file": "P35_IRA_1",
+   "t": 229.789,
+   "dur": 2.208
+  },
+  {
+   "file": "P35_HALO_1",
+   "t": 232.797,
+   "dur": 0.687
+  },
+  {
+   "file": "P35_HALO_2",
+   "t": 233.804,
+   "dur": 8.133
+  },
+  {
+   "file": "P35_HALO_3",
+   "t": 242.257,
+   "dur": 2.965
+  },
+  {
+   "file": "P36_HALO_1",
+   "t": 245.472,
+   "dur": 7.813
+  },
+  {
+   "file": "P37_N_1",
+   "t": 253.535,
+   "dur": 4.448
+  },
+  {
+   "file": "P37_N_2",
+   "t": 258.303,
+   "dur": 2.454
+  },
+  {
+   "file": "P38_IRA_1",
+   "t": 261.807,
+   "dur": 2.124
+  },
+  {
+   "file": "P38_HALO_1",
+   "t": 264.311,
+   "dur": 4.457
+  },
+  {
+   "file": "P39_N_1",
+   "t": 269.018,
+   "dur": 4.508
+  },
+  {
+   "file": "P40_IRA_1",
+   "t": 278.898,
+   "dur": 1.099
+  },
+  {
+   "file": "P40_HALO_1",
+   "t": 280.297,
+   "dur": 0.707
+  },
+  {
+   "file": "P40_IRA_2",
+   "t": 281.304,
+   "dur": 0.776
+  },
+  {
+   "file": "P40_HALO_2",
+   "t": 282.38,
+   "dur": 4.664
+  },
+  {
+   "file": "P41_N_1",
+   "t": 294.361,
+   "dur": 5.574
+  },
+  {
+   "file": "P42_N_1",
+   "t": 300.185,
+   "dur": 4.212
+  },
+  {
+   "file": "P43_N_1",
+   "t": 304.647,
+   "dur": 3.991
+  },
+  {
+   "file": "P44_HALO_1",
+   "t": 308.888,
+   "dur": 0.67
+  },
+  {
+   "file": "P44_IRA_1",
+   "t": 309.858,
+   "dur": 3.553
+  },
+  {
+   "file": "P44_HALO_2",
+   "t": 313.711,
+   "dur": 2.719
+  },
+  {
+   "file": "P44_IRA_2",
+   "t": 316.73,
+   "dur": 1.192
+  },
+  {
+   "file": "P44_HALO_3",
+   "t": 318.222,
+   "dur": 2.023
+  },
+  {
+   "file": "P44_HALO_4",
+   "t": 321.045,
+   "dur": 5.45
+  },
+  {
+   "file": "P45_N_1",
+   "t": 326.745,
+   "dur": 6.376
+  },
+  {
+   "file": "P45_N_2",
+   "t": 333.441,
+   "dur": 2.182
+  },
+  {
+   "file": "P46_N_1",
+   "t": 335.873,
+   "dur": 1.586
+  },
+  {
+   "file": "P47_IRA_REC_1",
+   "t": 338.309,
+   "dur": 18.167
+  },
+  {
+   "file": "P48_N_1",
+   "t": 356.726,
+   "dur": 5.934
+  },
+  {
+   "file": "P49_N_1",
+   "t": 362.91,
+   "dur": 5.509
+  },
+  {
+   "file": "P49_IRA_1",
+   "t": 368.719,
+   "dur": 1.157
+  },
+  {
+   "file": "P49_HALO_1",
+   "t": 370.176,
+   "dur": 1.351
+  },
+  {
+   "file": "P49_HALO_2",
+   "t": 371.847,
+   "dur": 0.846
+  },
+  {
+   "file": "P49_N_2",
+   "t": 372.993,
+   "dur": 1.341
+  },
+  {
+   "file": "P51_N_1",
+   "t": 383.967,
+   "dur": 2.233
+  },
+  {
+   "file": "P51_IRA_1",
+   "t": 386.58,
+   "dur": 1.642
+  },
+  {
+   "file": "P53_IRA_1",
+   "t": 407.978,
+   "dur": 2.332
+  },
+  {
+   "file": "P53_HALO_1",
+   "t": 410.69,
+   "dur": 0.593
+  },
+  {
+   "file": "P53_IRA_2",
+   "t": 411.663,
+   "dur": 0.959
+  },
+  {
+   "file": "P53_HALO_2",
+   "t": 414.122,
+   "dur": 1.29
+  },
+  {
+   "file": "P53_HALO_3",
+   "t": 415.732,
+   "dur": 2.46
+  },
+  {
+   "file": "P54_N_1",
+   "t": 418.442,
+   "dur": 4.007
+  },
+  {
+   "file": "P54_N_2",
+   "t": 422.769,
+   "dur": 1.049
+  },
+  {
+   "file": "P54_N_3",
+   "t": 424.138,
+   "dur": 1.447
+  }
+ ],
+ "silences": [
+  {
+   "scene": "P02",
+   "start": 5.55,
+   "end": 6.35,
+   "kind": "true"
+  },
+  {
+   "scene": "P16",
+   "start": 101.2,
+   "end": 101.8,
+   "kind": "faint room tone"
+  },
+  {
+   "scene": "P26",
+   "start": 170.69,
+   "end": 171.5,
+   "kind": "faint room tone"
+  },
+  {
+   "scene": "P33",
+   "start": 228.54,
+   "end": 229.54,
+   "kind": "true"
+  },
+  {
+   "scene": "P37",
+   "start": 260.76,
+   "end": 261.56,
+   "kind": "faint room tone"
+  },
+  {
+   "scene": "P53",
+   "start": 412.62,
+   "end": 414.12,
+   "kind": "true"
+  },
+  {
+   "scene": "P54",
+   "start": 425.58,
+   "end": 427.08,
+   "kind": "true"
+  }
+ ]
+}
