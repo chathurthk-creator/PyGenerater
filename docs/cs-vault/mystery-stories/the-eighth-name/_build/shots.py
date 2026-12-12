@@ -27,20 +27,20 @@ CHARACTERS = {
     "KABIR": (
         "Detective Kabir Sen: an original fictional Indian man, 42, lean build, 5'10\", medium-brown skin, "
         "short black hair greying at the temples, neatly trimmed salt-and-pepper beard, deep-set dark-brown "
-        "eyes with a permanent faint crease between the brows, a small healed scar on the left jawline. "
-        "Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey shirt, dark trousers, "
+        "eyes with a permanent faint crease between the brows. "
+        "Wardrobe (always): dark navy cotton field jacket over a plain charcoal-grey crew-neck T-shirt, dark trousers, "
         "steel-strapped wristwatch on the left wrist, worn brown leather shoulder bag. Calm, observant, tired."
     ),
     "LEENA_NOW": (
         "Leena Varma today: an original fictional Indian woman, 38, slim, medium height, wheatish-brown skin, "
-        "sharp cheekbones, dark-brown watchful eyes with faint shadows under them, a small mole just above "
-        "the left corner of her lip, chin-length black bob with a few early grey strands. Wardrobe (always): "
+        "sharp cheekbones, dark-brown watchful eyes with faint shadows under them, a small dark mole just above "
+        "the LEFT corner of her lip (viewer's right in a front view), chin-length black bob. Wardrobe (always): "
         "faded olive-green cotton kurta, dark-grey wool shawl, thin black-thread bracelet on the right wrist. "
         "Composed, exhausted, alert."
     ),
     "LEENA_2014": (
         "Leena Varma eleven years earlier: the SAME woman as REF_LEENA_NOW at 27 — same face shape, eyes, "
-        "cheekbones and the small mole above the left corner of her lip — with long black hair in a low "
+        "cheekbones and the small dark mole just above the LEFT corner of her lip (viewer's right in a front view) — with long black hair in a low "
         "braid, no grey. Wardrobe: crisp white office shirt, dark trousers, plain blue lanyard with a blank "
         "ID card, thin black-thread bracelet on the right wrist."
     ),
@@ -59,7 +59,7 @@ CHARACTERS = {
     "JOSEPH": (
         "Joseph D'Costa: an original fictional Anglo-Indian man, 70, thin and slightly stooped, fair-olive "
         "skin with age spots, receding white hair, clean-shaven, round wire-framed glasses, large knuckled "
-        "hands. Wardrobe (always): faded blue checked shirt, grey wool cardigan with one missing button, a "
+        "hands. Wardrobe (always): faded blue checked shirt, grey wool cardigan, a "
         "thin gold chain with a small cross. Guarded, kind, haunted."
     ),
     "SETHI": (
@@ -74,7 +74,7 @@ REFERENCES = [
     ("REF_KABIR", "Character reference sheet — Detective Kabir Sen", ["KABIR"],
      "A clean character reference sheet on a plain mid-grey studio backdrop, soft even key light: three "
      "views of the same man side by side — a front head-and-shoulders portrait, a three-quarter medium "
-     "shot, and a full-length standing view. Identical face, hair, beard, scar and clothes in every view."),
+     "shot, and a full-length standing view. Identical face, hair, beard and clothes in every view."),
     ("REF_LEENA_NOW", "Character reference sheet — Leena Varma (present day)", ["LEENA_NOW"],
      "A clean character reference sheet on a plain mid-grey studio backdrop, soft even key light: front "
      "head-and-shoulders portrait, left profile, three-quarter medium shot and full-length view of the same "
@@ -88,7 +88,7 @@ REFERENCES = [
      "head-and-shoulders portrait, three-quarter medium shot and full-length view of the same man. Identical "
      "face, moustache, glasses, ring and clothes in every view."),
     ("REF_MALIK_2014", "Character reference sheet — Dev Malik (eleven years earlier)", ["MALIK_2014"],
-     "Attach REF_MALIK_NOW. Front head-and-shoulders portrait and three-quarter medium shot in the plain "
+     "Attach REF_MALIK_NOW. Exactly the same face as the attached man — same round face shape, broad nose, heavy-lidded eyes and moustache shape — only younger, with darker hair and moustache. Front head-and-shoulders portrait and three-quarter medium shot in the plain "
      "khaki shirt, plus a medium shot in the brown leather jacket. Clearly the same man, eleven years younger."),
     ("REF_JOSEPH", "Character reference sheet — Joseph D'Costa", ["JOSEPH"],
      "A clean character reference sheet on a plain mid-grey studio backdrop, soft even key light: front "
@@ -107,10 +107,10 @@ REFERENCES = [
      "photo of a photo): seven Indian women of different ages (about 24 to 55), builds, skin tones and "
      "clothing — saree, salwar kameez, jeans and kurta, a cardigan, a formal blouse — standing in a loose "
      "line outside the arched red-brick facade of a Victorian-era Indian railway station on an overcast "
-     "afternoon, nobody smiling. Six stand close together; the seventh woman (Leena, from the reference) "
+     "afternoon, nobody smiling. None of the six wears a white shirt. Six stand close together; the seventh woman (Leena, from the reference) "
      "stands a step apart on the right, half-turned, the end of a dark dupatta and the shadow of a pillar "
-     "hiding half her face, holding a thick oxblood leather register against her chest. Natural 2010s "
-     "consumer-camera look, slight colour fade, no station signs or text."),
+     "hiding the left half of her face so it cannot be clearly seen, holding a thick oxblood leather register against her chest. Natural 2010s "
+     "consumer-camera look: slightly soft focus, muted faded colours, mild grain, no studio polish, no station signs or text."),
     ("REF_APARTMENT", "Location reference — Leena's safe-house apartment", [],
      "A bare one-room apartment on the edge of Bengaluru at night: grey-washed walls with paler rectangles "
      "where frames once hung, a plain wooden table, one wooden chair, a black metal desk lamp with a warm "
