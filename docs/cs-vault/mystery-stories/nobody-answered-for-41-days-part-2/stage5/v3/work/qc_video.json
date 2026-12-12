@@ -1,0 +1,245 @@
+{
+ "spec": {
+  "container": "mov,mp4,m4a,3gp,3g2,mj2",
+  "size_mb": 176.6,
+  "duration_s": 432.166992,
+  "video": {
+   "codec": "h264",
+   "profile": "High",
+   "width": 1920,
+   "height": 1080,
+   "dar": null,
+   "fps": "30/1",
+   "pix_fmt": "yuv420p",
+   "frames": 12967,
+   "duration_s": 432.166992,
+   "bitrate_kbps": 3171
+  },
+  "audio": {
+   "codec": "aac",
+   "profile": "LC",
+   "sample_rate": 48000,
+   "channels": 2,
+   "bitrate_kbps": 249,
+   "duration_s": 432.149
+  },
+  "av_duration_diff_ms": 18.0,
+  "expected_runtime_s": 432.235
+ },
+ "scene_order": [
+  "P01",
+  "P02",
+  "O1",
+  "O2",
+  "P03",
+  "P04",
+  "P05",
+  "P06",
+  "P08",
+  "P10",
+  "P11",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P18",
+  "P21",
+  "P22",
+  "P23",
+  "P24",
+  "P25",
+  "P26",
+  "P27",
+  "P28",
+  "P30",
+  "P31",
+  "P32",
+  "P33",
+  "P35",
+  "P36",
+  "P37",
+  "P38",
+  "P39",
+  "P40",
+  "P41",
+  "P42",
+  "P43",
+  "P44",
+  "P45",
+  "P46",
+  "P47",
+  "P48",
+  "P49",
+  "P50",
+  "P51",
+  "P52",
+  "P53",
+  "P54",
+  "E1"
+ ],
+ "scene_count": 48,
+ "blacks": [
+  {
+   "start": 6.26667,
+   "end": 7.6,
+   "scene": "P02",
+   "mean_luma": 1.0,
+   "max_luma": 3,
+   "dark_graphic_with_content": false,
+   "intended": true
+  },
+  {
+   "start": 21.2,
+   "end": 22.2,
+   "scene": "O1",
+   "mean_luma": 2.8,
+   "max_luma": 8,
+   "dark_graphic_with_content": false,
+   "intended": true
+  },
+  {
+   "start": 25.8333,
+   "end": 26.6,
+   "scene": "O2",
+   "mean_luma": 1.5,
+   "max_luma": 39,
+   "dark_graphic_with_content": false,
+   "intended": true
+  },
+  {
+   "start": 123.7,
+   "end": 124.5,
+   "scene": "P22",
+   "mean_luma": 6.2,
+   "max_luma": 136,
+   "dark_graphic_with_content": true,
+   "intended": true
+  },
+  {
+   "start": 388.4,
+   "end": 405.133,
+   "scene": "P52",
+   "mean_luma": 8.6,
+   "max_luma": 245,
+   "dark_graphic_with_content": true,
+   "intended": true
+  },
+  {
+   "start": 407.433,
+   "end": 407.733,
+   "scene": "P52",
+   "mean_luma": 5.8,
+   "max_luma": 237,
+   "dark_graphic_with_content": true,
+   "intended": true
+  },
+  {
+   "start": 426.667,
+   "end": 427.333,
+   "scene": "P54",
+   "mean_luma": 0.0,
+   "max_luma": 0,
+   "dark_graphic_with_content": false,
+   "intended": true
+  }
+ ],
+ "freezes": [
+  {
+   "start": 22.9333,
+   "end": 25.8333,
+   "scene": "O2",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  },
+  {
+   "start": 90.6333,
+   "end": 93.2667,
+   "scene": "P15",
+   "intended": true,
+   "why": "B: static (Stage 3)"
+  },
+  {
+   "start": 127.067,
+   "end": 131.4,
+   "scene": "P22",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  },
+  {
+   "start": 153.933,
+   "end": 156.333,
+   "scene": "P25",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  },
+  {
+   "start": 200.933,
+   "end": 208.0,
+   "scene": "P31",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  },
+  {
+   "start": 212.1,
+   "end": 216.333,
+   "scene": "P32",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  },
+  {
+   "start": 253.633,
+   "end": 258.0,
+   "scene": "P37",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  },
+  {
+   "start": 258.0,
+   "end": 261.567,
+   "scene": "P37",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  },
+  {
+   "start": 326.833,
+   "end": 332.267,
+   "scene": "P45",
+   "intended": true,
+   "why": "photo on the screen held before the slow cross-dissolve"
+  },
+  {
+   "start": 392.5,
+   "end": 399.767,
+   "scene": "P52",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  },
+  {
+   "start": 401.133,
+   "end": 404.0,
+   "scene": "P52",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  },
+  {
+   "start": 408.333,
+   "end": 417.967,
+   "scene": "P53",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  },
+  {
+   "start": 428.867,
+   "end": 430.867,
+   "scene": "E1",
+   "intended": true,
+   "why": "static or locked-off by design (Stage 3 camera column) or a held graphic"
+  }
+ ],
+ "loudness": {
+  "integrated_lufs": -14.3,
+  "lra_lu": 8.5,
+  "true_peak_dbfs": -1.4
+ },
+ "contact_sheet": "/home/user/PyGenerater/docs/cs-vault/mystery-stories/nobody-answered-for-41-days-part-2/stage5/v3/contact_sheet_v3.jpg"
+}
