@@ -42,7 +42,8 @@ def write_youtube_text(story: dict, tl, path: Path) -> None:
             "CHAPTERS\n" + "\n".join(chapters) + "\n\n"
             f"⚠ {story['disclaimer']}\n"
             "This is an original fictional crime thriller, not a documentary about any real case.\n\n"
-            "Narration: neural text-to-speech · Score & sound design: original, generated for this production.\n\n"
+            f"{story.get('narration_credit', 'Narration: neural text-to-speech')} · "
+            f"{story.get('music_credit', 'Score & sound design: original, generated for this production.')}\n\n"
             "#crimethriller #mysterystory #darkfiles #detectivestory #fiction\n")
     path.write_text(text, encoding="utf-8")
 
@@ -61,6 +62,11 @@ def main() -> int:
 
     t0 = time.time()
     story = json.loads(args.story.read_text(encoding="utf-8"))
+    if story.get("narration") == "recorded":
+        # Human-narrated production: never render the film with synthetic narration.
+        print("This story is narrated by human recordings (\"narration\": \"recorded\"). "
+              "Rendering waits for the voice takes to be integrated; TTS is not used for the film.")
+        return 2
     out = args.out / story["slug"]
     out.mkdir(parents=True, exist_ok=True)
 

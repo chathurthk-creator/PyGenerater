@@ -11,13 +11,20 @@ v1 (the 12:03 film you reviewed) is untouched: `stories/the_eighth_name.json` an
 | `02b_gemini_prompts_plain.txt` | The same prompts as plain text for copy-paste |
 | `03_soundtrack_cue_sheet.md` | Music cues with time ranges, silences, mix rules, SFX list |
 | `04_assets_and_edit_changes.md` | What you need to generate or supply, and every edit change |
+| `05_voice_recording_script.md` | **Your recording script**: every take with speaker, chapter, shot, approx. time, direction, and recording specs |
+| `05b_narrator_script.txt` / `05c_dialogue_script.txt` | Booth copies: narrator takes; dialogue grouped by character |
+| `05d_takes.csv` | Take list with the exact file name expected for each recording |
 | `music/LICENCE_EVIDENCE.md` | Licence record per track (Content ID column to confirm) |
 | `_build/` | `shots.py` (single source for shots and prompts), `build.py` (regenerates these files) |
 
-## Runtime (measured)
+## Narration: recorded by the channel owner
+
+All narration and character voices are **recorded by you**. No AI voice or text-to-speech is used in the film. The times in these documents come from a synthetic *timing guide* used only to plan the edit. It is never mixed into the video, and everything is re-timed to your recordings once they arrive.
+
+## Runtime (timing guide)
 
 - Intro **0:20.0** · story **10:00.8** · outro **0:15.0** · **total 10:35.8**
-- Narration 1247 words at **143.1 wpm** (v1: 1,451 words)
+- Narration 1247 words, planned at **143.1 wpm** (v1: 1,451 words). Final runtime follows your recorded pace.
 
 ## Chapters (YouTube)
 

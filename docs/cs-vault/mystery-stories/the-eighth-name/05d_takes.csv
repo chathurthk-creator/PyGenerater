@@ -1,0 +1,156 @@
+take,approx_video_time,chapter,shot,speaker,text,direction,file_name
+T001,0:21.2,I · The Package,P01,NARRATOR,"At 2:17 in the morning, a detective received a package containing a hotel register.","Hook. Low, unhurried, close to the mic.",T001_NARRATOR.wav
+T002,0:27.5,I · The Package,P02,NARRATOR,There was no return address. No letter. No explanation.,,T002_NARRATOR.wav
+T003,0:33.4,I · The Package,P03,NARRATOR,Just an old leather-bound register from a hotel closed for nearly twenty years.,,T003_NARRATOR.wav
+T004,0:39.5,I · The Package,P04,NARRATOR,"On one page, seven names in neat handwriting.",,T004_NARRATOR.wav
+T005,0:43.3,I · The Package,P04,NARRATOR,Seven different women.,,T005_NARRATOR.wav
+T006,0:45.0,I · The Package,P04,NARRATOR,Seven different dates.,,T006_NARRATOR.wav
+T007,0:46.7,I · The Package,P04,NARRATOR,Three different cities.,,T007_NARRATOR.wav
+T008,0:48.5,I · The Package,P05,NARRATOR,"Every name had been written with the same pen pressure, the same slant, the same unusual crossed T.",,T008_NARRATOR.wav
+T009,0:55.4,I · The Package,P06,NARRATOR,"And beside the seventh name, someone had written a sentence:",,T009_NARRATOR.wav
+T010,0:59.9,I · The Package,P06,NARRATOR (reading the note),"If you find the eighth, do not let her leave.","Read as a written warning, quieter, deliberate.",T010_NARRATOR.wav
+T011,1:03.6,I · The Package,P07,NARRATOR,Detective Kabir Sen had spent fourteen years on murders and disappearances.,,T011_NARRATOR.wav
+T012,1:09.3,I · The Package,P07,NARRATOR,He had never investigated a woman with seven identities.,,T012_NARRATOR.wav
+T013,1:13.5,I · The Package,P08,NARRATOR,And according to every official record…,,T013_NARRATOR.wav
+T014,1:16.7,I · The Package,P08,NARRATOR,She had never existed at all.,Let it land. Beat before 'at all'.,T014_NARRATOR.wav
+T015,1:20.9,II · Seven Names,P09,NARRATOR,Kabir began with the register.,,T015_NARRATOR.wav
+T016,1:23.1,II · Seven Names,P10,NARRATOR,"Three entries came from a Bengaluru hotel, two from a Kolkata guesthouse, two from a small hotel in Prague.",,T016_NARRATOR.wav
+T017,1:30.9,II · Seven Names,P11,NARRATOR,Anika Roy.,,T017_NARRATOR.wav
+T018,1:32.0,II · Seven Names,P11,NARRATOR,Maya Fernandes.,,T018_NARRATOR.wav
+T019,1:33.5,II · Seven Names,P11,NARRATOR,Sara Thomas.,,T019_NARRATOR.wav
+T020,1:34.9,II · Seven Names,P11,NARRATOR,Nisha Kapoor.,,T020_NARRATOR.wav
+T021,1:36.0,II · Seven Names,P11,NARRATOR,Elena Varga.,,T021_NARRATOR.wav
+T022,1:37.1,II · Seven Names,P11,NARRATOR,Rhea Dutta.,,T022_NARRATOR.wav
+T023,1:38.2,II · Seven Names,P11,NARRATOR,"And finally, Isabel Novak.",,T023_NARRATOR.wav
+T024,1:41.0,II · Seven Names,P12,NARRATOR,Different nationalities. Different professions. Different passport numbers.,,T024_NARRATOR.wav
+T025,1:47.3,II · Seven Names,P13,NARRATOR,Yet all seven entries carried the same signature.,,T025_NARRATOR.wav
+T026,1:51.2,II · Seven Names,P14,NARRATOR,Some names belonged to real people. Others had no traceable identity.,,T026_NARRATOR.wav
+T027,1:57.1,II · Seven Names,P15,NARRATOR,But the strangest discovery came when he compared the dates.,,T027_NARRATOR.wav
+T028,2:01.5,II · Seven Names,P15b,NARRATOR,"Every time one of these women checked into a hotel, someone connected to a financial fraud investigation vanished within forty-eight hours.",,T028_NARRATOR.wav
+T029,2:10.6,II · Seven Names,P16,NARRATOR,Not murdered.,,T029_NARRATOR.wav
+T030,2:11.9,II · Seven Names,P16,NARRATOR,Not officially reported missing.,,T030_NARRATOR.wav
+T031,2:14.2,II · Seven Names,P16,NARRATOR,Simply gone.,"Flat, final.",T031_NARRATOR.wav
+T032,2:15.7,II · Seven Names,P17,NARRATOR,A banker in Bengaluru.,,T032_NARRATOR.wav
+T033,2:17.6,II · Seven Names,P18,NARRATOR,An accountant in Kolkata.,,T033_NARRATOR.wav
+T034,2:19.6,II · Seven Names,P19,NARRATOR,A financial consultant in Prague.,,T034_NARRATOR.wav
+T035,2:22.2,II · Seven Names,P20,NARRATOR,Three people connected to a company that had collapsed after billions disappeared.,,T035_NARRATOR.wav
+T036,2:27.8,II · Seven Names,P21,NARRATOR,Kabir realised this was not a missing-person case.,,T036_NARRATOR.wav
+T037,2:31.6,II · Seven Names,P21,NARRATOR,Someone had been moving people.,Quiet realisation.,T037_NARRATOR.wav
+T038,2:34.2,II · Seven Names,P21,NARRATOR,And the seven names were the only trail left behind.,,T038_NARRATOR.wav
+T039,2:39.5,III · The Hotel Room,P22,NARRATOR,Kabir travelled to Kolkata.,,T039_NARRATOR.wav
+T040,2:41.8,III · The Hotel Room,P23,NARRATOR,"The guesthouse was now a storage building. Its owner, Joseph D'Costa, refused to speak at first.",,T040_NARRATOR.wav
+T041,2:49.6,III · The Hotel Room,P24,NARRATOR,"But when Kabir showed him the register, Joseph went silent.",,T041_NARRATOR.wav
+T042,2:53.9,III · The Hotel Room,P24,NARRATOR,He recognised the handwriting.,,T042_NARRATOR.wav
+T043,2:56.4,III · The Hotel Room,P25,JOSEPH,"She always came alone,",,T043_JOSEPH.wav
+T044,2:58.4,III · The Hotel Room,P25,NARRATOR,he said.,,T044_NARRATOR.wav
+T045,2:59.3,III · The Hotel Room,P25,JOSEPH,Never used the same name twice. Never stayed more than one night.,,T045_JOSEPH.wav
+T046,3:05.5,III · The Hotel Room,P26,KABIR,Did you ever see her face?,,T046_KABIR.wav
+T047,3:08.1,III · The Hotel Room,P26,NARRATOR,Kabir asked.,,T047_NARRATOR.wav
+T048,3:09.3,III · The Hotel Room,P27,NARRATOR,Joseph hesitated.,,T048_NARRATOR.wav
+T049,3:11.1,III · The Hotel Room,P27,JOSEPH,Yes. But I don't think I saw the same face every time.,"Unsettled, almost to himself.",T049_JOSEPH.wav
+T050,3:16.6,III · The Hotel Room,P28,NARRATOR,"She always asked for a room facing the street. She never ordered food, never made calls from the lobby.",,T050_NARRATOR.wav
+T051,3:24.7,III · The Hotel Room,P29,NARRATOR,"Before leaving, she always asked the same question:",,T051_NARRATOR.wav
+T052,3:28.5,III · The Hotel Room,P29,"LEENA (the woman, remembered)",Has anyone come looking for me?,"Whisper-soft, wary; a memory.",T052_LEENA.wav
+T053,3:31.2,III · The Hotel Room,P30,NARRATOR,"On her final visit, she left an envelope behind the mirror.",,T053_NARRATOR.wav
+T054,3:35.8,III · The Hotel Room,P31,NARRATOR,Joseph had kept it ever since.,,T054_NARRATOR.wav
+T055,3:39.5,III · The Hotel Room,P32,NARRATOR,Inside was a photograph.,,T055_NARRATOR.wav
+T056,3:41.8,III · The Hotel Room,P32,NARRATOR,It showed seven women standing outside a railway station.,,T056_NARRATOR.wav
+T057,3:45.9,III · The Hotel Room,P33,NARRATOR,"On the back, someone had written:",,T057_NARRATOR.wav
+T058,3:48.5,III · The Hotel Room,P33,NARRATOR (reading the inscription),Seven names. Seven lives. Nobody gets to choose who remembers them.,"Gentle, reading handwriting.",T058_NARRATOR.wav
+T059,3:55.2,III · The Hotel Room,P34,NARRATOR,One woman stood slightly apart from the others.,,T059_NARRATOR.wav
+T060,3:58.8,III · The Hotel Room,P34,NARRATOR,Her face was partially hidden.,,T060_NARRATOR.wav
+T061,4:01.1,III · The Hotel Room,P34,NARRATOR,But she was holding the same leather register.,,T061_NARRATOR.wav
+T062,4:05.8,IV · The Connection,P35,NARRATOR,"Back in Bengaluru, a forensic analyst examined the photograph.",,T062_NARRATOR.wav
+T063,4:10.3,IV · The Connection,P36,NARRATOR,The seven women were not the same person.,,T063_NARRATOR.wav
+T064,4:13.2,IV · The Connection,P36,NARRATOR,They were seven different people.,,T064_NARRATOR.wav
+T065,4:15.4,IV · The Connection,P37,NARRATOR,But one person had written every entry.,,T065_NARRATOR.wav
+T066,4:18.4,IV · The Connection,P37,NARRATOR,Someone had made seven women look like one.,,T066_NARRATOR.wav
+T067,4:21.9,IV · The Connection,P37,NARRATOR,Why?,One word. Genuine question.,T067_NARRATOR.wav
+T068,4:23.0,IV · The Connection,P38,NARRATOR,"The three missing staff had all worked for Meridian Global, a company accused of moving money through shell companies abroad.",,T068_NARRATOR.wav
+T069,4:31.0,IV · The Connection,P39,NARRATOR,"Its director, Vikram Sethi, had disappeared before the investigation reached court.",,T069_NARRATOR.wav
+T070,4:37.3,IV · The Connection,P40,NARRATOR,But the files contained one overlooked detail.,,T070_NARRATOR.wav
+T071,4:40.7,IV · The Connection,P41,NARRATOR,"A junior records officer, Leena Varma, had reported irregularities months before the collapse.",,T071_NARRATOR.wav
+T072,4:47.6,IV · The Connection,P42,NARRATOR,Her complaint had vanished.,,T072_NARRATOR.wav
+T073,4:49.6,IV · The Connection,P42,NARRATOR,Her employment record had been deleted.,,T073_NARRATOR.wav
+T074,4:52.6,IV · The Connection,P42,NARRATOR,Her apartment had been cleared.,,T074_NARRATOR.wav
+T075,4:54.9,IV · The Connection,P43,NARRATOR,And her family had been told she had moved abroad.,,T075_NARRATOR.wav
+T076,4:59.1,IV · The Connection,P44,NARRATOR,"Kabir searched for her. No passport record, no bank activity, no confirmed sighting in eleven years.",,T076_NARRATOR.wav
+T077,5:07.8,IV · The Connection,P45,NARRATOR,But one old photograph from her employment file looked familiar.,,T077_NARRATOR.wav
+T078,5:12.4,IV · The Connection,P45,NARRATOR,It was the woman standing apart in the railway-station photograph.,,T078_NARRATOR.wav
+T079,5:16.8,IV · The Connection,P46,NARRATOR,Leena Varma.,Recognition. Quiet.,T079_NARRATOR.wav
+T080,5:18.4,IV · The Connection,P46,NARRATOR,The woman who had never existed was beginning to take shape.,,T080_NARRATOR.wav
+T081,5:24.3,V · The Eighth Name,P47,NARRATOR,Kabir returned to the register.,,T081_NARRATOR.wav
+T082,5:26.4,V · The Eighth Name,P48,NARRATOR,He examined the page under angled light.,,T082_NARRATOR.wav
+T083,5:29.7,V · The Eighth Name,P48,NARRATOR,"Beneath the seventh entry was a faint indentation, left by writing on a page that had since been removed.",,T083_NARRATOR.wav
+T084,5:37.3,V · The Eighth Name,P49,NARRATOR,A forensic technician recovered the marks.,,T084_NARRATOR.wav
+T085,5:40.2,V · The Eighth Name,P50,NARRATOR,An eighth name appeared.,Hushed. Music drops out here.,T085_NARRATOR.wav
+T086,5:42.7,V · The Eighth Name,P50,NARRATOR,Leena Varma.,"The name, slow and clear.",T086_NARRATOR.wav
+T087,5:44.4,V · The Eighth Name,P50,NARRATOR,But beside it was a date.,,T087_NARRATOR.wav
+T088,5:46.6,V · The Eighth Name,P50,NARRATOR,A date from three days in the future.,,T088_NARRATOR.wav
+T089,5:49.8,V · The Eighth Name,P51,NARRATOR,"The package had come from an abandoned storage unit, rented under the name of a man who had died six years earlier.",,T089_NARRATOR.wav
+T090,5:58.0,V · The Eighth Name,P52,NARRATOR,He traced the storage unit's access records.,,T090_NARRATOR.wav
+T091,6:01.2,V · The Eighth Name,P52,NARRATOR,One person had entered it repeatedly over the previous month.,,T091_NARRATOR.wav
+T092,6:05.9,V · The Eighth Name,P53,NARRATOR,A retired police officer.,,T092_NARRATOR.wav
+T093,6:08.1,V · The Eighth Name,P53,NARRATOR,Inspector Dev Malik.,Weight on the name.,T093_NARRATOR.wav
+T094,6:10.2,V · The Eighth Name,P54,NARRATOR,Kabir knew the name.,,T094_NARRATOR.wav
+T095,6:11.7,V · The Eighth Name,P55,NARRATOR,"Malik had led the original Meridian investigation eleven years earlier, and retired soon after it collapsed.",,T095_NARRATOR.wav
+T096,6:20.7,V · The Eighth Name,P56,NARRATOR,"That evening, Malik did not deny knowing Leena.",,T096_NARRATOR.wav
+T097,6:24.3,V · The Eighth Name,P57,NARRATOR,He poured two cups of tea and said:,,T097_NARRATOR.wav
+T098,6:27.0,V · The Eighth Name,P58,MALIK,"She wasn't a criminal, Kabir. She was a witness. She discovered that Meridian was using stolen identities to move money and hide the people who controlled it.","Warm, reasonable, practised.",T098_MALIK.wav
+T099,6:39.7,V · The Eighth Name,P59,KABIR,Why seven names?,,T099_KABIR.wav
+T100,6:41.3,V · The Eighth Name,P60,MALIK,Because seven people agreed to testify. Their real identities were compromised. Leena helped them disappear before they could be silenced.,,T100_MALIK.wav
+T101,6:52.2,V · The Eighth Name,P61,NARRATOR,Kabir looked at the photograph.,,T101_NARRATOR.wav
+T102,6:54.4,V · The Eighth Name,P61,KABIR,So the woman in the register wasn't one woman.,,T102_KABIR.wav
+T103,6:57.7,V · The Eighth Name,P61,NARRATOR,Malik nodded.,,T103_NARRATOR.wav
+T104,6:59.0,V · The Eighth Name,P62,MALIK,She was a name they all used when they needed to communicate without exposing themselves. The face changed. The name changed. The handwriting didn't.,,T104_MALIK.wav
+T105,7:11.1,V · The Eighth Name,P63,KABIR,Who wrote it?,,T105_KABIR.wav
+T106,7:12.1,V · The Eighth Name,P63,MALIK,Leena.,,T106_MALIK.wav
+T107,7:13.3,V · The Eighth Name,P64,NARRATOR,Kabir asked why the register had been sent now.,,T107_NARRATOR.wav
+T108,7:16.7,V · The Eighth Name,P64,NARRATOR,Malik looked away.,,T108_NARRATOR.wav
+T109,7:18.5,V · The Eighth Name,P64,MALIK,Because someone has found her.,"Low, avoiding eye contact.",T109_MALIK.wav
+T110,7:22.5,VI · The Final Address,P65,NARRATOR,Malik gave him an address on the edge of Bengaluru.,,T110_NARRATOR.wav
+T111,7:26.2,VI · The Final Address,P65,NARRATOR,Kabir arrived just before midnight.,,T111_NARRATOR.wav
+T112,7:29.1,VI · The Final Address,P66,NARRATOR,The door was unlocked.,,T112_NARRATOR.wav
+T113,7:31.1,VI · The Final Address,P67,NARRATOR,"Inside, the apartment was almost empty.",,T113_NARRATOR.wav
+T114,7:34.3,VI · The Final Address,P67,NARRATOR,A table. A chair. A desk lamp.,,T114_NARRATOR.wav
+T115,7:38.4,VI · The Final Address,P67,NARRATOR,And a woman standing beside the window.,,T115_NARRATOR.wav
+T116,7:41.3,VI · The Final Address,P68,NARRATOR,"She was older than the photograph, her hair shorter, her face worn by years of watching every passing car.",,T116_NARRATOR.wav
+T117,7:49.4,VI · The Final Address,P69,KABIR,Leena Varma?,,T117_KABIR.wav
+T118,7:50.7,VI · The Final Address,P69,NARRATOR,Kabir asked.,,T118_NARRATOR.wav
+T119,7:52.4,VI · The Final Address,P70,NARRATOR,She turned.,,T119_NARRATOR.wav
+T120,7:53.6,VI · The Final Address,P70,LEENA,I haven't used that name in eleven years.,"Tired, steady, not afraid.",T120_LEENA.wav
+T121,7:57.3,VI · The Final Address,P71,NARRATOR,Kabir placed the photograph on the table.,,T121_NARRATOR.wav
+T122,8:00.1,VI · The Final Address,P71,KABIR,Seven identities. Seven people. Why send me the register?,,T122_KABIR.wav
+T123,8:05.9,VI · The Final Address,P72,NARRATOR,Leena looked at him.,,T123_NARRATOR.wav
+T124,8:07.6,VI · The Final Address,P72,LEENA,Because the eighth name wasn't mine.,Calm. The twist line: no drama in the voice.,T124_LEENA.wav
+T125,8:11.7,VI · The Final Address,P73,NARRATOR,She opened a drawer and removed a second photograph.,,T125_NARRATOR.wav
+T126,8:15.6,VI · The Final Address,P74,NARRATOR,"It showed Dev Malik beside Vikram Sethi, Meridian's missing director.",,T126_NARRATOR.wav
+T127,8:20.7,VI · The Final Address,P75,NARRATOR,On the back was a date.,,T127_NARRATOR.wav
+T128,8:22.5,VI · The Final Address,P75,NARRATOR,The day the original investigation had been closed.,,T128_NARRATOR.wav
+T129,8:26.4,VI · The Final Address,P76,NARRATOR,Kabir understood.,,T129_NARRATOR.wav
+T130,8:28.0,VI · The Final Address,P76,NARRATOR,Malik had not merely protected the witnesses.,,T130_NARRATOR.wav
+T131,8:31.2,VI · The Final Address,P76,NARRATOR,He had helped the people behind the fraud identify them.,,T131_NARRATOR.wav
+T132,8:35.3,VI · The Final Address,P77,NARRATOR,Leena had created the register to keep the seven witnesses' new identities safe. Malik had stolen a copy.,,T132_NARRATOR.wav
+T133,8:43.4,VI · The Final Address,P78,NARRATOR,"Now he had sent it to Kabir, knowing Leena was about to expose him.",,T133_NARRATOR.wav
+T134,8:48.7,VI · The Final Address,P79,NARRATOR,The eighth name was not a new identity.,,T134_NARRATOR.wav
+T135,8:51.9,VI · The Final Address,P79,NARRATOR,It was the name of the person who had betrayed all seven.,,T135_NARRATOR.wav
+T136,8:56.5,VI · The Final Address,P79,NARRATOR,Dev Malik.,"After a silence. Name only, cold.",T136_NARRATOR.wav
+T137,8:59.3,VII · The Last Entry,P80,NARRATOR,Kabir called for backup.,,T137_NARRATOR.wav
+T138,9:01.0,VII · The Last Entry,P81,NARRATOR,"But before the officers arrived, Leena handed him a small memory card.",,T138_NARRATOR.wav
+T139,9:06.2,VII · The Last Entry,P81b,NARRATOR,"It held the Meridian records, payment trails and recordings linking Malik to the cover-up.",,T139_NARRATOR.wav
+T140,9:12.6,VII · The Last Entry,P81b,NARRATOR,The evidence was enough to reopen the investigation.,,T140_NARRATOR.wav
+T141,9:16.4,VII · The Last Entry,P82,KABIR,Why didn't you come forward earlier?,,T141_KABIR.wav
+T142,9:19.4,VII · The Last Entry,P82,NARRATOR,Kabir asked.,,T142_NARRATOR.wav
+T143,9:20.8,VII · The Last Entry,P82b,NARRATOR,Leena looked at the photograph of the seven women.,,T143_NARRATOR.wav
+T144,9:24.3,VII · The Last Entry,P82b,LEENA,"Because every time I gave them a name, someone used it to find another person.","Quiet grief, matter-of-fact.",T144_LEENA.wav
+T145,9:30.5,VII · The Last Entry,P83,NARRATOR,"Outside, police sirens approached.",,T145_NARRATOR.wav
+T146,9:33.5,VII · The Last Entry,P84,NARRATOR,Kabir looked down at the register one final time.,,T146_NARRATOR.wav
+T147,9:37.2,VII · The Last Entry,P84b,NARRATOR,Seven names had been used to protect seven lives.,,T147_NARRATOR.wav
+T148,9:41.0,VII · The Last Entry,P84b,NARRATOR,The eighth had been used to expose the man who tried to erase them.,,T148_NARRATOR.wav
+T149,9:46.1,VII · The Last Entry,P85,NARRATOR,"By morning, Malik was in custody, the Meridian case was reopened, and Leena Varma gave a statement under her real name.",,T149_NARRATOR.wav
+T150,9:55.0,VII · The Last Entry,P86,NARRATOR,"For eleven years, investigators had searched for a woman who never existed.",,T150_NARRATOR.wav
+T151,10:00.8,VII · The Last Entry,P87,NARRATOR,They had followed seven identities across three cities.,,T151_NARRATOR.wav
+T152,10:05.0,VII · The Last Entry,P88,NARRATOR,But the truth was simpler.,,T152_NARRATOR.wav
+T153,10:07.5,VII · The Last Entry,P88,NARRATOR,The woman was never the mystery.,,T153_NARRATOR.wav
+T154,10:09.9,VII · The Last Entry,P89,NARRATOR,The mystery was who had been writing her name.,Slow. Final reveal.,T154_NARRATOR.wav
+T155,10:13.7,VII · The Last Entry,P90,NARRATOR,And the eighth name was the one they should have investigated first.,Closing line. Room to breathe at the end.,T155_NARRATOR.wav

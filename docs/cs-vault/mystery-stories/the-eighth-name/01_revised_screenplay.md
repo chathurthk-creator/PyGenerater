@@ -1,6 +1,6 @@
 # THE EIGHTH NAME — Revised screenplay (v2)
 
-- **Story runtime:** 10:00.8 (measured from the synthesised narration, not estimated)
+- **Story runtime:** about 10:00.8 (timing guide at 143 wpm; the film is re-timed to your recordings)
 - **Video:** intro 0:00–0:20 · story 0:20–10:21 · outro 10:21–10:36 · **total 10:35.8**
 - **Narration:** 1247 words (v1: 1,451; cut 204) · 8.7 min of speech · **143.1 wpm** · pauses scaled to 0.58 of the v1 values
 - Times below are **video time** (including the 20 s intro). `▸` marks a spoken quote.

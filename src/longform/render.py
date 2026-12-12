@@ -308,7 +308,8 @@ class Brand:
         tmp = ImageDraw.Draw(Image.new("L", (1, 1)))
         self.disc = [_text_rgba(l, f, (190, 184, 170), shadow=False) for l in V.wrap(tmp, story["disclaimer"], f, 1300)]
         self.bg = np.asarray(V.dark_bg(41, (8, 9, 12), (24, 22, 20)).resize((W, H)), np.float32)
-        credits = ["Written & produced by CS VAULT", "Narration: neural text-to-speech voice",
+        credits = ["Written & produced by CS VAULT",
+                   story.get("narration_credit", "Narration: neural text-to-speech voice"),
                    "Original score & sound design: generated for this production",
                    "All characters, companies and events are fictional."]
         self.end_title = _text_rgba(story["title"], V.font("serif", 110, "Bold"), (240, 232, 214))

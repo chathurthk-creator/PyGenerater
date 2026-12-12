@@ -1,0 +1,431 @@
+THE EIGHTH NAME — NARRATOR takes (file: T###_NARRATOR.wav)
+
+
+=== CHAPTER I · THE PACKAGE ===
+
+T001  ~0:21  P01  NARRATOR:
+      At 2:17 in the morning, a detective received a package containing a hotel register.   [Hook. Low, unhurried, close to the mic.]
+
+T002  ~0:28  P02  NARRATOR:
+      There was no return address. No letter. No explanation.
+
+T003  ~0:33  P03  NARRATOR:
+      Just an old leather-bound register from a hotel closed for nearly twenty years.
+
+T004  ~0:40  P04  NARRATOR:
+      On one page, seven names in neat handwriting.
+
+T005  ~0:43  P04  NARRATOR:
+      Seven different women.
+
+T006  ~0:45  P04  NARRATOR:
+      Seven different dates.
+
+T007  ~0:47  P04  NARRATOR:
+      Three different cities.
+
+T008  ~0:49  P05  NARRATOR:
+      Every name had been written with the same pen pressure, the same slant, the same unusual crossed T.
+
+T009  ~0:55  P06  NARRATOR:
+      And beside the seventh name, someone had written a sentence:
+
+T010  ~1:00  P06  NARRATOR (reading the note):
+      If you find the eighth, do not let her leave.   [Read as a written warning, quieter, deliberate.]
+
+T011  ~1:04  P07  NARRATOR:
+      Detective Kabir Sen had spent fourteen years on murders and disappearances.
+
+T012  ~1:09  P07  NARRATOR:
+      He had never investigated a woman with seven identities.
+
+T013  ~1:14  P08  NARRATOR:
+      And according to every official record…
+
+T014  ~1:17  P08  NARRATOR:
+      She had never existed at all.   [Let it land. Beat before 'at all'.]
+
+
+=== CHAPTER II · SEVEN NAMES ===
+
+T015  ~1:21  P09  NARRATOR:
+      Kabir began with the register.
+
+T016  ~1:23  P10  NARRATOR:
+      Three entries came from a Bengaluru hotel, two from a Kolkata guesthouse, two from a small hotel in Prague.
+
+T017  ~1:31  P11  NARRATOR:
+      Anika Roy.
+
+T018  ~1:32  P11  NARRATOR:
+      Maya Fernandes.
+
+T019  ~1:34  P11  NARRATOR:
+      Sara Thomas.
+
+T020  ~1:35  P11  NARRATOR:
+      Nisha Kapoor.
+
+T021  ~1:36  P11  NARRATOR:
+      Elena Varga.
+
+T022  ~1:37  P11  NARRATOR:
+      Rhea Dutta.
+
+T023  ~1:38  P11  NARRATOR:
+      And finally, Isabel Novak.
+
+T024  ~1:41  P12  NARRATOR:
+      Different nationalities. Different professions. Different passport numbers.
+
+T025  ~1:47  P13  NARRATOR:
+      Yet all seven entries carried the same signature.
+
+T026  ~1:51  P14  NARRATOR:
+      Some names belonged to real people. Others had no traceable identity.
+
+T027  ~1:57  P15  NARRATOR:
+      But the strangest discovery came when he compared the dates.
+
+T028  ~2:01  P15b  NARRATOR:
+      Every time one of these women checked into a hotel, someone connected to a financial fraud investigation vanished within forty-eight hours.
+
+T029  ~2:11  P16  NARRATOR:
+      Not murdered.
+
+T030  ~2:12  P16  NARRATOR:
+      Not officially reported missing.
+
+T031  ~2:14  P16  NARRATOR:
+      Simply gone.   [Flat, final.]
+
+T032  ~2:16  P17  NARRATOR:
+      A banker in Bengaluru.
+
+T033  ~2:18  P18  NARRATOR:
+      An accountant in Kolkata.
+
+T034  ~2:20  P19  NARRATOR:
+      A financial consultant in Prague.
+
+T035  ~2:22  P20  NARRATOR:
+      Three people connected to a company that had collapsed after billions disappeared.
+
+T036  ~2:28  P21  NARRATOR:
+      Kabir realised this was not a missing-person case.
+
+T037  ~2:32  P21  NARRATOR:
+      Someone had been moving people.   [Quiet realisation.]
+
+T038  ~2:34  P21  NARRATOR:
+      And the seven names were the only trail left behind.
+
+
+=== CHAPTER III · THE HOTEL ROOM ===
+
+T039  ~2:39  P22  NARRATOR:
+      Kabir travelled to Kolkata.
+
+T040  ~2:42  P23  NARRATOR:
+      The guesthouse was now a storage building. Its owner, Joseph D'Costa, refused to speak at first.
+
+T041  ~2:50  P24  NARRATOR:
+      But when Kabir showed him the register, Joseph went silent.
+
+T042  ~2:54  P24  NARRATOR:
+      He recognised the handwriting.
+
+T044  ~2:58  P25  NARRATOR:
+      he said.
+
+T047  ~3:08  P26  NARRATOR:
+      Kabir asked.
+
+T048  ~3:09  P27  NARRATOR:
+      Joseph hesitated.
+
+T050  ~3:17  P28  NARRATOR:
+      She always asked for a room facing the street. She never ordered food, never made calls from the lobby.
+
+T051  ~3:25  P29  NARRATOR:
+      Before leaving, she always asked the same question:
+
+T053  ~3:31  P30  NARRATOR:
+      On her final visit, she left an envelope behind the mirror.
+
+T054  ~3:36  P31  NARRATOR:
+      Joseph had kept it ever since.
+
+T055  ~3:39  P32  NARRATOR:
+      Inside was a photograph.
+
+T056  ~3:42  P32  NARRATOR:
+      It showed seven women standing outside a railway station.
+
+T057  ~3:46  P33  NARRATOR:
+      On the back, someone had written:
+
+T058  ~3:48  P33  NARRATOR (reading the inscription):
+      Seven names. Seven lives. Nobody gets to choose who remembers them.   [Gentle, reading handwriting.]
+
+T059  ~3:55  P34  NARRATOR:
+      One woman stood slightly apart from the others.
+
+T060  ~3:59  P34  NARRATOR:
+      Her face was partially hidden.
+
+T061  ~4:01  P34  NARRATOR:
+      But she was holding the same leather register.
+
+
+=== CHAPTER IV · THE CONNECTION ===
+
+T062  ~4:06  P35  NARRATOR:
+      Back in Bengaluru, a forensic analyst examined the photograph.
+
+T063  ~4:10  P36  NARRATOR:
+      The seven women were not the same person.
+
+T064  ~4:13  P36  NARRATOR:
+      They were seven different people.
+
+T065  ~4:15  P37  NARRATOR:
+      But one person had written every entry.
+
+T066  ~4:18  P37  NARRATOR:
+      Someone had made seven women look like one.
+
+T067  ~4:22  P37  NARRATOR:
+      Why?   [One word. Genuine question.]
+
+T068  ~4:23  P38  NARRATOR:
+      The three missing staff had all worked for Meridian Global, a company accused of moving money through shell companies abroad.
+
+T069  ~4:31  P39  NARRATOR:
+      Its director, Vikram Sethi, had disappeared before the investigation reached court.
+
+T070  ~4:37  P40  NARRATOR:
+      But the files contained one overlooked detail.
+
+T071  ~4:41  P41  NARRATOR:
+      A junior records officer, Leena Varma, had reported irregularities months before the collapse.
+
+T072  ~4:48  P42  NARRATOR:
+      Her complaint had vanished.
+
+T073  ~4:50  P42  NARRATOR:
+      Her employment record had been deleted.
+
+T074  ~4:53  P42  NARRATOR:
+      Her apartment had been cleared.
+
+T075  ~4:55  P43  NARRATOR:
+      And her family had been told she had moved abroad.
+
+T076  ~4:59  P44  NARRATOR:
+      Kabir searched for her. No passport record, no bank activity, no confirmed sighting in eleven years.
+
+T077  ~5:08  P45  NARRATOR:
+      But one old photograph from her employment file looked familiar.
+
+T078  ~5:12  P45  NARRATOR:
+      It was the woman standing apart in the railway-station photograph.
+
+T079  ~5:17  P46  NARRATOR:
+      Leena Varma.   [Recognition. Quiet.]
+
+T080  ~5:18  P46  NARRATOR:
+      The woman who had never existed was beginning to take shape.
+
+
+=== CHAPTER V · THE EIGHTH NAME ===
+
+T081  ~5:24  P47  NARRATOR:
+      Kabir returned to the register.
+
+T082  ~5:26  P48  NARRATOR:
+      He examined the page under angled light.
+
+T083  ~5:30  P48  NARRATOR:
+      Beneath the seventh entry was a faint indentation, left by writing on a page that had since been removed.
+
+T084  ~5:37  P49  NARRATOR:
+      A forensic technician recovered the marks.
+
+T085  ~5:40  P50  NARRATOR:
+      An eighth name appeared.   [Hushed. Music drops out here.]
+
+T086  ~5:43  P50  NARRATOR:
+      Leena Varma.   [The name, slow and clear.]
+
+T087  ~5:44  P50  NARRATOR:
+      But beside it was a date.
+
+T088  ~5:47  P50  NARRATOR:
+      A date from three days in the future.
+
+T089  ~5:50  P51  NARRATOR:
+      The package had come from an abandoned storage unit, rented under the name of a man who had died six years earlier.
+
+T090  ~5:58  P52  NARRATOR:
+      He traced the storage unit's access records.
+
+T091  ~6:01  P52  NARRATOR:
+      One person had entered it repeatedly over the previous month.
+
+T092  ~6:06  P53  NARRATOR:
+      A retired police officer.
+
+T093  ~6:08  P53  NARRATOR:
+      Inspector Dev Malik.   [Weight on the name.]
+
+T094  ~6:10  P54  NARRATOR:
+      Kabir knew the name.
+
+T095  ~6:12  P55  NARRATOR:
+      Malik had led the original Meridian investigation eleven years earlier, and retired soon after it collapsed.
+
+T096  ~6:21  P56  NARRATOR:
+      That evening, Malik did not deny knowing Leena.
+
+T097  ~6:24  P57  NARRATOR:
+      He poured two cups of tea and said:
+
+T101  ~6:52  P61  NARRATOR:
+      Kabir looked at the photograph.
+
+T103  ~6:58  P61  NARRATOR:
+      Malik nodded.
+
+T107  ~7:13  P64  NARRATOR:
+      Kabir asked why the register had been sent now.
+
+T108  ~7:17  P64  NARRATOR:
+      Malik looked away.
+
+
+=== CHAPTER VI · THE FINAL ADDRESS ===
+
+T110  ~7:23  P65  NARRATOR:
+      Malik gave him an address on the edge of Bengaluru.
+
+T111  ~7:26  P65  NARRATOR:
+      Kabir arrived just before midnight.
+
+T112  ~7:29  P66  NARRATOR:
+      The door was unlocked.
+
+T113  ~7:31  P67  NARRATOR:
+      Inside, the apartment was almost empty.
+
+T114  ~7:34  P67  NARRATOR:
+      A table. A chair. A desk lamp.
+
+T115  ~7:38  P67  NARRATOR:
+      And a woman standing beside the window.
+
+T116  ~7:41  P68  NARRATOR:
+      She was older than the photograph, her hair shorter, her face worn by years of watching every passing car.
+
+T118  ~7:51  P69  NARRATOR:
+      Kabir asked.
+
+T119  ~7:52  P70  NARRATOR:
+      She turned.
+
+T121  ~7:57  P71  NARRATOR:
+      Kabir placed the photograph on the table.
+
+T123  ~8:06  P72  NARRATOR:
+      Leena looked at him.
+
+T125  ~8:12  P73  NARRATOR:
+      She opened a drawer and removed a second photograph.
+
+T126  ~8:16  P74  NARRATOR:
+      It showed Dev Malik beside Vikram Sethi, Meridian's missing director.
+
+T127  ~8:21  P75  NARRATOR:
+      On the back was a date.
+
+T128  ~8:23  P75  NARRATOR:
+      The day the original investigation had been closed.
+
+T129  ~8:26  P76  NARRATOR:
+      Kabir understood.
+
+T130  ~8:28  P76  NARRATOR:
+      Malik had not merely protected the witnesses.
+
+T131  ~8:31  P76  NARRATOR:
+      He had helped the people behind the fraud identify them.
+
+T132  ~8:35  P77  NARRATOR:
+      Leena had created the register to keep the seven witnesses' new identities safe. Malik had stolen a copy.
+
+T133  ~8:43  P78  NARRATOR:
+      Now he had sent it to Kabir, knowing Leena was about to expose him.
+
+T134  ~8:49  P79  NARRATOR:
+      The eighth name was not a new identity.
+
+T135  ~8:52  P79  NARRATOR:
+      It was the name of the person who had betrayed all seven.
+
+T136  ~8:56  P79  NARRATOR:
+      Dev Malik.   [After a silence. Name only, cold.]
+
+
+=== CHAPTER VII · THE LAST ENTRY ===
+
+T137  ~8:59  P80  NARRATOR:
+      Kabir called for backup.
+
+T138  ~9:01  P81  NARRATOR:
+      But before the officers arrived, Leena handed him a small memory card.
+
+T139  ~9:06  P81b  NARRATOR:
+      It held the Meridian records, payment trails and recordings linking Malik to the cover-up.
+
+T140  ~9:13  P81b  NARRATOR:
+      The evidence was enough to reopen the investigation.
+
+T142  ~9:19  P82  NARRATOR:
+      Kabir asked.
+
+T143  ~9:21  P82b  NARRATOR:
+      Leena looked at the photograph of the seven women.
+
+T145  ~9:31  P83  NARRATOR:
+      Outside, police sirens approached.
+
+T146  ~9:34  P84  NARRATOR:
+      Kabir looked down at the register one final time.
+
+T147  ~9:37  P84b  NARRATOR:
+      Seven names had been used to protect seven lives.
+
+T148  ~9:41  P84b  NARRATOR:
+      The eighth had been used to expose the man who tried to erase them.
+
+T149  ~9:46  P85  NARRATOR:
+      By morning, Malik was in custody, the Meridian case was reopened, and Leena Varma gave a statement under her real name.
+
+T150  ~9:55  P86  NARRATOR:
+      For eleven years, investigators had searched for a woman who never existed.
+
+T151  ~10:01  P87  NARRATOR:
+      They had followed seven identities across three cities.
+
+T152  ~10:05  P88  NARRATOR:
+      But the truth was simpler.
+
+T153  ~10:07  P88  NARRATOR:
+      The woman was never the mystery.
+
+T154  ~10:10  P89  NARRATOR:
+      The mystery was who had been writing her name.   [Slow. Final reveal.]
+
+T155  ~10:14  P90  NARRATOR:
+      And the eighth name was the one they should have investigated first.   [Closing line. Room to breathe at the end.]
+

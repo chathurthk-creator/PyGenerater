@@ -6,6 +6,7 @@ Nothing below has been rendered. The final edit starts only after you approve th
 
 | # | Asset | From | Status |
 |---|---|---|---|
+| 0 | **Voice recordings**: all narration and character dialogue, 155 takes (`T###_SPEAKER.wav`) | You, using `05_voice_recording_script.md` | **To record.** No AI narration or TTS anywhere in the film |
 | 1 | 10 reference images (`REF_KABIR` … `REF_APARTMENT`) | Gemini, Part A of `02_gemini_image_package.md` | **To generate first** |
 | 2 | 85 scene images (`P01` … `P90`; P10 is three images `P10a/b/c`) | Gemini, Part B | To generate after the references are approved |
 | 3 | Track 5 MP3: *Dark Cinematic*, Pixabay 628051 | https://pixabay.com/music/ambient-dark-cinematic-628051/ | **Not received.** You listed five tracks but uploaded four. Please upload `ambient-dark-cinematic-628051.mp3` |
@@ -43,6 +44,8 @@ Nothing below has been rendered. The final edit starts only after you approve th
 - One type family for all on-screen text (Inter for subtitles and labels, Playfair Display for chapter titles), one fade-in/out style (0.4 s).
 - The small "CS VAULT · DARK FILES | FICTION" corner tag is removed (no watermark). The fiction disclaimer stays as a card straight after the intro, plus the credits and the description.
 
+**Voice:** your recordings replace all synthetic narration. On receipt: (1) check every take against `05d_takes.csv` (missing, duplicate or clipped takes are reported back to you, never filled in with TTS); (2) trim breaths and clicks and keep natural pauses; (3) assemble the takes in script order, with pause lengths following the v2 direction; (4) re-time every shot, graphic, subtitle and music cue to your actual delivery; (5) re-measure the runtime. If your pace runs long or short, I adjust the pauses first, and only then propose any further script changes, for your approval.
+
 **Sound:** see `03_soundtrack_cue_sheet.md`. The procedural v1 score is replaced by the licensed Pixabay cues; synthesised layers remain only where the plan says so (sub rumble in Chapter V, and SFX fallbacks).
 
 ## 4. Final QC checklist (run before delivery)
@@ -50,7 +53,7 @@ Nothing below has been rendered. The final edit starts only after you approve th
 | Area | Check |
 |---|---|
 | Runtime | Intro 20.0 s · story about 10:00 · outro 15.0 s · total about 10:35 |
-| Narration | 140–145 wpm (measured 143.1), every line present, no clipped words |
+| Narration | Your recordings only (no TTS), all 155 takes present, natural and clear, no clipped words, consistent tone across sessions; pace measured and reported |
 | Loudness | -14 LUFS integrated ±0.5, true peak ≤ -1.0 dBTP, no clipping |
 | Music | Below narration everywhere (ducking), no volume jumps at cue joins, only the planned silences (automatic gap scan) |
 | Sync | Subtitles and graphics checked against the word timings; SRT regenerated from the final timeline |

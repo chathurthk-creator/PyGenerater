@@ -42,8 +42,9 @@ Track sources are cut on musical phrase boundaries and joined with 2–3 s equal
 | 8:54.9–8:56.5 | '…betrayed all seven.' → 'Dev Malik.' | Climax cuts to silence; impact on 'Dev Malik' |
 | 10:08.9–10:09.9 | Before 'The mystery was who had been writing her name.' | Brief silence, then piano |
 
-## Mix rules
+## Mix rules (built around your recorded voice)
 
+- Voice chain, kept transparent so your voice sounds natural: high-pass at 70–80 Hz, gentle de-ess, light 2:1 compression, short room-tone fills between takes. No pitch change, no AI enhancement.
 - Narration always foreground: music ducks automatically about 8 dB under speech (40 ms attack, 450 ms release) and recovers in pauses.
 - Each track is levelled to a common loudness before the cue mix, so cue changes never jump in volume.
 - Impacts: at most one per reveal (7 in the whole film). No whooshes, no repeated heartbeat loops.

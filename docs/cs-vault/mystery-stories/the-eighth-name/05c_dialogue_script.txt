@@ -1,0 +1,71 @@
+THE EIGHTH NAME — DIALOGUE takes by character (file: T###_SPEAKER.wav)
+
+
+=== KABIR ===
+
+T046  ~3:05  P26  KABIR:
+      Did you ever see her face?
+
+T099  ~6:40  P59  KABIR:
+      Why seven names?
+
+T102  ~6:54  P61  KABIR:
+      So the woman in the register wasn't one woman.
+
+T105  ~7:11  P63  KABIR:
+      Who wrote it?
+
+T117  ~7:49  P69  KABIR:
+      Leena Varma?
+
+T122  ~8:00  P71  KABIR:
+      Seven identities. Seven people. Why send me the register?
+
+T141  ~9:16  P82  KABIR:
+      Why didn't you come forward earlier?
+
+
+=== JOSEPH ===
+
+T043  ~2:56  P25  JOSEPH:
+      She always came alone,
+
+T045  ~2:59  P25  JOSEPH:
+      Never used the same name twice. Never stayed more than one night.
+
+T049  ~3:11  P27  JOSEPH:
+      Yes. But I don't think I saw the same face every time.   [Unsettled, almost to himself.]
+
+
+=== MALIK ===
+
+T098  ~6:27  P58  MALIK:
+      She wasn't a criminal, Kabir. She was a witness. She discovered that Meridian was using stolen identities to move money and hide the people who controlled it.   [Warm, reasonable, practised.]
+
+T100  ~6:41  P60  MALIK:
+      Because seven people agreed to testify. Their real identities were compromised. Leena helped them disappear before they could be silenced.
+
+T104  ~6:59  P62  MALIK:
+      She was a name they all used when they needed to communicate without exposing themselves. The face changed. The name changed. The handwriting didn't.
+
+T106  ~7:12  P63  MALIK:
+      Leena.
+
+T109  ~7:18  P64  MALIK:
+      Because someone has found her.   [Low, avoiding eye contact.]
+
+
+=== LEENA ===
+
+T052  ~3:28  P29  LEENA (the woman, remembered):
+      Has anyone come looking for me?   [Whisper-soft, wary; a memory.]
+
+T120  ~7:54  P70  LEENA:
+      I haven't used that name in eleven years.   [Tired, steady, not afraid.]
+
+T124  ~8:08  P72  LEENA:
+      Because the eighth name wasn't mine.   [Calm. The twist line: no drama in the voice.]
+
+T144  ~9:24  P82b  LEENA:
+      Because every time I gave them a name, someone used it to find another person.   [Quiet grief, matter-of-fact.]
+

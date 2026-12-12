@@ -99,7 +99,7 @@ REF_CHAR = {"REF_KABIR": "KABIR", "REF_LEENA_NOW": "LEENA_NOW", "REF_LEENA_2014"
 # ── 01 screenplay ────────────────────────────────────────────────────────────
 def screenplay():
     o = ["# THE EIGHTH NAME — Revised screenplay (v2)", "",
-         f"- **Story runtime:** {ts(STORY, True)} (measured from the synthesised narration, not estimated)",
+         f"- **Story runtime:** about {ts(STORY, True)} (timing guide at 143 wpm; the film is re-timed to your recordings)",
          f"- **Video:** intro 0:00–0:20 · story 0:20–{ts(INTRO + STORY)} · outro {ts(INTRO + STORY)}–{ts(TOTAL)} · "
          f"**total {ts(TOTAL, True)}**",
          f"- **Narration:** {WORDS} words (v1: 1,451; cut {1451 - WORDS}) · {SPEECH / 60:.1f} min of speech · "
@@ -287,8 +287,9 @@ def soundtrack():
           f"| {ts(v(105), True)} | 'Because someone has found her.' | Hard stop, 1 s of room tone |",
           f"| {ts(v(130) + 3, True)}–{ts(v(131), True)} | '…betrayed all seven.' → 'Dev Malik.' | Climax cuts to silence; impact on 'Dev Malik' |",
           f"| {ts(v(148) - 1.0, True)}–{ts(v(148), True)} | Before 'The mystery was who had been writing her name.' | Brief silence, then piano |", "",
-          "## Mix rules", "",
-          "- Narration always foreground: music ducks automatically about 8 dB under speech (40 ms attack, 450 ms release) and recovers in pauses.",
+          "## Mix rules (built around your recorded voice)", "",
+          "- Voice chain, kept transparent so your voice sounds natural: high-pass at 70–80 Hz, gentle de-ess, light 2:1 compression, short room-tone fills between takes. No pitch change, no AI enhancement.",
+         "- Narration always foreground: music ducks automatically about 8 dB under speech (40 ms attack, 450 ms release) and recovers in pauses.",
           "- Each track is levelled to a common loudness before the cue mix, so cue changes never jump in volume.",
           "- Impacts: at most one per reveal (7 in the whole film). No whooshes, no repeated heartbeat loops.",
           "- Final master: -14 LUFS integrated, true peak ≤ -1 dBTP, checked automatically, plus a silence-gap scan that excludes the planned silences.", "",
@@ -325,11 +326,18 @@ def readme():
          "| `02b_gemini_prompts_plain.txt` | The same prompts as plain text for copy-paste |",
          "| `03_soundtrack_cue_sheet.md` | Music cues with time ranges, silences, mix rules, SFX list |",
          "| `04_assets_and_edit_changes.md` | What you need to generate or supply, and every edit change |",
+         "| `05_voice_recording_script.md` | **Your recording script**: every take with speaker, chapter, shot, approx. time, direction, and recording specs |",
+         "| `05b_narrator_script.txt` / `05c_dialogue_script.txt` | Booth copies: narrator takes; dialogue grouped by character |",
+         "| `05d_takes.csv` | Take list with the exact file name expected for each recording |",
          "| `music/LICENCE_EVIDENCE.md` | Licence record per track (Content ID column to confirm) |",
          "| `_build/` | `shots.py` (single source for shots and prompts), `build.py` (regenerates these files) |", "",
-         f"## Runtime (measured)", "",
+         "## Narration: recorded by the channel owner", "",
+         "All narration and character voices are **recorded by you**. No AI voice or text-to-speech is used in "
+         "the film. The times in these documents come from a synthetic *timing guide* used only to plan the "
+         "edit. It is never mixed into the video, and everything is re-timed to your recordings once they arrive.", "",
+         f"## Runtime (timing guide)", "",
          f"- Intro **0:20.0** · story **{ts(STORY, True)}** · outro **0:15.0** · **total {ts(TOTAL, True)}**",
-         f"- Narration {WORDS} words at **{WORDS / SPEECH * 60:.1f} wpm** (v1: 1,451 words)", "",
+         f"- Narration {WORDS} words, planned at **{WORDS / SPEECH * 60:.1f} wpm** (v1: 1,451 words). Final runtime follows your recorded pace.", "",
          "## Chapters (YouTube)", "", "| Time | Chapter |", "|---|---|", "| 0:00 | CS VAULT |", chap,
          f"| {ts(INTRO + STORY)} | Credits |", ""]
     (DOC / "00_README.md").write_text("\n".join(o) + "\n")
