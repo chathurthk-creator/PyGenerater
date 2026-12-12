@@ -54,7 +54,7 @@ SESSIONS = [
  ("H", "The scar in the dark", ["REF_IRA", "S09", "S33"], ["P33"], None),
  ("I", "HALO close-ups", ["S25", "REF_HALO"], ["P36", "P53"], None),
  ("J", "The suit locker", ["S08", "S10", "REF_IRA_SUIT", "REF_IRA"], ["P43"], None),
- ("K", "After the climax: bracelet and bar", ["A:P44", "S17", "REF_IRA", "REF_RECORDER"], ["P45", "P46"], "P44 approved (Session F)"),
+ ("K", "After the climax: bracelet and bar", ["A:P44", "S17", "REF_IRA"], ["P45", "P46"], "P44 approved (Session F)"),  # REF_RECORDER dropped: recorder decision 12 Dec 2026
  ("L", "The last shot: window and horizon", ["S27", "A:P07", "REF_HORIZON"], ["P54"], None),
 ]
 # Where a 07 attachment is not in the session set, the image it is replaced by (None = dropped, unused in the text).
@@ -63,6 +63,7 @@ SUBST = {
  "P23": {"S01": "S10"}, "P27": {"S01": "REF_HALO"}, "P18": {"S34": "S19", "REF_HALO": None},
  "P28": {"S01": "A:P08", "S10": "A:P08"}, "P29": {"S01": "A:P08"}, "P44": {"S01": "A:P08"}, "P47": {"S01": "A:P08"},
  "P54": {"REF_MERIDIAN": "A:P07"},
+ "P46": {"REF_RECORDER": None},  # recorder decision 12 Dec 2026: the approved P44 is the recorder reference
 }
 NO_HELMET = "No space helmet or EVA suit anywhere in the room (in Part 2 the suit is only ever seen hanging in the locker)."
 EXTRA_AVOID = {"P20": NO_HELMET, "P25a": NO_HELMET, "P35": NO_HELMET, "P38": NO_HELMET, "P11": NO_HELMET, "P40": NO_HELMET}
@@ -70,6 +71,7 @@ EXTRA_SUBJECT = {
  "P54": " The mast, dish, Earth, beacon and gas giant look exactly as in the approved exterior frame Image 2.",
  "P28": " The nook and desk are the ones in Image 2.",
  "P47": " The nook, desk, monitors and ring are exactly as in Image 2.",
+ "P46": " The recorder is exactly the one in Image 1: black and armoured, the domed amber seal on its top, two fans, the small display and the burnt-orange stripes.",
 }
 STYLE_OVERRIDE = {
  "P15a": ("Photorealistic, matching the approved family photograph in Image 1 exactly: warm domestic bedside-lamp light, "
@@ -82,6 +84,8 @@ TEXT_FIX = {
  "P54": [("as S27;", "as Image 1;")],
  "P45": [("Same light as P44.", "Same light as Image 1.")],
 }
+RECORDER_CANON = ("The recorder as in the approved P44 (Part 2 canon from 12 Dec 2026: black armoured box, domed amber seal on top, two fans, "
+                  "small display, burnt-orange stripes; replaces REF_RECORDER), its seal intact.")
 SHADOWS = " Shadows stay cold blue-black, never brown or sepia, even where a warm lamp is in shot."
 
 # ---------------------------------------------------------------- classification
@@ -178,7 +182,8 @@ def must_not_change(f):
     if is_station(f): out.append("Part 1 look: cold blue-black shadows, one warm amber accent; HALO only as the amber ring.")
     if has_ira(f) or "hand" in f["subject"].lower() or "wrist" in f["subject"].lower():
         out.append("Ira's canonical look (REF_IRA); her face never clearly visible; the thin twisted red-and-white bracelet on her LEFT wrist.")
-    if "RECORDER" in " ".join(frame_refs(f)[2]): out.append("The recorder exactly as REF_RECORDER, its amber seal intact.")
+    if "RECORDER" in " ".join(frame_refs(f)[2]) or "P44" in d:
+        out.append(RECORDER_CANON)
     if "REF_WALL" in frame_refs(f)[2]: out.append("The bunk wall exactly as REF_WALL (right panel): items, order, one red circle, no pencil marks.")
     if "REF_MEERA_PHOTO" in frame_refs(f)[2]: out.append("The approved REF_MEERA_PHOTO is never redesigned.")
     if "REF_HORIZON" in frame_refs(f)[2]: out.append("The horizon stays empty: no light, signal or structure on it.")
@@ -372,7 +377,7 @@ C = ["# Part 2 · Stage 4b — Generation checklist and tracker (all 38 frames)\
 - HALO only as the amber ring in a matte black round housing with a tiny lens; steady; never red; no face or avatar.
 - Station look: cold blue-black shadows (no brown or sepia drift), one warm amber accent, film grain, shallow depth of field.
 - Rooms match Part 1 and the approved Part 2 frames: console nook (P08/S01), ring wall (S24/S26/S31), galley (S05/S18), bunk room (S19/S34), suit locker (S08/S10), exterior (P07/REF_HORIZON).
-- Recorder exactly REF_RECORDER, seal intact in every frame. Bunk wall exactly REF_WALL right panel. Horizon empty.
+- Recorder: the approved Part 2 design of P28/P29/P35/P44/P47 (domed amber seal on top, two fans; canonical from 12 Dec 2026, replacing REF_RECORDER), seal intact in every frame. Bunk wall exactly REF_WALL right panel. Horizon empty.
 - No helmet or EVA suit outside the suit locker.
 """,
      "## Acceptance checklist per remaining frame\n"]

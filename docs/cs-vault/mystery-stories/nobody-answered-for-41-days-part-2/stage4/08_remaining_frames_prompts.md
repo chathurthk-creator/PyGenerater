@@ -31,7 +31,7 @@
 | **H** · The scar in the dark | P33 | 1 REF_IRA · 2 S09 · 3 S33 | — |
 | **I** · HALO close-ups | P36, P53 | 1 S25 · 2 REF_HALO | — |
 | **J** · The suit locker | P43 | 1 S08 · 2 S10 · 3 REF_IRA_SUIT · 4 REF_IRA | — |
-| **K** · After the climax: bracelet and bar | P45, P46 | 1 approved P44 · 2 S17 · 3 REF_IRA · 4 REF_RECORDER | P44 approved (Session F) |
+| **K** · After the climax: bracelet and bar | P45, P46 | 1 approved P44 · 2 S17 · 3 REF_IRA | P44 approved (Session F) |
 | **L** · The last shot: window and horizon | P54 | 1 S27 · 2 approved P07 · 3 REF_HORIZON | — |
 
 ## Frame index (script order)
@@ -1057,7 +1057,7 @@ AVOID: Do not show the whole recorder clearly; no text on its display. No readab
 - Avoid: Do not show the whole recorder clearly; no text on its display. (plus the standard list in the prompt)
 - Keep: Continuity with the approved P08: room, desk, monitors, ring and light.
 - Keep: Part 1 look: cold blue-black shadows, one warm amber accent; HALO only as the amber ring.
-- Keep: The recorder exactly as REF_RECORDER, its amber seal intact.
+- Keep: The recorder as in the approved P44 (Part 2 canon from 12 Dec 2026: black armoured box, domed amber seal on top, two fans, small display, burnt-orange stripes; replaces REF_RECORDER), its seal intact.
 
 **9. Type:** New generation anchored on an approved frame. Final file: `stage4/scenes/P28.webp`.
 
@@ -1122,7 +1122,7 @@ AVOID: No face. Seal intact. No text on the display. No readable text, letters o
 - Keep: Continuity with the approved P08: room, desk, monitors, ring and light.
 - Keep: Part 1 look: cold blue-black shadows, one warm amber accent; HALO only as the amber ring.
 - Keep: Ira's canonical look (REF_IRA); her face never clearly visible; the thin twisted red-and-white bracelet on her LEFT wrist.
-- Keep: The recorder exactly as REF_RECORDER, its amber seal intact.
+- Keep: The recorder as in the approved P44 (Part 2 canon from 12 Dec 2026: black armoured box, domed amber seal on top, two fans, small display, burnt-orange stripes; replaces REF_RECORDER), its seal intact.
 
 **9. Type:** New generation anchored on an approved frame. Final file: `stage4/scenes/P29.webp`.
 
@@ -1259,7 +1259,7 @@ AVOID: No face. No other light sources. No space helmet or EVA suit anywhere in 
 - Avoid: No face. No other light sources. No space helmet or EVA suit anywhere in the room (in Part 2 the suit is only ever seen hanging in the locker). (plus the standard list in the prompt)
 - Keep: Part 1 look: cold blue-black shadows, one warm amber accent; HALO only as the amber ring.
 - Keep: Ira's canonical look (REF_IRA); her face never clearly visible; the thin twisted red-and-white bracelet on her LEFT wrist.
-- Keep: The recorder exactly as REF_RECORDER, its amber seal intact.
+- Keep: The recorder as in the approved P44 (Part 2 canon from 12 Dec 2026: black armoured box, domed amber seal on top, two fans, small display, burnt-orange stripes; replaces REF_RECORDER), its seal intact.
 
 **9. Type:** New generation. Final file: `stage4/scenes/P35.webp`.
 
@@ -1669,7 +1669,7 @@ AVOID: No face. The seal is not broken. No sparks. No readable text, letters or 
 - Keep: Continuity with the approved P08: room, desk, monitors, ring and light.
 - Keep: Part 1 look: cold blue-black shadows, one warm amber accent; HALO only as the amber ring.
 - Keep: Ira's canonical look (REF_IRA); her face never clearly visible; the thin twisted red-and-white bracelet on her LEFT wrist.
-- Keep: The recorder exactly as REF_RECORDER, its amber seal intact.
+- Keep: The recorder as in the approved P44 (Part 2 canon from 12 Dec 2026: black armoured box, domed amber seal on top, two fans, small display, burnt-orange stripes; replaces REF_RECORDER), its seal intact.
 
 **9. Type:** New generation anchored on an approved frame. Final file: `stage4/scenes/P44.webp`.
 
@@ -1705,7 +1705,7 @@ AVOID: No face. The seal is not broken. No sparks. No readable text, letters or 
 
 ```
 FORMAT: 16:9 landscape, 1920x1080 or larger, cinematic composition with clear negative space. One single image, no panels, no captions.
-REFERENCE IMAGES: Images 1-4 were uploaded at the start of this chat (Session K). For this frame use:
+REFERENCE IMAGES: Images 1-3 were uploaded at the start of this chat (Session K). For this frame use:
 - Image 1: your APPROVED Part 2 frame P44: under the console desk, the pry bar against the recorder's intact amber seal (approve it before this frame).
 - Image 2: Part 1 frame: Ira's hands on the keyboard, the thin twisted red-and-white bracelet.
 - Image 3: Part 1 character sheet of Ira: face, hair, station clothes and the red-and-white thread bracelet on her LEFT wrist (a multi-panel design sheet: use it for design only).
@@ -1725,7 +1725,6 @@ AVOID: No face. Bracelet unchanged. No readable text, letters or numbers anywher
 | 1 | `stage4/scenes/P44.webp` | your APPROVED Part 2 frame P44: under the console desk, the pry bar against the recorder's intact amber seal (approve it before this frame) | ✓ |
 | 2 | `stage4/part1_sources/S17.webp` | Part 1 frame: Ira's hands on the keyboard, the thin twisted red-and-white bracelet | ✓ |
 | 3 | `stage4/part1_sources/REF_IRA.webp` | Part 1 character sheet of Ira: face, hair, station clothes and the red-and-white thread bracelet on her LEFT wrist | ✓ |
-| 4 | `stage4/references/REF_RECORDER.webp` | approved reference of the mission recorder |  |
 
 **7. Continuity:**
 - Character: Wrist, bracelet, fingers and sleeve cuff only.
@@ -1737,6 +1736,7 @@ AVOID: No face. Bracelet unchanged. No readable text, letters or numbers anywher
 - Keep: Continuity with the approved P44: set, light and design.
 - Keep: Part 1 look: cold blue-black shadows, one warm amber accent; HALO only as the amber ring.
 - Keep: Ira's canonical look (REF_IRA); her face never clearly visible; the thin twisted red-and-white bracelet on her LEFT wrist.
+- Keep: The recorder as in the approved P44 (Part 2 canon from 12 Dec 2026: black armoured box, domed amber seal on top, two fans, small display, burnt-orange stripes; replaces REF_RECORDER), its seal intact.
 
 **9. Type:** New generation anchored on an approved frame + video-edit reuse. Stage 3: 'REUSE P14 in screen frame + NEW · P45'. The approved photo as screen wallpaper is composited in the video edit; P45 itself is the bracelet on the bar, anchored on the approved P44. Final file: `stage4/scenes/P45.webp`.
 
@@ -1769,13 +1769,12 @@ AVOID: No face. Bracelet unchanged. No readable text, letters or numbers anywher
 
 ```
 FORMAT: 16:9 landscape, 1920x1080 or larger, cinematic composition with clear negative space. One single image, no panels, no captions.
-REFERENCE IMAGES: Images 1-4 were uploaded at the start of this chat (Session K). For this frame use:
+REFERENCE IMAGES: Images 1-3 were uploaded at the start of this chat (Session K). For this frame use:
 - Image 1: your APPROVED Part 2 frame P44: under the console desk, the pry bar against the recorder's intact amber seal (approve it before this frame).
 - Image 3: Part 1 character sheet of Ira: face, hair, station clothes and the red-and-white thread bracelet on her LEFT wrist (a multi-panel design sheet: use it for design only).
-- Image 4: approved reference of the mission recorder (a multi-panel design sheet: use it for design only).
 Use them as exact design references; do not redesign anything. Do not use any image generated earlier in this chat as a reference.
 VISUAL STYLE: Photorealistic cinematic science-fiction film still, grounded near-future realism (worn, practical, lived-in hardware, like a real research station, not glossy), shot on a full-frame cinema camera with anamorphic lenses, shallow depth of field, subtle film grain, soft halation around light sources. Colour palette: cold blue-black shadows and blue-white ice, with a single warm amber accent from the station AI's ring light; the gas giant in muted cream, ochre and rust bands. Match the look of the attached Part 1 frames. Shadows stay cold blue-black, never brown or sepia, even where a warm lamp is in shot.
-SUBJECT: At floor level under the console desk (as in Image 1): the heavy steel pry bar lies on the metal deck grating. Ira's LEFT hand rests on it lightly, about to let go, the bracelet on her wrist. In the background, out of focus, the mission recorder with its amber seal intact.
+SUBJECT: At floor level under the console desk (as in Image 1): the heavy steel pry bar lies on the metal deck grating. Ira's LEFT hand rests on it lightly, about to let go, the bracelet on her wrist. In the background, out of focus, the mission recorder with its amber seal intact. The recorder is exactly the one in Image 1: black and armoured, the domed amber seal on its top, two fans, the small display and the burnt-orange stripes.
 CAMERA: Static, lens at floor level, 50 mm; bar diagonal across the lower frame.
 IN FRAME: Hand, wrist, bracelet only.
 LIGHT AND ATMOSPHERE: Night; ring amber from above; cold grating.
@@ -1789,7 +1788,6 @@ AVOID: No face. Seal intact. No readable text, letters or numbers anywhere (scre
 | 1 | `stage4/scenes/P44.webp` | your APPROVED Part 2 frame P44: under the console desk, the pry bar against the recorder's intact amber seal (approve it before this frame) | ✓ |
 | 2 | `stage4/part1_sources/S17.webp` | Part 1 frame: Ira's hands on the keyboard, the thin twisted red-and-white bracelet |  |
 | 3 | `stage4/part1_sources/REF_IRA.webp` | Part 1 character sheet of Ira: face, hair, station clothes and the red-and-white thread bracelet on her LEFT wrist | ✓ |
-| 4 | `stage4/references/REF_RECORDER.webp` | approved reference of the mission recorder | ✓ |
 
 **7. Continuity:**
 - Character: Hand, wrist, bracelet only.
@@ -1801,7 +1799,7 @@ AVOID: No face. Seal intact. No readable text, letters or numbers anywhere (scre
 - Keep: Continuity with the approved P44: set, light and design.
 - Keep: Part 1 look: cold blue-black shadows, one warm amber accent; HALO only as the amber ring.
 - Keep: Ira's canonical look (REF_IRA); her face never clearly visible; the thin twisted red-and-white bracelet on her LEFT wrist.
-- Keep: The recorder exactly as REF_RECORDER, its amber seal intact.
+- Keep: The recorder as in the approved P44 (Part 2 canon from 12 Dec 2026: black armoured box, domed amber seal on top, two fans, small display, burnt-orange stripes; replaces REF_RECORDER), its seal intact.
 
 **9. Type:** New generation anchored on an approved frame. Uses the approved P44 as Image 1 so bar, grating and recorder match. Final file: `stage4/scenes/P46.webp`.
 
@@ -1870,7 +1868,7 @@ AVOID: No face. No readable text. No readable text, letters or numbers anywhere 
 - Keep: Continuity with the approved P08: room, desk, monitors, ring and light.
 - Keep: Part 1 look: cold blue-black shadows, one warm amber accent; HALO only as the amber ring.
 - Keep: Ira's canonical look (REF_IRA); her face never clearly visible; the thin twisted red-and-white bracelet on her LEFT wrist.
-- Keep: The recorder exactly as REF_RECORDER, its amber seal intact.
+- Keep: The recorder as in the approved P44 (Part 2 canon from 12 Dec 2026: black armoured box, domed amber seal on top, two fans, small display, burnt-orange stripes; replaces REF_RECORDER), its seal intact.
 
 **9. Type:** New generation anchored on an approved frame + video-edit addition. Her statement and the progress text are added in the video edit. Final file: `stage4/scenes/P47.webp`.
 

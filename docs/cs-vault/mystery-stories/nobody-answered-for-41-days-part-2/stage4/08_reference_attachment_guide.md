@@ -22,21 +22,21 @@ Every reference the remaining frames need, verified on 9 Dec 2026. Paths are rep
 | S19 | `stage4/part1_sources/S19.webp` | Part 1 frame: Ira in her bunk in the dark, the bunk-room HALO ring | Part 1 original | ✅ opens; Part 1 original (byte-identical to the Part 1 file) | 1672x941 | cc1b36fb59aa | P18 | D |
 | S05 | `stage4/part1_sources/S05.webp` | Part 1 frame: the galley, Ira from behind, HALO ring by the window | Part 1 original | ✅ opens; Part 1 original (byte-identical to the Part 1 file) | 1671x941 | 7174f4c26388 | P24, P49 | E |
 | S18 | `stage4/part1_sources/S18.webp` | Part 1 frame: the chessboard on the galley table | Part 1 original | ✅ opens; Part 1 original (byte-identical to the Part 1 file) | 1672x941 | a9db7a793218 | P24, P49 | E |
-| REF_RECORDER | `stage4/references/REF_RECORDER.webp` | approved reference of the mission recorder | approved reference | ✅ opens; approved Stage 4a reference, unchanged since commit 1c23c3d | 1672x941 | 6d9b2ccbea69 | P28, P29, P35, P44, P47, P46 | F, K |
+| REF_RECORDER | `stage4/references/REF_RECORDER.webp` | approved reference of the mission recorder | approved reference | ✅ opens; approved Stage 4a reference, unchanged since commit 1c23c3d | 1672x941 | 6d9b2ccbea69 | P28, P29, P35, P44, P47 | F |
 | approved P08 | `stage4/scenes/P08.webp` | your APPROVED Part 2 frame P08: the console nook at night seen from behind Ira (round porthole left, three monitors on the steel desk, HALO's ring on the wall at the right) | approved frame (reuse) | ✅ opens; approved Part 2 frame, unchanged since commit 28692ee | 1920x1080 | f25982d5c253 | P28, P29, P44, P47 | F |
 | S30 | `stage4/part1_sources/S30.webp` | Part 1 frame: wide, Ira on the floor beneath HALO, blanket, very still | Part 1 original | ✅ opens; Part 1 original (byte-identical to the Part 1 file) | 1672x941 | fe5fd8eff2bb | P35 | F |
-| approved P25a | `stage4/scenes/P25a.webp` | your APPROVED Part 2 frame P25a (approve it before this edit) | approved frame (reuse) | ⏳ MISSING (expected after approval) | — | — | P25b | G |
+| approved P25a | `stage4/scenes/P25a.webp` | your APPROVED Part 2 frame P25a (approve it before this edit) | approved frame (reuse) | ✅ opens; approved Part 2 frame, unchanged since commit 8b885e0 | 1920x1080 | 3390610e7834 | P25b | G |
 | S09 | `stage4/part1_sources/S09.webp` | Part 1 frame: screen light on the edge of Ira's face (lighting reference only) | Part 1 original | ✅ opens; Part 1 original (byte-identical to the Part 1 file) | 1672x941 | a963d8fabba0 | P33 | H |
 | S33 | `stage4/part1_sources/S33.webp` | Part 1 frame: screen glow on the edge of her face | Part 1 original | ✅ opens; Part 1 original (byte-identical to the Part 1 file) | 1672x941 | 78cfd707d1cc | P33 | H |
 | S25 | `stage4/part1_sources/S25.webp` | Part 1 frame: extreme close-up of HALO's ring | Part 1 original | ✅ opens; Part 1 original (byte-identical to the Part 1 file) | 1672x941 | ab499e064944 | P36, P53 | I |
 | S08 | `stage4/part1_sources/S08.webp` | Part 1 frame: Ira in the console chair wrapped in her grey blanket, suit locker in the background | Part 1 original | ✅ opens; Part 1 original (byte-identical to the Part 1 file) | 1670x941 | 6dd05d4b60aa | P43 | J |
 | REF_IRA_SUIT | `stage4/part1_sources/REF_IRA_SUIT.webp` | Part 1 reference of Ira's EVA suit | Part 1 original | ✅ opens; Part 1 original (byte-identical to the Part 1 file) | 1672x941 | 7ae921befadd | P43 | J |
-| approved P44 | `stage4/scenes/P44.webp` | your APPROVED Part 2 frame P44: under the console desk, the pry bar against the recorder's intact amber seal (approve it before this frame) | approved frame (reuse) | ⏳ MISSING (expected after approval) | — | — | P45, P46 | K |
+| approved P44 | `stage4/scenes/P44.webp` | your APPROVED Part 2 frame P44: under the console desk, the pry bar against the recorder's intact amber seal (approve it before this frame) | approved frame (reuse) | ✅ opens; approved Part 2 frame, unchanged since commit 8b885e0 | 1920x1080 | 3caafd3ee0f5 | P45, P46 | K |
 | S27 | `stage4/part1_sources/S27.webp` | Part 1 frame: the view through the galley's small round window | Part 1 original | ✅ opens; Part 1 original (byte-identical to the Part 1 file) | 1672x941 | d57b1157f487 | P54 | L |
 | approved P07 | `stage4/scenes/P07.webp` | your APPROVED Part 2 frame P07: the station exterior at night, the white dish on the lattice mast aimed up at a tiny pale-blue Earth, red mast beacon, gas giant low at the right, empty jagged ridge horizon | approved frame (reuse) | ✅ opens; approved Part 2 frame, unchanged since commit ac867b1 | 1920x1080 | a2523d1cf4d3 | P54 | L |
 | REF_HORIZON | `stage4/references/REF_HORIZON.webp` | approved reference of the station exterior and the empty ridged horizon | approved reference | ✅ opens; approved Stage 4a reference, unchanged since commit 1c23c3d | 1672x941 | bb3014e81c1c | P54 | L |
 
-**Totals:** 29 distinct files. Part 1 originals: 21. Approved Stage 4a references: 4. Approved Part 2 frames reused as anchors: 2 (P07, P08). Added after approval: approved P25a (Session G) and approved P44 (Session K).
+**Totals:** 29 distinct files. Part 1 originals: 21. Approved Stage 4a references: 4. Approved Part 2 frames reused as anchors: 4 (P07, P08). Added after approval: approved P25a (Session G) and approved P44 (Session K).
 
 ## Upload order per session
 
@@ -160,7 +160,6 @@ Frames: P45, P46. **Waits for:** P44 approved (Session F).
 | 1 | approved P44 | `stage4/scenes/P44.webp` | approved frame (reuse the final file) |
 | 2 | S17 | `stage4/part1_sources/S17.webp` | original file |
 | 3 | REF_IRA | `stage4/part1_sources/REF_IRA.webp` | original file |
-| 4 | REF_RECORDER | `stage4/references/REF_RECORDER.webp` | original file |
 
 ### Session L · The last shot: window and horizon
 

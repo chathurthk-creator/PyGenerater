@@ -16,7 +16,7 @@ Sessions run in this order. Within a session, generate in the listed (script) or
 | 8 | **H** · The scar in the dark | P33 | 3 | — |
 | 9 | **I** · HALO close-ups | P36, P53 | 2 | — |
 | 10 | **J** · The suit locker | P43 | 4 | — |
-| 11 | **K** · After the climax: bracelet and bar | P45, P46 | 4 | P44 approved (Session F) |
+| 11 | **K** · After the climax: bracelet and bar | P45, P46 | 3 | P44 approved (Session F) |
 | 12 | **L** · The last shot: window and horizon | P54 | 3 | — |
 
 ## Dependencies
