@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """QC on the final MP4: export specs, black and frozen frames (each mapped to its scene and compared with what the
 edit intends), A/V sync and duration, loudness and peaks of the muxed audio, scene order, and a contact sheet
-made from the encoded file itself. v2 (7-minute cut) version."""
+made from the encoded file itself. v3 (20 s branded opening) version."""
 import json, os, re, subprocess, sys
 from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__)); P2 = os.path.dirname(os.path.dirname(HERE))
 WK = os.path.join(P2, "stage5", "v3", "work"); R = os.path.join(WK, "render")
-MP4 = os.path.join(R, "NobodyAnswered41Days_Part2_SomeoneHadToAnswer_7min.mp4")
+MP4 = os.path.join(R, "NobodyAnswered41Days_Part2_SomeoneHadToAnswer_v3.mp4")
 TL = json.load(open(os.path.join(WK, "timeline.json")))
 SEG = [(s["id"], s["start"], s["start"] + s["dur"]) for s in TL["scenes"]] + [("E1", TL["end"]["start"], TL["end"]["start"] + TL["end"]["dur"])]
 
@@ -34,9 +34,9 @@ err = run(["ffmpeg", "-v", "info", "-i", MP4, "-vf", "blackdetect=d=0.25:pix_th=
 blacks = [dict(start=float(m[0]), end=float(m[1]), scene=where(float(m[0]))) for m in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", err)]
 fs = re.findall(r"freeze_start: ([\d.]+)", err); fe = re.findall(r"freeze_end: ([\d.]+)", err)
 freezes = [dict(start=float(s), end=float(e) if k < len(fe) else None, scene=where(float(s))) for k, (s, e) in enumerate(zip(fs, fe + [None] * (len(fs) - len(fe))))]
-INTENDED_BLACK = {"O1", "P02", "P03", "P54", "E1"}  # logo sting from black, P02 glow-down to black, P03 fade-in, P54 'silence, then black', E1 fade
+INTENDED_BLACK = {"O1", "O2", "P02", "P03", "P54", "E1"}  # logo sting from black, P02 glow-down to black, P03 fade-in, P54 'silence, then black', E1 fade
 # Locked-off or static by design (Stage 3 camera column), or holding graphics
-INTENDED_STILL = {"P25", "P31", "P32", "P37", "P53", "P52", "P22", "P26", "P02", "E1", "O1"}
+INTENDED_STILL = {"O2", "P25", "P31", "P32", "P37", "P53", "P52", "P22", "P26", "P02", "E1", "O1"}
 import numpy as np, tempfile
 def frame_luma(t):
     p = os.path.join(tempfile.gettempdir(), "qc_luma.png"); run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.3f}", "-i", MP4, "-frames:v", "1", p])
@@ -63,7 +63,7 @@ cols, w, h = 6, 400, 225; rows = (len(tiles) + cols - 1) // cols; S = Image.new(
 for k, (i, t, p) in enumerate(tiles):
     x, y = (k % cols) * w, (k // cols) * (h + 26); S.paste(Image.open(p).convert("RGB").resize((w, h)), (x, y + 26))
     d.text((x + 6, y + 6), f"{i}  {int(t // 60)}:{t % 60:04.1f}", fill=(240, 200, 120))
-sheet = os.path.join(P2, "stage5", "v2", "contact_sheet_7min.jpg"); S.save(sheet, quality=86)
+sheet = os.path.join(P2, "stage5", "v3", "contact_sheet_v3.jpg"); S.save(sheet, quality=86)
 
 out = dict(spec=spec, scene_order=[i for i, _, _ in SEG], scene_count=len(TL["scenes"]), blacks=blacks, freezes=freezes, loudness=loud, contact_sheet=sheet)
 json.dump(out, open(os.path.join(R, "qc_video.json"), "w"), indent=1)
