@@ -179,7 +179,7 @@
     "reviewed": true,
     "approved": false,
     "candidate": "candidates/P49_chatgpt_v1.webp",
-    "note": "ChatGPT v1. Review 12 Dec 2026: galley and chessboard match S05/S18; ring centre, window right. FAILS continuity: the bracelet is on the RIGHT wrist of the hand at her chin (canon: LEFT). Fix by ChatGPT edit. See review/P24_P49_v1_bracelet_wrist.png. Edit requested 12 Dec 2026 (Session E chat): \"Remove the bracelet from the wrist of the hand at her chin. Change nothing else.\" (her left wrist is not visible, so no bracelet in shot is correct). PENDING: waiting for the edited version"
+    "note": "ChatGPT v1. Review 12 Dec 2026: galley and chessboard match S05/S18; ring centre, window right. FAILS continuity: the bracelet is on the RIGHT wrist of the hand at her chin (canon: LEFT). Fix by ChatGPT edit. See review/P24_P49_v1_bracelet_wrist.png. Edit requested 12 Dec 2026 (Session E chat): \"Remove the bracelet from the wrist of the hand at her chin. Change nothing else.\" (her left wrist is not visible, so no bracelet in shot is correct). v2 (candidates/P49_chatgpt_v2.webp, 1672x941) = ChatGPT edit, reviewed 12 Dec 2026: FAILS - the bracelet is still on the wrist at her chin; the whole frame is redrawn (mean difference about 27 levels; her arm and head shifted about 33 px; gas giant restyled; HALO's ring lost its centre lens), so its wrist cannot be transplanted into v1. Next: new chat from v1 with the explicit removal prompt used for P24 v4. PENDING"
   },
   "P28": {
     "generated": true,

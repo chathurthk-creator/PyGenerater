@@ -32,7 +32,7 @@ Everything below is copied unchanged from `08_remaining_frames_prompts.md` (no s
 
 ### P49 — Chess, facing HALO
 
-**v1 generated; edit pending.** Do not paste the prompt again: in the same chat, paste this edit, then send me the result as P49 v2: "Remove the bracelet from the wrist of the hand at her chin. Change nothing else." (her left wrist is not visible, so no bracelet in shot is correct).
+**v1 generated; edit pending.** Do not paste the prompt again: in the same chat, paste this edit, then send me the result as P49 v2: "Remove the bracelet from the wrist of the hand at her chin. Change nothing else." (her left wrist is not visible, so no bracelet in shot is correct). v2 (candidates/P49_chatgpt_v2.webp, 1672x941) = ChatGPT edit, reviewed 12 Dec 2026: FAILS - the bracelet is still on the wrist at her chin; the whole frame is redrawn (mean difference about 27 levels; her arm and head shifted about 33 px; gas giant restyled; HALO's ring lost its centre lens), so its wrist cannot be transplanted into v1. Next: new chat from v1 with the explicit removal prompt used for P24 v4.
 
 ---
 
